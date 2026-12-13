@@ -3698,5 +3698,3801 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5056",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5056,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：外角托底",
+    "question": "Lunada Bay 四分圓玻璃條試放在牆外角，斷面可見其背後有連續空帶。依四分圓專用手冊，哪個優先修正？",
+    "options": [
+      "將曲面條包裝留在原位，代替背後托底",
+      "先整修外角基底至可承接的斷面，避免背後留空",
+      "保持原外角，用兩側填縫把中間空帶永遠罩住",
+      "將同一種玻璃收邊再疊一層，遮住基底問題"
+    ],
+    "answer": 1,
+    "solution": "原廠要求在安裝四分圓件之前先完成外角的整形，明示不應讓玻璃條背後留下空隙。若只在兩側填滿，從正面看不到空帶不代表背後已配合。先調整外角並以實物試配，再進入核定黏貼工序。",
+    "explanation": "原廠要求在安裝四分圓件之前先完成外角的整形，明示不應讓玻璃條背後留下空隙。若只在兩側填滿，從正面看不到空帶不代表背後已配合。先調整外角並以實物試配，再進入核定黏貼工序。",
+    "optionExplanations": [
+      "包裝不是可保留的成品托底",
+      "正確：正確在隱蔽前處理外角支承面",
+      "周邊封口不能補足背後空帶",
+      "再多一層玻璃不會改善原基底"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊安裝",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Installation_Guidelines.pdf?v=1675887112"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5057",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5057,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：備料的每尺覆蓋",
+    "question": "玻璃四分圓規格列每延英尺 12.191 片。三段合計 8 英尺，無另加備品，按廠方名目覆蓋估算至少幾片整件？",
+    "options": [
+      "九十六片",
+      "九十八片",
+      "九十九片",
+      "九十七片"
+    ],
+    "answer": 1,
+    "solution": "先把三段合計長度乘規格表每延長英尺所列用量，八乘十二點一九一得到九十七點五二八片。成品以整片計，至少向上取到九十八片。此為估算的淨用量，尚不包括切損、現場排版調整或修補備品。",
+    "explanation": "先把三段合計長度乘規格表每延長英尺所列用量，八乘十二點一九一得到九十七點五二八片。成品以整片計，至少向上取到九十八片。此為估算的淨用量，尚不包括切損、現場排版調整或修補備品。",
+    "optionExplanations": [
+      "將型錄用量先截成十二後低估",
+      "正確：按規格乘算並向上取整",
+      "超出題目所問的最少片數",
+      "向下取整不夠達名目量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊規格",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Specifications.pdf?v=1782333857"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5058",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5058,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：不可用厚膠找平",
+    "question": "四分圓玻璃條預裝在板系統外角，垂直交線一側比另一側縮進，監造只想讓班組加厚黏著砂漿補差。手冊怎麼處置？",
+    "options": [
+      "以厚膠一次補完，持續加厚直到外觀順平",
+      "把較低一側永久留空，僅靠另一側接住",
+      "加厚完工縫取代基面整平查驗",
+      "先修板角到順直、齊平且相應板面正確"
+    ],
+    "answer": 3,
+    "solution": "原廠要求板系統外角先符合齊平、水平或定位線，以及各板面平順的準備條件，且不能靠加厚黏著層補落差。立面外觀靠兩側構造的正確位置形成，基層誤差要在貼條前處理，而非改變薄貼層用途。",
+    "explanation": "原廠要求板系統外角先符合齊平、水平或定位線，以及各板面平順的準備條件，且不能靠加厚黏著層補落差。立面外觀靠兩側構造的正確位置形成，基層誤差要在貼條前處理，而非改變薄貼層用途。",
+    "optionExplanations": [
+      "加厚薄貼層恰違背明文要求",
+      "留空背側不符合完整界面",
+      "寬縫不能把板基面校正",
+      "正確：直接處理手冊所列的板面條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊安裝",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Installation_Guidelines.pdf?v=1675887112"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5059",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5059,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：預先背填與底座成形",
+    "question": "Lunada Bay 四分圓件旁有另一種大尺寸平玻璃。工作單誤把「單片背面補貼」抄成先填實所有四分圓件，如何更正？",
+    "options": [
+      "兩種玻璃均改為背面不接觸任何黏結材",
+      "曲件改按專門指南，不先背填，外角斷面事前整理",
+      "曲件照抄平板背補工法，再增加額外背填厚度",
+      "曲件只填可見外側縫，不處理外角基層"
+    ],
+    "answer": 1,
+    "solution": "四分圓專用手冊將轉向兩面的交界視為應力位置，明確不建議先背填個別曲件，另要求先整形外角。這與大尺寸平板針對磚背接觸的作法不同。不能由同為玻璃就搬用工序，也不能將不預填誤讀成可以不黏貼。",
+    "explanation": "四分圓專用手冊將轉向兩面的交界視為應力位置，明確不建議先背填個別曲件，另要求先整形外角。這與大尺寸平板針對磚背接觸的作法不同。不能由同為玻璃就搬用工序，也不能將不預填誤讀成可以不黏貼。",
+    "optionExplanations": [
+      "不預填不表示不需要黏結床",
+      "正確：符合曲件原廠的指定界面與程序",
+      "平片背補不能直接轉給曲面件",
+      "外角基面仍須查核而不是只填外縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊安裝",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Installation_Guidelines.pdf?v=1675887112"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5060",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5060,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：局部厚度限值",
+    "question": "Tomei Modules 單塊試牆埋貼正常後，驗出四組各區黏結床厚度。依手冊規定 3/32–3/16 英寸，哪一組三點全在界內？",
+    "options": [
+      "0.09、0.14、0.19 英寸",
+      "0.09、0.14、0.18 英寸",
+      "0.10、0.14、0.18 英寸",
+      "0.10、0.14、0.19 英寸"
+    ],
+    "answer": 2,
+    "solution": "三十二分之三為零點零九三七五英寸，十六分之三為零點一八七五。只有零點一零、零點一四和零點一八全部在區間，零點零九較薄，零點一九較厚。核對的是埋貼後黏結床厚度，不是鏝刀齒的名目高度。",
+    "explanation": "三十二分之三為零點零九三七五英寸，十六分之三為零點一八七五。只有零點一零、零點一四和零點一八全部在區間，零點零九較薄，零點一九較厚。核對的是埋貼後黏結床厚度，不是鏝刀齒的名目高度。",
+    "optionExplanations": [
+      "兩個邊值各超過不同端界限",
+      "零點零九低於下限",
+      "正確：三個點均落於埋貼厚度範圍",
+      "零點一九超過上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5061",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5061,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：完成使用部位",
+    "question": "Tomei Modules 的展看樣板在室內牆核定後，設計變更希望同款磚上在大廳地坪。原廠手冊該怎麼查？",
+    "options": [
+      "只要改轉平面方向，不需核對產品用途",
+      "改用同色的填縫料後，地坪就符合型錄",
+      "牆面核定不延伸到地坪，此款明列限所述牆面",
+      "室內地坪和牆面都屬室內，因此可以沿用"
+    ],
+    "answer": 2,
+    "solution": "Tomei Modules 施工文件列的是室內與淋浴等牆面，並明確排除地坪。牆樣通過只表示該使用部位的工序與外觀已確認，不是整種玻璃磚可跨部位適用。新部位要另選符合預定用途的產品並完成送審。",
+    "explanation": "Tomei Modules 施工文件列的是室內與淋浴等牆面，並明確排除地坪。牆樣通過只表示該使用部位的工序與外觀已確認，不是整種玻璃磚可跨部位適用。新部位要另選符合預定用途的產品並完成送審。",
+    "optionExplanations": [
+      "旋向不能把牆用款變成地用款",
+      "縫色不修改商品應用界線",
+      "正確：依該款原廠不同使用部位判定",
+      "同在室內仍有牆地用途限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5062",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5062,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：玻璃外角實物基模",
+    "question": "監造要在外角底層仍可修整時核對弧形收邊，班組手上已有實物四分圓件。原廠提供何種簡易尺寸核對概念？",
+    "options": [
+      "只量正面花色圖卡的寬度，當作基底半徑",
+      "拿等長的直形玻璃條代替弧形試配",
+      "等裝完所有件後才由正面猜角部形狀",
+      "以實物四分圓件試靠基底，校正外角配合"
+    ],
+    "answer": 3,
+    "solution": "廠家的外角說明提到可用一件實物作為整理外角尺寸的參考。這樣能同時看到彎曲外廓與基面的實際關係，比看平面樣本或同長直條更可靠。試靠用以檢查界面，不表示可略過材料系統與完工查驗。",
+    "explanation": "廠家的外角說明提到可用一件實物作為整理外角尺寸的參考。這樣能同時看到彎曲外廓與基面的實際關係，比看平面樣本或同長直條更可靠。試靠用以檢查界面，不表示可略過材料系統與完工查驗。",
+    "optionExplanations": [
+      "色卡不是外角尺寸模板",
+      "直條缺少原曲件的斷面資訊",
+      "完工後已遮住可修整的底層",
+      "正確：利用原廠列出的實物對形方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊安裝",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Installation_Guidelines.pdf?v=1675887112"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5063",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5063,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：尺寸列對到板背",
+    "question": "送審把玻璃條規格中 Flat Bar 的 16×200.5 毫米，標成有十六毫米的牆外突出厚度。依 Bars & Liners 表怎麼修正？",
+    "options": [
+      "十六是正面寬，厚度應用另欄所列十二毫米",
+      "兩值都是厚度，要相加為二十八毫米",
+      "兩值皆是正面寬，厚度表無須填",
+      "十六是厚度，十二才是外露正面寬"
+    ],
+    "answer": 0,
+    "solution": "原廠 Flat Bar 規格把面向尺寸和厚度分兩欄。十六乘二百點五描述平面外廓，厚度另列約十二毫米。與相鄰玻璃的面齊平，需要在剖面用厚度核查黏貼與收邊，不能把顏色條寬度誤當完成面外凸。",
+    "explanation": "原廠 Flat Bar 規格把面向尺寸和厚度分兩欄。十六乘二百點五描述平面外廓，厚度另列約十二毫米。與相鄰玻璃的面齊平，需要在剖面用厚度核查黏貼與收邊，不能把顏色條寬度誤當完成面外凸。",
+    "optionExplanations": [
+      "正確：量測欄位與各自尺寸對應正確",
+      "兩種尺寸不在同一方向不可合加",
+      "厚度明列不能從材料表省掉",
+      "將外廓寬與製品厚度對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5064",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5064,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：條材每箱對應",
+    "question": "四面造型牆需要 52 片同款 Channel Bar。原廠每箱三十片，只能整箱供料，不含備品。下單後有幾片超過需求？",
+    "options": [
+      "下兩箱，超出八片",
+      "下兩箱，超出兩片",
+      "下三箱，超出十八片",
+      "下一箱，超出八片"
+    ],
+    "answer": 0,
+    "solution": "五十二片超過一箱容量，兩箱合共有六十片；六十扣除五十二等於八片。這裡要先依同款包裝容量確定最低箱數，再找結餘，不能把型錄中別款條材的六十片單箱資料直接套用。",
+    "explanation": "五十二片超過一箱容量，兩箱合共有六十片；六十扣除五十二等於八片。這裡要先依同款包裝容量確定最低箱數，再找結餘，不能把型錄中別款條材的六十片單箱資料直接套用。",
+    "optionExplanations": [
+      "正確：箱數與結餘按照指定款包裝正確",
+      "兩箱六十片並非只多兩片",
+      "三箱並非最低，且剩餘不是十八",
+      "一箱三十片不足五十二片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5065",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5065,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：混合尺寸入表",
+    "question": "同一空間的 Channel Bar 與 Flat Bar 面長都是約 200.5 毫米，收貨只以單件長相同判同品可互換。依表哪個判斷適當？",
+    "options": [
+      "同長可互換，面寬及厚度都不必再查",
+      "同長可互換，只查同一批色號即可",
+      "兩者差異只在人手容易搬，不影響安裝接面",
+      "同長但寬與厚各不同，仍依圖號分開驗收"
+    ],
+    "answer": 3,
+    "solution": "兩款有效名目長度雖然相同，規格表仍列不同寬度和厚度。寬度決定平面條帶比例，厚度會影響與鄰材的出露與齊平條件；貨品標籤要和核定剖面對照，不能把較長方向量測當作整體辨識結果。",
+    "explanation": "兩款有效名目長度雖然相同，規格表仍列不同寬度和厚度。寬度決定平面條帶比例，厚度會影響與鄰材的出露與齊平條件；貨品標籤要和核定剖面對照，不能把較長方向量測當作整體辨識結果。",
+    "optionExplanations": [
+      "忽略兩個可見或定位尺度",
+      "色號不反映兩種條斷面",
+      "差異不只搬運，也改變完成面",
+      "正確：同時保留不同寬、厚造成的界面差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5066",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5066,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：碼磚形式分流",
+    "question": "一案同時使用 Origami Field 單片大磚與 Origami Mosaic 網背聯片。文件員打算以系列名稱相同為理由共用一份大板安裝單。如何修正？",
+    "options": [
+      "兩款皆用薄紙聯貼指南，不管背面載體",
+      "Field 用網背指南，Mosaic 用大尺寸指南",
+      "Field 用大尺寸指南，網背 Mosaic 用專份指南",
+      "兩款皆用大尺寸指南，因同名且色號可一致"
+    ],
+    "answer": 2,
+    "solution": "廠家大尺寸玻璃指南主動排除 Origami 網背馬賽克，另指向其專用手冊。若只看到同系列名稱便共用文件，會混淆單片板與網背片的安裝介面。送審應把製品型式與相應技術文件連動，而非只按名稱歸檔。",
+    "explanation": "廠家大尺寸玻璃指南主動排除 Origami 網背馬賽克，另指向其專用手冊。若只看到同系列名稱便共用文件，會混淆單片板與網背片的安裝介面。送審應把製品型式與相應技術文件連動，而非只按名稱歸檔。",
+    "optionExplanations": [
+      "兩個題設品項不是同一紙面型式",
+      "把兩份原廠對應施工單組合對調",
+      "正確：與兩份指南的指定分流一致",
+      "同名仍有構造範圍差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：大尺寸玻璃磚指南",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Large_Format_Glass_Installation_Guidelines_2021.pdf?v=1675886952"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5067",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5067,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：短長尺雙尺度",
+    "question": "Tomei Modules 牆基層以十英尺量得差 0.10 英寸，以兩英尺量得差 0.07 英寸。手冊限值分別為 1/8 與 1/16 英寸，哪項判定合理？",
+    "options": [
+      "兩格均合格，因零點零七小於八分之一",
+      "十英尺合格，兩英尺局部未合格",
+      "十英尺未合格，兩英尺局部合格",
+      "兩格均未合格，因兩者不等於零"
+    ],
+    "answer": 1,
+    "solution": "兩個長度的量測分別反映長向平順與短尺度凹凸，要對各自限值。零點一零英寸低於零點一二五英寸，但零點零七大於短尺度允許零點零六二五；不能用長尺度的寬鬆值抵銷局部突變。",
+    "explanation": "兩個長度的量測分別反映長向平順與短尺度凹凸，要對各自限值。零點一零英寸低於零點一二五英寸，但零點零七大於短尺度允許零點零六二五；不能用長尺度的寬鬆值抵銷局部突變。",
+    "optionExplanations": [
+      "把十英尺的限值套進兩英尺",
+      "正確：兩個量程分開判讀一合一不合",
+      "將兩個量程的合格狀態對調",
+      "規格允許有限變化而不是都須為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5068",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5068,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：色與表面供貨",
+    "question": "四分圓表列 Shibui 例外色含 Leather。現場需要同一 Leather 色條，採購以其有 Shibui 系列便直接上表。應怎麼處理？",
+    "options": [
+      "保留原下單，既然同系列便一定有該轉角件",
+      "依原廠色別例外另行核定，不能引用系列全供",
+      "全部改成亮面，則此色例外就自動取消",
+      "先送任一異色四分圓，黏貼後以縫色補相同"
+    ],
+    "answer": 1,
+    "solution": "原廠四分圓採購表並未承諾系列全部薄板顏色都有同款收邊，Shibui 的個別色號列了例外。採購應把主磚及曲件所需的確切顏色分別勾稽，不因同系列先下單再任意由不同表面或縫色補差。",
+    "explanation": "原廠四分圓採購表並未承諾系列全部薄板顏色都有同款收邊，Shibui 的個別色號列了例外。採購應把主磚及曲件所需的確切顏色分別勾稽，不因同系列先下單再任意由不同表面或縫色補差。",
+    "optionExplanations": [
+      "系列出現不代表所有色有收邊現品",
+      "正確：正確讀取系列內的例外欄",
+      "選亮面不能消除型錄供應例外",
+      "填縫顏色不能改變玻璃條色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊規格",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Specifications.pdf?v=1782333857"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5069",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5069,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：兩接面同步可用",
+    "question": "Tomei 試牆的磚背補漿仍濕，牆黏結床卻已結皮。班組認為只要一側濕就可將大玻璃壓上去，哪項應寫入停點？",
+    "options": [
+      "將正面再擦濕，以玻璃色澤判定兩邊可用",
+      "只要求牆床表層乾燥，補漿時點無須記錄",
+      "重確認牆與磚背兩面皆濕黏可用才貼合",
+      "先把磚背壓入已結皮床，只看一面仍有水分"
+    ],
+    "answer": 2,
+    "solution": "原廠 Tomei 手冊要求待接合的基層黏料和瓷片背面的黏料都仍濕黏、未形成表皮，再均勻壓入以消除背後空隙。只見一面還濕不能說明對面可形成有效接觸，保有兩側作業窗口才可續裝。",
+    "explanation": "原廠 Tomei 手冊要求待接合的基層黏料和瓷片背面的黏料都仍濕黏、未形成表皮，再均勻壓入以消除背後空隙。只見一面還濕不能說明對面可形成有效接觸，保有兩側作業窗口才可續裝。",
+    "optionExplanations": [
+      "擦玻璃正面不改背側黏接狀態",
+      "乾結皮正是原廠要求避免的狀況",
+      "正確：符合兩個接合面同時可用條件",
+      "牆床結皮未處理便壓入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5070",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5070,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：軟縫讀成兩層級",
+    "question": "Tomei Modules 手冊說室內周邊轉向軟縫偏好不窄於 1/4 英寸，且不得窄於 1/8 英寸。現地核量 3/16 英寸，僅按該句怎麼分類？",
+    "options": [
+      "高於硬下限，仍小於所偏好的寬度",
+      "恰好就是偏好值，也是唯一可准的數值",
+      "比硬下限和偏好值兩個都大",
+      "低於硬下限，但高於偏好寬度"
+    ],
+    "answer": 0,
+    "solution": "三個數值由小至大為八分之一、十六分之三、四分之一。實際縫介於最低線和較寬的建議線之間，不能把兩種用語都視作同一個硬門檻。工程還需核對專案設計與其他作用；此題只比書面兩條線。",
+    "explanation": "三個數值由小至大為八分之一、十六分之三、四分之一。實際縫介於最低線和較寬的建議線之間，不能把兩種用語都視作同一個硬門檻。工程還需核對專案設計與其他作用；此題只比書面兩條線。",
+    "optionExplanations": [
+      "正確：正確區分最低與偏好要求",
+      "實測不等於所偏好的四分之一",
+      "介於兩值並非都大於",
+      "兩個大小關係都顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5071",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5071,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：視覺底色與填縫協調",
+    "question": "Tomei 的熔著背層玻璃試牆，設計才選深色填縫，但薄貼材仍由另一班從白色標準料單取用。手冊提示兩色在哪時點整合？",
+    "options": [
+      "等薄貼乾後才在面上刷相同色遮掉背差",
+      "兩者刻意選最大反差，才符合原廠要求",
+      "先鋪完整面再挑縫色，薄貼完全不會影響外觀",
+      "鋪貼前就做配色樣板，核對薄貼及填縫顏色接近"
+    ],
+    "answer": 3,
+    "solution": "Tomei Modules 安裝說明直接建議在鋪貼前確定填縫選擇，並把黏料顏色與之接近，以減少磚下及磚間視覺差。不同班組各自按標準表出料不是外觀驗證，應讓實物樣板先展現縫面及背面效果。",
+    "explanation": "Tomei Modules 安裝說明直接建議在鋪貼前確定填縫選擇，並把黏料顏色與之接近，以減少磚下及磚間視覺差。不同班組各自按標準表出料不是外觀驗證，應讓實物樣板先展現縫面及背面效果。",
+    "optionExplanations": [
+      "改飾面顏色不是指定安裝做法",
+      "刻意大反差不是本手冊要求",
+      "鋪後才選已錯過相容配色時點",
+      "正確：符合原廠要求事先協調兩種色澤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5072",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5072,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：四分圓款式與出露",
+    "question": "原廠四分圓供貨表寫天然面，設計明確要求同廠亮面配整圈。如何審查到貨替代建議？",
+    "options": [
+      "按網背玻璃的亮面型錄替代外角曲件",
+      "只要曲度對，便可在文件上更名為亮面",
+      "依核定樣段查核可供完成面，不能逕把天然面當亮面",
+      "收貨後全部加填縫劑覆蓋以作同色高光"
+    ],
+    "answer": 2,
+    "solution": "四分圓零件的公版供貨表列天然面，不應因主材另有亮度或修飾選項，以外觀名義更改零件的實際狀態。驗收應逐項核實收邊和主磚的飾面、處理方式及是否需要設計變更，避免完工才發現光澤帶不同。",
+    "explanation": "四分圓零件的公版供貨表列天然面，不應因主材另有亮度或修飾選項，以外觀名義更改零件的實際狀態。驗收應逐項核實收邊和主磚的飾面、處理方式及是否需要設計變更，避免完工才發現光澤帶不同。",
+    "optionExplanations": [
+      "另一種類型板不能當指定外角件",
+      "弧度符合不代表光澤已變",
+      "正確：能保留真正規格及經核定的外觀",
+      "塗抹縫料不能產生工廠完成面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊規格",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Specifications.pdf?v=1782333857"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5073",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5073,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：條材放樣淨長",
+    "question": "某試條使用四片 Flat Bar，按原廠公制名目單片長 200.5 毫米，三條組內縫各 2 毫米，不計端部收口。整列名目長度？",
+    "options": [
+      "八百零八毫米",
+      "八百零六毫米",
+      "八百一十毫米",
+      "八百零二毫米"
+    ],
+    "answer": 0,
+    "solution": "四片名目長共八百零二毫米，但相鄰的組內接縫有三道，每一道二毫米，需加六毫米，所以得到八百零八。不同條材類型即使該方向長值相同，仍不能更改其他界面尺寸；這裡只計單列放樣長。",
+    "explanation": "四片名目長共八百零二毫米，但相鄰的組內接縫有三道，每一道二毫米，需加六毫米，所以得到八百零八。不同條材類型即使該方向長值相同，仍不能更改其他界面尺寸；這裡只計單列放樣長。",
+    "optionExplanations": [
+      "正確：單片與內縫共按題意合計",
+      "只計四毫米接縫，漏一處",
+      "把內縫多計一條",
+      "只含四片原料不含組內縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5074",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5074,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：孔口總差與單側間隙",
+    "question": "依大尺寸玻璃手冊，圓孔直徑應較圓形配件外徑大 1/8 英寸。某配件外徑一英寸且置中。題圖問孔邊到配件的單側徑向間隙多少？",
+    "options": [
+      "四分之一英寸",
+      "十六分之一英寸",
+      "八分之一英寸",
+      "三十二分之一英寸"
+    ],
+    "answer": 1,
+    "solution": "文件所列八分之一英寸是圓孔與配件的總尺寸差。配件置中後這個差分到相對兩側，因此單邊是十六分之一。施工放樣要在圖面說明總直徑差和單邊淨空是不同欄位，避免做成兩倍所需間隔。",
+    "explanation": "文件所列八分之一英寸是圓孔與配件的總尺寸差。配件置中後這個差分到相對兩側，因此單邊是十六分之一。施工放樣要在圖面說明總直徑差和單邊淨空是不同欄位，避免做成兩倍所需間隔。",
+    "optionExplanations": [
+      "把總差放大而未分配",
+      "正確：將總徑差分配到兩側",
+      "誤將總差當單側間隙",
+      "將總差多除了一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：大尺寸玻璃磚指南",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Large_Format_Glass_Installation_Guidelines_2021.pdf?v=1675886952"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5075",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5075,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：曲件厚度與包角尺寸",
+    "question": "四分圓圖表列 25×17×17 毫米，厚度另列約六毫米。查剖面同時要表達包角尺度及玻璃厚，哪組圖說註記合理？",
+    "options": [
+      "兩個十七是名目包角外廓，玻璃厚另用六毫米",
+      "兩個十七代表要黏兩層十七毫米厚的玻璃",
+      "六毫米是玻璃件總長，二十五是黏結床厚",
+      "二十五代表單側包角深，十七是玻璃厚"
+    ],
+    "answer": 0,
+    "solution": "同一款四分圓有沿線長度、平面外廓及壁厚的不同幾何資料。十七是短向的名目包角外量，而不是任何一側玻璃的正背厚度；剖面用六毫米標玻璃厚，軸向名目長二十五毫米要另以對應方向表示。",
+    "explanation": "同一款四分圓有沿線長度、平面外廓及壁厚的不同幾何資料。十七是短向的名目包角外量，而不是任何一側玻璃的正背厚度；剖面用六毫米標玻璃厚，軸向名目長二十五毫米要另以對應方向表示。",
+    "optionExplanations": [
+      "正確：外量與厚度各對照型錄欄位",
+      "包角尺度不是兩層玻璃厚",
+      "把長向和玻璃厚用途錯置",
+      "將長向的二十五混作包角深"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊規格",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Specifications.pdf?v=1782333857"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5076",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5076,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：換成薄防霧隔層",
+    "question": "協調稿把 Tomei Modules 乾區石膏板做法複製到既有濕區背板，覆在石膏面漆上。依手冊，哪句送審註解妥當？",
+    "options": [
+      "更換磚款花色，不必再看濕區基板或舊有塗膜",
+      "乾區條件不能複製到濕區，依材種及表面重新送審",
+      "同為室內牆可照搬石膏板，甚至面漆可提升黏著",
+      "先把所有底面再刷一層漆，便符合原廠基層要求"
+    ],
+    "answer": 1,
+    "solution": "手冊把石膏板列在乾區基層，且明文不宜直接在已塗漆面安貼。濕區不能借用乾區情境當合格依據，基層類型與表面狀態須由設計分別查明。也不能為了處理缺失而再塗一層未經查證的面漆。",
+    "explanation": "手冊把石膏板列在乾區基層，且明文不宜直接在已塗漆面安貼。濕區不能借用乾區情境當合格依據，基層類型與表面狀態須由設計分別查明。也不能為了處理缺失而再塗一層未經查證的面漆。",
+    "optionExplanations": [
+      "花色變化不能改正基層材料",
+      "正確：同時指出用途及接合面條件需分開查",
+      "同屬室內不代表接受相同基面",
+      "原廠排除在有漆面直接安貼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5077",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5077,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：底層養護時點不同",
+    "question": "Lunada Bay 大尺寸玻璃的工程同時有新混凝土板和另做的砂漿床。備工單想把兩者都按砂漿床七天放行。指南列的區分為何？",
+    "options": [
+      "兩種都七天，因最後配同一玻璃磚",
+      "混凝土板至少七天，砂漿床至少二十八天",
+      "兩種都二十八天，原廠根本未分基層",
+      "混凝土板至少二十八天，砂漿床至少七天"
+    ],
+    "answer": 3,
+    "solution": "大磚手冊列混凝土板與已養護砂漿床兩種基層，分別有至少二十八天和七天的文件條件，並須再確認乾淨完整。不應因使用同一包黏著砂漿就用一個時間替代兩種材料的成熟狀態。",
+    "explanation": "大磚手冊列混凝土板與已養護砂漿床兩種基層，分別有至少二十八天和七天的文件條件，並須再確認乾淨完整。不應因使用同一包黏著砂漿就用一個時間替代兩種材料的成熟狀態。",
+    "optionExplanations": [
+      "把砂漿床時間錯用於混凝土板",
+      "將兩個基層的數字相互交換",
+      "資料確實將兩者按不同日期分開",
+      "正確：如實分列兩個基層的原廠時點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：大尺寸玻璃磚指南",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Large_Format_Glass_Installation_Guidelines_2021.pdf?v=1675886952"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5078",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5078,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：附帶外角飾條的選料",
+    "question": "玻璃四分圓件放樣所需材料是弧形玻璃與適用薄貼材。工班想拿預拌深灰通用填縫料替代黏著床，理由是完工能同色。根據專用原廠文件哪項批註正確？",
+    "options": [
+      "照型錄玻璃條色號決定灰漿種類，無須另查用途",
+      "選任一預拌膏即可，因弧形玻璃不用黏結床",
+      "選差異較深的填縫料，在底層直接當玻璃黏著劑",
+      "依專用手冊核對分列的亮白玻璃薄貼材，不以縫色替代"
+    ],
+    "answer": 3,
+    "solution": "四分圓原廠說明列的是推薦亮白的玻璃薄貼黏著砂漿，用於已準備好的角底。填縫材料是否同色不會讓它成為可用的黏著床，採購須分別列用途與適用性。接面完成也不能用外觀同色代替。",
+    "explanation": "四分圓原廠說明列的是推薦亮白的玻璃薄貼黏著砂漿，用於已準備好的角底。填縫材料是否同色不會讓它成為可用的黏著床，採購須分別列用途與適用性。接面完成也不能用外觀同色代替。",
+    "optionExplanations": [
+      "玻璃色號不能證明漿的適用性",
+      "原廠明列需有適用黏結層",
+      "把表面縫料移作不同用途",
+      "正確：回到曲件原廠所提醒的黏著材種類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃四分圓收邊安裝",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Quarter_Rounds_Installation_Guidelines.pdf?v=1675887112"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5079",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5079,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：光澤材料表兩欄",
+    "question": "同團隊同時選 Flat Bar 與 Old Fashioned Glow Flat Bar。表內載它們都每箱 60 片，現場要用兩者名目的公制厚度製成剖面標註。哪個欄位比對正確？",
+    "options": [
+      "兩款均十六毫米，因面寬相同",
+      "前款十二點七毫米；Glow Flat Bar 十二毫米",
+      "前款十二毫米；Glow Flat Bar 十二點七毫米",
+      "兩款均十二點七毫米，因包裝相同"
+    ],
+    "answer": 2,
+    "solution": "原廠在同頁給兩組各自的標註，雖然約稱英制厚同為二分之一英寸，公制表值分別列十二與十二點七。施工應引用實際使用款的資料並用到貨實測補充，不能因單箱片數或面寬一致就以同一厚度作永久判定。",
+    "explanation": "原廠在同頁給兩組各自的標註，雖然約稱英制厚同為二分之一英寸，公制表值分別列十二與十二點七。施工應引用實際使用款的資料並用到貨實測補充，不能因單箱片數或面寬一致就以同一厚度作永久判定。",
+    "optionExplanations": [
+      "面寬十六與厚度並非同一尺寸",
+      "兩組原廠名目記載顛倒",
+      "正確：符合兩表公制厚欄逐一引用",
+      "包裝片數不能決定剖面厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5080",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5080,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：寬條選型與凹槽餘寬",
+    "question": "在不改其他條件下，設計說既有可用正面槽帶淨寬為 29 毫米，從原廠名目正面寬 32 的 Channel Bar 與 28.5 的 Mama Bar 選寬較大且能放入者，僅比尺寸哪個合理？",
+    "options": [
+      "Channel 可放且總餘寬三毫米",
+      "Mama 可放且總餘寬一點五毫米",
+      "兩款實寬相等，兩者同剩半毫米",
+      "Mama 可放且總餘寬零點五毫米"
+    ],
+    "answer": 3,
+    "solution": "槽寬依題設為二十九毫米，三十二毫米的標稱條比槽大三毫米，不能放入。二十八點五毫米的另一款小於槽，總差零點五。這只根據名目材料寬度，並未自動包含固定介面或實際製造公差。",
+    "explanation": "槽寬依題設為二十九毫米，三十二毫米的標稱條比槽大三毫米，不能放入。二十八點五毫米的另一款小於槽，總差零點五。這只根據名目材料寬度，並未自動包含固定介面或實際製造公差。",
+    "optionExplanations": [
+      "把三毫米干涉算成餘寬",
+      "Mama 的實算差只得零點五",
+      "兩款表列寬度不同",
+      "正確：唯一名目寬放得進且餘寬值正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：玻璃 Bars & Liners 規格表",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/Bars_Liners_Specifications.pdf?v=1782332790"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5081",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5081,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：大片黏貼後背部整體檢查",
+    "question": "Lunada Bay 大玻璃單片 4×6 英寸，試貼人員只在背角零星擦上黏結材，並稱大部分下漿都在牆面因此不必再看背面。按此廠指南單片應怎麼查？",
+    "options": [
+      "清潔後補漿覆蓋完整磚背，並按核定樣試驗",
+      "以玻璃圖樣較密處作正面遮擋，無須查背",
+      "只需固定四角，中央留空以利面材鬆動",
+      "沿縫邊抹滿，背部中央不起任何作用"
+    ],
+    "answer": 0,
+    "solution": "大尺寸原廠示範將個別大磚背面先清潔，再以背補方式使黏著材接觸完整背部。透明或反光外觀容易把背後的斷續揭露出來，零星角點不能證明已形成此種整面界面。應按指定的材料檢查方式試作。",
+    "explanation": "大尺寸原廠示範將個別大磚背面先清潔，再以背補方式使黏著材接觸完整背部。透明或反光外觀容易把背後的斷續揭露出來，零星角點不能證明已形成此種整面界面。應按指定的材料檢查方式試作。",
+    "optionExplanations": [
+      "正確：符合大片個別玻璃的背面接合目標",
+      "遮擋外觀不是接合查驗",
+      "角點方案不可能直接證成全背接觸",
+      "磚中央也是背面接觸的檢查範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：大尺寸玻璃磚指南",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Large_Format_Glass_Installation_Guidelines_2021.pdf?v=1675886952"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5082",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5082,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：離開可切範圍的停點",
+    "question": "大尺寸玻璃場地只有可乾鋸的動力設備，包商擬立即施作，原廠指南明示不可用動力工具乾切。監造應如何安排？",
+    "options": [
+      "先停下該切割安排，依核定手冊交合適工序",
+      "只在晚班少人時用同一方式乾鋸即可",
+      "改把玻璃埋入紙箱，再照原設備在箱中鋸切",
+      "降低走刀速度就視為解除手冊對乾切的禁制"
+    ],
+    "answer": 0,
+    "solution": "這份原廠資料指出以動力方式乾切不允許，且存在危害粉塵。沒有適合設備時，現場應停該工作，調用合格施工方式，而不是換時間、包裝或減速度迴避產品規定。此題重點是工序放行及保護要求。",
+    "explanation": "這份原廠資料指出以動力方式乾切不允許，且存在危害粉塵。沒有適合設備時，現場應停該工作，調用合格施工方式，而不是換時間、包裝或減速度迴避產品規定。此題重點是工序放行及保護要求。",
+    "optionExplanations": [
+      "正確：保留禁止條件並交核可工序處理",
+      "人少不是解除禁令的依據",
+      "紙箱不能把禁用方式改成核定工法",
+      "切速不同仍是原廠排除的乾式動力過程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：大尺寸玻璃磚指南",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Large_Format_Glass_Installation_Guidelines_2021.pdf?v=1675886952"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5083",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5083,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "玻璃磚收邊與單片安裝：磚縫與底床分量",
+    "question": "Tomei 試貼單把片間淨縫實測 0.115 英寸，黏床實測 0.16 英寸，見兩個數值近似就都簽合格。根據手冊的底床與磚縫值，怎麼修正？",
+    "options": [
+      "兩值恰好各自等於下限，原單不用更正",
+      "淨縫在區間，但底床高於十六分之三英寸",
+      "底床在區間，淨縫低於八分之一英寸",
+      "兩值都過小，最小規格都為四分之一英寸"
+    ],
+    "answer": 2,
+    "solution": "底床是玻璃背與基層間的黏結厚，範圍約零點零九四至零點一八八，實測零點一六符合。片間淨縫卻是平面上兩磚之間，最低零點一二五，零點一一五低於需要。兩項圖面代表的方向與功能不同。",
+    "explanation": "底床是玻璃背與基層間的黏結厚，範圍約零點零九四至零點一八八，實測零點一六符合。片間淨縫卻是平面上兩磚之間，最低零點一二五，零點一一五低於需要。兩項圖面代表的方向與功能不同。",
+    "optionExplanations": [
+      "兩量值不等於手冊下限",
+      "把底床合格狀態與縫寬顛倒",
+      "正確：兩個數據分別按正確限值判讀",
+      "未使用各欄所列的不同限值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lunada Bay：Tomei Modules 原廠安裝手冊",
+        "url": "https://cdn.shopify.com/s/files/1/0411/3930/6649/files/tomei_modules_installation.pdf?v=1675886090"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3856",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3856,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜多排風支路可用量",
+    "question": "盤管循環熱回收以兩組排風分支供應同一新風盤管，設計表將只在午間運轉的乙支路回收量也算進早晨。應怎麼改？",
+    "options": [
+      "改用各時段確實運轉的排風分支估算",
+      "將兩支路名目值加總作全天保證",
+      "只保留最大分支，完全不計運轉表",
+      "按兩支路的盤管面積取平均功率"
+    ],
+    "answer": 0,
+    "solution": "循環管路可以匯入不同位置的排風熱量，但每個時段可取到的量仍隨排風實際運轉情形而變。午間才開啟的分支不應算進早晨的熱源；同時要核對當時流量與可用溫差，不能只加總名目值。",
+    "explanation": "循環管路可以匯入不同位置的排風熱量，但每個時段可取到的量仍隨排風實際運轉情形而變。午間才開啟的分支不應算進早晨的熱源；同時要核對當時流量與可用溫差，不能只加總名目值。",
+    "optionExplanations": [
+      "正確：可把分支時序對到實際熱源",
+      "名目功率無法抵消未開機的時段",
+      "最大分支本身也可能不是當時的來源",
+      "面積不是時段內可回收的熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3857",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3857,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜夏季新風預冷的方向",
+    "question": "同一水迴路的兩組盤管在夏天運作。新風進入時為 34°C，排風進入時為 25°C。不加外部熱源或製冷，只論顯熱且達穩定後，熱量主要往哪邊走？",
+    "options": [
+      "由排風經迴路傳給新風",
+      "液體只把水分由排風帶回新風",
+      "兩側維持原溫度不傳熱",
+      "由新風經迴路傳給排風"
+    ],
+    "answer": 3,
+    "solution": "當戶外新風較熱、室內排風較涼時，新風在自己的盤管中放出一部分顯熱。液體循環把這部分熱送到排風側釋出，減少後續新風冷卻需求。液體不必把任何新風和排風混在一起。",
+    "explanation": "當戶外新風較熱、室內排風較涼時，新風在自己的盤管中放出一部分顯熱。液體循環把這部分熱送到排風側釋出，減少後續新風冷卻需求。液體不必把任何新風和排風混在一起。",
+    "optionExplanations": [
+      "這是排風較熱時才可能出現的方向",
+      "普通循環盤管不把水蒸氣送到另一氣流",
+      "題設存在溫差且迴路運轉",
+      "正確：溫度差引導顯熱由熱流側傳向涼流側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3858",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3858,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜迴路溫差與符號",
+    "question": "冬季排風盤管液體入口 9°C、出口 15°C。新風盤管液體入口 15°C、出口 9°C。先不計散熱與泵熱，兩盤管相對液體的熱收支如何記錄？",
+    "options": [
+      "兩側盤管都令液體放熱",
+      "兩側盤管都令液體吸熱",
+      "液體在排風側吸熱，新風側放熱",
+      "排風側液體放熱，新風側吸熱"
+    ],
+    "answer": 2,
+    "solution": "液體通過排風側盤管後溫度上升，表示流體在這一段取得熱量；流經新風盤管則降溫，把熱交給進風。以流體作為能量邊界要保留正負號，而不是把每一段的熱量都算成增加。",
+    "explanation": "液體通過排風側盤管後溫度上升，表示流體在這一段取得熱量；流經新風盤管則降溫，把熱交給進風。以流體作為能量邊界要保留正負號，而不是把每一段的熱量都算成增加。",
+    "optionExplanations": [
+      "排風側液體的溫度上升了",
+      "新風側液體的溫度下降了",
+      "正確：與兩側觀測的水溫變化方向相符",
+      "把兩支盤管的相對熱收支顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trane Engineers Newsletter｜Coil Loop for Exhaust-Air Energy Recovery",
+        "url": "https://software.trane.com/RightNow/0103-CoilLoopEnergyRecovery/Coil_loop_exhaust-air_energy_recovery.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3859",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3859,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜盤管可結露非濕氣移送",
+    "question": "冬天排風側盤管冷於排風露點，接水盤開始排水。設備圖為兩股風完全分流的普通封閉水循環盤管。能否因此把供氣端建模為加濕？",
+    "options": [
+      "只能用供氣溫度變化反推新增水蒸氣",
+      "可以，任何結露都等同供氣濕氣增加",
+      "不能，排風結露排水不等於供氣獲得水分",
+      "可以，水盤中的液水會跟著管內液體送過去"
+    ],
+    "answer": 2,
+    "solution": "排風中水蒸氣凝結，可使排風端的能量收支包含相變，但水滯留在風側後由接水盤排出。封閉液路傳的是熱量，不把這些凝結水或水蒸氣引到新風；供氣端不應憑排風排水量加濕。",
+    "explanation": "排風中水蒸氣凝結，可使排風端的能量收支包含相變，但水滯留在風側後由接水盤排出。封閉液路傳的是熱量，不把這些凝結水或水蒸氣引到新風；供氣端不應憑排風排水量加濕。",
+    "optionExplanations": [
+      "溫度資料不能證明氣流含濕量增加",
+      "排水只能證明本側發生相變",
+      "正確：兩側濕氣不能經封閉管路送往另一邊",
+      "接水盤與閉式換熱液互不相通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3860",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3860,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜熱容量率受限邊",
+    "question": "乾工況，兩側熱容量率分別為新風 0.8、排風 1.2 kW/K，入口溫差 18 K。此處將顯熱有效度定義為實際回收除以 Cmin×入口溫差；若有效度為 0.50，回收量為何？",
+    "options": [
+      "18.0 kW",
+      "7.2 kW",
+      "10.8 kW",
+      "14.4 kW"
+    ],
+    "answer": 1,
+    "solution": "最大可能的顯熱傳遞量用熱容量率較小一側乘兩側入口溫差，得到十四點四千瓦。實際交換量還要乘有效度二分之一，所得為七點二；不能用容量率較大一側當作可傳熱上限。",
+    "explanation": "最大可能的顯熱傳遞量用熱容量率較小一側乘兩側入口溫差，得到十四點四千瓦。實際交換量還要乘有效度二分之一，所得為七點二；不能用容量率較大一側當作可傳熱上限。",
+    "optionExplanations": [
+      "不是題設的正確能量率",
+      "正確：零點八乘十八再乘二分之一",
+      "誤用較大的熱容量率",
+      "這是最大可能值，未乘有效度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3861",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3861,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜不平衡兩側溫升降",
+    "question": "某盤管液路在冬季乾工況無散熱，回收顯熱 9 kW。新風熱容量率 1.0 kW/K，排風熱容量率 1.5 kW/K。只問空氣側溫度變化，應如何讀？",
+    "options": [
+      "新風升 9 K；排風降 6 K",
+      "新風升 9 K；排風也升 6 K",
+      "新風和排風均改變 9 K",
+      "新風升 6 K；排風降 9 K"
+    ],
+    "answer": 0,
+    "solution": "同一筆熱量由排風放出、由新風取得，兩股空氣的溫度變化各用同一熱量除以自己的熱容量率。新風升九度而排風降六度，不同容量的氣流即使熱量守恆也不須有相同的溫差。",
+    "explanation": "同一筆熱量由排風放出、由新風取得，兩股空氣的溫度變化各用同一熱量除以自己的熱容量率。新風升九度而排風降六度，不同容量的氣流即使熱量守恆也不須有相同的溫差。",
+    "optionExplanations": [
+      "正確：採各自容量率且保留熱的方向",
+      "排風是在釋放熱量所以降溫",
+      "不同容量率不會給相同溫差",
+      "把兩邊容量率套反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3862",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3862,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜循環液流量與回收功率",
+    "question": "瞬時量測排風盤管的循環液：質量流率 0.6 kg/s，比熱 3.8 kJ/(kg·K)，液體從盤管入口到出口升了 5 K。液體取得的熱率約多少？",
+    "options": [
+      "11.4 kW",
+      "19.0 kW",
+      "9.6 kW",
+      "8.4 kW"
+    ],
+    "answer": 0,
+    "solution": "液體一秒鐘取得的能量是通過質量乘比熱，再乘同一盤管的進出液溫差。三個量的單位相消後為每秒千焦，數字十一點四也就是千瓦。盤管兩端量測位置不能拿氣側數據互換。",
+    "explanation": "液體一秒鐘取得的能量是通過質量乘比熱，再乘同一盤管的進出液溫差。三個量的單位相消後為每秒千焦，數字十一點四也就是千瓦。盤管兩端量測位置不能拿氣側數據互換。",
+    "optionExplanations": [
+      "正確：零點六乘三點八再乘五",
+      "省略了每秒通過的液體質量",
+      "不是此盤管水側能量平衡的結果",
+      "不符合題給流量、比熱及溫差的乘積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trane Engineers Newsletter｜Coil Loop for Exhaust-Air Energy Recovery",
+        "url": "https://software.trane.com/RightNow/0103-CoilLoopEnergyRecovery/Coil_loop_exhaust-air_energy_recovery.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3863",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3863,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜水側表觀不閉合",
+    "question": "同一段穩態測試，排風端液側量得吸熱 12 kW，新風端液側量得放熱 10 kW，量測邊界隔著一段室外管路且無其他盤管。要確認差值原因，先做什麼？",
+    "options": [
+      "直接宣稱兩個千瓦就是穩定的泵發熱",
+      "只把較大的數據當成新風得到的熱",
+      "盤點室外管損與泵熱，並核對水側測量",
+      "把出現的差值都當成排風側冷凝水熱量"
+    ],
+    "answer": 2,
+    "solution": "兩端讀值需要在相同運轉時間與能量邊界比較。差額可能包含室外管路對外失熱、泵帶入的能量或流量溫度計誤差，不是一個差值就能定出原因，因此應先核對整個液路及儀表。",
+    "explanation": "兩端讀值需要在相同運轉時間與能量邊界比較。差額可能包含室外管路對外失熱、泵帶入的能量或流量溫度計誤差，不是一個差值就能定出原因，因此應先核對整個液路及儀表。",
+    "optionExplanations": [
+      "泵熱的方向及大小不能由差額直接認定",
+      "不能以來源端實測代替接收端實測",
+      "正確：完整盤點能區分實際損失和讀值偏差",
+      "排風端的液側讀值已反映取到的總熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3864",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3864,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜電力節省與熱量的邊界",
+    "question": "利用盤管液路，仍維持同樣的新風量和室內條件；冷機蒸發器負荷因此少 18 kW，該負荷區間機組的冷房 COP 為 3，循環泵加兩側風機增量共 2 kW。若忽略其他設備變化，淨省電力多少？",
+    "options": [
+      "16 kW",
+      "20 kW",
+      "6 kW",
+      "4 kW"
+    ],
+    "answer": 3,
+    "solution": "先把冷機少負擔的十八千瓦熱量除以邊際性能係數，得到冷機本體少用六千瓦電。這並不是系統淨值，還要扣掉盤管循環泵以及維持風量增加的兩個千瓦，淨省四千瓦電。",
+    "explanation": "先把冷機少負擔的十八千瓦熱量除以邊際性能係數，得到冷機本體少用六千瓦電。這並不是系統淨值，還要扣掉盤管循環泵以及維持風量增加的兩個千瓦，淨省四千瓦電。",
+    "optionExplanations": [
+      "把熱力千瓦直接減電力千瓦",
+      "把新增耗電反過來加到回收熱量",
+      "只計冷機，沒有扣系統新增用電",
+      "正確：六千瓦毛節省減新增耗電二千瓦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3865",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3865,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜等風量時新增風機力",
+    "question": "在相同送風量 2.0 m³/s 下，加裝回收盤管導致風機需多克服 150 Pa。若整體風機和驅動效率 0.60 且不變，只問此股風新增電功率，約多少？",
+    "options": [
+      "300 W",
+      "180 W",
+      "500 W",
+      "900 W"
+    ],
+    "answer": 2,
+    "solution": "額外風功率是體積流率乘額外壓力，為三百瓦。在整體效率只有六成的條件下，驅動端必須消耗更高的功率，將三百除以零點六得到五百瓦，與迴路小泵自身用電另行計算。",
+    "explanation": "額外風功率是體積流率乘額外壓力，為三百瓦。在整體效率只有六成的條件下，驅動端必須消耗更高的功率，將三百除以零點六得到五百瓦，與迴路小泵自身用電另行計算。",
+    "optionExplanations": [
+      "這是傳給氣流的功率而非電力",
+      "誤把效率乘在風功率上",
+      "正確：空氣端三百瓦除整體效率",
+      "大於題設效率模型的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3866",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3866,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜免費冷卻時程",
+    "question": "秋天戶外涼風已可維持供氣冷卻需求。管理端發現此時排風回收盤管反而回暖新風，且控制允許停止回收。合理的操作決定為何？",
+    "options": [
+      "令循環泵高速把更多排風熱送回",
+      "把室內排風管接回外氣入口",
+      "關閉新風入口但繼續循環水",
+      "保留需要的新風，停用不需要的泵循環"
+    ],
+    "answer": 3,
+    "solution": "在適合直接引入室外空氣進行免費冷卻的時段，將排風熱送回新風有可能增加後端負擔。盤管系統可停用不需要的熱傳循環，同時仍提供原先需要的新風量，不需改變兩氣流管路。",
+    "explanation": "在適合直接引入室外空氣進行免費冷卻的時段，將排風熱送回新風有可能增加後端負擔。盤管系統可停用不需要的熱傳循環，同時仍提供原先需要的新風量，不需改變兩氣流管路。",
+    "optionExplanations": [
+      "會把題設不需要的熱量送回新風",
+      "氣流混接不是題設設備的回收模式",
+      "停止通風不是停止回收的同義詞",
+      "正確：回收迴路和維持新風量可分開控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3867",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3867,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜排風盤管結霜的回授",
+    "question": "寒冷工況下，排風盤管出口空氣逼近專案訂的最低溫度，控制設計又要求新風不減量。僅看循環熱回收，其可先調整什麼？",
+    "options": [
+      "調高泵速以加大從排風取熱",
+      "在記錄表把排風最低設定寫低",
+      "透過泵或液路旁通降低回收強度",
+      "讓兩股空氣在設備間直接混接"
+    ],
+    "answer": 2,
+    "solution": "冬季過度從排風取熱會使排風盤管冷卻，可能讓翅片上的凝結水結霜。若仍要保有通風量，可以降低循環液流量或按設備控制配置旁通部分供風盤管，使排風端不被抽走那麼多熱。",
+    "explanation": "冬季過度從排風取熱會使排風盤管冷卻，可能讓翅片上的凝結水結霜。若仍要保有通風量，可以降低循環液流量或按設備控制配置旁通部分供風盤管，使排風端不被抽走那麼多熱。",
+    "optionExplanations": [
+      "會加劇題設中過度取熱的情況",
+      "更改文字不改實際換熱條件",
+      "正確：以液側方式降低回收，保留原有通風",
+      "混接違反分流前提也不是處理方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3868",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3868,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜閉式液路的膨脹空間",
+    "question": "閉式循環液迴路升溫充液，圖上只有管路、泵及盤管，沒有其他補償裝置。為了容許液體隨溫度膨脹及收縮，應查哪一構件？",
+    "options": [
+      "膨脹槽及其在迴路的位置",
+      "新風過濾器的壓差接點",
+      "兩側風機共用的電氣盤",
+      "排風管的消音器"
+    ],
+    "answer": 0,
+    "solution": "同一封閉液路在冷熱工況切換時會有體積變化，需有適當的膨脹容積處理這個變化。膨脹槽是放在液路中的元件，不是由風管消音或濾網量測接點提供。審圖時應與系統圖一併核對。",
+    "explanation": "同一封閉液路在冷熱工況切換時會有體積變化，需有適當的膨脹容積處理這個變化。膨脹槽是放在液路中的元件，不是由風管消音或濾網量測接點提供。審圖時應與系統圖一併核對。",
+    "optionExplanations": [
+      "正確：可容納循環液的體積變化",
+      "濾網接點量測風側壓差",
+      "電氣盤只能供電和控制",
+      "消音器不與液側互通"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trane Engineers Newsletter｜Coil Loop for Exhaust-Air Energy Recovery",
+        "url": "https://software.trane.com/RightNow/0103-CoilLoopEnergyRecovery/Coil_loop_exhaust-air_energy_recovery.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3869",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3869,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜介質切換後的性能確認",
+    "question": "同一閉式回收迴路為低溫運轉改用不同濃度的防凍液。熱回收選型表仍沿用以前清水的物性與同一泵速的能力。該如何查核？",
+    "options": [
+      "完全沿用，只要水側入口設定不變",
+      "用該介質的實際比熱、黏度等重核熱量與泵工況",
+      "只把正確的流體商品名稱加到圖框",
+      "將新的壓降都算在排風風機上"
+    ],
+    "answer": 1,
+    "solution": "改變液體組成後，黏度和比熱等物性可能不同，因此同一泵速下的流量及盤管換熱都可能改變。選型要回到實際循環液和溫度條件，重新確認泵工作點及回收能力，不可只修改料名。",
+    "explanation": "改變液體組成後，黏度和比熱等物性可能不同，因此同一泵速下的流量及盤管換熱都可能改變。選型要回到實際循環液和溫度條件，重新確認泵工作點及回收能力，不可只修改料名。",
+    "optionExplanations": [
+      "溫度相同不代表兩種液體的物性相同",
+      "正確：液路與換熱都需以相符的流體條件核對",
+      "料名既不指出流量，也不證明換熱能力",
+      "液側壓降屬泵迴路，不能算到排風機"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3870",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3870,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜液路熱量不等於外加熱量",
+    "question": "某供氣盤管由循環液在冬季取得 16 kW，系統另有熱水經獨立換熱器向迴路注入 5 kW；題設穩態、忽略泵熱及管損。可歸為排風回收的熱率是多少？",
+    "options": [
+      "5 kW",
+      "21 kW",
+      "16 kW",
+      "11 kW"
+    ],
+    "answer": 3,
+    "solution": "供氣端所見的是循環迴路一起送來的熱量，而其中有一部分來自外加熱源。若不計其他輸入或散失，需從十六千瓦交付量扣除另注入的五千瓦，剩下才是可歸因於排風回收的量。",
+    "explanation": "供氣端所見的是循環迴路一起送來的熱量，而其中有一部分來自外加熱源。若不計其他輸入或散失，需從十六千瓦交付量扣除另注入的五千瓦，剩下才是可歸因於排風回收的量。",
+    "optionExplanations": [
+      "這是外部熱水提供的量",
+      "相加會重複計入外部供熱",
+      "把額外熱水也記作排風回收",
+      "正確：供氣總得熱扣外加熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3871",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3871,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜盤管面風速選型對位",
+    "question": "室內舒適空調用的水迴路回收盤管有兩份有效度選型資料，循環液相同；一份採實際設計面風速和液體溫度，另一份只因有效度漂亮而採不同工況。應怎麼審查？",
+    "options": [
+      "把兩份有效度平均作為設計值",
+      "以相同設計面風速與液溫條件重比",
+      "只按盤管排數重排兩份資料",
+      "無條件採較高有效度的資料"
+    ],
+    "answer": 1,
+    "solution": "盤管看起來相同，面風速、進液溫度與風側壓降不同時，給出的回收性能可能就不是同一個工作點。應使用符合實際條件的製造商工況資料，並一起看壓降，才不會用不相干的試驗值進行比選。",
+    "explanation": "盤管看起來相同，面風速、進液溫度與風側壓降不同時，給出的回收性能可能就不是同一個工作點。應使用符合實際條件的製造商工況資料，並一起看壓降，才不會用不相干的試驗值進行比選。",
+    "optionExplanations": [
+      "平均不同工況不會得到同條件資料",
+      "正確：統一條件後才能比較性能差異",
+      "排數不足以重建實際運轉點",
+      "有效度高不等於條件符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3872",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3872,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜兩股送風各有控制目標",
+    "question": "一座建築以同一多支路循環回收迴路向兩台新風機供熱。甲要 18°C，乙要 21°C；兩股送風條件不同。只靠固定共用泵速是否保證兩端都達到各自離開溫度？",
+    "options": [
+      "不保證；各支路應量測並有相應調節",
+      "保證；既然液路共用便有相同供氣設定",
+      "保證；只要系統最大容量夠就不必驗證",
+      "不保證；只能把兩台機器接成單一風路"
+    ],
+    "answer": 0,
+    "solution": "共用水迴路能服務多個獨立氣流，但各空氣端的流量、入口溫度和目標並不一樣。系統要靠支路的測量和適當的設備調節才能控制各自離開空氣溫度，不必因此把不同用途的風管混在一起。",
+    "explanation": "共用水迴路能服務多個獨立氣流，但各空氣端的流量、入口溫度和目標並不一樣。系統要靠支路的測量和適當的設備調節才能控制各自離開空氣溫度，不必因此把不同用途的風管混在一起。",
+    "optionExplanations": [
+      "正確：量測與調節對應每台設備的需求",
+      "共用液路不會強迫兩個送風設定相同",
+      "容量足夠與各支路控制合適是兩回事",
+      "不同氣流可以維持獨立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3873",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3873,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜清洗證據和回收率",
+    "question": "例行維護發現回收盤管的進出風壓差在相同風量下增加。技師想改善，哪項宜先列為同時支援風側能效與換熱的查驗？",
+    "options": [
+      "只更換供氣溫度的畫面文字",
+      "查過濾器及盤管翅片積污，按規程清潔後重測",
+      "直接把回收率增加值寫成改善結果",
+      "只增加泵的頻率，不檢查氣流側"
+    ],
+    "answer": 1,
+    "solution": "盤管翅片或前置濾網積污可能使風側阻力變大，盤管表面髒污也能影響換熱。應依設備文件查找實際阻力增量的位置、清潔後在可比條件下重測，不能用泵速改動代表已處理空氣側問題。",
+    "explanation": "盤管翅片或前置濾網積污可能使風側阻力變大，盤管表面髒污也能影響換熱。應依設備文件查找實際阻力增量的位置、清潔後在可比條件下重測，不能用泵速改動代表已處理空氣側問題。",
+    "optionExplanations": [
+      "顯示文字不會去除風側阻力",
+      "正確：可檢查實際積污並取得前後驗證",
+      "處理前不能承諾回收率必提高",
+      "液泵不會處理翅片上的風側積污"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3874",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3874,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜回熱尖峰不是年度節能",
+    "question": "兩方案試車的最大回收熱率相同。乙的管路壓降較高，且泵在很多無需換熱的時段仍運轉。要判斷誰年耗電較低，還欠哪組資料？",
+    "options": [
+      "僅補兩台泵的製造年份",
+      "僅補兩條供氣管的總長度",
+      "僅補兩組迴路的瞬間最大回收熱率",
+      "整年各時段回收量、泵和風機及主機用電差"
+    ],
+    "answer": 3,
+    "solution": "最大回收率只是某工況的一筆資料，年電力還受實際運轉時段、泵與風機負擔，以及主機能少用多少電影響。應用一致的計算邊界把每段效益和電力增量積起來，不能用尖峰數字下結論。",
+    "explanation": "最大回收率只是某工況的一筆資料，年電力還受實際運轉時段、泵與風機負擔，以及主機能少用多少電影響。應用一致的計算邊界把每段效益和電力增量積起來，不能用尖峰數字下結論。",
+    "optionExplanations": [
+      "製造年分不是實際耗電",
+      "單看管長不能反映所有功率與時程",
+      "題設兩個最大值已一樣且不足",
+      "正確：把主機和附加電力按時間計算才能比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3875",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3875,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "盤管液迴路熱回收｜翅片結霜與管內凍結",
+    "question": "盤管回收迴路已按專案選用防凍液。維護員認為這同時證明冬天排風側翅片不可能結霜。哪個說法合理？",
+    "options": [
+      "只要閉式管內有流動便無須觀察空氣側",
+      "仍應分別檢查液側防凍及翅片風側結霜風險",
+      "防凍液也會直接改變翅片外凝結水的冰點",
+      "只要管內不凍，排風離開溫度也必定高於冰點"
+    ],
+    "answer": 1,
+    "solution": "防凍液主要保護液路，翅片風側仍可能因排風水蒸氣凝成的水在低溫下結冰。兩種風險涉及不同的流體及位置，不能由某一側的凍結保護，推得另一側也無需防霜控制。",
+    "explanation": "防凍液主要保護液路，翅片風側仍可能因排風水蒸氣凝成的水在低溫下結冰。兩種風險涉及不同的流體及位置，不能由某一側的凍結保護，推得另一側也無需防霜控制。",
+    "optionExplanations": [
+      "液路通暢不能證明風側乾燥",
+      "正確：須分開看液體保護及空氣側結霜",
+      "防凍液與翅片外凝結水並不混合",
+      "管內冰點與排風出口溫度是不同條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook 2024｜Air-to-Air Energy Recovery Equipment：Coil Energy Recovery Loops",
+        "url": "https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch26/S24_Ch26_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4974",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4974,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜未施工也可能實質變更",
+    "question": "臺中某既有建物不新建也不增建，但使用將發生實質改變。僅看臺中交通影響評估作業要點第二點定義，何者正確？",
+    "options": [
+      "不屬基地開發，因一定要新建",
+      "除非工程面積加倍才屬基地開發",
+      "只要土地未移轉就不是基地開發",
+      "使用實質改變也屬定義範圍"
+    ],
+    "answer": 3,
+    "solution": "第二點的基地開發包括在特定基地從事建築、土木等工事，也包括土地或建物使用的實質改變。題示無施工並不排除這一定義；不過屬基地開發是第一道判斷，各案是否達實施交評的法定尺度仍應另行檢查。",
+    "explanation": "第二點的基地開發包括在特定基地從事建築、土木等工事，也包括土地或建物使用的實質改變。題示無施工並不排除這一定義；不過屬基地開發是第一道判斷，各案是否達實施交評的法定尺度仍應另行檢查。",
+    "optionExplanations": [
+      "把新建誤作唯一條件。",
+      "定義未要求面積加倍。",
+      "產權是否移轉不是條文判準。",
+      "正確：使用的實質改變本身列入定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4975",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4975,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜召集層級與委員總數",
+    "question": "臺中交通影響評估審查委員會依現行作業要點第四點設置。召集人與委員總數的正確搭配為何？",
+    "options": [
+      "交通局局長、十五人",
+      "交通局主任秘書、十四人",
+      "交通局副局長、十五人",
+      "都市發展局局長、十七人"
+    ],
+    "answer": 0,
+    "solution": "第四點以現行版本為準，由臺中市政府交通局局長擔任召集人，副局長為副召集人，連同其他部門派聘委員共十五人。不能把副召集職務當成首長，也不能把舊版名單或其他審議委員會的編制挪來。",
+    "explanation": "第四點以現行版本為準，由臺中市政府交通局局長擔任召集人，副局長為副召集人，連同其他部門派聘委員共十五人。不能把副召集職務當成首長，也不能把舊版名單或其他審議委員會的編制挪來。",
+    "optionExplanations": [
+      "正確：召集人身分及十五名總員額都正確。",
+      "不是現行第四點的組合。",
+      "副局長擔任副召集人。",
+      "都發局為派代表之一，非此召集機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4976",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4976,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜雙缺席決定主席",
+    "question": "臺中交通影響評估審查委員會開會時，召集人與副召集人皆無法出席。依要點第五點，如何產生主席？",
+    "options": [
+      "必須由都發局代表自動擔任",
+      "一律由申請人簡報代表擔任",
+      "可由召集人指定委員，或由委員互選",
+      "必須無條件取消會議，無法產生主席"
+    ],
+    "answer": 2,
+    "solution": "第五點原則由召集人主持，不能出席再由副召集人主持。兩位都無法出席時，明文容許召集人指定委員擔任主席，或由委員互選產生。題目給的是雙缺席，不能直接套副召集人身分，亦不發生自動取消或指定特定局處。",
+    "explanation": "第五點原則由召集人主持，不能出席再由副召集人主持。兩位都無法出席時，明文容許召集人指定委員擔任主席，或由委員互選產生。題目給的是雙缺席，不能直接套副召集人身分，亦不發生自動取消或指定特定局處。",
+    "optionExplanations": [
+      "沒有指定都發局代表自動代任。",
+      "申請人代表不具法定主席身分。",
+      "正確：兩條替代程序都是第五點所列。",
+      "法規保留兩種產生方式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4977",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4977,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜主席與一般委員的代理差異",
+    "question": "臺中交通影響評估審查委員會某非主席委員不能出席，想委託代理人。依第六點，這項權限如何理解？",
+    "options": [
+      "非主席委員因故得委託代理人出席",
+      "只有建築師委員可代理，其他類別均不可",
+      "所有委員均一律不得委託出席",
+      "只有主席得委託自己指定的外部人員"
+    ],
+    "answer": 0,
+    "solution": "第六點的限制對象是主席，除主席外，其餘委員因故不能出席可委託代理人。主席不能出席則應循第五點的會議主持替代安排；不可把一般委員代理機制拿來替代產生主席，也沒有僅限建築師委員的分類條件。",
+    "explanation": "第六點的限制對象是主席，除主席外，其餘委員因故不能出席可委託代理人。主席不能出席則應循第五點的會議主持替代安排；不可把一般委員代理機制拿來替代產生主席，也沒有僅限建築師委員的分類條件。",
+    "optionExplanations": [
+      "正確：排除主席後，其他委員適用代理。",
+      "未以建築師資格限制。",
+      "一般委員明文得委託。",
+      "把法定排除對象顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4978",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4978,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜未達規模仍可列入專案審查",
+    "question": "臺中某案未達一般交評規模，但相關法定機關已依第八點第二項認定有實施交通影響評估的必要。依要點何者正確？",
+    "options": [
+      "只能由申請人自行決定是否評估",
+      "仍得列入實施交通影響評估審查",
+      "未達時只能送環評且完全不能進交評審查",
+      "未達門檻一律不得進行交評審查"
+    ],
+    "answer": 1,
+    "solution": "第八點先處理未達規模案件可以併入其他會議的通常路徑，再就經本委員會、道安督導會報及各目的事業主管機關依法認定有必要者，保留得列入實施交通影響評估審查的空間。因此未達不是絕對不審。",
+    "explanation": "第八點先處理未達規模案件可以併入其他會議的通常路徑，再就經本委員會、道安督導會報及各目的事業主管機關依法認定有必要者，保留得列入實施交通影響評估審查的空間。因此未達不是絕對不審。",
+    "optionExplanations": [
+      "認定不是由申請人自行決定。",
+      "正確：正式認定有必要時得列入。",
+      "可併行是一般路徑，非唯一可能。",
+      "漏掉第二項特殊必要性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4979",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4979,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜達門檻的預審時程與文件",
+    "question": "臺中一基地達地方交評送審門檻。依第九點，向市府目的事業主管機關提相關報告前，何時向交通局送哪些文件？",
+    "options": [
+      "和目的事業機關同日送一張申請書",
+      "提前一個月送交評報告、門檻表及報告檢核表",
+      "提前七個工作天送建照圖與權狀",
+      "核發使用執照後送報告書，不用門檻表"
+    ],
+    "answer": 1,
+    "solution": "第九點依達門檻案件設前置交通局預審，時點是向各目的事業主管機關提相關報告一個月前，文件為交評報告、門檻規定表及檢核表。七個工作天是另一類未達門檻案件的流程，不能任意互換。",
+    "explanation": "第九點依達門檻案件設前置交通局預審，時點是向各目的事業主管機關提相關報告一個月前，文件為交評報告、門檻規定表及檢核表。七個工作天是另一類未達門檻案件的流程，不能任意互換。",
+    "optionExplanations": [
+      "同日與提前一個月不同。",
+      "正確：時點、收件者及三件資料完整。",
+      "期限及文件都不符達門檻案件。",
+      "預審不能延到使用階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4980",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4980,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜檢核內容不完整不送委員會",
+    "question": "臺中某達門檻案件已向交通局提出交評報告，但經查內容不符合中央準則及地方檢核表應列事項。依第九點第二項，能否立即排入委員會？",
+    "options": [
+      "經收件便必須立即送委員會",
+      "可把缺項一律改成交屋後的追蹤報告",
+      "只要建照正本有效，交評缺項無礙",
+      "報告內容補齊前，不得提會"
+    ],
+    "answer": 3,
+    "solution": "第九點第二項要求評估報告包含中央準則第三條及地方報告檢核表各細項，且明定若內容不符合不得送本委員會。收件是形式行為，不表示報告已通過預審；建照效力或完工後追蹤報告也不能代替法定內容。",
+    "explanation": "第九點第二項要求評估報告包含中央準則第三條及地方報告檢核表各細項，且明定若內容不符合不得送本委員會。收件是形式行為，不表示報告已通過預審；建照效力或完工後追蹤報告也不能代替法定內容。",
+    "optionExplanations": [
+      "收件不等同內容完備。",
+      "後續追蹤不替代審查前完整性。",
+      "建照不免交評的文件要求。",
+      "正確：內容不符已阻卻送委員會。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4981",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4981,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜審查結論和審定書分工",
+    "question": "臺中一項交評案於交通影響評估審查委員會完成審查。依第十點第一項，誰作結論、誰核發審定書？",
+    "options": [
+      "申請人自作結論，委員會僅收卷",
+      "都發局作結論，地政事務所發審定書",
+      "交通局先發審定書，委員會再作結論",
+      "委員會作結論，交通局發審定書"
+    ],
+    "answer": 3,
+    "solution": "第十點第一項把專業審查與正式文件製發分開。委員會依評估報告內容作審查結論，再由交通局核發審定書；審定書不是申請人報告的一部分，也不能先核發文件再等委員會追認審查結論。",
+    "explanation": "第十點第一項把專業審查與正式文件製發分開。委員會依評估報告內容作審查結論，再由交通局核發審定書；審定書不是申請人報告的一部分，也不能先核發文件再等委員會追認審查結論。",
+    "optionExplanations": [
+      "申請人報告不等於行政審查結論。",
+      "都發與地政皆非本項指定角色。",
+      "把審查及文件發給的順序顛倒。",
+      "正確：兩個機關角色和時序符合規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4982",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4982,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜二階審查的兩組比例",
+    "question": "臺中交評委員會十二位出席，七位認同計畫但五位仍有疑慮。只判斷第十點第二項第二款，是否有得送道路交通安全督導會報二階審查的情形？",
+    "options": [
+      "無，認同至少要九位",
+      "有，認同逾半數且疑慮逾三分之一",
+      "無，疑慮需要六位才逾三分之一",
+      "必須一律送，不是得送"
+    ],
+    "answer": 1,
+    "solution": "第十點第二項第二款分別用出席委員數計算認同和疑慮。十二的半數六，三分之一四；七比六大，五也比四大，因此符合得送道路交通安全督導會報二階審查的事由。這是裁量性得送，不是直接強制送。",
+    "explanation": "第十點第二項第二款分別用出席委員數計算認同和疑慮。十二的半數六，三分之一四；七比六大，五也比四大，因此符合得送道路交通安全督導會報二階審查的事由。這是裁量性得送，不是直接強制送。",
+    "optionExplanations": [
+      "法定認同門檻是逾六而非九。",
+      "正確：七大於六，五大於四，兩條門檻齊備。",
+      "五已逾四。",
+      "條文用得送，不等同一律應送。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4983",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4983,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜營運後監測的頻率與期間",
+    "question": "臺中某交評案的委員會打算要求營運後交通監測報告。依第十一點所列的期間與頻率，何者正確？",
+    "options": [
+      "只能要求施工期間每月提送",
+      "整個營運期只可要求首次一次",
+      "得要求營運後二年內每三個月提送",
+      "必須每年一次持續十年"
+    ],
+    "answer": 2,
+    "solution": "第十一點為交評結論之外的營運後檢驗機制，委員會得要求開發單位在基地營運後兩年內每三個月送交通監測評估報告。它不以開工起算，也不是所有案件固定必須執行的一律命令，依條文是由委員會依案要求。",
+    "explanation": "第十一點為交評結論之外的營運後檢驗機制，委員會得要求開發單位在基地營運後兩年內每三個月送交通監測評估報告。它不以開工起算，也不是所有案件固定必須執行的一律命令，依條文是由委員會依案要求。",
+    "optionExplanations": [
+      "施工期與營運後不同。",
+      "同條可按每三個月提送，不限首次。",
+      "正確：兩年、每三個月、營運後及得要求均相符。",
+      "期限與頻率均與第十一點不符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4984",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4984,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜未達門檻的機關預審",
+    "question": "臺中一未達地方送審門檻案件依法併入目的事業主管機關的會議審查。依第十二點，該機關應於何時把評估報告交交通局預審？",
+    "options": [
+      "各目的事業主管機關首次收到申請前一個月",
+      "相關會議開會前七個工作天",
+      "會議開會當天才交評估報告",
+      "會議後七個日曆天內交"
+    ],
+    "answer": 1,
+    "solution": "第十二點把未達第九點門檻的案件設成目的事業主管機關先送交通局預審，再依其意見召開各自會議。期限以會議開會前七個工作天為標準，而不是以會後補資料或套用達門檻案件的提前一個月。",
+    "explanation": "第十二點把未達第九點門檻的案件設成目的事業主管機關先送交通局預審，再依其意見召開各自會議。期限以會議開會前七個工作天為標準，而不是以會後補資料或套用達門檻案件的提前一個月。",
+    "optionExplanations": [
+      "提前一個月屬另一案件類別規則。",
+      "正確：七個工作天且在會前。",
+      "開會當天沒有預審時間。",
+      "次序顛倒且工作天變成日曆天。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 12 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4985",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4985,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜各類車停車供需不能只算小車",
+    "question": "臺中某未達地方門檻的案併入審查，其基地開發後停車供需分析只估了小型車。依第十三點第四款，還要檢查何類？",
+    "options": [
+      "把所有其他車種合為一個總格位數即可",
+      "只補自用小型車的進出時段",
+      "大型車、機車及自行車也要分別預估",
+      "只須補大眾運輸班次，不須看其他車種"
+    ],
+    "answer": 2,
+    "solution": "第十三點第四款是基地開發後停車供需的報告欄位，要求分大型車、小型車、機車、自行車分別預估。題目已提供小型車，還須補足其餘三種，不能只以大眾運輸班次或不同車種共用一個未拆分總數取代。",
+    "explanation": "第十三點第四款是基地開發後停車供需的報告欄位，要求分大型車、小型車、機車、自行車分別預估。題目已提供小型車，還須補足其餘三種，不能只以大眾運輸班次或不同車種共用一個未拆分總數取代。",
+    "optionExplanations": [
+      "條文要求分別預估。",
+      "仍只看小型車，欠其餘三種。",
+      "正確：三種加已估的小型車正好完整。",
+      "大眾運輸班次不是本款分車種需求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4986",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4986,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜紓緩對策須有成效評估",
+    "question": "臺中某未達門檻案併入其他會議審查，報告已列出各項基地開發後交通紓緩措施，但未判斷實施結果能改善多少。依第十三點第五款應補什麼？",
+    "options": [
+      "換成交屋後住戶簽名表",
+      "措施的成效評估",
+      "只增加文字頁數並刪原有措施",
+      "只加建築外觀透視圖"
+    ],
+    "answer": 1,
+    "solution": "第十三點第五款列出基地開發後交通紓緩措施具體內容及成效評估，兩者都需在交評資料出現。列出準備做什麼只回應第一項，第二部分應說明對評估的交通問題可發揮何種效果，不能靠文字加長或圖面美觀替代。",
+    "explanation": "第十三點第五款列出基地開發後交通紓緩措施具體內容及成效評估，兩者都需在交評資料出現。列出準備做什麼只回應第一項，第二部分應說明對評估的交通問題可發揮何種效果，不能靠文字加長或圖面美觀替代。",
+    "optionExplanations": [
+      "住戶簽名不是這項成效資料。",
+      "正確：成效評估是尚欠的明列內容。",
+      "加字數無法代替實質評估。",
+      "透視圖不能說明交通措施成效。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4987",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4987,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜小幅規模變更仍送變更報告",
+    "question": "臺中已核定的交評案沒有改開發計畫，只把開發規模和設計停車位數各調低百分之五。依第十四點第一款，何者正確？",
+    "options": [
+      "開發單位仍須送變更評估報告，交通局得逕行核定",
+      "只要工地主任更新施工日報，不必報交通局",
+      "一律須重辦完整程序，不得採逕行核定",
+      "調整未達百分之十，無須提出任何變更報告"
+    ],
+    "answer": 0,
+    "solution": "第十四點第一款處理開發規模和設計停車位數比例未逾百分之十的變更。題目兩項皆百分之五，且沒有另一款的開發計畫變更；因此雖可由交通局逕行核定，開發單位仍須先提出變更評估報告，並非小幅變更一律免送。",
+    "explanation": "第十四點第一款處理開發規模和設計停車位數比例未逾百分之十的變更。題目兩項皆百分之五，且沒有另一款的開發計畫變更；因此雖可由交通局逕行核定，開發單位仍須先提出變更評估報告，並非小幅變更一律免送。",
+    "optionExplanations": [
+      "正確：文件義務和局方得逕核定的兩項效果正確。",
+      "施工日報不是交評變更文件。",
+      "條文給小幅變更可逕核定途徑。",
+      "省略變更評估報告違反規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 14 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4988",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4988,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜計畫變更與單純量體微調",
+    "question": "臺中已核定交評案確定變更開發計畫，而非只有維持原計畫的小幅規模或車位調整。依第十四點第三款，何者正確？",
+    "options": [
+      "一律只須換封面，無須另行審查",
+      "開發單位須重新申請審查",
+      "任何開發計畫變更皆可由市場調查代替審查",
+      "只要原案曾受審就可直接沿用舊審定書"
+    ],
+    "answer": 1,
+    "solution": "第十四點依實際變動分類，第三款對變更開發計畫明列須重新申請審查。它不同於第一款的單純規模和車位微調，不能僅看是否有舊報告或舊審定書，便認為變更後開發計畫的交通影響已獲行政審查。",
+    "explanation": "第十四點依實際變動分類，第三款對變更開發計畫明列須重新申請審查。它不同於第一款的單純規模和車位微調，不能僅看是否有舊報告或舊審定書，便認為變更後開發計畫的交通影響已獲行政審查。",
+    "optionExplanations": [
+      "更換封面無法評估新計畫。",
+      "正確：題設直接屬第三款重申請。",
+      "市場調查不能替代交通行政審查。",
+      "原審定僅涵蓋當時方案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 14 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4989",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4989,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜實際影響與審定書有異",
+    "question": "臺中某基地開發後，實際交通影響明顯與交評審定書不同。依第十六點，交通局可對開發單位採何種要求？",
+    "options": [
+      "得責令限期改善或提送交通維持計畫給交通局審查",
+      "由地政事務所直接調整所有權登記",
+      "只能私下協商，不得提出行政審查要求",
+      "既然當初核定，即不得再要求改善"
+    ],
+    "answer": 0,
+    "solution": "第十六點將開發後的實際交通影響和周遭變化納入後續管理。實際影響異於審定書或周遭交通環境有變動時，交通局得責令開發單位限期改善，或要求提出交通維持計畫給交通局審查，不因先前曾核定便結束管理。",
+    "explanation": "第十六點將開發後的實際交通影響和周遭變化納入後續管理。實際影響異於審定書或周遭交通環境有變動時，交通局得責令開發單位限期改善，或要求提出交通維持計畫給交通局審查，不因先前曾核定便結束管理。",
+    "optionExplanations": [
+      "正確：兩項措施及主管機關均為本點所列。",
+      "權屬登記不是此項處分工具。",
+      "條文明文有行政後續要求。",
+      "先前核定不禁止後續要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 16 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4990",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4990,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜評估報告的法定專業簽證",
+    "question": "某建築物交通影響評估報告已由承辦人撰寫並簽名，尚未做專業技師簽證。依中央準則第三條第二項第六款，何種資格須另簽證？",
+    "options": [
+      "承攬廠商會計人員",
+      "一般工地主任",
+      "依法登記執業的交通工程技師",
+      "任一設備廠商代表"
+    ],
+    "answer": 2,
+    "solution": "中央準則第三條把報告撰寫者的姓名、履歷及簽章，和依法登記執業的交通工程技師簽證分開列在附則之下。題示已完成撰寫者簽章，但不自動具備交通工程專業責任的另一項簽證，仍須由條文所列資格者辦理。",
+    "explanation": "中央準則第三條把報告撰寫者的姓名、履歷及簽章，和依法登記執業的交通工程技師簽證分開列在附則之下。題示已完成撰寫者簽章，但不自動具備交通工程專業責任的另一項簽證，仍須由條文所列資格者辦理。",
+    "optionExplanations": [
+      "會計不處理依法指定的交評簽證。",
+      "工地主任不是本款專業簽證者。",
+      "正確：交通工程技師且需依法登記執業。",
+      "設備廠商代表並無該簽證資格。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4991",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4991,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜周邊停車平均車位使用率",
+    "question": "某交評案的周邊現況調查只盤點路外停車場格位總量，未記路邊停車及平均車位使用率。依中央準則第五條第二款，哪種補件符合？",
+    "options": [
+      "只查公共運輸班次，不須統計停車",
+      "補查路邊、路外及平均車位使用率",
+      "增列路外總格位即可，不須量使用率",
+      "只列所有停車場的管理公司名稱"
+    ],
+    "answer": 1,
+    "solution": "第五條第二款所指周邊停車供需，不是只有路外格位台帳，而要看路邊及路外停車場的供需與平均車位使用率等數據。題意所欠兩方面都應補足；大眾運輸班次則是另一款，不替代停車使用情形。",
+    "explanation": "第五條第二款所指周邊停車供需，不是只有路外格位台帳，而要看路邊及路外停車場的供需與平均車位使用率等數據。題意所欠兩方面都應補足；大眾運輸班次則是另一款，不替代停車使用情形。",
+    "optionExplanations": [
+      "公共運輸不等於停車供需。",
+      "正確：涵蓋兩類停車供需及平均使用率。",
+      "總格位不表示其實際使用。",
+      "公司名稱不能表示供需結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4992",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4992,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜大眾運輸服務現況證據",
+    "question": "某交評報告介紹基地周圍設有公車站，但未提供任何路線、班次及服務水準。只問中央準則第五條第三款，何者為應補資料？",
+    "options": [
+      "大眾運輸路線、服務水準及班次等數據",
+      "補附近土地所有權人名冊",
+      "補地下室停車位租約即可",
+      "只要把場站廣告照片放大"
+    ],
+    "answer": 0,
+    "solution": "第五條第三款所稱大眾運輸系統服務狀況，不限於可在圖上找到站牌，還要調查路線、服務水準及班次等資訊，才能說明各類運輸服務是否能承接開發需求。停車或產權資料各有用途，不能替代運輸服務數據。",
+    "explanation": "第五條第三款所稱大眾運輸系統服務狀況，不限於可在圖上找到站牌，還要調查路線、服務水準及班次等資訊，才能說明各類運輸服務是否能承接開發需求。停車或產權資料各有用途，不能替代運輸服務數據。",
+    "optionExplanations": [
+      "正確：路線、服務水準及班次均有明列。",
+      "產權名冊無關大眾運輸服務。",
+      "地下室租約不反映公共交通。",
+      "有照片不表示有路線與班次資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4993",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4993,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜人行動線的街廓邊界",
+    "question": "交評團隊在基地周邊現況只計算基地內部走道，沒有調查行人出入口所在街廓臨接道路的人行設施。依中央準則第五條第四款，這項分析還應如何做？",
+    "options": [
+      "不須做街廓調查，只抄附近房地成交資料",
+      "只要增加建物內門廳尺寸即可",
+      "將道路上私有汽車位畫成步道即可",
+      "查行人入口所在街廓的臨街人行設施"
+    ],
+    "answer": 3,
+    "solution": "第五條第四款的基地周圍人行動線分析，檢查行人出入口所在街廓中所面臨道路的人行設施，而非只處理基地內動線。公私領域的步行銜接在這一款有明確調查對象，不能以車位或成交資料作替代。",
+    "explanation": "第五條第四款的基地周圍人行動線分析，檢查行人出入口所在街廓中所面臨道路的人行設施，而非只處理基地內動線。公私領域的步行銜接在這一款有明確調查對象，不能以車位或成交資料作替代。",
+    "optionExplanations": [
+      "房屋成交資訊不能說明街廓步行現況。",
+      "門廳屬基地內動線。",
+      "車位與人行設施不能任意互換。",
+      "正確：調查位置與人行設施類別均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 5 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4994",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4994,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜基地衍生資料的旅次與車旅次",
+    "question": "某建築物交評報告估計開發衍生停車需求，只有汽車位總數，沒有衍生人旅次或各運具車旅次。依中央準則第七條，何者正確？",
+    "options": [
+      "有總汽車位數即可，不再區分人旅次與車旅次",
+      "只能算公車人數，禁止估其他運具",
+      "須按開發類型估人旅次及各運具車旅次",
+      "只需估建築竣工後的營收"
+    ],
+    "answer": 2,
+    "solution": "第七條對基地開發後衍生交通量與停車需求要求包含各開發類型人旅次、各運具車旅次、小客車當量及汽機車停車需求。題示只報汽車位，是供給或單一停車量資訊，尚不能看出各類交通者及運具的衍生使用。",
+    "explanation": "第七條對基地開發後衍生交通量與停車需求要求包含各開發類型人旅次、各運具車旅次、小客車當量及汽機車停車需求。題示只報汽車位，是供給或單一停車量資訊，尚不能看出各類交通者及運具的衍生使用。",
+    "optionExplanations": [
+      "單一汽車位數不足以交代衍生車旅次。",
+      "本條不只針對公車。",
+      "正確：旅次、當量與需求屬不同資訊，不可僅給一個總位數。",
+      "營收並非本項交通量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 7 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4995",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4995,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜衝擊分析須看目標年各類系統",
+    "question": "交評團隊只分析建築尚未興建時路況，沒有分析建築興建完成後各類交通系統。依中央準則第八條，何者要求正確？",
+    "options": [
+      "只需分析基地施工前當下的路況",
+      "只需驗證用地合法，不須評估交通系統",
+      "估計目標年完工後的設施使用或服務水準",
+      "只分析營造工人出入，不問目標年"
+    ],
+    "answer": 2,
+    "solution": "第八條把基地開發衝擊分析連結到建築興建完成後，以及前條文所指定各類系統設施在目標年期的使用情況或服務水準。施工前路況可作背景比較，但不足以回答建成後對不同系統造成的衝擊與服務結果。",
+    "explanation": "第八條把基地開發衝擊分析連結到建築興建完成後，以及前條文所指定各類系統設施在目標年期的使用情況或服務水準。施工前路況可作背景比較，但不足以回答建成後對不同系統造成的衝擊與服務結果。",
+    "optionExplanations": [
+      "施工前不是本條指定的衝擊情境。",
+      "用地合法與衝擊分析互不取代。",
+      "正確：同時建立完成後情境和目標年系統檢驗。",
+      "施工人員屬另一問題，尚須目標年。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 8 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4996",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4996,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜改善對策的必要圖說",
+    "question": "某交評報告擬提出號誌與標線等交通改善措施，已說明車種、動線、時段和路段，但未附必要圖說及數量。依中央準則第十條第一項，何者正確？",
+    "options": [
+      "只需以設計師的簡報連結代替法定資料",
+      "以材料單價表代替措施說明、圖說及數量",
+      "交通措施有文字即可，不必任何圖說",
+      "補標誌、標線、號誌必要圖說與數量"
+    ],
+    "answer": 3,
+    "solution": "第十條第一項對交通改善措施要求說明車種、動線、時段、路段的配合事項，也須依需要檢附標誌、標線、號誌等交通工程圖說及數量。題設已提出相關措施且欠其所需資料，文字策略本身並不取代具體可驗證內容。",
+    "explanation": "第十條第一項對交通改善措施要求說明車種、動線、時段、路段的配合事項，也須依需要檢附標誌、標線、號誌等交通工程圖說及數量。題設已提出相關措施且欠其所需資料，文字策略本身並不取代具體可驗證內容。",
+    "optionExplanations": [
+      "簡報連結不是條文所指工程圖說及數量。",
+      "單價表不能說明配合措施及圖件。",
+      "只有文字未足以代替應備附件。",
+      "正確：圖說與數量是措施文件的明文內容。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 10 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4997",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4997,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜中央審查結論可以附條件",
+    "question": "交評報告審查完成，審查機關判斷須附條件通過。依中央準則第十三條，正式審查結論可以如何記載？",
+    "options": [
+      "記載綜合評述及附條件通過的審查結果",
+      "只可發評估報告原件，不用作成任何結論",
+      "只可記附條件通過而不得寫綜合評述",
+      "只可記通過或不通過，不能附條件"
+    ],
+    "answer": 0,
+    "solution": "第十三條要求交評完成審查後作成結論，結論包含綜合評述和審查結果，結果有通過、附條件通過與不通過三種。附條件並非條文排除的模糊態樣，但選擇這一合法結果仍不能省去綜合評述。",
+    "explanation": "第十三條要求交評完成審查後作成結論，結論包含綜合評述和審查結果，結果有通過、附條件通過與不通過三種。附條件並非條文排除的模糊態樣，但選擇這一合法結果仍不能省去綜合評述。",
+    "optionExplanations": [
+      "正確：附條件通過與綜合評述合於條文。",
+      "完成後應作成正式審查結論。",
+      "綜合評述是必備而非被排除。",
+      "漏掉三種結果之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 13 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4998",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4998,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜與報告有關人員的列席",
+    "question": "臺中交通影響評估委員會擬邀請熟悉報告內容的人員與外部專家參加會議。依第七點，他們在此規定下的地位何者正確？",
+    "options": [
+      "應視為委員並取代召集人",
+      "只能在審定書核發後受邀，不得在會議出席",
+      "得邀聘出席，不當然取得委員身分",
+      "所有受邀者當然補足原定委員員額"
+    ],
+    "answer": 2,
+    "solution": "第七點給委員會一個依案補充資訊的方式，可邀與交評報告內容相關人員及聘請專家學者出席。該點規範出席與提供意見，並沒有改變第四點的委員組成，也沒有讓受邀者自動取得法定主持或常任委員地位。",
+    "explanation": "第七點給委員會一個依案補充資訊的方式，可邀與交評報告內容相關人員及聘請專家學者出席。該點規範出席與提供意見，並沒有改變第四點的委員組成，也沒有讓受邀者自動取得法定主持或常任委員地位。",
+    "optionExplanations": [
+      "沒有把邀請改成取得主持地位。",
+      "條文目的正是讓專家參與會議。",
+      "正確：此條僅指定可依需要邀請出席。",
+      "制度席次不因受邀旁聽或說明變動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4999",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4999,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜開發後措施與施工期文件並列",
+    "question": "臺中一未達第九點門檻的案件併入其他會議審查，報告只分析營運後交通及紓緩，沒有施工期間資料。依第十三點第七款，何項仍需附？",
+    "options": [
+      "施工期間交通維持計畫",
+      "不必補，交通影響只分析營運後",
+      "只需補營運後的銷售分期排程",
+      "只需補工程保險文件，免附交通維持計畫"
+    ],
+    "answer": 0,
+    "solution": "第十三點分別列基地開發後的交通衝擊與紓緩方案，以及施工期間交通維持計畫。題示營運後內容完整只滿足其中幾款，施工期間交通影響還有獨立的應備計畫，不能用新建之後的分析或施工保險文件替代。",
+    "explanation": "第十三點分別列基地開發後的交通衝擊與紓緩方案，以及施工期間交通維持計畫。題示營運後內容完整只滿足其中幾款，施工期間交通影響還有獨立的應備計畫，不能用新建之後的分析或施工保險文件替代。",
+    "optionExplanations": [
+      "正確：施工期計畫是第七款明列項目。",
+      "施工期是獨立範圍。",
+      "銷售資料不是施工期間交通規劃。",
+      "保險用途不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市交通影響評估審查作業要點；市府現行 112/10/30 府授交行字第1120314862號函修正第四點及第九點附表二；沿革未另列生效日期，不以發布生效差命題。",
+    "explanationSources": [
+      {
+        "title": "臺中市交通影響評估審查作業要點第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001916"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5000",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5000,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜申請送主管機關的文件",
+    "question": "某建物開發單位已完成交通影響評估書，認為自行留存一份就完成程序。依中央準則第三條第一項，正式送審要提出什麼？",
+    "options": [
+      "只交地方政府一張完工照片即可",
+      "只向內部承包商提供一份評估報告",
+      "一律只報中央主管機關，免申請書",
+      "送地方主管機關申請書、報告與證明"
+    ],
+    "answer": 3,
+    "solution": "第三條第一項規範由申請人備具申請書、建築物交通影響評估報告、相關證明文件，向地方主管機關申請審查。完成報告是程序的一部分，自行留存或傳給承包商並不等於依法申請，亦不能用完工照片替代整套文件。",
+    "explanation": "第三條第一項規範由申請人備具申請書、建築物交通影響評估報告、相關證明文件，向地方主管機關申請審查。完成報告是程序的一部分，自行留存或傳給承包商並不等於依法申請，亦不能用完工照片替代整套文件。",
+    "optionExplanations": [
+      "照片不是本項所列完整附件。",
+      "內部留存並非行政審查。",
+      "審查申請交地方且須附申請書。",
+      "正確：受理機關和三類文件吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 3 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5001",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5001,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築基地交通影響評估｜使用後未改善的繼續義務",
+    "question": "某建築物已開始使用，原先提出的措施落實後，周邊道路交通狀況仍未改善。依中央準則第十條第二項，開發或營運業者應如何？",
+    "options": [
+      "原案審查通過以後就不必再改善",
+      "只要修改之前的報告日期即告完成",
+      "把責任全部交給建物承租者",
+      "配合交通主管機關持續改善"
+    ],
+    "answer": 3,
+    "solution": "第十條第二項把道路交通實際改善情形納入使用後的追蹤。即使業者有做原來承諾的措施，若道路交通狀況尚未改善，仍須配合交通主管機關持續改善。這項義務看使用後結果，不因事前報告已保存或核准就終了。",
+    "explanation": "第十條第二項把道路交通實際改善情形納入使用後的追蹤。即使業者有做原來承諾的措施，若道路交通狀況尚未改善，仍須配合交通主管機關持續改善。這項義務看使用後結果，不因事前報告已保存或核准就終了。",
+    "optionExplanations": [
+      "事前審查通過不終止此義務。",
+      "更改報告時間不能改善實際交通。",
+      "開發或營運者為條文直接指定對象。",
+      "正確：依法配合主管機關持續改善。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築物交通影響評估準則；全國法規資料庫現行 109/06/16 修正發布，依第十四條與中央法規標準法第十三條，該次修正一般生效日為 109/06/18。",
+    "explanationSources": [
+      {
+        "title": "建築物交通影響評估準則第 10 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040064&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4259",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4259,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "同一教室跨的一般下凸梁與內嵌鋼梁方案樓板頂標高相同。僅由鋼梁納入樓板深度何者可推得？",
+    "options": [
+      "可證兩系統最終剛度完全一致",
+      "可證所有管線均允許貫穿鋼腹板",
+      "可證每個施工階段荷載路徑一致",
+      "樓板與梁的垂直高度可部分重疊"
+    ],
+    "answer": 3,
+    "solution": "淺樓板的樓層高度效益來自將鋼梁和樓板安排在重疊的垂直區間，而非將其中任一構件從受力系統移除。反應、工序與管路仍須用個別的布置和模型判讀，不能由外形齊平直接推定。",
+    "explanation": "淺樓板的樓層高度效益來自將鋼梁和樓板安排在重疊的垂直區間，而非將其中任一構件從受力系統移除。反應、工序與管路仍須用個別的布置和模型判讀，不能由外形齊平直接推定。",
+    "optionExplanations": [
+      "未有剛度比較資料",
+      "內嵌不代表可開孔",
+      "施工階段需分開建模",
+      "正確：只描述配置重疊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4260",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4260,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "示意剖面的鋼梁身高三百毫米，舊樓板厚二百毫米且完全疊於梁頂；新方案的樓板與梁重疊一百八十毫米，板厚仍二百毫米。僅算樓板與梁的合併結構深度，新方案多少？",
+    "options": [
+      "三百二十毫米",
+      "一百八十毫米",
+      "三百毫米",
+      "五百毫米"
+    ],
+    "answer": 0,
+    "solution": "新的垂直包絡須把梁深和板厚相加，再扣掉兩者重疊的一百八十毫米，否則同一高度帶會被算兩次。這是剖面幾何的結果，沒有計入裝修、吊頂或不同區域的局部高程。",
+    "explanation": "新的垂直包絡須把梁深和板厚相加，再扣掉兩者重疊的一百八十毫米，否則同一高度帶會被算兩次。這是剖面幾何的結果，沒有計入裝修、吊頂或不同區域的局部高程。",
+    "optionExplanations": [
+      "正確：三百加二百再減一百八十",
+      "重疊段不是整體深度",
+      "假定樓板全部包含於梁深",
+      "保留舊案完全不重疊的值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4261",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4261,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "模型要表現樓板單元裝設於內嵌鋼梁底翼座上、尚未和鋼梁形成縱向複合作用。單元重力如何先傳入鋼梁？",
+    "options": [
+      "由單元底面經支承座接觸傳到底翼",
+      "由尚未參與受力的後加混凝土傳入",
+      "必先由另一側單元反拉才開始受力",
+      "由單元頂面直接沿整段梁頂翼進入"
+    ],
+    "answer": 0,
+    "solution": "在題設階段，樓板單元已能垂直坐承，故自重先透過底面與支承座的接觸傳遞。縱向複合作用是另一種傳力機制，尚未生效不表示單元沒有垂直支承，亦不應指定未形成的界面傳力。",
+    "explanation": "在題設階段，樓板單元已能垂直坐承，故自重先透過底面與支承座的接觸傳遞。縱向複合作用是另一種傳力機制，尚未生效不表示單元沒有垂直支承，亦不應指定未形成的界面傳力。",
+    "optionExplanations": [
+      "正確：接觸即可傳遞垂直反力",
+      "未參與材料不能作該荷載路徑",
+      "單側也可有重力接觸力",
+      "題定承座位於底翼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4262",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4262,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "薄樓板單元擱於鋼梁下翼，其接觸面漆印顯示只在同一邊的內側狹帶有印痕。研究者要定義接觸壓力結果，何種量測比單看印痕直接？",
+    "options": [
+      "把鋼梁跨中最大位移直接換算成壓力",
+      "用整塊翼緣的投影寬度當成峰值壓力",
+      "以印痕面積直接除以底翼緣高度",
+      "量測接觸壓力分布並以總力核對"
+    ],
+    "answer": 3,
+    "solution": "印痕可以提示哪一部分發生接觸，但未經校正不能直接把顏色或面積換成壓力。壓力分布需用可量化的方法另作觀測，還可把壓力在面積上積分，再與獨立的整體垂直力交叉核對。",
+    "explanation": "印痕可以提示哪一部分發生接觸，但未經校正不能直接把顏色或面積換成壓力。壓力分布需用可量化的方法另作觀測，還可把壓力在面積上積分，再與獨立的整體垂直力交叉核對。",
+    "optionExplanations": [
+      "跨中整體位移不足以建立局部壓力場",
+      "寬度不是壓力量",
+      "面積與高度之比不是壓力",
+      "正確：有分布與合力兩層證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4263",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4263,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "假想非對稱內嵌鋼梁的下翼緣寬三百二十毫米，上翼緣寬一百八十毫米。兩者中心線對齊，且忽略腹板厚度。每側底翼緣較上翼緣多伸出多少？",
+    "options": [
+      "一百六十毫米",
+      "七十毫米",
+      "一百四十毫米",
+      "九十毫米"
+    ],
+    "answer": 1,
+    "solution": "在中心線對齊且左右各自對稱的假設下，兩翼緣總寬差要平分到兩側。這項結果只描述上下翼板投影的邊緣差，不能直接當成實際樓板單元可用的承座寬度或標準施工尺寸。",
+    "explanation": "在中心線對齊且左右各自對稱的假設下，兩翼緣總寬差要平分到兩側。這項結果只描述上下翼板投影的邊緣差，不能直接當成實際樓板單元可用的承座寬度或標準施工尺寸。",
+    "optionExplanations": [
+      "這是下翼半寬",
+      "正確：三百二十減一百八十後折半",
+      "這是整體寬差",
+      "這是上翼半寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4264",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4264,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "剖面示意中，梁底與樓板單元底標高齊平，後續室內設備路徑需通過梁線。僅憑此剖面可確定何者？",
+    "options": [
+      "可判定設備可穿過所有梁腹部位",
+      "可判定可永久刪掉局部設備的吊掛",
+      "可判讀板底及梁底的相對位置",
+      "可判定全棟皆有同等的設備淨高"
+    ],
+    "answer": 2,
+    "solution": "單一剖面能確認所示位置的底面標高關係，但不能顯示其他位置的服務空間或鋼梁開孔條件。若要決定設備路徑，還應有完整構架圖、各處實測或設計淨空，以及相應的跨梁方式。",
+    "explanation": "單一剖面能確認所示位置的底面標高關係，但不能顯示其他位置的服務空間或鋼梁開孔條件。若要決定設備路徑，還應有完整構架圖、各處實測或設計淨空，以及相應的跨梁方式。",
+    "optionExplanations": [
+      "沒有開孔細節或專門核對",
+      "沒提供吊掛設計或功能",
+      "正確：圖面直接提供的相對位置",
+      "一個剖面不可代替全棟"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4265",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4265,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "用單一名義截面高度比較兩種薄樓板的局部支承位移，其中一種由下翼座承、另一種由獨立牛腿座承。哪項紀錄對照最重要？",
+    "options": [
+      "只記走道完成面的裝修顏色",
+      "直接將荷重裝置的最高讀數視為位移",
+      "明列荷載相對接觸面的作用線與測點",
+      "只要確認材料名稱相近即可"
+    ],
+    "answer": 2,
+    "solution": "局部座承變形會受荷載路徑、作用線和量測位置影響。兩種支承形式即使名義總高度相同，也可能因實際接觸與加載位置不同而測出不同結果，報告需說明量到的是哪一段變形。",
+    "explanation": "局部座承變形會受荷載路徑、作用線和量測位置影響。兩種支承形式即使名義總高度相同，也可能因實際接觸與加載位置不同而測出不同結果，報告需說明量到的是哪一段變形。",
+    "optionExplanations": [
+      "與試驗力學變數無關",
+      "力讀值不能代替位移",
+      "正確：明確傳力幾何與量測範圍",
+      "名稱不是接觸邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4266",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4266,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜內嵌剖面與下翼承座",
+    "question": "一組下翼座承薄樓板模型，比較梁與板頂面齊平及板頂低於梁頂兩案；梁底與板底的位置在兩案都未變。可否由此認定兩案樓板面共同受壓面一樣？",
+    "options": [
+      "可以，只要兩案的外部鋼梁相同",
+      "不可，因此整塊樓板必完全不承壓",
+      "不可，板頂位置與受力連結仍可能不同",
+      "可以，只要兩案樓板底的位置相同"
+    ],
+    "answer": 2,
+    "solution": "板底一致不能代替板頂幾何與界面模型。板面能否及如何進入複合壓區，須依幾何範圍、正彎受力狀態與縱向傳力條件分析；資訊不足也不能反過來假定任何混凝土壓力都是零。",
+    "explanation": "板底一致不能代替板頂幾何與界面模型。板面能否及如何進入複合壓區，須依幾何範圍、正彎受力狀態與縱向傳力條件分析；資訊不足也不能反過來假定任何混凝土壓力都是零。",
+    "optionExplanations": [
+      "只知道鋼梁並不確定板",
+      "未能判定不代表混凝土不受壓",
+      "正確：底部對齊不足以證壓區一樣",
+      "忽略板頂及界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4267",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4267,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "淺樓板先將預鑄單元架在鋼梁下翼，之後加設對應混凝土並達到題設的共同受力條件。在沒有卸載或重新調整的情形，擬求早先自重與後加使用荷重的影響，應怎麼區分？",
+    "options": [
+      "兩階段一律使用兩截面剛度的平均值",
+      "早、後期各用當時參與受力的截面",
+      "起算後全數荷載都用最後的複合截面",
+      "後期使用荷重也只用最初空鋼梁截面"
+    ],
+    "answer": 1,
+    "solution": "荷載發生當時可以提供剛度的構件才參與該階段。由題設可知早先自重已作用，而後續才有共同受力；因此應保留荷載歷史，不可把後形成的截面回用到早期，也不可忽略它對後期的作用。",
+    "explanation": "荷載發生當時可以提供剛度的構件才參與該階段。由題設可知早先自重已作用，而後續才有共同受力；因此應保留荷載歷史，不可把後形成的截面回用到早期，也不可忽略它對後期的作用。",
+    "optionExplanations": [
+      "平均剛度不代表兩個時段",
+      "正確：荷載配對作用當時的截面",
+      "把後形成狀態錯用於早期",
+      "忽略後期已有的共同受力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4268",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4268,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "簡化分階段模型中，未複合時已由鋼梁發生下撓四毫米；複合後加載再發生二毫米向下撓度，兩值都是各階段增量。未整平或頂升時，原基準到終態的總下撓是多少？",
+    "options": [
+      "二毫米",
+      "三毫米",
+      "六毫米",
+      "四毫米"
+    ],
+    "answer": 2,
+    "solution": "形成共同截面只改變後續荷載下的反應，不自動消除已存在的位移。題設清楚給兩個階段內新增的同向位移，且無調整，因此最後對初始基準要加總；若讀值原已為累積值則不可如此重加。",
+    "explanation": "形成共同截面只改變後續荷載下的反應，不自動消除已存在的位移。題設清楚給兩個階段內新增的同向位移，且無調整，因此最後對初始基準要加總；若讀值原已為累積值則不可如此重加。",
+    "optionExplanations": [
+      "只計後期增量",
+      "階段位移不用取平均",
+      "正確：兩個同向增量相加",
+      "只計早期增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4269",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4269,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "若施工階段下翼座承兩側寬相同，但先架設一側單元，未裝的另一側尚無重量，何項描述較恰當？",
+    "options": [
+      "此時只有一側受載，並不對稱",
+      "將完整對稱樓板的反力套用於此階段即可",
+      "下翼左右同寬足以證明此時對稱載入",
+      "先架設側的重量會經未裝側自動分半"
+    ],
+    "answer": 0,
+    "solution": "截面的左右外形對稱，不等於載荷在截面上的分布同時對稱。題設只有一側放置，故分析這個階段應保留當時實際存在的施力量，不能把未放置的樓板視為已經分配其重量。",
+    "explanation": "截面的左右外形對稱，不等於載荷在截面上的分布同時對稱。題設只有一側放置，故分析這個階段應保留當時實際存在的施力量，不能把未放置的樓板視為已經分配其重量。",
+    "optionExplanations": [
+      "正確：區分幾何對稱與施力對稱",
+      "完工分布不能回推此階段",
+      "寬度不能取代當時荷載",
+      "未裝單元沒有這項接觸力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4270",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4270,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "兩個淺樓板示意中，左跨空心預鑄單元的主跨線和鋼梁正交，右跨另一組單元和同一梁成斜角；教學模型給兩組單元長度相同，但未給實際分擔寬度。可以認定兩側鋼梁每公尺得到的單元重量相同嗎？",
+    "options": [
+      "可以，因兩組單元長度相同",
+      "不可，需基本自重及沿梁分擔的幾何資料",
+      "可以，因兩側用同一條下翼座承",
+      "不可，因此斜角一側每公尺必然較重"
+    ],
+    "answer": 1,
+    "solution": "梁上單位長度載重取決於樓板自重如何分派到該線。單元全長與承座形式相同，仍不能決定每公尺接收的面積份額；還需要平面幾何、相鄰支承及材料重量來建立相容的分擔範圍。",
+    "explanation": "梁上單位長度載重取決於樓板自重如何分派到該線。單元全長與承座形式相同，仍不能決定每公尺接收的面積份額；還需要平面幾何、相鄰支承及材料重量來建立相容的分擔範圍。",
+    "optionExplanations": [
+      "忽略分配幾何",
+      "正確：相同長度不決定線載重",
+      "同一支承仍可接收不同重量",
+      "角度本身不保證大小次序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4271",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4271,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "研究者比較完工淺樓板的承彎曲線，但第一試件有記樓板重已施加後的起始零點，第二試件用裝設前的基準。想比較後加荷載位移，第一步是什麼？",
+    "options": [
+      "依兩件實際共同起算階段重建位移基準",
+      "將所有第一試件位移乘兩倍補回重量",
+      "以兩件最終載重相等推定起點可互換",
+      "保留原始基準直接比哪一件最大位移較小"
+    ],
+    "answer": 0,
+    "solution": "位移的初始零點是量測定義，不是材料參數。若一組已扣除樓板自重階段而另一組尚未扣除，直接比較會把早期下撓摻入差異。應先確認階段紀錄並對齊後加荷載開始位置，再算其位移增量。",
+    "explanation": "位移的初始零點是量測定義，不是材料參數。若一組已扣除樓板自重階段而另一組尚未扣除，直接比較會把早期下撓摻入差異。應先確認階段紀錄並對齊後加荷載開始位置，再算其位移增量。",
+    "optionExplanations": [
+      "正確：同一事件起算才是同一增量",
+      "倍率不能校正未知零點差",
+      "終值相同不能使零點相同",
+      "最大值包含不同階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4272",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4272,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "完工梁在某模型假設中已允許上部混凝土與鋼梁共同彎曲；報告要併列板在下翼上的垂直接觸力和界面縱向剪流。何者說法正確？",
+    "options": [
+      "兩者均是縱向軸力，應直接相減成截面彎矩",
+      "分屬垂直支承與縱向界面作用",
+      "已共同彎曲即可省略垂直接觸力的量測定義",
+      "兩者均是垂直荷載，應直接加總成板自重"
+    ],
+    "answer": 1,
+    "solution": "垂直接觸力說明單元如何把重力傳給下翼，而縱向剪流關乎鋼梁與混凝土的縱向內力配合。方向、量測方式甚至單位均可不同，報告宜說明各量的量測範圍，不可只因兩者都經過接合就視為等同。",
+    "explanation": "垂直接觸力說明單元如何把重力傳給下翼，而縱向剪流關乎鋼梁與混凝土的縱向內力配合。方向、量測方式甚至單位均可不同，報告宜說明各量的量測範圍，不可只因兩者都經過接合就視為等同。",
+    "optionExplanations": [
+      "兩量直接相減不會變成彎矩",
+      "正確：分開定義其力學方向與量測",
+      "複合狀態不替代接觸力定義",
+      "縱向剪流不是垂直荷載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4273",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4273,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "課堂把內嵌梁完工前後各自的新增荷載與其新增撓度成對量測。先期新增四千牛頓對應二毫米，後期新增十二千牛頓對應三毫米。僅依兩段等效割線剛度，後期是先期幾倍？",
+    "options": [
+      "三倍",
+      "一點五倍",
+      "四倍",
+      "兩倍"
+    ],
+    "answer": 3,
+    "solution": "兩階段荷載大小不同，不能僅以位移量比較。先各算本階段荷載增量對位移增量的比，先期為二而後期為四，單位相同故比值為二。這些等效量並非同一起點的完整曲線。",
+    "explanation": "兩階段荷載大小不同，不能僅以位移量比較。先各算本階段荷載增量對位移增量的比，先期為二而後期為四，單位相同故比值為二。這些等效量並非同一起點的完整曲線。",
+    "optionExplanations": [
+      "只比兩個荷載增量",
+      "只比兩個位移增量",
+      "誤把後期剛度數值當成比",
+      "正確：四除以二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4274",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4274,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜施工階段與荷載轉移",
+    "question": "同一已完工的淺樓板在單側加載後，觀察未直接加載側也有位移。研究者只想判別是否存在跨梁線的相互作用，而不推定反力比例。哪個觀察最合適？",
+    "options": [
+      "以未加載側沒有施力就排除其變形",
+      "用兩側板面高程一致來替代觀測",
+      "同步記錄兩側荷載及相對支承的位移",
+      "只記直接加載側的總峰值荷載"
+    ],
+    "answer": 2,
+    "solution": "相互作用可能從加載側透過共同梁或樓板構造傳到另一側。觀察兩側相對於實際支承的同步位移，有助於區分整體共同移動與板間反應，但個別反力仍需力或經驗證模型判別。",
+    "explanation": "相互作用可能從加載側透過共同梁或樓板構造傳到另一側。觀察兩側相對於實際支承的同步位移，有助於區分整體共同移動與板間反應，但個別反力仍需力或經驗證模型判別。",
+    "optionExplanations": [
+      "沒有直接荷載不排除間接反應",
+      "初始高程不是荷載下的變形",
+      "正確：時間與量測參考同時對齊",
+      "缺少另一側資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4275",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4275,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "淺樓板梁柱接頭試驗的簡圖只畫鋼梁和柱，卻要對照包含上部樓板帶的實體反應。最需要註明什麼？",
+    "options": [
+      "模型手冊中的標準格線間距",
+      "兩張圖中試件編號是否同字數",
+      "模型是否包含對應樓板區域及其邊界",
+      "鋼梁顏色和列印配置是否一致"
+    ],
+    "answer": 2,
+    "solution": "若實體包含樓板帶而分析模型忽略它，應先說明能否假定樓板在特定荷載下不參與，或將其作用用等效邊界表示。省略項目可能影響剛度與內力分配，不只是圖面簡化。",
+    "explanation": "若實體包含樓板帶而分析模型忽略它，應先說明能否假定樓板在特定荷載下不參與，或將其作用用等效邊界表示。省略項目可能影響剛度與內力分配，不只是圖面簡化。",
+    "optionExplanations": [
+      "試驗構造與手冊格線不同",
+      "編號不決定板的參與",
+      "正確：可檢查比對的系統是否一致",
+      "外觀不是力學邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4276",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4276,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "兩個淺樓板梁柱試件比較轉動反應，試件甲以柱面兩側的相對角為量測量，試件乙只量柱相對試驗室地面轉角。若彎矩相同，能否直接比較所得的接頭轉動剛度？",
+    "options": [
+      "可以，只要兩者使用相同角度單位",
+      "不能，因此兩件必為同一轉動剛度",
+      "可以，同彎矩便會消掉任何轉角差異",
+      "不能，轉角的參考物和物理意義不同"
+    ],
+    "answer": 3,
+    "solution": "接頭轉角需要描述梁與柱彼此的相對轉動，柱對地的轉角則可能包含整體支架或柱本體的變形。若要以彎矩除以轉角比較，應先確認兩條曲線所用的都是同一接頭變形定義。",
+    "explanation": "接頭轉角需要描述梁與柱彼此的相對轉動，柱對地的轉角則可能包含整體支架或柱本體的變形。若要以彎矩除以轉角比較，應先確認兩條曲線所用的都是同一接頭變形定義。",
+    "optionExplanations": [
+      "單位不能代替物理定義",
+      "資料不足不能判為相同",
+      "同彎矩不改變參考物",
+      "正確：分母不是同一受力量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4277",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4277,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "教學模型記錄淺樓板梁柱接頭：彎矩由六增到十八千牛頓米，相對轉角由零點零零二增至零點零零八弧度。該段割線轉動剛度是多少？",
+    "options": [
+      "兩千千牛頓米每弧度",
+      "二千二百五十千牛頓米每弧度",
+      "三千千牛頓米每弧度",
+      "一千五百千牛頓米每弧度"
+    ],
+    "answer": 0,
+    "solution": "題目指定的是兩個量測點之間的割線斜率，所以應以彎矩增量除以轉角增量，不能任取一端點與坐標原點相連。曲線如有非線性，這個斜率只代表選定區間，並不是整段接頭唯一常數。",
+    "explanation": "題目指定的是兩個量測點之間的割線斜率，所以應以彎矩增量除以轉角增量，不能任取一端點與坐標原點相連。曲線如有非線性，這個斜率只代表選定區間，並不是整段接頭唯一常數。",
+    "optionExplanations": [
+      "正確：十二除以零點零零六",
+      "以終點和原點相連",
+      "以起點和原點相連",
+      "誤將完整零點零零八當成增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4278",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4278,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "報告將不同接頭轉角區間的剛度放在一起，一組尚位於初始近線性，另一組已到大轉角段。若只想比較同一區段反應，應先補什麼？",
+    "options": [
+      "依照兩組各自最大彎矩直接比剛度",
+      "直接截取兩次試驗相同鐘錶時刻的讀值",
+      "將大轉角組的單位更改成度數",
+      "列明兩組可重疊的相對轉角區間再計算"
+    ],
+    "answer": 3,
+    "solution": "接頭曲線可能不是直線，斜率隨讀取區間而改變。兩件應取具有共同定義且皆已量到的轉角範圍，同時說明割線或切線的算法，避免把選取區間的差別誤判為構造反應的不同。",
+    "explanation": "接頭曲線可能不是直線，斜率隨讀取區間而改變。兩件應取具有共同定義且皆已量到的轉角範圍，同時說明割線或切線的算法，避免把選取區間的差別誤判為構造反應的不同。",
+    "optionExplanations": [
+      "峰值不是區段斜率",
+      "同時間不一定同轉角",
+      "單位換算不能對齊物理區段",
+      "正確：先控制比較區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4279",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4279,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "試體在鋼梁靠近柱面截面上有局部轉角讀值，也有跨中位移讀值。若模型吻合跨中位移，但明顯低估柱面相對轉角，結論應為何？",
+    "options": [
+      "整體輸出可吻合，局部接頭模型仍未相符",
+      "柱面轉角不符可直接證明外載沒有施加",
+      "模型既已吻合跨中，局部差異可視為零",
+      "跨中位移吻合可證明梁柱接頭轉動剛度正確"
+    ],
+    "answer": 0,
+    "solution": "跨中位移反映梁、柱、接頭和支承的綜合變形，可能由不同參數搭配得到近似值。一個全域輸出吻合，不表示每個局部變形都正確。柱面相對轉角不符正是應保留的獨立校核結果。",
+    "explanation": "跨中位移反映梁、柱、接頭和支承的綜合變形，可能由不同參數搭配得到近似值。一個全域輸出吻合，不表示每個局部變形都正確。柱面相對轉角不符正是應保留的獨立校核結果。",
+    "optionExplanations": [
+      "正確：必須分別報告整體與局部輸出",
+      "不能由單一偏差確定載荷為零",
+      "不同量不能互相抵消",
+      "不能由一項輸出唯一辨識接頭剛度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4280",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4280,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "同系列梁柱接頭，一組只含鋼件，另一組含鋼件及鄰接混凝土樓板，兩組實測彎矩轉角不同。研究者記錄到夾具產生不同程度的柱面轉動。要討論樓板效應應怎麼做？",
+    "options": [
+      "以外觀齊平推定曲線差值均來自樓板",
+      "控制夾具轉動，再比接頭相對曲線",
+      "將夾具轉動直接視為樓板獨立變形",
+      "只要試件都放在同一支架便可不查轉動"
+    ],
+    "answer": 1,
+    "solution": "即使兩種試件使用同一台機架，不同作用路徑仍會使夾具轉動量不同。要把曲線差異歸因於樓板，需要剔除或控制量測中的機架變形，再比較定義相同的接頭相對彎矩轉角反應。",
+    "explanation": "即使兩種試件使用同一台機架，不同作用路徑仍會使夾具轉動量不同。要把曲線差異歸因於樓板，需要剔除或控制量測中的機架變形，再比較定義相同的接頭相對彎矩轉角反應。",
+    "optionExplanations": [
+      "幾何外觀不支持因果",
+      "正確：能把裝置效應與待研究因素分開",
+      "把裝置反應誤認作樓板反應",
+      "同設備不保證相同轉動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4281",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4281,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "實驗稱兩個淺樓板梁柱接頭在相同轉角下彎矩一樣，但甲支座自由轉動量測、乙有額外的強制轉角拘束。要主張兩種接頭具同等性能，哪項做法最適當？",
+    "options": [
+      "以兩個較大荷載點的平均值取代條件差異",
+      "把乙的拘束反力從甲的位移曲線直接扣除",
+      "僅以兩件單點彎矩相同便確認等效",
+      "依相同支承邊界重做比較，且保留加載歷程"
+    ],
+    "answer": 3,
+    "solution": "外加拘束可以改變力在構架、樓板與接頭之間的分配。兩曲線單點相同未必表示整體反應相同；比較時應使試驗邊界、量測定義與加載歷程對應，以免把拘束的作用誤算成接頭本身。",
+    "explanation": "外加拘束可以改變力在構架、樓板與接頭之間的分配。兩曲線單點相同未必表示整體反應相同；比較時應使試驗邊界、量測定義與加載歷程對應，以免把拘束的作用誤算成接頭本身。",
+    "optionExplanations": [
+      "取平均不消除外加拘束",
+      "力不能由位移曲線直接扣除",
+      "單點不能代表全程且條件不同",
+      "正確：同邊界及歷程為合理比較條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4282",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4282,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "下翼座承內嵌式淺樓板｜梁柱接頭與試驗辨識",
+    "question": "若考題只給薄樓板梁柱接頭實驗的彎矩和相對轉角，未給板材接觸或鋼梁腹部的局部讀值，何者可直接由曲線取得？",
+    "options": [
+      "鋼腹每個位置的面內剪應力",
+      "特定相對轉角區間的彎矩變化",
+      "混凝土各區都沒有材料損傷",
+      "下翼每個點的垂直接觸壓力"
+    ],
+    "answer": 1,
+    "solution": "彎矩轉角曲線上可直接讀出相同兩個轉角點各自的彎矩，並求變化量。曲線屬於整體量測量，無法定位下翼個別接觸點的力或每片材料內部的應力與狀態，這些需額外證據。",
+    "explanation": "彎矩轉角曲線上可直接讀出相同兩個轉角點各自的彎矩，並求變化量。曲線屬於整體量測量，無法定位下翼個別接觸點的力或每片材料內部的應力與狀態，這些需額外證據。",
+    "optionExplanations": [
+      "內部場須有獨立估算",
+      "正確：曲線本身可提供此區間差值",
+      "整體曲線無法排除各區損傷",
+      "接觸分布非直接觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "De Nardin、El Debs｜淺樓板梁柱節點的原始試驗（作者摘要，DOI 10.1016/j.jcsr.2011.07.006）",
+        "url": "https://hero.epa.gov/reference/6875505/"
+      },
+      {
+        "title": "Aalto University｜Zeng 等人：淺樓板梁柱接頭與接觸模型（可讀作者原稿）",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/30450736/ENG_Zeng_et_al_Ultimate_strength_of_a_beam_to_column_Journal_of_constructional_steel_research.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
