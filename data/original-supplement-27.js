@@ -11291,5 +11291,3805 @@ if (typeof originalBank !== "undefined" && originalBank.length === 18041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5112",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5112,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：卡翼就位",
+    "question": "Roxor 直型壓克力裙板上緣有薄翼，樣板裝配圖漏掉其與上緣扣件關係。依原廠圖，薄翼是在何處？",
+    "options": [
+      "放到兩板外角表面，當作角線露出",
+      "壓到下段飾裙背面與地面卡扣之間",
+      "插在浴缸下方的支塊與面板卡扣之間",
+      "貼覆於浴缸最上方可見的水平平面"
+    ],
+    "answer": 2,
+    "solution": "原廠的薄翼是固定壓克力板上端的隱蔽界面，置於槽下支塊和面板扣件之間，下端另有對位的地面扣。查驗需在能看見上端入槽的位置確認，不能把薄翼當成覆在浴缸上表面的裝飾壓條。",
+    "explanation": "原廠的薄翼是固定壓克力板上端的隱蔽界面，置於槽下支塊和面板扣件之間，下端另有對位的地面扣。查驗需在能看見上端入槽的位置確認，不能把薄翼當成覆在浴缸上表面的裝飾壓條。",
+    "optionExplanations": [
+      "轉角線不是上緣卡翼的作用",
+      "下方另有組件，不是此上緣薄翼的卡處",
+      "正確：符合上端薄翼的指定夾入位置",
+      "將上端界面外移到浴缸面上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roxor：直型壓克力裙板扣件手冊",
+        "url": "https://cdn.roxorgroup.com/images/acry_strpanel_bath_v1_fi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5113",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5113,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：多組扣數備料",
+    "question": "Roxor 試作為兩組同款，每組一個前板加一個端板。僅點算原廠圖說的地面扣，兩組合計幾個？",
+    "options": [
+      "十六個",
+      "十個",
+      "十二個",
+      "八個"
+    ],
+    "answer": 2,
+    "solution": "按工序圖前板配四個地面扣，端板配兩個。每組六個，兩組共十二，只算下部，不將浴缸側的上方扣或牆面固定件混入。材料清冊把位置和件數分開，才能確認數量總和沒有用錯配件所在處。",
+    "explanation": "按工序圖前板配四個地面扣，端板配兩個。每組六個，兩組共十二，只算下部，不將浴缸側的上方扣或牆面固定件混入。材料清冊把位置和件數分開，才能確認數量總和沒有用錯配件所在處。",
+    "optionExplanations": [
+      "超過下部正確件數",
+      "沒有完整計入兩組端板的扣數",
+      "正確：兩組各六個扣，計數正確",
+      "相當於只計兩組前板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roxor：直型壓克力裙板扣件手冊",
+        "url": "https://cdn.roxorgroup.com/images/acry_strpanel_bath_v1_fi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5114",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5114,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：端板先行",
+    "question": "Mira 雙面壓克力板手冊被印成「先側長板，再端短板」。雙面施工的實際原廠順序怎麼確認？",
+    "options": [
+      "先裝底部所有飾條，端板與側板待交付補裝",
+      "兩塊無先後，但均須在外角互相外疊",
+      "先裝側板，再將端板扣到側板外側",
+      "先裝端板，再裝側板，端板位於側板內側"
+    ],
+    "answer": 3,
+    "solution": "Mira 原廠說明在端板和側板一起使用時，以端板為先，並在裝側板時確認端板落在其內側。這個次序配合兩片在浴缸側緣的搭接關係，不宜僅因長板較好拿就先鎖造成次片難以套合。",
+    "explanation": "Mira 原廠說明在端板和側板一起使用時，以端板為先，並在裝側板時確認端板落在其內側。這個次序配合兩片在浴缸側緣的搭接關係，不宜僅因長板較好拿就先鎖造成次片難以套合。",
+    "optionExplanations": [
+      "底部飾條不決定兩片可延到交付裝",
+      "兩片相遇有指定的搭接次序",
+      "把先後和內外關係都顛倒",
+      "正確：符合手冊的先後和內外配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler Mira：壓克力側板／端板安裝手冊",
+        "url": "https://resources.kohler.com/plumbing/mira/pdf/1372510-w2-a-mira-acrylic-bath-side-panel-and-end-panel-iug.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5115",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5115,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：單向高度公差",
+    "question": "Mira 型圖標名目 545 毫米，容差標示 +5／−0。若只查此工序的浴缸高度，哪個測值在範圍？",
+    "options": [
+      "五百五十一毫米",
+      "五百四十四毫米",
+      "五百四十二毫米",
+      "五百四十九毫米"
+    ],
+    "answer": 3,
+    "solution": "圖示只容許高度在五百四十五至五百五十毫米，沒有下側可讓量。五百四十九落在界線內；先讀正負號與基準，不能把單向容差誤寫為可向上向下各五毫米。有合格高度也仍須查上下實際介面。",
+    "explanation": "圖示只容許高度在五百四十五至五百五十毫米，沒有下側可讓量。五百四十九落在界線內；先讀正負號與基準，不能把單向容差誤寫為可向上向下各五毫米。有合格高度也仍須查上下實際介面。",
+    "optionExplanations": [
+      "比最高允許高度多一毫米",
+      "比最低允許高度小一毫米",
+      "比下限少三毫米並不合",
+      "正確：其值在一側允許區間內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler Mira：壓克力側板／端板安裝手冊",
+        "url": "https://resources.kohler.com/plumbing/mira/pdf/1372510-w2-a-mira-acrylic-bath-side-panel-and-end-panel-iug.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5116",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5116,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：立放遮住切口",
+    "question": "Roper Rhodes DC5023 兩面裙板有底裙需局部修長。哪個方向可按原廠圖把切面藏起來？",
+    "options": [
+      "只以切邊貼模擬紙，不必看它面向哪一處",
+      "把底裙已切端安排靠牆側，依材質處理切緣",
+      "把已切端留在最外露角，方便看到加工品質",
+      "把底裙切端置於缸沿外上表面當作辨識記號"
+    ],
+    "answer": 1,
+    "solution": "廠方圖示將調整長度後的切端朝向牆，而不是在可見的外轉角留下切面。施工圖需預先標牆側與可見面，收尾還要依材料要求保護切緣。遮住切口不能當成表面端部經確認合格的唯一條件。",
+    "explanation": "廠方圖示將調整長度後的切端朝向牆，而不是在可見的外轉角留下切面。施工圖需預先標牆側與可見面，收尾還要依材料要求保護切緣。遮住切口不能當成表面端部經確認合格的唯一條件。",
+    "optionExplanations": [
+      "暫用紙不解決終面可見方向",
+      "正確：朝向與加工邊管理都符合原廠提醒",
+      "把加工痕放在最明顯的立面",
+      "底裙不應倒收到浴缸上表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5117",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5117,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：木條與底裙高程",
+    "question": "按 Roper Rhodes DC5023，不另做木條槽口，上承木條應高過底裙頂二十毫米。試樣底裙高 124 毫米，木條底端離同一完成地坪至少應為多少？",
+    "options": [
+      "一百四十四毫米",
+      "一百二十四毫米",
+      "一百零四毫米",
+      "一百六十四毫米"
+    ],
+    "answer": 0,
+    "solution": "原廠畫的是地面至木條下端應等於底裙高度再加二十毫米，留出底裙滑入的空間。以同一地坪基準計算，一百二十四加二十為一百四十四；不是在板片背面從任意高程找一段二十毫米。",
+    "explanation": "原廠畫的是地面至木條下端應等於底裙高度再加二十毫米，留出底裙滑入的空間。以同一地坪基準計算，一百二十四加二十為一百四十四；不是在板片背面從任意高程找一段二十毫米。",
+    "optionExplanations": [
+      "正確：名目高度和上方空間正確相加",
+      "未留出木條在底裙上面的空間",
+      "將所需高程加量錯作扣除",
+      "比題給條件多計了一倍加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5118",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5118,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：飾板不是浴缸腳",
+    "question": "Roper Rhodes DC5023 監造在裙板到貨前查見浴缸本體尚不能穩定就位，班組說等木質裙板裝起就支住了。如何停點？",
+    "options": [
+      "先完成底裙安裝，浴缸本體可稍後定位",
+      "先由浴缸工序完成穩定配置，再進飾板工程",
+      "只在外觀面板放厚柔性接縫即能支浴缸",
+      "直接用裙板替代浴缸本體的穩定條件"
+    ],
+    "answer": 1,
+    "solution": "原廠說明前板和端板的任務是外圍遮飾，並假設浴缸本體已經正確穩定安裝。不能用外觀面板當作支住浴缸的證據；應將本體完工和裙板裝配分成獨立查驗點，避免責任互相挪移。",
+    "explanation": "原廠說明前板和端板的任務是外圍遮飾，並假設浴缸本體已經正確穩定安裝。不能用外觀面板當作支住浴缸的證據；應將本體完工和裙板裝配分成獨立查驗點，避免責任互相挪移。",
+    "optionExplanations": [
+      "放板時點須在浴缸穩定之後",
+      "正確：保持兩個工序和部件作用之區別",
+      "封材不能替代未完成的本體配置",
+      "面板不是該浴缸的支承件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5119",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5119,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：品牌端角不能互抄",
+    "question": "Roper Rhodes DC5023 與 Phoenix Standard 都有前、端板。Phoenix 頂視圖顯示前板跨在兩端板之間；兩款能否都套同一外角詳圖？",
+    "options": [
+      "不能；Roper 顯示端板在前板背後，Phoenix 另按頂視圖",
+      "可以；兩款都以前板跨在端板外側為唯一做法",
+      "可以；兩款都把端板固定在前板的外前方",
+      "不能；理由是兩套剛好都不允許側面飾板"
+    ],
+    "answer": 0,
+    "solution": "看起來相似的浴缸圍板會因板邊、底裙、前後搭接關係而有不同裝配順序。Roper 鎖定前板在前，Phoenix Standard 顯示前板和底裙在兩端板之間。不能把某一套的頂視圖當成所有款通用接法。",
+    "explanation": "看起來相似的浴缸圍板會因板邊、底裙、前後搭接關係而有不同裝配順序。Roper 鎖定前板在前，Phoenix Standard 顯示前板和底裙在兩端板之間。不能把某一套的頂視圖當成所有款通用接法。",
+    "optionExplanations": [
+      "正確：兩份廠文件的相遇方式分開描述",
+      "忽略 Phoenix 位於兩端之間",
+      "原廠文件不支持端板一律在外前面",
+      "兩套都提供端板用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      },
+      {
+        "title": "Phoenix：Standard／Qube 浴缸飾板安裝",
+        "url": "https://www.phoenix-uk.co.uk/wp-content/uploads/2021/02/Bath-panel-fitting-guide-Standard-Qube.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5120",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5120,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：下扣座標轉印",
+    "question": "Roxor 上端扣已固定可靠，前飾板仍有可見向內扭斜。原廠工序要用哪個基準複核下扣？",
+    "options": [
+      "將下扣固定在外露前板，免量與上扣關係",
+      "只按地磚三條分格把下扣定位，忽略上扣",
+      "只看牆面留縫，讓下扣在整板外側轉半圈",
+      "把浴缸扣點垂直投到地面，使上扣下扣同線"
+    ],
+    "answer": 3,
+    "solution": "原廠要求前板與端板垂直，且相應的地面扣與已設浴缸扣對齊。若兩者錯位，板片可能被迫在上下扣之間扭動，即使下緣剛好貼地也不能算妥當。應用垂直基準核對兩排相對位置。",
+    "explanation": "原廠要求前板與端板垂直，且相應的地面扣與已設浴缸扣對齊。若兩者錯位，板片可能被迫在上下扣之間扭動，即使下緣剛好貼地也不能算妥當。應用垂直基準核對兩排相對位置。",
+    "optionExplanations": [
+      "原廠寫地面扣不是外露面板扣",
+      "地磚分格不能代替上扣座標",
+      "牆縫未提供確實的上下扣對位",
+      "正確：方向與上下配扣的定位原理相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roxor：直型壓克力裙板扣件手冊",
+        "url": "https://cdn.roxorgroup.com/images/acry_strpanel_bath_v1_fi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5121",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5121,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：牆端替代固定界面",
+    "question": "Roxor 直板最靠牆的側緣想避免外露螺件。原廠明許黏扣帶／磁條作替代的位置，是哪一個界面？",
+    "options": [
+      "前板與端板的中央相交處一律只靠黏帶",
+      "板端到牆側豎木條，非所有上下扣位置",
+      "浴缸本體的支承架全改為磁條固定",
+      "全組所有上扣及地扣均以磁條一次取代"
+    ],
+    "answer": 1,
+    "solution": "原廠在靠牆端說可以使用牆上豎向木條配小螺件，或用黏扣帶、磁條減少可見固定。在其他地方它仍列出上翼和地面扣。只可把替代限在該明示界面，不能用一條鏈式簡化說法替換整套扣件。",
+    "explanation": "原廠在靠牆端說可以使用牆上豎向木條配小螺件，或用黏扣帶、磁條減少可見固定。在其他地方它仍列出上翼和地面扣。只可把替代限在該明示界面，不能用一條鏈式簡化說法替換整套扣件。",
+    "optionExplanations": [
+      "端角互接不能由牆端單點推廣",
+      "正確：把選配用途準確放在牆端界面",
+      "磁條用途不是支承浴缸",
+      "原廠未取消指定上下扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roxor：直型壓克力裙板扣件手冊",
+        "url": "https://cdn.roxorgroup.com/images/acry_strpanel_bath_v1_fi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5122",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5122,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：帶厚的後退定位",
+    "question": "Roper DC5023 樣板槽唇作前緣基準，裙板厚 18 毫米，另有在木條與裙板間的固定帶組合厚 4 毫米；假設無其他層且要求板面齊平。木條正面從槽唇後退幾毫米？",
+    "options": [
+      "十四毫米",
+      "四毫米",
+      "二十二毫米",
+      "十八毫米"
+    ],
+    "answer": 2,
+    "solution": "依原廠剖面，木條要退去板的全部厚度，且要再留固定方式本身占用的厚度。題給十八加四等二十二毫米。只用板厚會漏計背後固定帶，不能期望靠把接縫壓扁或抹膠來補正面齊平度。",
+    "explanation": "依原廠剖面，木條要退去板的全部厚度，且要再留固定方式本身占用的厚度。題給十八加四等二十二毫米。只用板厚會漏計背後固定帶，不能期望靠把接縫壓扁或抹膠來補正面齊平度。",
+    "optionExplanations": [
+      "誤用減法扣掉配件所占空間",
+      "只量配件而遺漏主飾板厚",
+      "正確：兩個同向材料厚度正確相加",
+      "只計到前板，未計固定層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5123",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5123,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：平槽唇與斜地",
+    "question": "Linear／Quattro 舊款的浴缸上沿已確認水平，兩端用同一基準量得所需完成飾板高 557、564 毫米。原廠建議怎麼解讀？",
+    "options": [
+      "以較小高度裁平全部主板，忽略另一端空隙",
+      "以兩數平均填入兩端校正欄，不再現地比對",
+      "傾斜浴缸上沿，使兩端唇線貼同一高程",
+      "辨識地坪兩端高程不同，以可調底裙分別配合"
+    ],
+    "answer": 3,
+    "solution": "該手冊要求先確認浴缸水平，再量兩個端部距地的高度。若兩端資料不同，可能來自地坪坡度。底裙可按實量配合，以便保留頂沿既已確認的水平，不應調斜浴缸或固定採兩端平均而掩蓋地面變化。",
+    "explanation": "該手冊要求先確認浴缸水平，再量兩個端部距地的高度。若兩端資料不同，可能來自地坪坡度。底裙可按實量配合，以便保留頂沿既已確認的水平，不應調斜浴缸或固定採兩端平均而掩蓋地面變化。",
+    "optionExplanations": [
+      "忽略較高側造成工件不合處",
+      "平均值不能代替兩端現地資料",
+      "改掉已核實的上沿基準",
+      "正確：正確保持上沿與處理下緣不同高程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：Linear／Quattro 木質浴缸裙板",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/Bath-Panel-Fitting-Instructions-V2-BP-series-Linear-Quattro7_190503_105605.pdf?dm=1556880965"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5124",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5124,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：訂單固定扣另列",
+    "question": "使用 Roxor 壓克力前板，點收只有板件未見扣具。包裝單也沒有買扣件。原廠安裝圖有何明示可供判讀？",
+    "options": [
+      "卡扣全是正面飾條，無到貨也能直接裝",
+      "扣件可由扶手配件替代，不需要核對",
+      "面板卡扣是另行供應，先查訂單及配料",
+      "每張板必定自帶上下扣，缺件立即以同廠任意扣代入"
+    ],
+    "answer": 2,
+    "solution": "原廠圖上特別標明卡扣另供，這是一個進場文件和實物的共同檢查點。板件及扣具是否分開供貨不同於是否可以少裝；採購應查明核定的配套並補齊，而不能因板已到貨便讓安裝無條件進行。",
+    "explanation": "原廠圖上特別標明卡扣另供，這是一個進場文件和實物的共同檢查點。板件及扣具是否分開供貨不同於是否可以少裝；採購應查明核定的配套並補齊，而不能因板已到貨便讓安裝無條件進行。",
+    "optionExplanations": [
+      "扣具不等於外露飾條",
+      "其他配件不能自動替代專門面板扣件",
+      "正確：依供貨註記查扣具是否已列入",
+      "另供不代表板包本來就含所有卡扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roxor：直型壓克力裙板扣件手冊",
+        "url": "https://cdn.roxorgroup.com/images/acry_strpanel_bath_v1_fi.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5125",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5125,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：露面螺件的工序偏差",
+    "question": "Phoenix 的 Standard 前板與底裙工件，班組打算從可見面把螺釘一路推透兩件。依原廠怎麼驗此交會？",
+    "options": [
+      "從後面接合並避免螺件穿出外露面",
+      "從底裙下方鎖穿整個面板以取代後向接合",
+      "由面上先裝鏡螺帽並取消原計畫連接件",
+      "自前面穿透後留頭，原廠要求所有釘頭可見"
+    ],
+    "answer": 0,
+    "solution": "Phoenix 指定從背面把板連到底裙，且直接提醒勿把螺件鑽穿而在前面突出。螺件來源或表面顏色不改這項驗收重點。先依實物厚度和連接方向核對，才能避免因背面不可見就把表面碰傷。",
+    "explanation": "Phoenix 指定從背面把板連到底裙，且直接提醒勿把螺件鑽穿而在前面突出。螺件來源或表面顏色不改這項驗收重點。先依實物厚度和連接方向核對，才能避免因背面不可見就把表面碰傷。",
+    "optionExplanations": [
+      "正確：符合原廠的施作方向與外露限制",
+      "下方鎖透不能代替指定工序",
+      "改裝露面組件未在工法內",
+      "原廠並非以露出釘頭為前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phoenix：Standard／Qube 浴缸飾板安裝",
+        "url": "https://www.phoenix-uk.co.uk/wp-content/uploads/2021/02/Bath-panel-fitting-guide-Standard-Qube.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5126",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5126,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：舊款底裙高度工作窗",
+    "question": "Roper Rhodes Linear／Quattro 舊款稱底裙組合可調整 500–620 毫米。四個測試間距為 492、506、624、630 毫米，只看此型可調範圍，哪一個符合？",
+    "options": [
+      "四百九十二毫米",
+      "六百二十四毫米",
+      "六百三十毫米",
+      "五百零六毫米"
+    ],
+    "answer": 3,
+    "solution": "高度區間是由底裙調節後可涵蓋的成品總高度，由五百至六百二十毫米。只有五百零六位於範圍中，其餘或低於下限或超過上限。這不是規定每一種浴缸和裙板皆適用同一個高度。",
+    "explanation": "高度區間是由底裙調節後可涵蓋的成品總高度，由五百至六百二十毫米。只有五百零六位於範圍中，其餘或低於下限或超過上限。這不是規定每一種浴缸和裙板皆適用同一個高度。",
+    "optionExplanations": [
+      "低於最低值八毫米",
+      "比最高值大四毫米",
+      "比最高值大十毫米",
+      "正確：符合指定系列的上下限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：Linear／Quattro 木質浴缸裙板",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/Bath-Panel-Fitting-Instructions-V2-BP-series-Linear-Quattro7_190503_105605.pdf?dm=1556880965"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5127",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5127,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：旁設腳阻全高",
+    "question": "Linear／Quattro 的裙板樣架被現有浴缸鋼腳一路阻住，從槽沿到底的整個高度都不能入位。原廠如何看這個情況？",
+    "options": [
+      "只在最上方挖一小缺口，就必定能全高入位",
+      "不要假定可做齊平，重新核定界面或適用品",
+      "將飾板圖紋倒過來，保持原樣順齊趕工",
+      "靠板底用力往內壓，即可讓上緣與缸唇齊"
+    ],
+    "answer": 1,
+    "solution": "原廠分清局部腳接頭干涉和鋼腳全高擋住面板的不同狀況，明列後者不能按原齊平方式配置。若持續使用原題設名目完成面，需核對實際構件空間和適用方案，不可在不碰原干涉條件的情況下承諾齊平。",
+    "explanation": "原廠分清局部腳接頭干涉和鋼腳全高擋住面板的不同狀況，明列後者不能按原齊平方式配置。若持續使用原題設名目完成面，需核對實際構件空間和適用方案，不可在不碰原干涉條件的情況下承諾齊平。",
+    "optionExplanations": [
+      "小缺口不能處理全高碰撞",
+      "正確：面對全高度障礙不以局部措施保證",
+      "圖案朝向沒有移開鋼腳",
+      "施力可能變形但不消除障礙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：Linear／Quattro 木質浴缸裙板",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/Bath-Panel-Fitting-Instructions-V2-BP-series-Linear-Quattro7_190503_105605.pdf?dm=1556880965"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5128",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5128,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：原廠隔板凹槽限制",
+    "question": "Roper DC5023 某設計需避沿上緣的連續強化件。若依手冊僅做尺寸篩檢，主板厚 18 毫米、槽深不超板厚一半且槽高至多 40 毫米，哪個報審尺寸兩者都沒超過？",
+    "options": [
+      "槽深八、槽高四十二毫米",
+      "槽深十、槽高四十二毫米",
+      "槽深八、槽高三十九毫米",
+      "槽深十、槽高三十九毫米"
+    ],
+    "answer": 2,
+    "solution": "一半板厚等於九毫米。題目要求槽深與高度各自達標，不能拿高度未用完去交換較深切除。八乘三十九兩欄均合，十毫米已太深、四十二毫米已太高。這不是准許不顧板材類型或避障位置自行加工。",
+    "explanation": "一半板厚等於九毫米。題目要求槽深與高度各自達標，不能拿高度未用完去交換較深切除。八乘三十九兩欄均合，十毫米已太深、四十二毫米已太高。這不是准許不顧板材類型或避障位置自行加工。",
+    "optionExplanations": [
+      "槽高超過四十毫米",
+      "深和高各超過一道條件",
+      "正確：小於兩條界線且未假設其他處理等效",
+      "深度超過一半上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5129",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5129,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：裝飾玻璃背後禁切",
+    "question": "Linear／Quattro 款有嵌玻璃飾件，為容納局部突出物，施工方希望加工洞口恰位於玻璃飾件背後。原廠特別限制是什麼？",
+    "options": [
+      "只要背面看不見，玻璃後槽可任意增加",
+      "將玻璃正面包紙後即可按另一型任意加工",
+      "玻璃區先作缺口，再以後封塗料等同原板",
+      "不可在嵌玻璃後開槽或切缺口，應改配置"
+    ],
+    "answer": 3,
+    "solution": "舊款手冊對通用避障切讓有概略說明，但對嵌玻璃的背後另明列不准開槽或缺口。不能用一般條文蓋過特定材料界面限制；圖紙相衝時要改裝配方式或挑可核定的品項，而非先加工再用護罩掩飾。",
+    "explanation": "舊款手冊對通用避障切讓有概略說明，但對嵌玻璃的背後另明列不准開槽或缺口。不能用一般條文蓋過特定材料界面限制；圖紙相衝時要改裝配方式或挑可核定的品項，而非先加工再用護罩掩飾。",
+    "optionExplanations": [
+      "不可見不表示可加工",
+      "包紙不能使材質限制消失",
+      "封護不能取消該部位禁改要求",
+      "正確：尊重嵌玻璃背側的明訂限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：Linear／Quattro 木質浴缸裙板",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/Bath-Panel-Fitting-Instructions-V2-BP-series-Linear-Quattro7_190503_105605.pdf?dm=1556880965"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5130",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5130,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：前長端寬名目選型",
+    "question": "Trojan Titan 型錄畫一個長前板與一個短端板，案內需求長向一千七百、端向七百五十毫米，統一高五百一十。哪組訂料對？",
+    "options": [
+      "前板一千七百、端板七百五十，兩件五百一十高",
+      "前板一千八百、端板七百，兩件五百一十高",
+      "前板一千五百、端板七百五十，兩件五百一十高",
+      "前板一千七百、端板八百，兩件五百一十高"
+    ],
+    "answer": 0,
+    "solution": "廠家將正面長板和端面短板各列不同的長度選項，兩者同樣都有標定高度。本案兩個方向都要符合指定的名目長，不能只按長板對上，也不能以高度相同推知端板不同短長仍可直接套合。",
+    "explanation": "廠家將正面長板和端面短板各列不同的長度選項，兩者同樣都有標定高度。本案兩個方向都要符合指定的名目長，不能只按長板對上，也不能以高度相同推知端板不同短長仍可直接套合。",
+    "optionExplanations": [
+      "正確：兩個方向的所選名目與需求相符",
+      "兩個平面方向均未對上需求",
+      "前板長向不足題定名目",
+      "端板過長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trojan：Titan 壓克力浴缸裙板產品資料",
+        "url": "https://trojan-baths.co.uk/products/bath-panels/titan/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5131",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5131,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：雙皮與總外廓",
+    "question": "Titan 送審寫 ABS 面層壓克力雙皮，各皮三毫米。採購把這句換成「成品在任何位置均為六毫米平板」。哪項修正合適？",
+    "options": [
+      "外廓厚六毫米時即可把任何隔板當同等品",
+      "可寫兩層名目三毫米並核對背形，不能推出處處六毫米",
+      "原廠只提供單層三毫米，雙皮屬現場加裝",
+      "可確定各位置正背距正好六毫米，無須剖面圖"
+    ],
+    "answer": 1,
+    "solution": "原廠描述雙層製品並提到具造形的背面。兩皮標稱厚度是用料規格，成品外形與間隙還受成形與背肋輪廓影響；固定件及裝配位置的容納深度要看剖面和實物，不能只把兩個原料數字相加。",
+    "explanation": "原廠描述雙層製品並提到具造形的背面。兩皮標稱厚度是用料規格，成品外形與間隙還受成形與背肋輪廓影響；固定件及裝配位置的容納深度要看剖面和實物，不能只把兩個原料數字相加。",
+    "optionExplanations": [
+      "同一總厚不代表同品和同介面",
+      "正確：分清皮厚與成品幾何資料",
+      "雙層已是原廠製作而非現場附加",
+      "忽略製品背形等外廓因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trojan：Titan 壓克力浴缸裙板產品資料",
+        "url": "https://trojan-baths.co.uk/products/bath-panels/titan/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5132",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5132,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：連續轉角指定品項",
+    "question": "Trojan 產品系列要求前板到端板的轉角為成品一體，不露兩板拼角。Titan 頁同時有雙皮和另一種 One Piece，應怎麼選？",
+    "options": [
+      "只核同一色號，用兩片刷同色即可視為一體",
+      "選標準前板，再把端板從紀錄中刪去",
+      "選任一 Titan 前板即得到與端板連續一體材料",
+      "查 One Piece 的前端兩面一體方案，不把 Titan 雙皮當成同義"
+    ],
+    "answer": 3,
+    "solution": "原廠說 Titan 雙皮是指同一面板的兩層構造，不是前端兩面相連。One Piece 才是把正面和端面製為連續一件的另一選項。訂購應寫清哪種「一體」，免得雙皮材料特徵被誤當成幾何轉角特徵。",
+    "explanation": "原廠說 Titan 雙皮是指同一面板的兩層構造，不是前端兩面相連。One Piece 才是把正面和端面製為連續一件的另一選項。訂購應寫清哪種「一體」，免得雙皮材料特徵被誤當成幾何轉角特徵。",
+    "optionExplanations": [
+      "顏色一致不能消去實際拼縫",
+      "刪除端板不能增加另一廠品的端面",
+      "Titan 前板名稱不等於前端整合",
+      "正確：符合原廠兩種術語及構造差別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Trojan：Titan 壓克力浴缸裙板產品資料",
+        "url": "https://trojan-baths.co.uk/products/bath-panels/titan/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5133",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5133,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：前板型號相容",
+    "question": "Roca 分類頁列不同浴缸材種有可搭配的面板，工單要把 A259113000 白色原廠前板改成同寬浴缸的端板。怎麼批註？",
+    "options": [
+      "白色同寬即可改作端板，無須變更料號",
+      "同一浴缸系列顏色一致即可互換任一位置",
+      "其資料列壓克力浴缸前板，端板需查相容型號",
+      "該料號原本就是端板，所以前板記載錯誤"
+    ],
+    "answer": 2,
+    "solution": "Roca 特定品號明列用於壓克力浴缸且面板類型是前板，不是通用端板。見到類似白色和外圍尺寸不能證明其翼邊、形狀及端部配合相同。料單須用產品資料和核定缸體對照，不可用顏色做替代判定。",
+    "explanation": "Roca 特定品號明列用於壓克力浴缸且面板類型是前板，不是通用端板。見到類似白色和外圍尺寸不能證明其翼邊、形狀及端部配合相同。料單須用產品資料和核定缸體對照，不可用顏色做替代判定。",
+    "optionExplanations": [
+      "顏色與尺度不能改變原廠應用位置",
+      "同系列也須確認前後及端向對應",
+      "正確：符合網站該料號的品型及核對方式",
+      "產品頁清楚列面向前側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roca Vythos A259113000 原廠類型",
+        "url": "https://www.uk.roca.com/products/front-panel-acrylic-bath-259113..0"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5134",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5134,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：不同系列覆護例外",
+    "question": "按 Roper DC5023 安裝須知，木質裙板的接觸邊必須按要求密封，而 Isocore 公告註有例外。查驗表應怎麼做？",
+    "options": [
+      "所有材種概照木質指令，忽略 Isocore 例外",
+      "把木質密封要求取消，理由是同頁有 Isocore 例外",
+      "分列指定木質與 Isocore，不把同一句要求套遍各材",
+      "都不需辨認型號，只按表面顏色分兩組"
+    ],
+    "answer": 2,
+    "solution": "原廠的木質接觸邊密封說明特別將 Isocore 排除在該木材管理文字外。查驗仍須識別核定製品和其專用要求，不能把例外反過來套掉木質保護，也不能照木色外觀推斷基材型式與邊緣工法。",
+    "explanation": "原廠的木質接觸邊密封說明特別將 Isocore 排除在該木材管理文字外。查驗仍須識別核定製品和其專用要求，不能把例外反過來套掉木質保護，也不能照木色外觀推斷基材型式與邊緣工法。",
+    "optionExplanations": [
+      "不理原廠同頁的適用範圍",
+      "將特例誤作取消所有要求",
+      "正確：按材種分流並保留例外範圍",
+      "顏色無法判清基材差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5135",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5135,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：裁切後暴露木材",
+    "question": "Roper Rhodes 木質裙板因核定局部切讓而產生裸露木面，施工隊只在邊前貼同色裝飾線。完工前需追查哪一項？",
+    "options": [
+      "新露木面按該款要求重新封護，不能只遮色",
+      "只要裝飾線可遮住，便證明水汽不再接觸木材",
+      "把原廠密封查驗改成只看面板批號",
+      "只有成品外露正面需要防護，切面無須處理"
+    ],
+    "answer": 0,
+    "solution": "原廠說明木質片上的既有保護層一旦被切開，新出現的木面就需依指引重新封護。表面遮住不會證明原有防護連續，尤其與牆面或浴缸邊接觸前要在可查處確認。這項要求不應擅自套到別種材料板。",
+    "explanation": "原廠說明木質片上的既有保護層一旦被切開，新出現的木面就需依指引重新封護。表面遮住不會證明原有防護連續，尤其與牆面或浴缸邊接觸前要在可查處確認。這項要求不應擅自套到別種材料板。",
+    "optionExplanations": [
+      "正確：對新暴露的材面復核原指定防護",
+      "遮色與隔絕濕氣是不同機制",
+      "批號並不顯示現場切面是否處理",
+      "切緣正是保護層被切開的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5136",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5136,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：防磨日常保養",
+    "question": "Mira 壓克力裙板有少量表面污跡，移交手冊應推薦哪一種一般保養？",
+    "options": [
+      "溫和皂液清潔，沖淨後以軟布擦乾",
+      "以鹼性強力清潔劑長時間濕敷不沖",
+      "用溶劑類去漆品清潔每一道接縫",
+      "乾硬刷全面磨擦並留下細磨紋"
+    ],
+    "answer": 0,
+    "solution": "Mira 的用戶章節建議用普通溫和清潔劑或皂液，隨後沖淨並用軟布擦乾，同時提醒普通家用產品可能含磨料或強作用物質。例行去污應分清塑料飾面與金屬工具的用途，不能把高強清潔當預設。",
+    "explanation": "Mira 的用戶章節建議用普通溫和清潔劑或皂液，隨後沖淨並用軟布擦乾，同時提醒普通家用產品可能含磨料或強作用物質。例行去污應分清塑料飾面與金屬工具的用途，不能把高強清潔當預設。",
+    "optionExplanations": [
+      "正確：符合原廠所列最基本的清潔次序",
+      "高鹼產品被原廠提醒避免",
+      "溶劑類不屬該板建議辦法",
+      "硬刷可能傷害外露飾面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kohler Mira：壓克力側板／端板安裝手冊",
+        "url": "https://resources.kohler.com/plumbing/mira/pdf/1372510-w2-a-mira-acrylic-bath-side-panel-and-end-panel-iug.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5137",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5137,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：偏心扣方向確認",
+    "question": "Phoenix Qube 預組兩板，螺杆已對入對側圓形偏心件，但尚未轉動圓件。可否直接記為接合完成？",
+    "options": [
+      "不可，兩板相合後仍要旋轉偏心件以完成接合",
+      "可以，螺杆只要插入外孔即等同調整完成",
+      "不可，須在螺杆尚未插入時先把偏心件鎖死",
+      "可以，日後用外露封縫代替偏心件的最後動作"
+    ],
+    "answer": 0,
+    "solution": "Phoenix 的示意分為圓形件就位、兩板螺杆對入，最後轉動偏心件三個工序。外角短暫已靠攏不代表圓件已抓住螺杆，查核不宜在前一工序就勾選完成。這是裝飾件組合順序，不涉及浴缸本體穩定。",
+    "explanation": "Phoenix 的示意分為圓形件就位、兩板螺杆對入，最後轉動偏心件三個工序。外角短暫已靠攏不代表圓件已抓住螺杆，查核不宜在前一工序就勾選完成。這是裝飾件組合順序，不涉及浴缸本體穩定。",
+    "optionExplanations": [
+      "正確：承認入孔與旋轉是不同步驟",
+      "插入並不等於完成接合",
+      "先鎖死與原廠示範順序相反",
+      "封材不代替指定背側連接件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Phoenix：Standard／Qube 浴缸飾板安裝",
+        "url": "https://www.phoenix-uk.co.uk/wp-content/uploads/2021/02/Bath-panel-fitting-guide-Standard-Qube.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5138",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5138,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：槽沿伸出責任界線",
+    "question": "DC5023 樣板某區的缸沿下方有原系統連續加強條，飾板因而比槽唇突出 8 毫米。依原廠說明怎麼判定責任而非自動退件？",
+    "options": [
+      "飾板任何突出一律為工廠厚度不良",
+      "先查既有突出物和核定面線，不直接歸為製品瑕疵",
+      "只要磨薄外露板面即可完全不查槽沿障礙",
+      "小於十毫米即在所有工程自動合格，無須審外觀"
+    ],
+    "answer": 1,
+    "solution": "原廠提醒部分浴缸槽口下方障礙會使裙板上端突出，可能約達十毫米，並說不能因此自動判為面板本身瑕疵。工程仍要按設計要求決定這種視覺結果是否接受；須查出突出的介面原因和批准方案。",
+    "explanation": "原廠提醒部分浴缸槽口下方障礙會使裙板上端突出，可能約達十毫米，並說不能因此自動判為面板本身瑕疵。工程仍要按設計要求決定這種視覺結果是否接受；須查出突出的介面原因和批准方案。",
+    "optionExplanations": [
+      "尚未查明突出由現場障礙所致",
+      "正確：區分既有幾何限制及工程外觀驗收",
+      "在未核定前加工面板不是診斷方式",
+      "原廠案例不是任何工程自動容差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5139",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5139,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "浴缸飾裙板：雙裝配件選材界面",
+    "question": "DC5023 前板和端板將先於地面樣架接成一體。原廠列可將哪種接件留在兩件交角背側？",
+    "options": [
+      "只可在前側黏一片臨時包裝紙固定",
+      "標準塑膠角接塊，或按示圖在背後加軟木條",
+      "只能以外露金屬長條壓住兩片的正面",
+      "將兩片割成斜面後靠塗料橋接，不加背接件"
+    ],
+    "answer": 1,
+    "solution": "手冊建議前、端板預先接成一組，可選標準塑膠接塊或把額外木條接在背面。兩種用材在合理部位完成相同的組合功能，不必以外露五金補足。做法還須確認螺件長度不會伸到完成面上。",
+    "explanation": "手冊建議前、端板預先接成一組，可選標準塑膠接塊或把額外木條接在背面。兩種用材在合理部位完成相同的組合功能，不必以外露五金補足。做法還須確認螺件長度不會伸到完成面上。",
+    "optionExplanations": [
+      "包裝紙不是成品角接件",
+      "正確：兩種接件與背側位置均有原廠依據",
+      "長條外露不符合所述位置及接法",
+      "塗料不具備替代背接的做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roper Rhodes：浴缸主裙板與底裙 DC5023 安裝",
+        "url": "https://roper-rhodes.files.svdcdn.com/production/products/downloads/DC5023-Waterproof-Bath-Panel-and-Plinth-1700mm-Instructions.pdf?dm=1762988574"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3896",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3896,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：雙軸座標",
+    "question": "兩張同一真空管集熱器的資料圖，橫向曲線與縱向曲線皆從 0° 開始。比對日射方向前，圖上最需要補出哪兩個方向？",
+    "options": [
+      "上水與回水管內流速方向",
+      "氣象站的風向和雨量方向",
+      "面內沿管軸與跨管軸的方向",
+      "建築外牆上緣與樓板厚度方向"
+    ],
+    "answer": 2,
+    "solution": "橫向與縱向是以集熱器的管排座標定義。先標出管的長軸，以及集熱面內和長軸垂直的方向，配合集熱面法線才知道要將太陽方向投影到哪個平面。屋頂朝向不能直接替代設備上的管軸方向。",
+    "explanation": "橫向與縱向是以集熱器的管排座標定義。先標出管的長軸，以及集熱面內和長軸垂直的方向，配合集熱面法線才知道要將太陽方向投影到哪個平面。屋頂朝向不能直接替代設備上的管軸方向。",
+    "optionExplanations": [
+      "流向不是光學座標",
+      "氣象風雨方向與曲線無關",
+      "正確：建立了材料與設備本身的座標",
+      "外牆與樓板不一定平行管排"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3897",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3897,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：相同斜角不同方向",
+    "question": "太陽光與面法線夾角皆為 40°。甲時段投影只在沿管軸方向，乙時段只跨管軸。量測證實兩條軸向修正曲線不同。能否只靠 40° 查同一係數？",
+    "options": [
+      "可以，兩段的集熱面傾角相同",
+      "不宜，40° 必須先改成屋頂方位角",
+      "不宜，須分別查對應的軸向曲線",
+      "可以，角度相同就等於光學表現相同"
+    ],
+    "answer": 2,
+    "solution": "總斜角只告訴太陽光偏離集熱面法線多少，沒有描述偏向管長或橫跨管列。題設已知兩曲線不同，所以同一角度應分別套用相應方向資料；若混用一條曲線，會丟掉題目中已辨識的方向差異。",
+    "explanation": "總斜角只告訴太陽光偏離集熱面法線多少，沒有描述偏向管長或橫跨管列。題設已知兩曲線不同，所以同一角度應分別套用相應方向資料；若混用一條曲線，會丟掉題目中已辨識的方向差異。",
+    "optionExplanations": [
+      "面板姿態相同不代表用同一軸",
+      "不是將光學角改成屋頂方位",
+      "正確：各段投影落在不同試驗平面",
+      "總斜角沒有方向資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3898",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3898,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：同一軸表格內插",
+    "question": "一款真空管在 20° 橫向 K 為 1.04、40° 為 1.18。同一條縱向曲線 30° 為 0.88。規定只在橫向資料間線性內插。純橫向 30° 取多少？",
+    "options": [
+      "1.11",
+      "1.22",
+      "0.88",
+      "1.04"
+    ],
+    "answer": 0,
+    "solution": "三十度介於橫向的二十與四十度之正中間，所以增量是零點一四的一半，即零點零七，加在一點零四得到一點一一。縱向在相同角度的數值雖有列明，不能用它替換橫向量測曲線。",
+    "explanation": "三十度介於橫向的二十與四十度之正中間，所以增量是零點一四的一半，即零點零七，加在一點零四得到一點一一。縱向在相同角度的數值雖有列明，不能用它替換橫向量測曲線。",
+    "optionExplanations": [
+      "正確：等距內插取兩值平均",
+      "超出兩端不符內插",
+      "是不同軸向的數據",
+      "是橫向區間較低端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3899",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3899,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：比值大於一的意義",
+    "question": "某真空管在法線入射的光學效率為 0.58，斜入射相對該基準的 K=1.20。暫不計熱損，這個 K 是否違反能量守恆？",
+    "options": [
+      "是，斜入射最大只能吸收 58%",
+      "是，因每一種效率都等於 K",
+      "不是，因實際吸收等於入射的 120%",
+      "不是，乘上基準後約等於 0.696"
+    ],
+    "answer": 3,
+    "solution": "修正係數是某方向光學反應相對法線基準的比，不是吸收能量除以入射能量的絕對效率。此處一點二乘零點五八為零點六九六，仍低於一，故不能因相對倍率超過一就認為吸收了比入射更多的能量。",
+    "explanation": "修正係數是某方向光學反應相對法線基準的比，不是吸收能量除以入射能量的絕對效率。此處一點二乘零點五八為零點六九六，仍低於一，故不能因相對倍率超過一就認為吸收了比入射更多的能量。",
+    "optionExplanations": [
+      "法線基準不是任一入射方向的上限",
+      "修正係數與絕對效率不是同一物理量",
+      "這是把相對倍率當成效率",
+      "正確：換成無因次絕對效率後仍小於一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3900",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3900,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：管間自遮蔽",
+    "question": "同一產品使用管後反射板，橫向修正曲線先升後降。哪一項解讀符合這類幾何？",
+    "options": [
+      "管距、反射與管影會改變接光",
+      "各角度先吸熱再放熱所以曲線必相同",
+      "真空效果會隨日照角度瞬間消失",
+      "任何圓管集熱器都有相同峰值角"
+    ],
+    "answer": 0,
+    "solution": "管距、集熱管圓柱投影及反射器形狀會影響不同光束方向下的截取，角度較大時也可能出現遮蔽。曲線先升後降可以反映一組特定幾何，不宜以這組曲線推定任何圓管配置都有相同的峰值。",
+    "explanation": "管距、集熱管圓柱投影及反射器形狀會影響不同光束方向下的截取，角度較大時也可能出現遮蔽。曲線先升後降可以反映一組特定幾何，不宜以這組曲線推定任何圓管配置都有相同的峰值。",
+    "optionExplanations": [
+      "正確：提出依產品幾何改變的截取機制",
+      "沒有說明方向造成的光路差異",
+      "真空不會因太陽方向立即消失",
+      "各產品幾何及光學性質不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3901",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3901,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：同時段的橫縱積",
+    "question": "本題指定用乘積近似，某方向下 K橫=1.15、K縱=0.80。若只問合成 K，何者正確？",
+    "options": [
+      "0.80",
+      "0.75",
+      "1.95",
+      "0.92"
+    ],
+    "answer": 3,
+    "solution": "題目已指定在目前方向用橫向及縱向係數相乘，因此一點一五乘零點八等於零點九二。這是一個指定的分離近似，不是把兩索引相加，也不意味每一個非正交入射的現場產品都必然遵守同一公式。",
+    "explanation": "題目已指定在目前方向用橫向及縱向係數相乘，因此一點一五乘零點八等於零點九二。這是一個指定的分離近似，不是把兩索引相加，也不意味每一個非正交入射的現場產品都必然遵守同一公式。",
+    "optionExplanations": [
+      "只取縱向忽略橫向增益",
+      "兩方向的兩個值並不相扣",
+      "相加不能反映題設近似",
+      "正確：依題設乘積近似計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3902",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3902,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：乘積近似與實測偏差",
+    "question": "兩條單軸曲線相乘預報 0.90，但在實際同時偏離雙軸的特定角度量得 0.82。兩值的差是否可當成熱損係數？",
+    "options": [
+      "不可，先查雙軸交互作用與光學測試條件",
+      "可以，先將零點零八除以管數",
+      "不可，因乘積模型一定對、實測必錯",
+      "可以，兩條曲線差等於熱損係數"
+    ],
+    "answer": 0,
+    "solution": "兩個數都是無因次的光學方向反應，差值首先表示該入射角的乘積近似與實測不符。要先檢查管排、反射與試驗條件，熱損係數則要由溫差與熱流關係求取，不能用兩無因次倍率相減直接代用。",
+    "explanation": "兩個數都是無因次的光學方向反應，差值首先表示該入射角的乘積近似與實測不符。要先檢查管排、反射與試驗條件，熱損係數則要由溫差與熱流關係求取，不能用兩無因次倍率相減直接代用。",
+    "optionExplanations": [
+      "正確：差值應回到方向模型解查",
+      "除管數不能改變錯置的因果",
+      "不能假定近似無條件成立",
+      "熱損係數有不同物理意義及單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3903",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3903,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：入射範圍以外的旗標",
+    "question": "供應商的橫向 K 表只量到 60°，模型結果有一小段橫向角達 76°。最透明的報告做法？",
+    "options": [
+      "把 76° 當作 60° 已實測",
+      "只把角度改成 0° 保留運算",
+      "標示超界，另做敏感度分析",
+      "以縱向 75° 資料當橫向實測"
+    ],
+    "answer": 2,
+    "solution": "七十六度超出所提供的橫向資料，因此原曲線不直接支持該處的光學反應。可另設可追溯的外推或界限做敏感度，但必須標明不是實測，且不得拿其他軸向資料來冒充缺少的橫向角度。",
+    "explanation": "七十六度超出所提供的橫向資料，因此原曲線不直接支持該處的光學反應。可另設可追溯的外推或界限做敏感度，但必須標明不是實測，且不得拿其他軸向資料來冒充缺少的橫向角度。",
+    "optionExplanations": [
+      "會把有效範圍混報",
+      "歸零是更換幾何條件",
+      "正確：交代資料斷點及模型假設",
+      "屬不同光束偏向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3904",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3904,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：投影角的幾何核對",
+    "question": "題設集熱面法線分量為 4、面內沿管軸分量為 3、跨管軸為 0。以投影角正切為面內分量除以法線分量，正確的兩軸結果？",
+    "options": [
+      "橫與縱都約 37°",
+      "橫與縱都約 53°",
+      "橫向約 37°、縱向 0°",
+      "橫向 0°、縱向約 37°"
+    ],
+    "answer": 3,
+    "solution": "跨管軸的分量為零，對應的橫向投影仍在法線中，故橫向角為零。沿管軸分量三相對法線分量四，縱向為 arctan（三除以四），約三十六點九度。兩軸都是從各自投影平面中的法線起算。",
+    "explanation": "跨管軸的分量為零，對應的橫向投影仍在法線中，故橫向角為零。沿管軸分量三相對法線分量四，縱向為 arctan（三除以四），約三十六點九度。兩軸都是從各自投影平面中的法線起算。",
+    "optionExplanations": [
+      "把總角重複填入橫向",
+      "用了餘角且忽略方向",
+      "將縱橫向互換",
+      "正確：依軸向分量分別取角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3905",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3905,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：有光學修正仍須查熱損",
+    "question": "甲時段合成 K 稍大，但集熱器平均流體溫度比環境高得多。若問有效輸出排序，還需哪一項？",
+    "options": [
+      "把 K 直接乘水的比熱即可",
+      "同基準的入射熱量與熱損",
+      "只要取較大 K 當輸出較高",
+      "只需核對兩期管數一樣"
+    ],
+    "answer": 1,
+    "solution": "光學方向倍率變大可提高同一照度下的光學輸入，但熱損通常仍隨溫差等條件改變。有效集熱是輸入扣除損失後的結果，須用一致面積與時間基準比較照度及熱損，不可單看方向修正倍率。",
+    "explanation": "光學方向倍率變大可提高同一照度下的光學輸入，但熱損通常仍隨溫差等條件改變。有效集熱是輸入扣除損失後的結果，須用一致面積與時間基準比較照度及熱損，不可單看方向修正倍率。",
+    "optionExplanations": [
+      "比熱不能把倍率直接變功率",
+      "正確：兩邊能量項都要納入",
+      "光學倍率不等於淨集熱",
+      "相同管數不能確定實際入射熱損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3906",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3906,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：參考面積的對照",
+    "question": "選型比較同類真空管，甲以總外框面積報效率，乙以採光開口面積報。正式比較前應怎樣整理？",
+    "options": [
+      "只換算成百分比，不比原報表面積定義",
+      "面積不是效率分母不用管",
+      "把名牌設備額定流量當熱輸出",
+      "換成同面積或比較整機輸出"
+    ],
+    "answer": 3,
+    "solution": "真空管陣列外框總面積與供輻射進入的開口面積可能不同，報表用不同分母時百分比不便直接比較。應換成同一分母，或在照度、入射方向及溫差等條件一致時比較同一整機的功率。",
+    "explanation": "真空管陣列外框總面積與供輻射進入的開口面積可能不同，報表用不同分母時百分比不便直接比較。應換成同一分母，或在照度、入射方向及溫差等條件一致時比較同一整機的功率。",
+    "optionExplanations": [
+      "同樣百分比格式仍可基於不同面積",
+      "效率依輸入輻照乘參考面積",
+      "流量需搭配其他量才可估熱率",
+      "正確：消除報法分母的差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3907",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3907,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：外框與採光面換算",
+    "question": "同一裝置實測吸收功率 720 W，均勻板面輻照 600 W/m²；開口面積 2 m²，總外框面積 3 m²。採外框面積的效率為何？",
+    "options": [
+      "0.60",
+      "0.30",
+      "0.40",
+      "0.90"
+    ],
+    "answer": 2,
+    "solution": "以外框面積比較時，入射功率的分母為六百乘三，等於一千八百瓦，因此七百二十除以一千八百為零點四。換成開口面積才會得到零點六；同一裝置、同一吸收功率也會因面積基準而不同。",
+    "explanation": "以外框面積比較時，入射功率的分母為六百乘三，等於一千八百瓦，因此七百二十除以一千八百為零點四。換成開口面積才會得到零點六；同一裝置、同一吸收功率也會因面積基準而不同。",
+    "optionExplanations": [
+      "用了開口面積的分母",
+      "不符合外框分母計算",
+      "正確：外框入射一千八百瓦",
+      "非任一題設面積所得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3908",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3908,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：測試日照組成",
+    "question": "要識別單軸的直射 K 曲線。剛好兩個測點的板面總輻照相同，一次幾乎全直射，一次雲量較多。應先查哪一項？",
+    "options": [
+      "把雲量較大那次定成法線基準",
+      "對時比對直射與漫射資料",
+      "把總輻照當同一束直射",
+      "只看兩次風速是否相等"
+    ],
+    "answer": 1,
+    "solution": "總輻照包含不同來源，漫射成分不是單一偏角的光束。要識別方向中的直射曲線，須同時確認分量、太陽方向及時間對位，再按所用試驗法處理漫射貢獻；只知道總量相同不足以公平擬合。",
+    "explanation": "總輻照包含不同來源，漫射成分不是單一偏角的光束。要識別方向中的直射曲線，須同時確認分量、太陽方向及時間對位，再按所用試驗法處理漫射貢獻；只知道總量相同不足以公平擬合。",
+    "optionExplanations": [
+      "雲量不決定幾何法線方向",
+      "正確：保留能拆開光學效應的資料",
+      "把漫射和直射強行合併",
+      "風速不替代輻照分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3909",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3909,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：時間步長的加權",
+    "question": "某完全特定模型截取兩個等長時段，只評估直射。板面直射依序為 400、800 W/m²，合成 K 為 1.2、0.9。以直射能量為權重求代表 K？",
+    "options": [
+      "1.00",
+      "0.90",
+      "1.05",
+      "1.20"
+    ],
+    "answer": 0,
+    "solution": "兩時段等長時可直接用板面直射強度當相對權重，依序算四百乘一點二與八百乘零點九，合計一千二百，再除以原強度合計一千二百，得到一。這不是將兩個方向倍率無權重平均。",
+    "explanation": "兩時段等長時可直接用板面直射強度當相對權重，依序算四百乘一點二與八百乘零點九，合計一千二百，再除以原強度合計一千二百，得到一。這不是將兩個方向倍率無權重平均。",
+    "optionExplanations": [
+      "正確：乘輻照加總後再正規化",
+      "只用第二段倍率",
+      "是兩個倍率的算術平均",
+      "只用第一段倍率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3910",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3910,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：室外障礙影子另計",
+    "question": "屋頂女兒牆在清晨遮掉部分管列。廠商的真空管 IAM 曲線在無外遮蔽條件測得。分析中應如何記帳？",
+    "options": [
+      "另外處理屋頂遮蔽，不塞入原廠曲線",
+      "只使用原廠曲線即可含全部屋頂影子",
+      "把女兒牆影子等同管內熱損",
+      "忽略架台與女兒牆的相對位置"
+    ],
+    "answer": 0,
+    "solution": "原廠曲線描述產品本身的入射方向反應，可能已含管間及原廠構造遮蔽，但不會包含另一座屋頂額外的牆影。場址模型應依時刻及幾何定外遮蔽，再與原廠的產品反應分開套用，避免漏計或重複計入。",
+    "explanation": "原廠曲線描述產品本身的入射方向反應，可能已含管間及原廠構造遮蔽，但不會包含另一座屋頂額外的牆影。場址模型應依時刻及幾何定外遮蔽，再與原廠的產品反應分開套用，避免漏計或重複計入。",
+    "optionExplanations": [
+      "正確：區分產品測試與場址遮蔽",
+      "原測試沒有這座女兒牆",
+      "外部遮光不是溫差導致的熱損",
+      "陰影覆蓋取決於兩者相對幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3911",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3911,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：翻轉管向的判讀",
+    "question": "同一長方形集熱陣列保持面傾角和面朝向不變，但允許管排在面內轉 90°，模型怎樣確定兩方案差異？",
+    "options": [
+      "面法線固定故無需改任何輸入",
+      "重投影至沿管軸及跨管軸",
+      "把兩種產品都當方位跟蹤器",
+      "保留角度，只把額定水溫加九十"
+    ],
+    "answer": 1,
+    "solution": "在面內轉動不改變面法線與外部光束的總夾角，但管長與跨管的座標方向已改。光束的兩個軸向投影要在新座標中重算，才知道產品方向反應是否改變；不能把面傾角相同視為整個光學配置相同。",
+    "explanation": "在面內轉動不改變面法線與外部光束的總夾角，但管長與跨管的座標方向已改。光束的兩個軸向投影要在新座標中重算，才知道產品方向反應是否改變；不能把面傾角相同視為整個光學配置相同。",
+    "optionExplanations": [
+      "面法線未包含管向資訊",
+      "正確：新管向要重投影",
+      "不是面法線隨日追蹤",
+      "溫度與軸向轉動無此關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3912",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3912,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：真空與接光非同一原因",
+    "question": "簡報說真空管的橫向 K 曲線之所以高，是因為真空讓傾斜光束不受任何遮蔽。正確修法？",
+    "options": [
+      "保留，真空層同時消除反射",
+      "改稱是風速完全被消除",
+      "將減少熱傳和改變光路分開說明",
+      "改為真空管在斜入射時必無反射"
+    ],
+    "answer": 2,
+    "solution": "真空隔層主要降低管內某些熱傳路徑，無法讓光束穿過幾何上遮蔽它的相鄰管或邊框。方向反應還要看玻璃、管形、間距及反射器。這兩方面分列後，才不會用降低熱損解釋一切光學變化。",
+    "explanation": "真空隔層主要降低管內某些熱傳路徑，無法讓光束穿過幾何上遮蔽它的相鄰管或邊框。方向反應還要看玻璃、管形、間距及反射器。這兩方面分列後，才不會用降低熱損解釋一切光學變化。",
+    "optionExplanations": [
+      "仍誤認真空消除光學反射",
+      "風速也不是橫向曲線的充分解釋",
+      "正確：辨別熱傳機制與光學幾何",
+      "玻璃界面仍可有反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3913",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3913,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：同測試列換不同反射板",
+    "question": "用相同管排對照換甲、乙兩片後反射板，發現法線輸出近似。若要驗證斜向光學表現也相同，下一步？",
+    "options": [
+      "只延長法線量測時間",
+      "修改共同照度再只量正入射",
+      "直接用甲的斜向曲線代表乙",
+      "同條件補測離軸的多個角度"
+    ],
+    "answer": 3,
+    "solution": "正入射輸出類似只確認兩板在該特定幾何結果接近。斜射時反射路徑和管間攔截可能不同，應在兩個方向的數個角度維持相同測法與底座條件，才能比較曲線及找出分歧位置。",
+    "explanation": "正入射輸出類似只確認兩板在該特定幾何結果接近。斜射時反射路徑和管間攔截可能不同，應在兩個方向的數個角度維持相同測法與底座條件，才能比較曲線及找出分歧位置。",
+    "optionExplanations": [
+      "不能增加新角度證據",
+      "改照度仍看不到偏角差",
+      "假設兩曲線相同正是待驗結論",
+      "正確：補齊方向取樣以檢驗曲線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA Solar Heating and Cooling Task 3｜集熱器性能及雙向量測原始試驗",
+        "url": "https://www.iea-shc.org/Data/Sites/1/publications/Task03--Characterization-and-Testing-Solar-Collector-Thermal-Performance-April-1981.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3914",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3914,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：法線倍率正規化",
+    "question": "某報告在同溫度基準下列三個純橫向絕對效率：0° 是 0.60、20° 是 0.63、45° 是 0.57。若以 0° 正規化，哪項正確？",
+    "options": [
+      "20° 的 K=0.03，45° 的 K=−0.03",
+      "20° 的 K=1.05，45° 的 K=0.95",
+      "兩個角度的 K 皆應等於 1",
+      "20° 的 K=0.63，45° 的 K=0.57"
+    ],
+    "answer": 1,
+    "solution": "同一軸的各角度效率都用正入射的零點六作分母。零點六三除以零點六為一點零五，零點五七除以零點六為零點九五；若只相減會得到絕對效率差，而不是倍率。",
+    "explanation": "同一軸的各角度效率都用正入射的零點六作分母。零點六三除以零點六為一點零五，零點五七除以零點六為零點九五；若只相減會得到絕對效率差，而不是倍率。",
+    "optionExplanations": [
+      "計算的是差而非比",
+      "正確：各除以同一法線基準",
+      "只有法線基準定為一",
+      "只是原絕對效率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3915",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3915,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "太陽熱能／真空管集熱器雙軸光學：單一測點與年度比較",
+    "question": "甲真空管在法線測得較高光學效率，乙在常見橫向斜角表現較好。若要比較某建築屋頂的全年收益，至少補什麼資料？",
+    "options": [
+      "維持只比較假想太陽永遠在正上方",
+      "整合逐時照度、方向與熱損",
+      "選一個較有利的斜角代表全年",
+      "只將斜射最佳值乘全年板面總輻照"
+    ],
+    "answer": 1,
+    "solution": "全年結果取決時刻的太陽方向、照度、場址遮蔽及操作溫差。正入射測到的是一個代表點，不保證年度排序；應以相同屋頂與用熱條件把各時段輸入、光學修正和損失整合，才可比較。",
+    "explanation": "全年結果取決時刻的太陽方向、照度、場址遮蔽及操作溫差。正入射測到的是一個代表點，不保證年度排序；應以相同屋頂與用熱條件把各時段輸入、光學修正和損失整合，才可比較。",
+    "optionExplanations": [
+      "忽略全年大部分偏角",
+      "正確：以時序稽核兩款設備暴露條件",
+      "單一斜角不代表全年",
+      "以單一最佳值套全年會高估特定方向貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook｜太陽熱能、真空管角度修正與集熱性能",
+        "url": "https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch36/A23_Ch36_ip.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5030",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5030,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜場所定義",
+    "question": "一處臺中戶外零售區已聚集三十家一般攤販，但尚未取得經發局設置許可。僅依自治條例的場所定義，哪項最精確？",
+    "options": [
+      "已達家數門檻，即具完整法定定義",
+      "未達家數門檻，補取得許可便足夠",
+      "已達家數門檻，尚不具許可設置要件",
+      "未達家數門檻，也不得提出初次申請"
+    ],
+    "answer": 2,
+    "solution": "第3條界定攤販集中區時，將經發局許可設置與三十家以上集中營業並列，不能只數攤販，也不能只看作業名稱。三十家與規定的最低家數相等，數量已足，欠缺的是主管機關的設置許可，並非數量不足。",
+    "explanation": "第3條界定攤販集中區時，將經發局許可設置與三十家以上集中營業並列，不能只數攤販，也不能只看作業名稱。三十家與規定的最低家數相等，數量已足，欠缺的是主管機關的設置許可，並非數量不足。",
+    "optionExplanations": [
+      "漏掉經發局許可設置的條件。",
+      "三十家恰達最低數量，並非不足。",
+      "正確：達到三十家仍須具備許可。",
+      "數量已足，條文並未據此禁止提出申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5031",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5031,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜非都市土地類別",
+    "question": "臺中團體擬在道路範圍外設置攤販集中區。若只對照第4條第一項列舉的非都市土地用地類別，何者在明列範圍內？",
+    "options": [
+      "丁種建築用地",
+      "一般交通用地",
+      "丙種建築用地",
+      "農牧使用用地"
+    ],
+    "answer": 2,
+    "solution": "自治條例第4條第一項列舉可提出申請的非都市土地為甲種、乙種、丙種建築用地。題目只對照這個入口條件，並未認定任一基地已取得許可，也不表示免核對其他土地使用管制、配置要求或應檢附的證據。",
+    "explanation": "自治條例第4條第一項列舉可提出申請的非都市土地為甲種、乙種、丙種建築用地。題目只對照這個入口條件，並未認定任一基地已取得許可，也不表示免核對其他土地使用管制、配置要求或應檢附的證據。",
+    "optionExplanations": [
+      "丁種不是所列甲乙丙三類的一員。",
+      "交通用地不是本條所列的非都市建築用地類別。",
+      "正確：丙種建築用地在此條逐一列舉。",
+      "農牧使用用地未列在該規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5032",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5032,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜道路範圍與新案",
+    "question": "臺中一處全新策劃的攤販集中區全部位於道路範圍內，並不符合自治條例另定的任何道路範圍情形。僅依第5條，何種結論可成立？",
+    "options": [
+      "攤位採夜間排程即當然可申請",
+      "取得里辦公處書面同意便可申請",
+      "同意增加交通管理計畫便可申請",
+      "不得就此道路範圍提出設置申請"
+    ],
+    "answer": 3,
+    "solution": "第5條對道路範圍內設置採原則禁止、另有規定才例外。題目已排除法定例外，不得把里辦公處同意、從事交通規劃或夜間營業當成一般道路新案的申請門票，尤其距離條件的例外並不等同申請資格。",
+    "explanation": "第5條對道路範圍內設置採原則禁止、另有規定才例外。題目已排除法定例外，不得把里辦公處同意、從事交通規劃或夜間營業當成一般道路新案的申請門票，尤其距離條件的例外並不等同申請資格。",
+    "optionExplanations": [
+      "夜間例外屬市場距離條件，不創設申請資格。",
+      "里辦公處同意不是本條列出的例外。",
+      "補強方案內容不會改變道路範圍的入口限制。",
+      "正確：道路範圍加上無另行規定符合禁止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5033",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5033,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜歷史道路例外之權利同意",
+    "question": "以自治條例當年施行之後的過渡期為題設，某既有道路攤販區已達籌備會門檻，攤位正前方緊接私有建物。依第6條，預備申請時不能以何種誤解處理同意問題？",
+    "options": [
+      "若涉及公寓，檢核其管理委員會或管理負責人",
+      "就條文指定對象備妥可隨案件檢核的書面同意",
+      "確認各攤位與面臨或座落權利標的的關係",
+      "只辦文件公告，即視為已取得應具的書面同意"
+    ],
+    "answer": 3,
+    "solution": "第6條的既有道路例外除籌備會門檻及期限，還有攤位所面臨或所座落標的的書面同意要求。公告是另一項公開程序，不能將未提出反對推定為已取得明文要求的同意，也不能拿里辦公處公告替代適格權利人。",
+    "explanation": "第6條的既有道路例外除籌備會門檻及期限，還有攤位所面臨或所座落標的的書面同意要求。公告是另一項公開程序，不能將未提出反對推定為已取得明文要求的同意，也不能拿里辦公處公告替代適格權利人。",
+    "optionExplanations": [
+      "辨識該等管理主體符合第6條方向。",
+      "書面形式是條文明示要求。",
+      "本條是逐攤確認緊接或座落關係。",
+      "正確：公告與書面同意有不同法律作用，不能互代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5034",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5034,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜範圍圖與配置圖",
+    "question": "臺中團體依第4條申請道路範圍以外的攤販集中區，送件只有攤位配置圖，未交攤販集中區範圍位置圖。就第7條文件要求，何者正確？",
+    "options": [
+      "仍須檢具攤販集中區範圍位置圖",
+      "配置圖已提交，因此位置圖無須檢具",
+      "因已有設置計畫書，位置圖僅於核准後送備",
+      "得以土地使用分區證明直接替代位置圖"
+    ],
+    "answer": 0,
+    "solution": "第7條分別要求範圍位置圖與攤位配置圖，前者對應區域邊界和外部位置，後者對應攤位在區內的安排。即使兩者都是圖面，送件亦須呈現兩種法定內容，不能只依文件已具其一即放棄另一項核對。",
+    "explanation": "第7條分別要求範圍位置圖與攤位配置圖，前者對應區域邊界和外部位置，後者對應攤位在區內的安排。即使兩者都是圖面，送件亦須呈現兩種法定內容，不能只依文件已具其一即放棄另一項核對。",
+    "optionExplanations": [
+      "正確：第二款的圖件是獨立應備文件。",
+      "第三款圖件存在不代表第二款已備妥。",
+      "第七條將位置圖列為申請應提而非核准後附件。",
+      "分區證明證實管制類別而非集中區範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5035",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5035,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜雙處公告日數",
+    "question": "臺中一件道路外集中區的申請書、範圍位置圖及配置圖，只在里辦公處公告三十一日，沒有在預定設置地點公告。依第8條第二項，哪個結論正確？",
+    "options": [
+      "天數達門檻，尚缺設置地點公告",
+      "天數未達門檻，只需在設置點續貼",
+      "天數達門檻，里辦一處公告即合規",
+      "天數未達門檻，應延長里辦公告"
+    ],
+    "answer": 0,
+    "solution": "第8條第二項不只規範公告三十日以上，還要求於設置地點以及所在地里辦公處公告。三十一日比最低日數多一天，期限本身已足，但設置地點仍缺。題目考的是公告時間與兩處公開地點必須同時具備，而非其中擇一。",
+    "explanation": "第8條第二項不只規範公告三十日以上，還要求於設置地點以及所在地里辦公處公告。三十一日比最低日數多一天，期限本身已足，但設置地點仍缺。題目考的是公告時間與兩處公開地點必須同時具備，而非其中擇一。",
+    "optionExplanations": [
+      "正確：兩個條件中只有期間達標。",
+      "不能把兩處公告理解為接續補足共同天數。",
+      "兩處要求不可縮成任一處。",
+      "三十一日已超過三十日的最低額度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5036",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5036,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜公告異議進入審查",
+    "question": "臺中預定攤販集中區的文件正在依法公告，附近住戶想讓反對理由納入審議。依第8條第三項，何種管道正確？",
+    "options": [
+      "公告期間向攤販代表口頭通知，代表即可駁回申請",
+      "等設置許可核發後送管理委員會，始列入原案審議",
+      "公告期滿後向里辦公處口頭說明，即由里長決定",
+      "公告期間以書面向經發局提出，由審查小組參考"
+    ],
+    "answer": 3,
+    "solution": "第8條第三項提供的是公告階段的書面異議管道，異議人須於公告期間向經發局提出，其意見由審查小組作為審議的參考。提出異議並不讓一方自行駁回申請，也不是等到許可後再試圖回到原審查程序。",
+    "explanation": "第8條第三項提供的是公告階段的書面異議管道，異議人須於公告期間向經發局提出，其意見由審查小組作為審議的參考。提出異議並不讓一方自行駁回申請，也不是等到許可後再試圖回到原審查程序。",
+    "optionExplanations": [
+      "攤販代表非受理異議及決定申請的機關。",
+      "原案公告異議不以許可後提交為前提。",
+      "已逾公告程序時點，且里長非決定機關。",
+      "正確：期間、形式、提出機關與審議效果都相符。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5037",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5037,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜工程計畫的配置圖",
+    "question": "集中區送審資料把廁所和排水只寫成營運承諾，未畫設備位置。依第9條，應把對應配置圖補入設置計畫書的哪一部分？",
+    "options": [
+      "社區回饋計畫",
+      "食品安全衛生管理計畫",
+      "工程計畫",
+      "組織計畫"
+    ],
+    "answer": 2,
+    "solution": "第9條按計畫功能區分文件，工程計畫包括地點、停車場、排水系統、廁所等設備的配置圖。只寫有打掃或維護而不呈現空間位置，無法讓審查者核對兩種設備如何配置；在題設缺件情況下應補的是工程配置證據。",
+    "explanation": "第9條按計畫功能區分文件，工程計畫包括地點、停車場、排水系統、廁所等設備的配置圖。只寫有打掃或維護而不呈現空間位置，無法讓審查者核對兩種設備如何配置；在題設缺件情況下應補的是工程配置證據。",
+    "optionExplanations": [
+      "社區回饋不是設施位置或排水系統的圖說。",
+      "食品衛生管理策略不代替工程設備配置。",
+      "正確：廁所及排水配置圖均為工程計畫事項。",
+      "組織計畫回答管理組織如何設置及運作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5038",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5038,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜基地外交通規劃",
+    "question": "臺中攤販集中區的工程配置圖已標出場內停車區，但設置計畫尚未說明鄰近的車輛停放和交通動線。依第9條，何者適當？",
+    "options": [
+      "另補停車秩序與交通管理計畫，不以場內配置圖代替",
+      "將場內停車區改畫得清楚，即視為交通管理計畫完整",
+      "列入社區回饋基金說明，即不必呈現鄰近車輛停放",
+      "移到組織章程的職權欄，省略鄰近車輛動線規劃"
+    ],
+    "answer": 0,
+    "solution": "第9條第一款的工程計畫及第五款的停車秩序與交通管理計畫是各自要求。場內停車設施位置不能說明外部交通動線、周邊停放及出入秩序，故不能因已附設備配置圖，就將第五款所列的鄰近交通規劃視為完成。",
+    "explanation": "第9條第一款的工程計畫及第五款的停車秩序與交通管理計畫是各自要求。場內停車設施位置不能說明外部交通動線、周邊停放及出入秩序，故不能因已附設備配置圖，就將第五款所列的鄰近交通規劃視為完成。",
+    "optionExplanations": [
+      "正確：前者有工程位置，後者補周邊停放與交通。",
+      "更新同一張圖沒有補入所缺的鄰近管理內容。",
+      "回饋方案不取代交通管理文件。",
+      "職權欄只說誰處理，沒有交通動線規劃。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5039",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5039,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜收費資料分類",
+    "question": "臺中攤販區設置計畫書的收件清單已列明管理組織運作，惟未載清潔費、管理費的收費規定。依第9條，應補入哪項計畫？",
+    "options": [
+      "營運計畫",
+      "社區回饋計畫",
+      "工程計畫",
+      "環境維護計畫"
+    ],
+    "answer": 0,
+    "solution": "第9條第三款把營業時段、經營管理、財務計畫，以及場地清潔費和管理費收費規定放在營運計畫。清潔費雖用於環境維護，也不能把收費規則與清運配置混成一項；文件應從主管機關要求可核對的營運內容補齊。",
+    "explanation": "第9條第三款把營業時段、經營管理、財務計畫，以及場地清潔費和管理費收費規定放在營運計畫。清潔費雖用於環境維護，也不能把收費規則與清運配置混成一項；文件應從主管機關要求可核對的營運內容補齊。",
+    "optionExplanations": [
+      "正確：特定費用的收費規定明列在營運計畫。",
+      "敦親睦鄰回饋與場地營運收費有別。",
+      "工程計畫處理場址與設施設備配置。",
+      "環維計畫關心實際維護、污染防制與垃圾清理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5040",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5040,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜缺件補正與駁回",
+    "question": "臺中攤販區申請設置時，主管機關依法通知限期補正，三十日的補正期限已屆滿且文件仍未補齊。依第10條，應如何處理？",
+    "options": [
+      "將舊缺件視為自動展延，另給相同期間補正",
+      "駁回申請，不因曾提交不完整件而視為補正完成",
+      "逕准設置，再把缺件改列第一次營運檢查項目",
+      "視為申請人已放棄權益，逕廢止已核發的許可"
+    ],
+    "answer": 1,
+    "solution": "第10條規定申請文件未齊，應由經發局通知於三十日內補正。屆期未補正或補正未全，都應駁回申請。題目中的送件只是部分補正，尚未取得設置許可，故不能用許可後的廢止或附條件營運程序代替。",
+    "explanation": "第10條規定申請文件未齊，應由經發局通知於三十日內補正。屆期未補正或補正未全，都應駁回申請。題目中的送件只是部分補正，尚未取得設置許可，故不能用許可後的廢止或附條件營運程序代替。",
+    "optionExplanations": [
+      "條文未規定缺件後自動再生同一期限。",
+      "正確：屆期仍缺件正是本條的駁回事由。",
+      "不能以將來檢查取代當前收件條件。",
+      "駁回尚未核准的申請不同於廢止既有許可。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5041",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5041,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜有效期限及續營文件",
+    "question": "臺中某攤販區許可已運作五年十一個月，距六年期限屆滿還有一個月。依法規當輪期限不作其他變動，申請續營的方式如何？",
+    "options": [
+      "現在可向經發局申請，並附第9條設置計畫書",
+      "只須在期限前通知攤販名冊變動，無須另申請",
+      "尚須等屆滿當天，提出經營情形報告即可",
+      "距屆滿未滿三個月即過期，應改辦新設"
+    ],
+    "answer": 0,
+    "solution": "第11條規定經營期限六年，續營申請應在屆滿前三個月內向經發局提出，且仍應附第9條的設置計畫書。距期限一個月在三個月窗口內，既不是太晚也不是必須等到屆滿；更新名冊亦不具有延續設置許可的效果。",
+    "explanation": "第11條規定經營期限六年，續營申請應在屆滿前三個月內向經發局提出，且仍應附第9條的設置計畫書。距期限一個月在三個月窗口內，既不是太晚也不是必須等到屆滿；更新名冊亦不具有延續設置許可的效果。",
+    "optionExplanations": [
+      "正確：時間、機關和應附計畫書全部正確。",
+      "名冊異動備查和續營申請不同。",
+      "應在屆滿前提出，且不能以經營報告替代計畫書。",
+      "一個月仍落在屆滿前三個月內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5042",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5042,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜審查小組組成權限",
+    "question": "臺中攤販區設置申請進入審查。依第12條，籌備會能否自己組成一個委員小組，代為進行本條規定的申請審查？",
+    "options": [
+      "可以，管理委員會成立後報經發局備查即可代審",
+      "不能，經發局應組成審查小組，其設置要點也由經發局訂定",
+      "可以，籌備會選出委員後由里辦公處訂定審查要點",
+      "不能，所有這類設置案都應直接由中央機關組成小組"
+    ],
+    "answer": 1,
+    "solution": "第12條把申請案審查小組的組成及設置要點交由經發局。攤販團體可以為營運或送件建立自己的組織，但申請人組織不是法規審查組織，里辦公處也不會因為負責公告所在地而取得另訂審查要點的權限。",
+    "explanation": "第12條把申請案審查小組的組成及設置要點交由經發局。攤販團體可以為營運或送件建立自己的組織，但申請人組織不是法規審查組織，里辦公處也不會因為負責公告所在地而取得另訂審查要點的權限。",
+    "optionExplanations": [
+      "申請後組織備查不能取得法定代審權。",
+      "正確：經發局負有組成小組及訂定設置要點的角色。",
+      "籌備會和里辦公處均非本條的組成權責機關。",
+      "本條明訂地方經發局，不是中央機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 12 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5043",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5043,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜舊道路區首屆治理",
+    "question": "依歷史過渡第6條已取得許可的臺中道路攤販區，籌備會要在許可後三十日內召開首次會員大會。依第13條，該次大會應完成哪組事項？",
+    "options": [
+      "僅編列場地清潔費，委員由上一年度管理機關留任",
+      "推舉主任委員及其他幹部，並議決組織章程及管理公約",
+      "由各攤主簽個別租約，章程和公約留待核准續營時議決",
+      "由經發局推派主委，會員只確認設置許可內容"
+    ],
+    "answer": 1,
+    "solution": "第13條在舊道路攤販區取得設置許可後安排組織交接，由籌備會召集第一次大會。大會須形成幹部與內部規則，推舉主任委員和其他幹部，並正式議決章程及公約。取得設置許可不會自動形成這些內部治理文件。",
+    "explanation": "第13條在舊道路攤販區取得設置許可後安排組織交接，由籌備會召集第一次大會。大會須形成幹部與內部規則，推舉主任委員和其他幹部，並正式議決章程及公約。取得設置許可不會自動形成這些內部治理文件。",
+    "optionExplanations": [
+      "清潔費單一事項不足，法規並未授權行政留任。",
+      "正確：兩組事項皆是第一次大會的明列工作。",
+      "租約不代替章程與公約議決。",
+      "主任委員由大會推舉而非經發局指派。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5044",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5044,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜會員大會後備查",
+    "question": "臺中依第6條許可的道路攤販區已召開首次大會，會後第十日管理委員會整理備查卷。已備會員名冊、組織章程及管理公約，依第13條尚少何項？",
+    "options": [
+      "首次營業日的攤位試營運照片",
+      "第一次會員大會的會議紀錄",
+      "經發局發布的審查小組設置要點",
+      "當年度市府停車收費佐證資料"
+    ],
+    "answer": 1,
+    "solution": "第13條第二項把大會後備查和大會之前的許可審查分開，會後三十日內由管理委員會向經發局提交名冊、章程、公約及這次會員大會的會議紀錄。題設在第十日仍屬備查期間，所缺文件是證明表決和選任確有進行的會議紀錄。",
+    "explanation": "第13條第二項把大會後備查和大會之前的許可審查分開，會後三十日內由管理委員會向經發局提交名冊、章程、公約及這次會員大會的會議紀錄。題設在第十日仍屬備查期間，所缺文件是證明表決和選任確有進行的會議紀錄。",
+    "optionExplanations": [
+      "試營運照片不能呈現大會議決事項。",
+      "正確：會議紀錄是列舉四項文件中未備的一項。",
+      "審查小組設置要點與民間組織備查無關。",
+      "停車收費不是這一項大會紀錄的替代證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5045",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5045,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜章程費用治理",
+    "question": "臺中依第6條許可的道路攤販區擬議章程只寫「每月收管理費」，未寫何人保管、如何支用。依第14條，哪種補正方向符合章程法定事項？",
+    "options": [
+      "以商家外部租金契約取代管理費的收支規則",
+      "僅補列攤位營業時間，便完成費用章程要求",
+      "僅標明費用總額，資金管理無須列入章程",
+      "載明管理費及其他費用的收支、保管及運用"
+    ],
+    "answer": 3,
+    "solution": "第14條第十款規範組織章程的財務治理，不只寫出有無收費，而須說明管理費和其他費用的收支、保管與運用。這與第9條營運計畫載明對外收費規定的重點不同：前者要清楚交代組織內部如何管理資金。",
+    "explanation": "第14條第十款規範組織章程的財務治理，不只寫出有無收費，而須說明管理費和其他費用的收支、保管與運用。這與第9條營運計畫載明對外收費規定的重點不同：前者要清楚交代組織內部如何管理資金。",
+    "optionExplanations": [
+      "租金契約並不等於自治組織費用收支規則。",
+      "營業時段屬營運管理，不代替財務治理。",
+      "只列總額未說明保管與運用。",
+      "正確：正是章程中資金管理要求的完整範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 14 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5046",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5046,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜核准後變更設置計畫",
+    "question": "臺中攤販區已取得許可，營運人想直接改動核准設置計畫中的配置和營業時段，再於例行聯繫時通知。只問第15條第一項，何者正確？",
+    "options": [
+      "只要管理委員會同意，便可變更並事後告知",
+      "在許可期限未屆滿前，設置計畫可自由更改",
+      "須先取得經發局同意，再變更原設置計畫",
+      "先在里辦公處公告，就視為取得變更同意"
+    ],
+    "answer": 2,
+    "solution": "第15條第一項維持核准設置計畫的約束，變更須經經發局同意，不能用營運組織內部決議或事後通知代替。題目所說是正式核准計畫內容的變更，不是在測第二項特定道路攤販名冊異動的備查時限。",
+    "explanation": "第15條第一項維持核准設置計畫的約束，變更須經經發局同意，不能用營運組織內部決議或事後通知代替。題目所說是正式核准計畫內容的變更，不是在測第二項特定道路攤販名冊異動的備查時限。",
+    "optionExplanations": [
+      "內部同意未滿足經發局同意要件。",
+      "仍在經營期限不表示可偏離核准計畫。",
+      "正確：原則重點是主管機關事前同意。",
+      "地方公告不等同主管機關作成同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 15 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5047",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5047,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜異動送備查起算",
+    "question": "一處臺中依第6條許可的道路攤販區，六月十日攤販名冊發生異動。假定無假日或其他期間延長，管理委員會依第15條第二項最遲應何日送交異動名冊備查？",
+    "options": [
+      "六月二十日",
+      "七月十日",
+      "六月二十一日",
+      "六月十九日"
+    ],
+    "answer": 0,
+    "solution": "第15條第二項的時間從異動後次日起算，十日內送交經發局。六月十一日是第一日，六月十九日是第九日，六月二十日為第十日。這是異動備查的獨立期限，不因另有每年的名冊送交規定而延後到下個月。",
+    "explanation": "第15條第二項的時間從異動後次日起算，十日內送交經發局。六月十一日是第一日，六月十九日是第九日，六月二十日為第十日。這是異動備查的獨立期限，不因另有每年的名冊送交規定而延後到下個月。",
+    "optionExplanations": [
+      "正確：異動次日起算後第十日為該日。",
+      "把備查期間誤認為一個月。",
+      "依次日起算，該日已是第十一日。",
+      "若把異動當日列第一日才會算成此日。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 15 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5048",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5048,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜營業異議協調",
+    "question": "臺中攤商區內攤位緊接面臨的私有建築物所有權人，正式對攤販營業提出書面異議。依第15條之一，經發局應啟動何種處理？",
+    "options": [
+      "先要求所有權人改為口頭，再轉送里辦公處",
+      "立刻廢止全區許可，毋須通知管理委員會",
+      "只要設置前已有公告，即不受理營業異議",
+      "通知管理委員會進行協調解決"
+    ],
+    "answer": 3,
+    "solution": "第15條之一對指定鄰接權利人或管理主體的書面營業異議，設定由經發局通知管理委員會協調。這是營業相關的協調，而不是第8條公告期間由審查小組參考的設置異議，也不是一封異議書就自動廢止全區許可。",
+    "explanation": "第15條之一對指定鄰接權利人或管理主體的書面營業異議，設定由經發局通知管理委員會協調。這是營業相關的協調，而不是第8條公告期間由審查小組參考的設置異議，也不是一封異議書就自動廢止全區許可。",
+    "optionExplanations": [
+      "書面正是本條採用的形式。",
+      "條文未將書面異議直接設定為廢止。",
+      "設置前公告不阻斷營業異議協調。",
+      "正確：書面異議觸發由經發局通知委員會協調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 15-1 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5049",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5049,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜市場距離與同意分母",
+    "question": "臺中一處依法具備道路範圍設置資格的集中區，距合法零售市場一百八十公尺，又沒有夜間營業等其他第16條例外。市場自治組織會員大會二十人出席，其中十一人同意。題設大會程序合法，如何判斷此距離例外？",
+    "options": [
+      "十一人無法達到全體會員三分之二，不能適用例外",
+      "十一人超過二十人的半數，符合出席會員同意例外",
+      "十一人尚未達出席者三分之二，因此不得適用例外",
+      "未達二百公尺一律不得設置，大會同意不影響"
+    ],
+    "answer": 1,
+    "solution": "第16條一般要求道路攤販區與合法零售市場相距二百公尺以上。本題一百八十公尺不足標準，但第二款採市場自治組織會員大會出席會員過半數的同意。二十名出席者的一半是十人，十一人已過半，因此符合題示例外。",
+    "explanation": "第16條一般要求道路攤販區與合法零售市場相距二百公尺以上。本題一百八十公尺不足標準，但第二款採市場自治組織會員大會出席會員過半數的同意。二十名出席者的一半是十人，十一人已過半，因此符合題示例外。",
+    "optionExplanations": [
+      "使用全體會員和三分之二，門檻與分母皆錯。",
+      "正確：以二十名出席者為分母且確實超過半數。",
+      "條文要求過半，不是出席三分之二。",
+      "忽略第16條對會員大會同意的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5050",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5050,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜營業時段與場所距離",
+    "question": "已具道路設置資格的臺中集中區離合法零售市場一百五十公尺，僅在每日十七時到二十三時營業。假設其他設置條件另已符合，只問第16條距離限制，何者正確？",
+    "options": [
+      "只要距離不足，夜間營業也不能適用例外",
+      "營業未達到翌日凌晨二時，故不能用例外",
+      "十九時後才開始的營業才屬自治條例夜間營業",
+      "時段落在夜間營業定義內，可用距離例外"
+    ],
+    "answer": 3,
+    "solution": "第3條把下午四時至翌日凌晨二時間的營業定義為夜間營業。題中十七時開始且二十三時結束，整段都在定義範圍。第16條第三款把夜間營業列為距離規定的例外，並沒有要求營業必須橫跨午夜或營業至凌晨二時。",
+    "explanation": "第3條把下午四時至翌日凌晨二時間的營業定義為夜間營業。題中十七時開始且二十三時結束，整段都在定義範圍。第16條第三款把夜間營業列為距離規定的例外，並沒有要求營業必須橫跨午夜或營業至凌晨二時。",
+    "optionExplanations": [
+      "一般距離規定本身另列夜間營業例外。",
+      "凌晨二時是區間邊界，不是最低營業結束時間。",
+      "錯把定義的下午四時開始改成十九時。",
+      "正確：題設全段落於定義時段，符合該款例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5051",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5051,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜道路使用規費欠繳程序",
+    "question": "臺中道路範圍集中區某攤商的使用規費欠繳剛滿三個月，尚未收到書面限期繳納通知。依第17條，何者正確？",
+    "options": [
+      "尚需等欠繳滿六個月，才可開始書面通知",
+      "尚需書面限期通知，屆期仍未繳才不得續營",
+      "只要管理委員會口頭提醒，就已達不得續營條件",
+      "欠繳一滿三個月即可無須通知而不得續營"
+    ],
+    "answer": 1,
+    "solution": "第17條把欠繳達三個月、書面通知限期繳納，以及該期限屆滿仍不繳納列為連續條件。欠繳滿三個月可以進入書面通知程序，但不是立即禁止營業的充分事實，管理委員會口頭催繳也不能代替法定書面步驟。",
+    "explanation": "第17條把欠繳達三個月、書面通知限期繳納，以及該期限屆滿仍不繳納列為連續條件。欠繳滿三個月可以進入書面通知程序，但不是立即禁止營業的充分事實，管理委員會口頭催繳也不能代替法定書面步驟。",
+    "optionExplanations": [
+      "三個月是條文指定的起始門檻，非六個月。",
+      "正確：保留書面通知之後仍未繳納的必要條件。",
+      "口頭提醒既非書面，也未證明通知期限已屆。",
+      "把第一個門檻當作全部要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 17 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5052",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5052,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜核准營業線",
+    "question": "臺中某集中區攤位把貨架往外移，超過核准畫設的營業線，自稱外移處仍在整體集中區界線內。依第18條，何者正確？",
+    "options": [
+      "只要沒有越過全區界線，攤位可自行改變使用邊界",
+      "清潔與秩序維持良好即可不查核營業線",
+      "不得超越核准營業線，仍在全區不構成例外",
+      "只有造成他人實際申訴，才能認定超線違規"
+    ],
+    "answer": 2,
+    "solution": "第18條第五款把核准劃定的營業線作為各攤販營業範圍的限制，與集中區整體外邊界不能互換。即使有地方仍位於全區之內，也不代表個別攤販可把展售設備移出自己依法核准的營業線，或另等鄰居申訴才須遵守。",
+    "explanation": "第18條第五款把核准劃定的營業線作為各攤販營業範圍的限制，與集中區整體外邊界不能互換。即使有地方仍位於全區之內，也不代表個別攤販可把展售設備移出自己依法核准的營業線，或另等鄰居申訴才須遵守。",
+    "optionExplanations": [
+      "錯將全區界線當作個別營業線。",
+      "環境管理義務不能解除營業線規定。",
+      "正確：以已核准的營業線作為邊界。",
+      "違規成立不以有人投訴為前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 18 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5053",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5053,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜收攤後路面回復",
+    "question": "臺中道路範圍集中區的攤位打烊後，打算把攤架、攤棚留在路面，僅清理垃圾，隔天再使用。依第18條第10款，哪項處理合規？",
+    "options": [
+      "營業結束應移除道路上的攤架及攤棚，並清理現場",
+      "個別攤販不必復原，只由委員會翌日清運垃圾",
+      "僅移除商品即可，空攤架可一律留在路面",
+      "如隔天仍有營業，攤棚可留原處，只須清掃"
+    ],
+    "answer": 0,
+    "solution": "第18條第十款把營業時間結束後的工作分成撤除道路上的攤架攤棚及清理現場。題目中的垃圾清除即使確實，也只做到了後者，不能以隔日仍有營業為由，把道路臨時使用的構件留置在原地。",
+    "explanation": "第18條第十款把營業時間結束後的工作分成撤除道路上的攤架攤棚及清理現場。題目中的垃圾清除即使確實，也只做到了後者，不能以隔日仍有營業為由，把道路臨時使用的構件留置在原地。",
+    "optionExplanations": [
+      "正確：兩項收攤義務都已滿足。",
+      "第18條規範攤販，與委員會廢棄物管理並存。",
+      "只取下商品而未移除攤架，不合條文。",
+      "連日營業不構成本款撤除義務的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 18 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5054",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5054,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜整區營運廢棄物管理",
+    "question": "臺中集中區打烊後，各攤已掃淨自己攤位，但整區垃圾無人集中貯存或辦理清除。依第19條，申請人或管理委員會應採何種管理？",
+    "options": [
+      "只要把垃圾移出營業線，即視為已完成貯存清除",
+      "只確認各攤自行打掃，整區共同垃圾無須另管",
+      "集中妥善貯存並委託合格公民營清除處理機構",
+      "移交里辦公處，由其決定後續委託作業"
+    ],
+    "answer": 2,
+    "solution": "第19條第一項第四款在各攤衛生管理之外，要求申請人或管理委員會負責打烊後整區廢棄物的集中妥善貯存與委由合格機構清理。個別攤位掃淨不能證明集合場所的廢棄物已清除，亦不能把組織管理責任轉給里辦公處。",
+    "explanation": "第19條第一項第四款在各攤衛生管理之外，要求申請人或管理委員會負責打烊後整區廢棄物的集中妥善貯存與委由合格機構清理。個別攤位掃淨不能證明集合場所的廢棄物已清除，亦不能把組織管理責任轉給里辦公處。",
+    "optionExplanations": [
+      "移出營業線只是移動位置，不是妥善貯存清理。",
+      "個攤整潔不代替整區清理責任。",
+      "正確：同時落實集中貯存及合格機構清理。",
+      "管理主體並非里辦公處。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5055",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5055,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜都市計畫變更後公告",
+    "question": "臺中攤販區原在容許的土地類別，因都市計畫變更而不再符合第4條第一項。若經發局擬依第20條第一項第一款廢止該許可，何種程序正確？",
+    "options": [
+      "只通知土地所有人即可免公告",
+      "改發三十日改善通知即可代替廢止前公告",
+      "須在廢止前三個月公告",
+      "等到個別許可屆滿後才有機會公告"
+    ],
+    "answer": 2,
+    "solution": "第20條第一項第一款處理都市計畫變更後場址不再符合原申請用地規定，第二項另外要求本款廢止在三個月前公告。其他廢止事由可能有先行改善要求，但不能把改善通知或只向特定人通知當成本款對外公告的替代程序。",
+    "explanation": "第20條第一項第一款處理都市計畫變更後場址不再符合原申請用地規定，第二項另外要求本款廢止在三個月前公告。其他廢止事由可能有先行改善要求，但不能把改善通知或只向特定人通知當成本款對外公告的替代程序。",
+    "optionExplanations": [
+      "私下通知不能代替條文要求的公告。",
+      "改善的程序與本款公告不同。",
+      "正確：都市計畫變更事由對應三個月前公告。",
+      "本條不把廢止延到許可屆期後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 20 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5056",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5056,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜擅自變更的處罰前提",
+    "question": "臺中某集中區擅自依尚未同意的新設置計畫對外營業。經發局已通知限期改善，但現仍在通知的期限內。以第23條這一項處罰的要件而言，何者正確？",
+    "options": [
+      "一旦收到限期通知，就同時滿足處罰全部要件",
+      "僅於全區停止營業事實確定，才能開始限期改善",
+      "只有撤銷許可後，逾期未改才有處罰可能",
+      "仍須確認期限屆滿未改，才符合該項處罰前提"
+    ],
+    "answer": 3,
+    "solution": "第23條對越出原許可計畫的擅自營業，以先限期改善且屆期仍未改善，作為該條所列罰鍰的前提。題目仍在改善期限中，不能僅憑擅自營業與通知已送達便說全數條件已足。這不影響應依通知處理的義務。",
+    "explanation": "第23條對越出原許可計畫的擅自營業，以先限期改善且屆期仍未改善，作為該條所列罰鍰的前提。題目仍在改善期限中，不能僅憑擅自營業與通知已送達便說全數條件已足。這不影響應依通知處理的義務。",
+    "optionExplanations": [
+      "收到通知和屆期未改善是不同階段。",
+      "條文未以停止營業作為發改善通知的前提。",
+      "撤銷許可不是該條罰鍰的必要順序。",
+      "正確：須待屆期未改善的事實確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 23 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5057",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5057,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中攤販集中區｜個攤違規與受罰身分",
+    "question": "臺中某攤販已確認違反第18條營業規定，經經發局限期改善仍屆期未改。題目僅問第24條的處罰對象，何者正確？",
+    "options": [
+      "集中區所在土地的所有人一律負責受罰",
+      "實際違規的行為人",
+      "申請集中區的原設置人一律替代受罰",
+      "管理委員會主任委員不問有無違規一律受罰"
+    ],
+    "answer": 1,
+    "solution": "第24條對個別攤販違反第18條規定且限期不改，明列處罰行為人。相鄰的第23條處理設置計畫範圍外擅自營業，有不同的處罰主體；不能把行政或權屬角色一概套到個別攤販的營業規定，也不能以職位推定實際違規。",
+    "explanation": "第24條對個別攤販違反第18條規定且限期不改，明列處罰行為人。相鄰的第23條處理設置計畫範圍外擅自營業，有不同的處罰主體；不能把行政或權屬角色一概套到個別攤販的營業規定，也不能以職位推定實際違規。",
+    "optionExplanations": [
+      "所有權人並非本條當然的受罰主體。",
+      "正確：個攤第18條違反的受罰身分為行為人。",
+      "原申請設置者不因身分就代個攤受罰。",
+      "主管委員會職位不等同本題違規行為人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市攤販集中區設置管理自治條例；現行版本112年9月25日府授法規字第1120277698號令修正；第26條及地方制度法第32條，修正版本自112年9月27日發生效力。過渡條文的原始施行基準仍依105年公布版。",
+    "explanationSources": [
+      {
+        "title": "臺中市攤販集中區設置管理自治條例第 24 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002802"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4307",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4307,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "圓形硬木薄板層積管具相同的外徑及壁厚。第一管外層的木紋沿管軸，第二管外層木紋繞管周向。由這兩個幾何尺寸可判定哪件縱向彎曲剛度較大嗎？",
+    "options": [
+      "可，圓形截面保證兩件縱向剛度相同",
+      "不可，需比較各層方向、模數與作用方式",
+      "不可，但可據相同外徑判定所有內力相同",
+      "可，外層沿周向必然提供最高縱向剛度"
+    ],
+    "answer": 1,
+    "solution": "外徑和壁厚可以描述環形截面幾何，但不能取代木材的方向性及各薄板所在位置。求整體的縱向彎曲反應仍要知道各層彈性性質、所受縱向變形及黏合條件，不能單從截面輪廓比較。",
+    "explanation": "外徑和壁厚可以描述環形截面幾何，但不能取代木材的方向性及各薄板所在位置。求整體的縱向彎曲反應仍要知道各層彈性性質、所受縱向變形及黏合條件，不能單從截面輪廓比較。",
+    "optionExplanations": [
+      "幾何對稱不保證材料等向",
+      "正確：尚缺材料和層間條件",
+      "外徑不能確定材料內力分布",
+      "不同層的貢獻還需評估"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4308",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4308,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "圓形木薄板管在同一截面的兩個對向點，曲面周向接縫分布不同。外力彎矩方向從對準接縫轉至與其垂直，幾何截面的外徑與內徑不變。哪項判讀合理？",
+    "options": [
+      "轉動荷載方向等同把木材軸向和周向互換",
+      "圓環幾何可證旋轉載向後結果完全不變",
+      "核對載向、接縫與木紋分布",
+      "只改載向即可確定紀錄中的壁厚必有改變"
+    ],
+    "answer": 2,
+    "solution": "圓環幾何可以有相同的形心主慣性矩，卻沒有保證薄板接縫及木紋分布也對所有角度都等價。應另外考察載向和材料配置之間的相對關係，不能從幾何截面單獨宣布量測必然相同。",
+    "explanation": "圓環幾何可以有相同的形心主慣性矩，卻沒有保證薄板接縫及木紋分布也對所有角度都等價。應另外考察載向和材料配置之間的相對關係，不能從幾何截面單獨宣布量測必然相同。",
+    "optionExplanations": [
+      "旋轉彎矩不會把管軸變成周向",
+      "忽略接縫及鋪層差異",
+      "正確：區分幾何與材料分布",
+      "題設厚度沒有被操作所改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4309",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4309,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "硬木圓管有三層等厚單板，內到外的木紋角依序為軸向、周向、軸向。另一管用軸向、軸向、周向。比較時哪一種共同條件可以確定？",
+    "options": [
+      "兩者周向層都在兩層軸向片之間",
+      "兩者外層木紋皆為軸向且內層周向",
+      "軸向層數相同，層序不同",
+      "兩者在任一方向的彎曲反應必完全相同"
+    ],
+    "answer": 2,
+    "solution": "第一管的周向單板位於中間，第二管則位於外側，雖然各有兩層軸向與一層周向，厚度方向的位置仍不同。這種比較不能只抄寫各層數量，而應在剖面圖列出內外方向與材料順序。",
+    "explanation": "第一管的周向單板位於中間，第二管則位於外側，雖然各有兩層軸向與一層周向，厚度方向的位置仍不同。這種比較不能只抄寫各層數量，而應在剖面圖列出內外方向與材料順序。",
+    "optionExplanations": [
+      "僅第一管為此佈置",
+      "第二管外層為周向",
+      "正確：數量相同不能替代層序",
+      "層序不同可影響方向性反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4310",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4310,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "教學文件列出兩個假想硬木管的等效單板配置。軸向單板比例皆三分之二，但第一管比第二管壁厚更大，外徑一致。能否由比例相同認定兩管擁有相同絕對軸向木材面積？",
+    "options": [
+      "可以，木紋方向相同必使面積一致",
+      "不能，比例相同但對應總截面面積不同",
+      "不能，因此較厚者反而必有較少軸向面積",
+      "可以，兩者外徑相同可保證環面積一致"
+    ],
+    "answer": 1,
+    "solution": "比例應與分母同時考量。對相同外徑而壁厚不同的圓管，內徑及環形總截面面積可以不同；即使題目所稱的軸向比例相同，也不能據此宣稱對應的絕對用材量一樣。",
+    "explanation": "比例應與分母同時考量。對相同外徑而壁厚不同的圓管，內徑及環形總截面面積可以不同；即使題目所稱的軸向比例相同，也不能據此宣稱對應的絕對用材量一樣。",
+    "optionExplanations": [
+      "材料方向不控制總截面",
+      "正確：相同比例不保證相同分母",
+      "不能由較厚推出量必較小",
+      "內徑仍然不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4311",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4311,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "沿木管管軸拉伸所量得的整體剛度，研究者擬拿去直接描述圓環受徑向荷載的變形。何者是首要限制？",
+    "options": [
+      "同一試材中只要木紋可見就可互換",
+      "材料受力方向與管壁變形不同",
+      "圓形輪廓可把徑向變形視為軸向拉伸",
+      "兩種試驗的長度都能以毫米表示即可"
+    ],
+    "answer": 1,
+    "solution": "沿軸拉伸中的變形主要是管長改變，徑向荷載下的變形會涉及環向變形和截面形狀。兩種剛度即使使用同樣單位，也包含不同的材料作用與幾何變形，不宜視為同一項試驗量。",
+    "explanation": "沿軸拉伸中的變形主要是管長改變，徑向荷載下的變形會涉及環向變形和截面形狀。兩種剛度即使使用同樣單位，也包含不同的材料作用與幾何變形，不宜視為同一項試驗量。",
+    "optionExplanations": [
+      "木紋可見不是等效依據",
+      "正確：受力方向與變形模式不同",
+      "圓環不會把兩方向等同",
+      "相同單位不能轉換測試條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4312",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4312,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "一組軸向和周向交錯的薄板木管受彎，研究要比較相鄰薄板的縱向應變差。什麼量測位置可減少把截面彎曲梯度誤認為層間異常？",
+    "options": [
+      "在相同方位與截面，並記兩貼片的徑向深度",
+      "只量截面最外面同一片木材再推所有薄板",
+      "從管兩端任取位於不同方位的貼片",
+      "選擇兩貼片離管端等距但不註記層位"
+    ],
+    "answer": 0,
+    "solution": "同一截面內的應變本可能隨點位、高程及徑向深度變化。若要比較相鄰薄板，應先匹配圓周方位與軸向站位，再保留兩個量測深度，才能把自然曲率梯度與額外的局部現象區分。",
+    "explanation": "同一截面內的應變本可能隨點位、高程及徑向深度變化。若要比較相鄰薄板，應先匹配圓周方位與軸向站位，再保留兩個量測深度，才能把自然曲率梯度與額外的局部現象區分。",
+    "optionExplanations": [
+      "正確：限定位置且保留應變梯度資訊",
+      "沒有相鄰薄板量測",
+      "混入軸向和周向位置差",
+      "缺深度資料難以對應截面梯度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4313",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4313,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "圓形薄板木管的外表看不到各層接縫。若兩試件同一外觀、同一材種，能否把內層接縫安排當作已驗證一致？",
+    "options": [
+      "可以，同材種可決定全部內層接縫位置",
+      "不能，需製程紀錄或能辨識內部的觀測",
+      "不能，因此兩件內部一定彼此相反",
+      "可以，同外徑會固定所有接縫排列"
+    ],
+    "answer": 1,
+    "solution": "外觀可支持外表形狀或可見缺陷等資訊，而層間接縫屬於不一定外露的內部配置。沒有圖樣、試件製作記錄或獨立辨識資料，不宜把內部接縫分布當成已確認的共同變因。",
+    "explanation": "外觀可支持外表形狀或可見缺陷等資訊，而層間接縫屬於不一定外露的內部配置。沒有圖樣、試件製作記錄或獨立辨識資料，不宜把內部接縫分布當成已確認的共同變因。",
+    "optionExplanations": [
+      "材種不規定接縫排法",
+      "正確：資訊應來自可對應內部的證據",
+      "欠缺證據不是相反證據",
+      "外徑僅是外形尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4314",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4314,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜薄板層序與材料方向",
+    "question": "兩木管外徑相同，第一試體採較少但較厚的單板，第二試體較多但較薄。若名義壁厚相同且暫不論材料剛度，幾何比較可確認何者？",
+    "options": [
+      "兩管內外表面受拉應變必都相同",
+      "材料層界數必相同，因總壁厚相同",
+      "每一層單板厚度相同，界面數也相同",
+      "總徑向壁厚相同，但材料層界數仍可不同"
+    ],
+    "answer": 3,
+    "solution": "壁厚表示由內表面到外表面的總徑向距離。它可由不同層數與各層厚度組合達成；不能由同一壁厚推回相同層間界面數。受力行為更須分析材料及界面。",
+    "explanation": "壁厚表示由內表面到外表面的總徑向距離。它可由不同層數與各層厚度組合達成；不能由同一壁厚推回相同層間界面數。受力行為更須分析材料及界面。",
+    "optionExplanations": [
+      "幾何尺寸不足以證明應變一致",
+      "層界數由層數決定",
+      "已知層片配置不同",
+      "正確：總厚度是各層合計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4315",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4315,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "理想硬木圓管的原始互相垂直直徑都是兩百毫米。彎曲後在同一截面量得兩主方向直徑二百零八及一百九十二毫米。設橢圓化量定義為主徑之差除原始直徑，是多少？",
+    "options": [
+      "百分之四",
+      "百分之零",
+      "百分之十六",
+      "百分之八"
+    ],
+    "answer": 3,
+    "solution": "先取同一截面兩個主方向量到的直徑差，為十六毫米，再用題設指定的初始直徑作分母。兩個方向正負變形平均為零，仍可有顯著的截面橢圓化；平均與差值不是相同量。",
+    "explanation": "先取同一截面兩個主方向量到的直徑差，為十六毫米，再用題設指定的初始直徑作分母。兩個方向正負變形平均為零，仍可有顯著的截面橢圓化；平均與差值不是相同量。",
+    "optionExplanations": [
+      "只取一側直徑相對原始的偏差",
+      "平均維持原徑但不代表形狀不變",
+      "把差值毫米直接當百分比",
+      "正確：十六除以二百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4316",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4316,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "兩個硬木試驗管原始截面主直徑不同。甲自一百九十九及二百零一毫米變成一百九十四及二百零六毫米；乙自一百九十四及二百零六變成一百九十二及二百零八。若比較載入造成的絕對徑差增量，哪一管較大？",
+    "options": [
+      "甲十毫米，乙四毫米，甲較大",
+      "甲十二毫米，乙十六毫米，乙較大",
+      "甲二毫米，乙十二毫米，乙較大",
+      "甲和乙皆增加十六毫米"
+    ],
+    "answer": 0,
+    "solution": "應由最後的兩主徑差扣去各自起始的主徑差。甲由二增加至十二毫米，乙由十二增加至十六毫米。若只比較終點會把一開始就有的橢圓度也算成此次載入造成的變化。",
+    "explanation": "應由最後的兩主徑差扣去各自起始的主徑差。甲由二增加至十二毫米，乙由十二增加至十六毫米。若只比較終點會把一開始就有的橢圓度也算成此次載入造成的變化。",
+    "optionExplanations": [
+      "正確：先扣除各自初值再比較",
+      "只比較了載後徑差",
+      "取了原始差而非增量",
+      "不符合各自的差值時間史"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4317",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4317,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "擬用單點高度計追蹤木管截面變扁。管截面可能隨整支梁一同下移。為什麼只看管冠這一個點的全域下移並不足夠？",
+    "options": [
+      "只能證明下半圓一定同時往上移",
+      "只要位移向下就一定是直徑縮短",
+      "單點下移還包含共同位移",
+      "有了頂點全域位移就已知兩條主直徑"
+    ],
+    "answer": 2,
+    "solution": "管冠絕對位移可同時包含構件撓曲移動與截面局部形狀改變。要辨別兩者，應量上下對向點相對距離，必要時另量橫向直徑；不能用冠點的單一外部參考判定完整截面形狀。",
+    "explanation": "管冠絕對位移可同時包含構件撓曲移動與截面局部形狀改變。要辨別兩者，應量上下對向點相對距離，必要時另量橫向直徑；不能用冠點的單一外部參考判定完整截面形狀。",
+    "optionExplanations": [
+      "未測另一側不能判定其位移",
+      "方向不能分辨位移來源",
+      "正確：共同移動與相對變形須分開",
+      "一個點不足定義直徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4318",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4318,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "木管受彎後半徑輪廓在截面中形成橢圓，採用兩個固定方向的直徑量具。載入過程中橢圓主軸可能旋轉。位移計若維持原方向，主要限制為何？",
+    "options": [
+      "主軸旋轉只會改變相機顏色，不改讀值",
+      "任何兩個垂直直徑都等於橢圓主直徑",
+      "固定方向讀值未必一直是最大或最小直徑",
+      "原方向讀值必仍是主軸值，因材料是木材"
+    ],
+    "answer": 2,
+    "solution": "橢圓形狀有兩個幾何主方向，但與固定儀器方向未必重合。如果主方向轉動，固定方向直徑仍可報告為指定方位的資料，卻不能逕當成每一步的最大和最小值。宜以輪廓辨認主軸。",
+    "explanation": "橢圓形狀有兩個幾何主方向，但與固定儀器方向未必重合。如果主方向轉動，固定方向直徑仍可報告為指定方位的資料，卻不能逕當成每一步的最大和最小值。宜以輪廓辨認主軸。",
+    "optionExplanations": [
+      "旋轉可改變指定方向的輪廓直徑",
+      "垂直不代表對準主軸",
+      "正確：不一定正好重合真正主軸",
+      "材種不鎖定主軸方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4319",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4319,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "教學用木管簡化為橢圓截面。最小半徑從九十六減到九十毫米，最大半徑保持一百零四毫米。若只算橢圓包絡面積相對初始的變動，不扣管壁，需怎麼判讀？",
+    "options": [
+      "保持不變，因長半徑不變",
+      "減少百分之六點二五",
+      "減少百分之三點一二五",
+      "減少百分之十二點五"
+    ],
+    "answer": 1,
+    "solution": "橢圓的包絡面積是圓周率乘兩個半軸。長半軸不變時，包絡面積比就等於短半軸比。減少量為六除以原本短半徑九十六，得到百分之六點二五；此題沒有計算實際木料面積。",
+    "explanation": "橢圓的包絡面積是圓周率乘兩個半軸。長半軸不變時，包絡面積比就等於短半軸比。減少量為六除以原本短半徑九十六，得到百分之六點二五；此題沒有計算實際木料面積。",
+    "optionExplanations": [
+      "另一個半徑縮小仍會影響面積",
+      "正確：面積比等於短半徑比",
+      "不需要另除以二",
+      "短半徑以平方比只適用此處兩半徑都等比變動時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4320",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4320,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "由圓形木管截面的光學掃描扣除共同中心移動之後，仍見某一個接縫附近偏差明顯，而相對方位沒有。應如何報告結果？",
+    "options": [
+      "扣除中心移動後所有局部偏差理論上皆歸零",
+      "最佳擬合得到橢圓即可判為所有方位均一變形",
+      "只取兩條主直徑即可確定偏差處與接縫無關",
+      "按接縫方位另報局部變形偏差"
+    ],
+    "answer": 3,
+    "solution": "扣除共同中心位移可移除整體平移，但不會消除真正局部的形狀變化。橢圓擬合能摘要整體變形，亦可能平滑掉某一方位的特殊偏差，因此宜同時保存輪廓及接縫的位置。",
+    "explanation": "扣除共同中心位移可移除整體平移，但不會消除真正局部的形狀變化。橢圓擬合能摘要整體變形，亦可能平滑掉某一方位的特殊偏差，因此宜同時保存輪廓及接縫的位置。",
+    "optionExplanations": [
+      "只扣共同分量",
+      "擬合無法保證完全吻合",
+      "主直徑不提供每處輪廓的解析",
+      "正確：區分形狀摘要與局部異常"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4321",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4321,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "木管截面受載時測到兩主徑開始分開，但試件軸向彎矩仍上升。這組資料可直接證明什麼？",
+    "options": [
+      "截面變形開始即等於全部薄板破裂",
+      "無須量測就能確定後續所有載重值",
+      "此時彎矩必剛達到最大值",
+      "本次載重歷程出現可量化的截面形變"
+    ],
+    "answer": 3,
+    "solution": "主直徑差隨載重改變，能直接支持截面形狀和原先有別。另一項讀值若仍在增加，就不能把截面形變出現等同峰值或指定材料狀態；具體機制仍需其他量測等證據。",
+    "explanation": "主直徑差隨載重改變，能直接支持截面形狀和原先有別。另一項讀值若仍在增加，就不能把截面形變出現等同峰值或指定材料狀態；具體機制仍需其他量測等證據。",
+    "optionExplanations": [
+      "讀值無法定位各層狀態",
+      "未提供後期載荷",
+      "題設彎矩仍上升",
+      "正確：只陳述已觀測的截面變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4322",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4322,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜圓管橢圓化與輪廓判讀",
+    "question": "兩個同材木管外徑相同，內徑不同。若報告把肉厚剛好相同的假設寫進有限元素，最早應核對哪項直接量測？",
+    "options": [
+      "只核對兩管外籤材種名稱",
+      "用外表視覺色差估計壁厚是否相同",
+      "把全部內側標記位移改用同一初值",
+      "同站位實測各方位的內外輪廓"
+    ],
+    "answer": 3,
+    "solution": "壁厚由內外輪廓的徑向位置共同決定，只有外徑相同不能驗證這項假設。應對應同一站位與圓周方位取得內外表面資料，也不應把真實厚度差異用零點調整消去。",
+    "explanation": "壁厚由內外輪廓的徑向位置共同決定，只有外徑相同不能驗證這項假設。應對應同一站位與圓周方位取得內外表面資料，也不應把真實厚度差異用零點調整消去。",
+    "optionExplanations": [
+      "材種不代表尺寸一致",
+      "顏色無法替代幾何量測",
+      "調零不是量厚度",
+      "正確：直接取得內外間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4323",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4323,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "兩個同材的木薄板管用同一高度的托座做三點彎曲，但一組托座與管身貼合，另一組接觸較窄。哪個觀測有助於分離托座的局部效應和跨中整體撓曲？",
+    "options": [
+      "同步記托座附近截面變形及全跨位移分布",
+      "將兩種托座列為相同高度便省略接觸方式",
+      "只記扣除零值後的作動器峰值力",
+      "用跨中一點的最終位移代替兩處輪廓"
+    ],
+    "answer": 0,
+    "solution": "不同接觸寬度可以造成不同的局部截面反應。全跨位移描述整體變形，托座附近輪廓描述局部變化，兩者同步量測才能把裝置接觸造成的影響與梁跨本身撓曲分開檢討。",
+    "explanation": "不同接觸寬度可以造成不同的局部截面反應。全跨位移描述整體變形，托座附近輪廓描述局部變化，兩者同步量測才能把裝置接觸造成的影響與梁跨本身撓曲分開檢討。",
+    "optionExplanations": [
+      "正確：兩種尺度各有對應量測",
+      "高度相同不代表接觸一致",
+      "峰值力沒有局部輪廓",
+      "單點無法分離局部與全跨"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4324",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4324,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "木薄板圓管的試驗報告將彎曲、剪切和壓縮三組結果放在同一頁。同一款木管皆以相同材種形成，何種表格設計最不會造成誤讀？",
+    "options": [
+      "只列共同品名與三組最大讀值，不註記方向",
+      "分欄註明各自載況、位移定義及反應量",
+      "只留讀值最大的試驗，不保留其他載況",
+      "把所有試驗的峰值用一個材料常數表示"
+    ],
+    "answer": 1,
+    "solution": "同一產品在不同載況下可能呈現不同的整體與局部變形。報告應讓讀者知道讀值對應的載入模式、量測位置與方向，避免將不同物理量的峰值相互替代，或把構件反應當材料常數。",
+    "explanation": "同一產品在不同載況下可能呈現不同的整體與局部變形。報告應讓讀者知道讀值對應的載入模式、量測位置與方向，避免將不同物理量的峰值相互替代，或把構件反應當材料常數。",
+    "optionExplanations": [
+      "共同品名不能區分受力",
+      "正確：保留量測定義及試驗目的",
+      "刪除載況不能驗證其他作用",
+      "各試驗輸出非同一材料常數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4325",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4325,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "假想木管的軸壓試驗中，端板往下移動五毫米；攝影跟蹤距兩端各一段距離的兩標線，初距四百毫米，受載距長三百九十七毫米。若問這段標距實測平均壓縮應變量值，應取多少？",
+    "options": [
+      "百分之零點七五",
+      "百分之一點二五",
+      "百分之七點五",
+      "百分之零點五"
+    ],
+    "answer": 0,
+    "solution": "用標距內縮短的三毫米除以受載前標距四百毫米。端板的全行程可能包括標距外部和端部的變形，不能直接代用在這一段的平均應變中。因此本題採的是影像的標距差，而非端板讀值。",
+    "explanation": "用標距內縮短的三毫米除以受載前標距四百毫米。端板的全行程可能包括標距外部和端部的變形，不能直接代用在這一段的平均應變中。因此本題採的是影像的標距差，而非端板讀值。",
+    "optionExplanations": [
+      "正確：三除四百等於零點零零七五",
+      "誤用端板五毫米",
+      "小數轉百分數時多一位",
+      "誤以端板與標距位移差為分子"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4326",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4326,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "同一假想圓形木管軸壓試驗，同一標距平均應變與周向讀值未量齊。壁上三處軸向平均讀值分別六百、六百及一千微應變，第三點位於單板接縫附近。何種報告可接受？",
+    "options": [
+      "保留測點位置並驗證能否重現",
+      "將較高讀值刪掉以讓圓管看起來均勻",
+      "用第三點直接推整個圓周均為一千微應變",
+      "把較高軸向值直接記為周向應變"
+    ],
+    "answer": 0,
+    "solution": "監測值若在某特定位置不同，應首先保留其坐標、測向和可能的異常記錄。評估它是試體的局部真實反應還是量測問題，需要對照重複試驗及感測器資訊，不能只憑離群就刪除或推廣。",
+    "explanation": "監測值若在某特定位置不同，應首先保留其坐標、測向和可能的異常記錄。評估它是試體的局部真實反應還是量測問題，需要對照重複試驗及感測器資訊，不能只憑離群就刪除或推廣。",
+    "optionExplanations": [
+      "正確：保留證據並界定下一步核對",
+      "僅因離群不能刪除",
+      "非全周觀測",
+      "座標分量不能替換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4327",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4327,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "一張木管顯示載重前後管端長度，另一張顯示某一站位圓環截面形狀；若要說明同一試件的軸向縮短與橫向截面變形是否同時發生，哪項要求必要？",
+    "options": [
+      "只要兩張圖使用相同的長度單位",
+      "把兩組曲線的最大值直接排列相鄰",
+      "試件編號及時間戳須相符",
+      "只要兩張圖外觀都是圓管便可比較"
+    ],
+    "answer": 2,
+    "solution": "要主張兩種反應在同一載入歷程同時發生，需要對齊它們的時間與對象。使用相同單位或各自取峰值不代表發生在同一時刻；仍應保留對應的荷載級、讀值時序和試件標識。",
+    "explanation": "要主張兩種反應在同一載入歷程同時發生，需要對齊它們的時間與對象。使用相同單位或各自取峰值不代表發生在同一時刻；仍應保留對應的荷載級、讀值時序和試件標識。",
+    "optionExplanations": [
+      "量綱相同不能保證時間一致",
+      "峰值可發生在不同時刻",
+      "正確：時間和對象都須配對",
+      "外觀不能證明同件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4328",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4328,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "試驗同時發布了曲面薄板的原材彈性試驗與整管彎曲試驗。可否直接把整管受彎的等效每跨柔度當成薄板木紋方向的材料柔度？",
+    "options": [
+      "可以，兩個柔度的名字相同",
+      "可以，已知道木材在整管中的實際總量",
+      "不可，構件柔度混合材料、幾何、剪切與邊界影響",
+      "不可，所以原材料的試驗不能用於任何結構模型"
+    ],
+    "answer": 2,
+    "solution": "整管位移除以荷載包含截面幾何、材料組合和支承的共同影響，與單板在一指定材料方向量得的本構柔度不是同一物理量。個別材料結果仍可作模型輸入，但不能倒過來用構件值直接替代。",
+    "explanation": "整管位移除以荷載包含截面幾何、材料組合和支承的共同影響，與單板在一指定材料方向量得的本構柔度不是同一物理量。個別材料結果仍可作模型輸入，但不能倒過來用構件值直接替代。",
+    "optionExplanations": [
+      "名稱相似不是物理等效",
+      "僅材料總量不足以拆出全部影響",
+      "正確：構件量與材料量不同",
+      "單板材料值仍可作結構輸入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4329",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4329,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "平行木紋硬木薄片的對照試驗與整支圓管試驗所用的含水狀態不同。研究希望確認所建模型是否可以解讀同狀態的管試驗。可怎麼做？",
+    "options": [
+      "把曲線差全歸給管形幾何而不查狀態",
+      "使用兩組平均含水值代替實際每片紀錄",
+      "將全部曲線換成無因次後宣稱含水效應消失",
+      "先取得相同狀態下的材料資料再對照試件"
+    ],
+    "answer": 3,
+    "solution": "含水狀態可影響木材反應。如果構件試驗與材料試驗處於不同狀態，數值比對可能混入材料狀態的差異。選取對應狀態的材料資料或明確分層報告，可減少把這類變化誤歸給幾何。",
+    "explanation": "含水狀態可影響木材反應。如果構件試驗與材料試驗處於不同狀態，數值比對可能混入材料狀態的差異。選取對應狀態的材料資料或明確分層報告，可減少把這類變化誤歸給幾何。",
+    "optionExplanations": [
+      "忽略未控制因子",
+      "平均不能提供實際個別狀態",
+      "無因次處理不會消除物性差",
+      "正確：維持材料參數和試體條件對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4330",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4330,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "圓形硬木薄板層積空心管｜構件試驗與結果界線",
+    "question": "兩批木管，甲在低荷載時取得截面輪廓，乙在較高荷載時取得輪廓。若要比較不同薄板層序對截面橢圓化的影響，優先補哪項資料？",
+    "options": [
+      "比同荷載輪廓並保留初始形狀",
+      "將乙輪廓的時間重標成甲的低荷載時間",
+      "只比較兩批的外徑，不收集其他資料",
+      "只取兩批各自峰值時的輪廓，不留初值"
+    ],
+    "answer": 0,
+    "solution": "相同外徑不能補足載入狀態的差異。要辨識薄板層序效應，應先對齊載入級與觀測站位，並區分原始不圓與當次荷載造成的形變；改圖上時間或只取峰值不能完成對照。",
+    "explanation": "相同外徑不能補足載入狀態的差異。要辨識薄板層序效應，應先對齊載入級與觀測站位，並區分原始不圓與當次荷載造成的形變；改圖上時間或只取峰值不能完成對照。",
+    "optionExplanations": [
+      "正確：同外力狀態與初始基準可比",
+      "改時間標記不改變受力",
+      "外徑不給受載反應",
+      "各自峰值未必同載入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "硬木單板圓形空心管彎曲、剪切與壓縮原始試驗",
+        "url": "https://era.dpi.qld.gov.au/id/eprint/6259/"
+      },
+      {
+        "title": "同研究原始論文全文，Bond University 典藏",
+        "url": "https://pure.bond.edu.au/ws/files/28731452/Structural_behaviour_of_hardwood_veneer_based_circular_hollow_sections_of_different_compactness.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
