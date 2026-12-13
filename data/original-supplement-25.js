@@ -7735,5 +7735,3709 @@ if (typeof originalBank !== "undefined" && originalBank.length === 17241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4860",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4860,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：背材辨認",
+    "question": "送審把一般 Slate-Lite 註記為「通厚均為天然石」，監造應如何修正構造描述？",
+    "options": [
+      "天然薄石面覆玻纖強化聚酯背材",
+      "天然石骨料混入通厚同質水泥",
+      "天然薄石面夾在兩層透明壓克力",
+      "天然薄石面覆強化棉織物背材"
+    ],
+    "answer": 0,
+    "solution": "這款一般型石皮的石層與承托層具有不同功能。石面提供天然色澤與紋理，玻璃纖維強化的聚酯背材維持薄片完整。送審圖應涉及貼合界面和切邊可見的層次，不宜用通厚石板的材料名稱掩蓋背材差別。",
+    "explanation": "這款一般型石皮的石層與承托層具有不同功能。石面提供天然色澤與紋理，玻璃纖維強化的聚酯背材維持薄片完整。送審圖應涉及貼合界面和切邊可見的層次，不宜用通厚石板的材料名稱掩蓋背材差別。",
+    "optionExplanations": [
+      "正確：石層與玻纖強化聚酯背材均正確",
+      "型錄不是水泥質均質構造",
+      "不是以兩層透明片夾住石層",
+      "棉背屬於另一超薄型產品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：產品構成及尺寸（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4861",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4861,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：卷包放鬆",
+    "question": "大尺寸一般 Slate-Lite 拆卷後，中央已貼近桌面而兩端仍翹，哪個工序判定合理？",
+    "options": [
+      "只等其中一邊貼平即放行",
+      "先貼中央，將兩端強壓到位",
+      "兩片端部對壓後立即黏貼",
+      "延後加工，待整片鬆弛平放"
+    ],
+    "answer": 3,
+    "solution": "大尺寸與小尺寸都須在加工前全片放平。中央貼桌不代表四邊與反向曲率已消除，若強行定位，試排的縫寬及端邊位置便不能代表放鬆後的狀態。將全片平整而非單點接觸作為放行條件。",
+    "explanation": "大尺寸與小尺寸都須在加工前全片放平。中央貼桌不代表四邊與反向曲率已消除，若強行定位，試排的縫寬及端邊位置便不能代表放鬆後的狀態。將全片平整而非單點接觸作為放行條件。",
+    "optionExplanations": [
+      "單邊放平不證明另一端狀態",
+      "黏貼不能取代加工前平放",
+      "立即對壓不證明每片已鬆弛",
+      "正確：全片鬆弛後才有可靠試排形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4862",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4862,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：名目尺寸換算",
+    "question": "一般 Slate-Lite 標準片為 1220×610 毫米。忽略切損與縫寬，五整片的名目總面積是多少？",
+    "options": [
+      "3.721 平方公尺",
+      "4.466 平方公尺",
+      "3.660 平方公尺",
+      "3.050 平方公尺"
+    ],
+    "answer": 0,
+    "solution": "先將單片長寬換成公尺再求面積，一片是一點二二乘以零點六一，得到零點七四四二平方公尺。五片按題意只算名目材料面積，不含裁切或接縫。計算結果不是竣工牆面的實際覆蓋量。",
+    "explanation": "先將單片長寬換成公尺再求面積，一片是一點二二乘以零點六一，得到零點七四四二平方公尺。五片按題意只算名目材料面積，不含裁切或接縫。計算結果不是竣工牆面的實際覆蓋量。",
+    "optionExplanations": [
+      "正確：五倍單片面積正確",
+      "接近六片而非五片的面積",
+      "此數值不是單片面積的五倍",
+      "把短邊乘五不是面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：產品構成及尺寸（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4863",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4863,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：兩型齒鏝選用",
+    "question": "同一工程的平牆樣段用一般 Slate-Lite，櫃側樣段用 UltraThin eco+，都採原廠 Extreme Adhesive。領用齒鏝怎樣配才符合兩份手冊？",
+    "options": [
+      "平牆 B3、櫃側 B3",
+      "平牆 A2、櫃側 B3",
+      "平牆 B3、櫃側 A2",
+      "平牆 A2、櫃側 A2"
+    ],
+    "answer": 2,
+    "solution": "黏著材料同名不代表片材背面、厚度及施膠工具可以通用。一般石皮施工指引要求以指定齒鏝梳出均勻膠紋，超薄型若用同一黏著劑則採另一種規格。檢查表應把型號和齒鏝配成一對。",
+    "explanation": "黏著材料同名不代表片材背面、厚度及施膠工具可以通用。一般石皮施工指引要求以指定齒鏝梳出均勻膠紋，超薄型若用同一黏著劑則採另一種規格。檢查表應把型號和齒鏝配成一對。",
+    "optionExplanations": [
+      "櫃側不應沿用一般型工具",
+      "對調了兩個指定規格",
+      "正確：分配符合兩份施工說明",
+      "平牆不應沿用超薄型工具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      },
+      {
+        "title": "UltraThin eco+：加工及接縫手冊（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4864",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4864,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：極薄片接縫",
+    "question": "業主要求在 UltraThin eco+ 室內裝飾片做有色填縫；哪個回應最能反映原廠通常推薦的接法與理由？",
+    "options": [
+      "優先深填寬縫，以填縫料增厚承托底層",
+      "優先依石色選寬縫，縫深不受石皮厚薄影響",
+      "優先緊密對接，極薄板留給填縫料的厚度有限",
+      "優先分成較小片，使每道縫得到較深截面"
+    ],
+    "answer": 2,
+    "solution": "超薄石皮厚度很小，留出的填縫層也薄，不能僅從外觀上想像厚石板的縫深。這就是該系列通常推薦緊密對接的原因。要改成其他接法應先求得適用細部與成品樣段，不應把填縫材料當整片承托層。",
+    "explanation": "超薄石皮厚度很小，留出的填縫層也薄，不能僅從外觀上想像厚石板的縫深。這就是該系列通常推薦緊密對接的原因。要改成其他接法應先求得適用細部與成品樣段，不應把填縫材料當整片承托層。",
+    "optionExplanations": [
+      "加寬外觀不形成足夠深度",
+      "縫深仍受片厚限制",
+      "正確：描述通常推薦及特定薄度原因",
+      "縮小片面不能增加石皮厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：加工及接縫手冊（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4865",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4865,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：自然紋與損傷",
+    "question": "一般 Slate-Lite 批次有石英紋，但有一片明顯缺角且超出核定樣段可接受界線。何種收料紀錄最適合？",
+    "options": [
+      "分列自然石紋與缺角，隔離有疑義片材",
+      "按天然材標示統收，不另記缺角情形",
+      "只挑顏色接近的照片，不記片材邊況",
+      "把所有跨片石紋都記作同一破損批次"
+    ],
+    "answer": 0,
+    "solution": "石英脈、片間色差等可能是真石特徵，但原廠也要求收貨時對瑕疵與過量差異提出核對。按核定樣段與實際片況分列，才不會把正常自然變化全部退貨，或把影響接邊的明顯缺損混入可用料。",
+    "explanation": "石英脈、片間色差等可能是真石特徵，但原廠也要求收貨時對瑕疵與過量差異提出核對。按核定樣段與實際片況分列，才不會把正常自然變化全部退貨，或把影響接邊的明顯缺損混入可用料。",
+    "optionExplanations": [
+      "正確：可區分天然外觀與異常邊損",
+      "天然材仍需記錄實際缺損",
+      "只留顏色照片不能判定缺角",
+      "石英紋不等同運輸破損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：收貨、儲存及包裝（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4866",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4866,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：膠紋保留",
+    "question": "一般 Slate-Lite 按手冊完成整面上膠，但安裝前有人將已梳出的膠紋用平鏝全面壓平。查驗應如何判定？",
+    "options": [
+      "貼後補壓片邊，取代上膠齒紋",
+      "直接放行，整面已有膠即可",
+      "先留平鏝區，等固化後再接片",
+      "暫停貼合，恢復均勻齒紋再接續"
+    ],
+    "answer": 3,
+    "solution": "一般型手冊把整面上膠與均勻成形的膠紋列為同一道控制，並提醒不要抹平。膠已遍及表面不是可靠的單一放行依據；現場應在可見時修正，而不是貼完才以周邊按壓掩蓋內部工序。",
+    "explanation": "一般型手冊把整面上膠與均勻成形的膠紋列為同一道控制，並提醒不要抹平。膠已遍及表面不是可靠的單一放行依據；現場應在可見時修正，而不是貼完才以周邊按壓掩蓋內部工序。",
+    "optionExplanations": [
+      "補壓片邊無法替代施工面檢查",
+      "膠遍及表面仍缺均勻紋路",
+      "等待固化不能恢復可施工齒紋",
+      "正確：恢復指定可見工序再貼合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4867",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4867,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：濕區選型",
+    "question": "UltraThin eco+ 指南前段泛談濕區如何保護切邊，產品資料頁另註明該型不適用濕區。淋濕牆面送審應怎麼處理？",
+    "options": [
+      "增加護面次數，就作為濕區合格型號",
+      "遵守型號不適用註記，退回換適用系統",
+      "只在外角做局部護面，原型號照用",
+      "依前段護面步驟，核准原型號使用"
+    ],
+    "answer": 1,
+    "solution": "操作段落的泛用保護提示不能推翻同一份文件對特定型號明列的適用限制。送審須先確認設計位置與型號相符，再審查表面保護與接縫做法。提高塗覆次數不是型號用途放行的依據。",
+    "explanation": "操作段落的泛用保護提示不能推翻同一份文件對特定型號明列的適用限制。送審須先確認設計位置與型號相符，再審查表面保護與接縫做法。提高塗覆次數不是型號用途放行的依據。",
+    "optionExplanations": [
+      "多道護面不是適用證明",
+      "正確：具體型號限制優先於一般處理文字",
+      "局部外角處理不改整面曝露條件",
+      "護面工序說明不等於型號獲准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：用途限制、護面與壓貼（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4868",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4868,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：護面前試色",
+    "question": "同款天然石皮有深淺兩組，預定用同一護面材；只希望確認哪組變深較明顯，最直接的材料查驗是什麼？",
+    "options": [
+      "先上牆完工，再用送樣照推算差異發生位置",
+      "把未處理的深色片當成兩組完成面的下限",
+      "各取餘片以實際護面材試作，對同片未處理區",
+      "只用色卡在原石上定位，依編號預估護面後色階"
+    ],
+    "answer": 2,
+    "solution": "護面後色澤可能因石面花色而有不同程度的加深。以兩組真實餘片分別試作，並和同片未處理部分比較，可把護面作用與原有石紋色差分開。未處理色卡和照片都不具備此種直接對照。",
+    "explanation": "護面後色澤可能因石面花色而有不同程度的加深。以兩組真實餘片分別試作，並和同片未處理部分比較，可把護面作用與原有石紋色差分開。未處理色卡和照片都不具備此種直接對照。",
+    "optionExplanations": [
+      "完工後照片比對無法先管理選色風險",
+      "另一片天然深色不是相同基準",
+      "正確：同片對照能分開處理效果與天然差異",
+      "色卡不能實測護面造成的變色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4869",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4869,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：包裝撞痕憑證",
+    "question": "一般 Slate-Lite 到貨外箱一角凹陷，尚無法從外面判定片材損傷。依收料說明先做哪項紀錄？",
+    "options": [
+      "請承運人確認包角狀況，再安全開箱另查片況",
+      "把外箱撞痕直接登錄成每一片石皮均破損",
+      "只拿室內送審樣片合照，外箱直接進回收",
+      "以工程監造印證照片，免請到貨承運人確認"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒在到貨點查看棧板或紙箱的角部，若有損傷請承運人確認。外箱狀態是搬運歷程的記錄，不等同箱內每件的結果。開箱後另行逐片比對，可保存責任時點又避免把外包裝與成品異常混為一談。",
+    "explanation": "原廠提醒在到貨點查看棧板或紙箱的角部，若有損傷請承運人確認。外箱狀態是搬運歷程的記錄，不等同箱內每件的結果。開箱後另行逐片比對，可保存責任時點又避免把外包裝與成品異常混為一談。",
+    "optionExplanations": [
+      "正確：當下留下承運人確認及後續片況",
+      "撞痕不能推定箱內每片皆損傷",
+      "送審樣片不能證明運送外箱狀態",
+      "監造照片不等同原廠建議的承運人確認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：收貨、儲存及包裝（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4870",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4870,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：包裝數量分流",
+    "question": "依一般 Slate-Lite 資料，這款花色標準片每箱允許十五片，大尺寸另以每箱最多兩片、不可混箱。三十一標準片、五大尺寸最少共幾箱？",
+    "options": [
+      "八箱",
+      "七箱",
+      "六箱",
+      "五箱"
+    ],
+    "answer": 2,
+    "solution": "先依包裝尺寸獨立求箱數，不可把剩餘空位跨兩類使用。標準片兩箱只容三十片，故要第三箱；大尺寸兩箱最多四片，亦須第三箱。各組可分成十五、十五、一與二、二、一，合計六箱。",
+    "explanation": "先依包裝尺寸獨立求箱數，不可把剩餘空位跨兩類使用。標準片兩箱只容三十片，故要第三箱；大尺寸兩箱最多四片，亦須第三箱。各組可分成十五、十五、一與二、二、一，合計六箱。",
+    "optionExplanations": [
+      "把備用箱加入不是題目最少值",
+      "正常填滿各類箱數不必增加第三類箱",
+      "正確：兩類各三箱且可實際分配",
+      "任何一類少一箱便裝不下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：收貨、儲存及包裝（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4871",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4871,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：片材儲位選擇",
+    "question": "UltraThin eco+ 先存放三週。現有四個空位，何者更符合原廠防變形的存放條件？",
+    "options": [
+      "室內乾燥遮光，平台平躺，溫度穩定",
+      "室內有遮光平臺，門口偶有結凍和結露",
+      "室內乾燥平躺，玻璃窗邊，日光直達",
+      "室內乾燥遮光，傾靠牆邊，溫度穩定"
+    ],
+    "answer": 0,
+    "solution": "原廠儲放要求要同時滿足平放、防潮、防凍、避日照與避免強烈溫度波動。看起來乾燥不代表可以斜靠，平臺也不代表可容許日曬。挑儲區應逐項核對條件，而不是只以是否在室內作決定。",
+    "explanation": "原廠儲放要求要同時滿足平放、防潮、防凍、避日照與避免強烈溫度波動。看起來乾燥不代表可以斜靠，平臺也不代表可容許日曬。挑儲區應逐項核對條件，而不是只以是否在室內作決定。",
+    "optionExplanations": [
+      "正確：同時符合平放、乾燥、遮光及穩定",
+      "可能結凍結露不符合乾燥防凍",
+      "窗邊直曬不符合遮光",
+      "傾靠不是資料要求的平躺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：範圍、產品與乾放（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4872",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4872,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：護面順序",
+    "question": "UltraThin eco+ 要貼在室內展示櫃的弧形飾面，樣板組準備先護面再彎貼；依產品資料的具體順序應調整什麼？",
+    "options": [
+      "先完成護面，再藉彎貼拉開護面層",
+      "一半先護面，另一半貼後做，不須比對",
+      "先完成貼合，再依核定程序處理護面",
+      "先檢未處理面色，護面何時做均等效"
+    ],
+    "answer": 2,
+    "solution": "產品資料特別提醒，超薄石皮的保護劑或護面應在黏貼後施作，否則護面層可能開裂。弧面樣板中，這個次序要在記錄中明定；未處理面的色澤驗收與護面層是否受貼合變形，是兩個不同問題。",
+    "explanation": "產品資料特別提醒，超薄石皮的保護劑或護面應在黏貼後施作，否則護面層可能開裂。弧面樣板中，這個次序要在記錄中明定；未處理面的色澤驗收與護面層是否受貼合變形，是兩個不同問題。",
+    "optionExplanations": [
+      "先施作保護膜反而可能裂",
+      "把樣板分半不消除次序風險",
+      "正確：貼後護面符合該型資料及裂紋考量",
+      "未護面色澤不能代替護面連續性檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：用途限制、護面與壓貼（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4873",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4873,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：總厚與石層厚",
+    "question": "UltraThin eco+ 技術表寫天然石層約 0.3–0.8 毫米、總厚約 0.5–0.9 毫米。要先估靠牆收口容納哪個厚度？",
+    "options": [
+      "先用總厚下限核對，將片間偏差歸給收邊",
+      "先按總厚範圍核對，再試配實際片與貼襯",
+      "先按石層範圍核對，不納入原廠片材背層",
+      "先用石層上限核對，視為成品固定總厚"
+    ],
+    "answer": 1,
+    "solution": "收口接納的是完整片材，包含天然石層及背層；石層厚只是其中一部分。初步尺寸檢核使用總厚範圍，再以實物情況與任何現場貼襯建立組合樣板。規格的近似範圍不等於每一片固定為同一厚度。",
+    "explanation": "收口接納的是完整片材，包含天然石層及背層；石層厚只是其中一部分。初步尺寸檢核使用總厚範圍，再以實物情況與任何現場貼襯建立組合樣板。規格的近似範圍不等於每一片固定為同一厚度。",
+    "optionExplanations": [
+      "總厚下限不能代表所有片材",
+      "正確：收口先採包含背層的厚度",
+      "只取天然石層忽略實際構造",
+      "石層上限不是成品總厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：範圍、產品與乾放（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4874",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4874,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：尺寸允差驗料",
+    "question": "一張 UltraThin eco+ 標稱 1220×610 毫米，該批寬長各允差 ±1.5 毫米。只驗長寬不含對角，哪一張兩方向都在界內？",
+    "options": [
+      "長 1220.8、寬 611.7 毫米",
+      "長 1221.3、寬 608.7 毫米",
+      "長 1218.3、寬 610.7 毫米",
+      "長 1221.6、寬 609.2 毫米"
+    ],
+    "answer": 1,
+    "solution": "名目長度一千二百二十毫米向兩側各加減一點五，得到一千二百一十八點五至一千二百二十一點五。短邊界限為六百零八點五至六百一十一點五。須兩邊同時合格，不能以一邊裕度抵銷另一邊超差。",
+    "explanation": "名目長度一千二百二十毫米向兩側各加減一點五，得到一千二百一十八點五至一千二百二十一點五。短邊界限為六百零八點五至六百一十一點五。須兩邊同時合格，不能以一邊裕度抵銷另一邊超差。",
+    "optionExplanations": [
+      "寬度比上限多零點二毫米",
+      "正確：兩個方向的量值都落入範圍",
+      "長度比下限少零點二毫米",
+      "長度比上限多零點一毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：範圍、產品與乾放（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4875",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4875,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：自黏壓合範圍",
+    "question": "Stick & Go! 的基面與排版均通過，施工者卻只在四邊用力，中央不壓。現場查核依哪項原廠條件？",
+    "options": [
+      "先在片材中央點壓，其他部位等自重壓實",
+      "只需確認黏背已撕除，壓力由片材硬度決定",
+      "先沿四周重壓，中央留空作片材調整",
+      "全片有均勻而足夠的壓力，不能只壓邊"
+    ],
+    "answer": 3,
+    "solution": "原廠說明自黏背的黏著作用要靠足夠壓力啟動，要求整面壓合。四周不翹只能說明可見邊緣暫時服貼，不能替代中央接觸確認。實際查核應觀察或記錄壓合範圍，不能只看揭膜是否完成。",
+    "explanation": "原廠說明自黏背的黏著作用要靠足夠壓力啟動，要求整面壓合。四周不翹只能說明可見邊緣暫時服貼，不能替代中央接觸確認。實際查核應觀察或記錄壓合範圍，不能只看揭膜是否完成。",
+    "optionExplanations": [
+      "自重不能證明全片受壓",
+      "揭膜是必要步驟但不能代替壓力",
+      "只壓四周漏掉中央範圍",
+      "正確：兼顧足夠壓力與整面接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stick & Go!：自黏背材安裝指南（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_StickGO_2026.pdf?v=1788211564#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4876",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4876,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：自黏基面分流",
+    "question": "Stick & Go! 選用資料未列額外相容性試驗，現場須在大面石皮施工前挑較符原廠基面指引的送樣搭配。何者較合適？",
+    "options": [
+      "未上底漆的乾淨膠合板",
+      "留有油斑的高密度纖維板",
+      "連續粗紋水泥砂漿粉刷牆",
+      "極光滑且未驗證的中密度纖維板"
+    ],
+    "answer": 0,
+    "solution": "這份自黏背指南直接列可在未上底漆的膠合板上施工，而極光滑的中密度纖維板不建議直接選用，水泥砂粉刷牆也不利所述長期黏附。就算基材本身被列為適用，油脂等污染仍要先排除。",
+    "explanation": "這份自黏背指南直接列可在未上底漆的膠合板上施工，而極光滑的中密度纖維板不建議直接選用，水泥砂粉刷牆也不利所述長期黏附。就算基材本身被列為適用，油脂等污染仍要先排除。",
+    "optionExplanations": [
+      "正確：列為可直接使用且題意表面乾淨",
+      "高密度纖維板油污仍違反表面條件",
+      "指南指出不宜用於長期黏附",
+      "該指南提醒很光滑的板不建議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stick & Go!：自黏背材安裝指南（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_StickGO_2026.pdf?v=1788211564#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4877",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4877,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：三種封邊示意",
+    "question": "一般 Slate-Lite 轉角詳圖畫出兩片斜向切面相遇，不加金屬條；原廠三種轉角分類中，該示意是什麼？",
+    "options": [
+      "加條收角，由外角型材形成視線",
+      "斜接收角，交界面按角度加工",
+      "單片包折，沒有兩片接合界面",
+      "平端相碰，交界面維持直切"
+    ],
+    "answer": 1,
+    "solution": "看哪兩個構件在界線上相接，比看外觀有沒有縫更能確定做法。原廠區分型材條、端面相碰及斜接；題示兩片斜切後相遇，就是斜接。檢核備料時要照剖面與接合方式選做法，不能把它誤畫成整片連續包折。",
+    "explanation": "看哪兩個構件在界線上相接，比看外觀有沒有縫更能確定做法。原廠區分型材條、端面相碰及斜接；題示兩片斜切後相遇，就是斜接。檢核備料時要照剖面與接合方式選做法，不能把它誤畫成整片連續包折。",
+    "optionExplanations": [
+      "未畫金屬條，故不是加條方案",
+      "正確：兩片斜向切面相交即所述斜接",
+      "題意有兩片，故不是單片包折",
+      "端面相碰並不是題示斜切界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：轉角及清潔（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4878",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4878,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：表面清潔初判",
+    "question": "一般 Slate-Lite 牆面交接時僅有鬆散浮塵，無硬化殘膠。依手冊，哪個一般起始作法較適合？",
+    "options": [
+      "先以酸性除垢劑濕敷",
+      "先以高黏性膠帶按壓黏除",
+      "先以清水和無絨布輕拭",
+      "先以研磨劑全面均勻拋擦"
+    ],
+    "answer": 2,
+    "solution": "原廠說明多數日常清潔用清水與無絨布或刷具即可，不需將普通浮塵當難去除的施工污染。處理方式應按污況選用，並避免腐蝕性清潔品。若需要其他處理，也應先依相容文件及餘料試驗確認。",
+    "explanation": "原廠說明多數日常清潔用清水與無絨布或刷具即可，不需將普通浮塵當難去除的施工污染。處理方式應按污況選用，並避免腐蝕性清潔品。若需要其他處理，也應先依相容文件及餘料試驗確認。",
+    "optionExplanations": [
+      "酸性產品可損傷天然石表面",
+      "膠帶可能留膠，不是日常除塵方法",
+      "正確：清水和無絨布符合一般清潔建議",
+      "磨料可能改變原有肌理且題意無頑垢"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：轉角及清潔（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4879",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4879,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：對紋組排序",
+    "question": "同一組 Translucent Arctic White Bookmatching 有四片。乾放時哪項發現應修正，才能保住指定對紋構圖？",
+    "options": [
+      "同組片面都有天然黑白色調但不是逐片相同",
+      "板組按工人拿取順序混排，跨縫紋路失去連續",
+      "片材已依編排連紋，中央兩片的天然線條相接",
+      "光線一改變，天然淺紋在各邊清晰度略有不同"
+    ],
+    "answer": 1,
+    "solution": "工廠對紋組的價值來自多片石紋在指定排列中共同連續，不是每一片都要具有相同深淺。取料便捷不應改變圖面指定的組合順序。先在乾放時對照相鄰縫，再按編號移轉，能在貼合前修正紋理斷開。",
+    "explanation": "工廠對紋組的價值來自多片石紋在指定排列中共同連續，不是每一片都要具有相同深淺。取料便捷不應改變圖面指定的組合順序。先在乾放時對照相鄰縫，再按編號移轉，能在貼合前修正紋理斷開。",
+    "optionExplanations": [
+      "對紋不要求天然片逐片相同",
+      "正確：混序實際破壞設計所需的跨縫連續",
+      "看見符合預定構圖的連紋不構成缺失",
+      "照明改變下的清晰度差異不是排序錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite：透光 Arctic White 對紋組產品說明",
+        "url": "https://www.slate-lite.com/en-en/products/translucent-arctic-white-bookmatching"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4880",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4880,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：允收操作環境",
+    "question": "UltraThin eco+ 資料建議加工溫度為 10–35°C。工區早、午、晚量得 8、27、36°C，哪個派工計畫最符合該項條件？",
+    "options": [
+      "三時段都可，只要日平均在標示範圍",
+      "排在早上，因中午紀錄可用來抵銷低溫",
+      "排在晚間，因當日至高溫小於材耐熱值",
+      "排在中午，並在操作時複測工區溫度"
+    ],
+    "answer": 3,
+    "solution": "加工溫度是當下片材與作業環境的條件，不能把日平均或成品耐熱數字當作加工放行值。三個量測值只有二十七度落在原廠建議區間。實際派工仍須在作業時複核，因為工區條件可能變動。",
+    "explanation": "加工溫度是當下片材與作業環境的條件，不能把日平均或成品耐熱數字當作加工放行值。三個量測值只有二十七度落在原廠建議區間。實際派工仍須在作業時複核，因為工區條件可能變動。",
+    "optionExplanations": [
+      "平均掩蓋各時段實際超界",
+      "八度低於建議下限",
+      "材料耐熱條件不是施工溫度區間",
+      "正確：二十七度在建議區間並注意實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：範圍、產品與乾放（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4881",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4881,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：透光系列承托選樣",
+    "question": "Stoneleaf 的透光薄石片做室內展示面，樣板須兼顧背面透光與片材提供成品平直的承托面。原廠施工頁列哪種背襯？",
+    "options": [
+      "有色膠合板基層",
+      "不透明礦纖平板",
+      "透明硬質壓克力板",
+      "不透光金屬平板"
+    ],
+    "answer": 2,
+    "solution": "Stoneleaf 的透光系列施工頁指定用透明壓克力承托，以得到剛性和透明度同時存在的裝飾組合。其他平板即使也平直，若不透光便不能作為同樣的背襯取得設計呈現。這是該系列的樣板選材要求，並非結構性能保證。",
+    "explanation": "Stoneleaf 的透光系列施工頁指定用透明壓克力承托，以得到剛性和透明度同時存在的裝飾組合。其他平板即使也平直，若不透光便不能作為同樣的背襯取得設計呈現。這是該系列的樣板選材要求，並非結構性能保證。",
+    "optionExplanations": [
+      "有色膠合板不是指南指定構造",
+      "不透明礦纖板不能維持透光路徑",
+      "正確：同時滿足手冊的透明與平直承托",
+      "不透光金屬會遮蔽背光"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Stoneleaf：天然薄石皮施工說明及透光系列",
+        "url": "https://stoneleaf.fr/en/pages/installation-protocol"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4882",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4882,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：選縫資料約定",
+    "question": "一般 Slate-Lite 走廊大面上牆排版已定，但施工圖與樣段都沒註相鄰片的縫型，廠商主張此產品只能密拼。哪種處理較合理？",
+    "options": [
+      "以產品名稱推定全案一定密拼，不必確認",
+      "把局部板色相近當作決定縫型唯一依據",
+      "以板片絕對厚度取代縫型細部審查",
+      "核定有縫或無縫詳圖，再依選定縫型做樣段"
+    ],
+    "answer": 3,
+    "solution": "一般型天然石皮的施工說明允許有縫或無縫，並依所選接法提供不同操作。不能只憑材料名稱就擅改外觀及接縫控制；先讓詳圖與樣段把縫型說清楚，才能檢查相鄰片內部收合與完工一致性。",
+    "explanation": "一般型天然石皮的施工說明允許有縫或無縫，並依所選接法提供不同操作。不能只憑材料名稱就擅改外觀及接縫控制；先讓詳圖與樣段把縫型說清楚，才能檢查相鄰片內部收合與完工一致性。",
+    "optionExplanations": [
+      "密拼並非一般型唯一方式",
+      "板色相近不能取代接縫設計",
+      "厚度資料不等同完成縫型",
+      "正確：一般型允許兩類，故須先定細部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4883",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4883,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：密拼邊緣用途",
+    "question": "一般 Slate-Lite 的核定濕區方案採無縫工法。包商把乾區防擠膠作法照搬，打算沿每片背面邊緣刻意不施膠。應怎麼判斷？",
+    "options": [
+      "石皮一經護面，背面有無無膠邊不必區分",
+      "不得直接照搬，原廠對濕區要求取消該無膠邊",
+      "照搬乾區作法，只要整張中間黏膠完整",
+      "片端退膠距離增加，可讓濕區封邊更連續"
+    ],
+    "answer": 1,
+    "solution": "一般石皮無縫施工資料提到避擠膠可留一圈窄無膠邊，但同時對濕區或室外排除這個做法，以滿足邊緣封合要求。查驗應依核定使用部位與指引，不能只因防止殘膠就挪用乾區處理。",
+    "explanation": "一般石皮無縫施工資料提到避擠膠可留一圈窄無膠邊，但同時對濕區或室外排除這個做法，以滿足邊緣封合要求。查驗應依核定使用部位與指引，不能只因防止殘膠就挪用乾區處理。",
+    "optionExplanations": [
+      "表面護面不會改寫背邊施工要求",
+      "正確：符合濕區不留該窄邊的限制",
+      "中部已上膠不替代邊部條件",
+      "擴大無膠區更偏離指定做法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4884",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4884,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：黏貼初期調整",
+    "question": "一般非自黏型 Slate-Lite 採指定背膠，剛放上牆即看到接縫偏移，尚未固化。依手冊應如何處置？",
+    "options": [
+      "趁剛貼時調回基準並重新確認均勻接觸",
+      "把片面錯位改以加深清潔工序修正",
+      "判定所有一般石皮都不能作初期微調",
+      "待完全固化才在原位推移，不碰接邊"
+    ],
+    "answer": 0,
+    "solution": "一般非自黏型的說明允許剛貼合時容易改變位置，現場應利用這個短暫階段復核排版線與縫位。這不等於長時間可回移，也不能推廣到接觸型或自黏背產品，所以應確認使用的黏貼系統與所在工序。",
+    "explanation": "一般非自黏型的說明允許剛貼合時容易改變位置，現場應利用這個短暫階段復核排版線與縫位。這不等於長時間可回移，也不能推廣到接觸型或自黏背產品，所以應確認使用的黏貼系統與所在工序。",
+    "optionExplanations": [
+      "正確：符合非自黏一般型初貼時可調條件",
+      "清潔不會改變位置偏差",
+      "過度把其他貼法限制推給本工法",
+      "固化後不能假定仍可直接推移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4885",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4885,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：覆貼前界面查驗",
+    "question": "室內牆想採薄石皮覆貼舊飾面；現地查見舊表層局部鬆動，不能只憑外觀判斷附著。哪項是合理放行方式？",
+    "options": [
+      "先讓石皮跨過鬆動界面，靠面材把舊層拉住",
+      "先確認原層牢固及相容，處理鬆動處再上樣",
+      "先按片材具彎性核准，跳過舊面附著查驗",
+      "先對周邊加寬收邊，遮住原面鬆動區"
+    ],
+    "answer": 1,
+    "solution": "原廠認可舊面覆貼仍以清潔、穩定及適當的基面為前提。黏著要沿舊面向下傳遞，舊飾面本身若鬆脫，即使新片黏在舊層上也不能說已完成合格覆貼。應先處理基面，再做相容和實樣驗證。",
+    "explanation": "原廠認可舊面覆貼仍以清潔、穩定及適當的基面為前提。黏著要沿舊面向下傳遞，舊飾面本身若鬆脫，即使新片黏在舊層上也不能說已完成合格覆貼。應先處理基面，再做相容和實樣驗證。",
+    "optionExplanations": [
+      "新面材無法證明舊黏結層穩定",
+      "正確：鬆弱界面消除後才評估相容",
+      "片材彎性不代表基面可鬆動",
+      "收邊遮住外觀但不改善既有附著"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite：室內石皮牆使用與規劃",
+        "url": "https://www.slate-lite.com/en/pages/interior-walls"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4886",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4886,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：壓貼平衡層文件",
+    "question": "UltraThin eco+ 工廠壓貼木基板，樣板單把面材寫清楚，卻漏列原廠資料所列的平衡層。何項補記有明確資料依據？",
+    "options": [
+      "平衡用紙 240 克每平方公尺或 0.5 毫米高壓層板",
+      "一般保護紙 60 克每平方公尺或 1.6 毫米高壓層板",
+      "背面成品保護膜 120 克每平方公尺或 0.08 毫米高壓層板",
+      "平衡用紙 120 克每平方公尺或 0.8 毫米高壓層板"
+    ],
+    "answer": 3,
+    "solution": "壓貼段落另外列出平衡材料，與正面石層保護或普通運輸紙不同。工廠樣板單應把原廠列出的平衡紙單位面積質量或替代高壓層板厚度記入，讓正背構造可回查；不能只因手邊紙張看起來近似就更換。",
+    "explanation": "壓貼段落另外列出平衡材料，與正面石層保護或普通運輸紙不同。工廠樣板單應把原廠列出的平衡紙單位面積質量或替代高壓層板厚度記入，讓正背構造可回查；不能只因手邊紙張看起來近似就更換。",
+    "optionExplanations": [
+      "兩項規格均不是文件列出的替代組合",
+      "保護紙用途與兩項數值均不符",
+      "保護膜不是指定平衡紙，層板也過薄",
+      "正確：兩組數值與材料用途符合資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UltraThin eco+：用途限制、護面與壓貼（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_UltraThin_AnleitungDatenblatt_2026_6570df0e-f86b-4d58-aed0-3def8039b1b6.pdf?v=1789982011#page=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4887",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4887,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "天然薄石皮施工：排版同款不同片",
+    "question": "一般 Slate-Lite 的大牆自然色差已接受，但設計仍希望最顯眼的視線帶不能集中最深色幾片。哪個工序有助在不誤判天然差異下達成？",
+    "options": [
+      "只對照型號與批號，安裝時依開箱順序上牆",
+      "黏貼後再由清潔程度讓所有已貼片深淺一致",
+      "先挑兩片做基準，其餘按厚度分組不看石紋",
+      "先把全批乾排，按視線帶分散深片並編號"
+    ],
+    "answer": 3,
+    "solution": "每片天然石紋不同，同款同批也可能出現明暗差。原廠建議施工前攤開並規劃排序，這時可用排版把深色分散而不是判定材料有瑕疵。按核定版面編號留照，還能避免移入工區後亂了排序。",
+    "explanation": "每片天然石紋不同，同款同批也可能出現明暗差。原廠建議施工前攤開並規劃排序，這時可用排版把深色分散而不是判定材料有瑕疵。按核定版面編號留照，還能避免移入工區後亂了排序。",
+    "optionExplanations": [
+      "批號一致不能預測每一片的天然紋色",
+      "清潔不是調整天然片色的可靠方法",
+      "只按厚度不能處理深色集中",
+      "正確：在不可逆貼合前控制視線帶分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Slate-Lite 一般石皮：施工、上膠與接縫（2026）",
+        "url": "https://cdn.shopify.com/s/files/1/0967/0960/7772/files/EN_SlateLite_AnleitungDatenblatt_2026_133269c2-004c-4754-abee-4742133e02a5.pdf?v=1789982015#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3716",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3716,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／熱浮力",
+    "question": "冬季同一座高棚倉庫持續供暖，門窗關閉，近人員高度偏冷而屋架下偏熱。哪一種機制與這組穩態剖面最一致？",
+    "options": [
+      "屋架附近暖空氣浮升與累積",
+      "均勻升溫造成等高溫差",
+      "地坪冷空氣自然升至屋架",
+      "空氣密度隨加熱而增加"
+    ],
+    "answer": 0,
+    "solution": "冬季高棚暖房中，暖空氣的密度通常較低，會隨浮力上移；混合有限時熱量集中於上部。這可解釋同時發生的屋架下偏熱與人員高度偏冷。原因仍須以多點量測與供暖運轉紀錄確認。",
+    "explanation": "冬季高棚暖房中，暖空氣的密度通常較低，會隨浮力上移；混合有限時熱量集中於上部。這可解釋同時發生的屋架下偏熱與人員高度偏冷。原因仍須以多點量測與供暖運轉紀錄確認。",
+    "optionExplanations": [
+      "正確：暖空氣上浮且混合不足時，垂直剖面常呈上暖下冷。",
+      "均勻升溫本身不會形成明顯的上下溫差。",
+      "相對較冷的空氣密度較大，自然浮力不會讓它優先累積在屋架下。",
+      "通常氣壓近似不變時，加熱使空氣密度下降。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3717",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3717,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／均溫風量與換氣量",
+    "question": "挑高庫房加裝風扇，把庫內屋架下空氣循環至下部；風扇不接室外，原外氣系統不變。風扇標稱 6 m³/s 應如何記錄？",
+    "options": [
+      "登記為滲風增量 6 m³/s",
+      "登記為排風 6 m³/s",
+      "登記為庫內循環風量",
+      "登記為淨新風 6 m³/s"
+    ],
+    "answer": 2,
+    "solution": "減少垂直溫差靠的是室內空氣之間交換熱量，與把室外空氣送進房間不同。標稱流量只是這台設備移動庫內空氣的能力；空間裡的實際循環和溫差仍須量測，不能將設備額定風量當成衛生換氣證明。",
+    "explanation": "減少垂直溫差靠的是室內空氣之間交換熱量，與把室外空氣送進房間不同。標稱流量只是這台設備移動庫內空氣的能力；空間裡的實際循環和溫差仍須量測，不能將設備額定風量當成衛生換氣證明。",
+    "optionExplanations": [
+      "無資料顯示外殼的自然壓差或漏風量如何變動。",
+      "空氣沒有被機械輸出到室外。",
+      "正確：設備循環流量單獨登記，不計入外氣配給。",
+      "流量未跨越外殼，不是外氣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3718",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3718,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／量測佈點",
+    "question": "倉庫有屋架隔間、貨架排與門區，兩種均溫配置只在風扇正下方測得類似剖面。要分辨哪一配置全場較均勻，最應補測何者？",
+    "options": [
+      "每排只在屋架層測一點",
+      "同一立線加倍採樣率",
+      "只補量各風扇馬達轉速",
+      "各代表區同步量多高度剖面"
+    ],
+    "answer": 3,
+    "solution": "風扇下方局部射流的溫度場，無法代表被貨架、屋架或門區切割的其他空間。在不同功能區以一致高度與接近時段取樣，保留近人區及上部的溫差，再比較區域間差異，才可判斷改善是否為全場性的。",
+    "explanation": "風扇下方局部射流的溫度場，無法代表被貨架、屋架或門區切割的其他空間。在不同功能區以一致高度與接近時段取樣，保留近人區及上部的溫差，再比較區域間差異，才可判斷改善是否為全場性的。",
+    "optionExplanations": [
+      "只有上層讀值，沒有相應的下部溫差。",
+      "時間解析度提高仍沒有補足水平位置。",
+      "轉速是設備狀態，不能量到全場混合。",
+      "正確：多立線及多高度能同時補水平和垂直差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3719",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3719,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／上下層溫差",
+    "question": "一條立線的上、下測點高度差 8 m。風扇關閉時依序為 24、16°C，開啟後為 21、18°C。以兩點的上減下定義溫差，下降多少？",
+    "options": [
+      "3 K",
+      "11 K",
+      "8 K",
+      "5 K"
+    ],
+    "answer": 3,
+    "solution": "前次上下溫差為二十四減十六等於八 K，開啟後為二十一減十八等於三 K，因此溫差下降五 K。兩點的溫差縮小只說明這一條立線的剖面變化，不能單憑這組溫度證明整場節能百分比。",
+    "explanation": "前次上下溫差為二十四減十六等於八 K，開啟後為二十一減十八等於三 K，因此溫差下降五 K。兩點的溫差縮小只說明這一條立線的剖面變化，不能單憑這組溫度證明整場節能百分比。",
+    "optionExplanations": [
+      "三 K 是開啟後尚存的溫差。",
+      "十一 K 是把前後溫差相加，不等於改善量。",
+      "八 K 是關閉時的原始溫差。",
+      "正確：八 K 減三 K 得五 K。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3720",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3720,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／屋頂傳熱負荷",
+    "question": "只作穩態比較，屋頂 U 值 0.40 W/(m²·K)，面積 1,200 m²；室外等效溫度不變，內側代表空氣溫度由 25 降到 21°C。向外傳熱功率差為何？",
+    "options": [
+      "減少 0.48 kW",
+      "減少 4.80 kW",
+      "減少 1.92 kW",
+      "增加 1.92 kW"
+    ],
+    "answer": 2,
+    "solution": "同一屋頂的 UA 為零點四乘一千二百，得到四百八十 W/K。外側條件不變時，內側少四 K，使向外傳熱功率少一千九百二十 W。這是屋頂單一項的估計，沒有把牆面、滲風與風扇用電列入。",
+    "explanation": "同一屋頂的 UA 為零點四乘一千二百，得到四百八十 W/K。外側條件不變時，內側少四 K，使向外傳熱功率少一千九百二十 W。這是屋頂單一項的估計，沒有把牆面、滲風與風扇用電列入。",
+    "optionExplanations": [
+      "零點四八 kW 是一 K 對應的功率改變。",
+      "此值相當於十 K 溫差改變，非題設。",
+      "正確：四百八十 W/K 乘四 K，得到減少一點九二 kW。",
+      "內側降溫使向外熱驅動降低，不是增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3721",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3721,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／系統淨能量",
+    "question": "在等長廠內試驗中，整座電暖房系統在風扇關閉時用 310 kWh；另一輪電暖房用 275 kWh，另設電表量到均溫風扇 14 kWh。條件可比，兩設備合計差值為何？",
+    "options": [
+      "增加 21 kWh",
+      "節省 35 kWh",
+      "節省 49 kWh",
+      "節省 21 kWh"
+    ],
+    "answer": 3,
+    "solution": "比較對象是均溫前後兩套設備的總用電，而不是只看供暖設備本身。開啟後的邊界內用電為二百七十五加十四，等於二百八十九 kWh，與三百一十相比節省二十一。這筆沒有混用燃料或不同換算邊界。",
+    "explanation": "比較對象是均溫前後兩套設備的總用電，而不是只看供暖設備本身。開啟後的邊界內用電為二百七十五加十四，等於二百八十九 kWh，與三百一十相比節省二十一。這筆沒有混用燃料或不同換算邊界。",
+    "optionExplanations": [
+      "設備總和下降，符號不應寫成增加。",
+      "三十五只算暖房設備，漏掉新增風扇用電。",
+      "四十九相當於把風扇用電當成第二筆節能。",
+      "正確：三百一十減二百八十九即節省二十一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3722",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3722,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／門開啟混淆",
+    "question": "量測日 A 不開風扇且卸貨大門整天關閉；B 開風扇卻連續裝卸。B 的上下溫差變小就歸功於風扇，報告最直接缺什麼？",
+    "options": [
+      "相較於屋高的扇葉直徑",
+      "可比工況或門開啟紀錄",
+      "風扇名稱與外觀照片",
+      "暖房主機的識別號碼"
+    ],
+    "answer": 1,
+    "solution": "卸貨大門開啟會改變外氣滲入、室內循環和加熱需求，溫差可變化而不一定是風扇造成。比較試驗應以相近室外條件、室內設定、門開啟時段或經過調整的資料，才分得清額外影響。",
+    "explanation": "卸貨大門開啟會改變外氣滲入、室內循環和加熱需求，溫差可變化而不一定是風扇造成。比較試驗應以相近室外條件、室內設定、門開啟時段或經過調整的資料，才分得清額外影響。",
+    "optionExplanations": [
+      "尺寸是設備描述，不等於對照工況。",
+      "正確：控制或記錄開門，才能檢驗是否為介入造成。",
+      "照片不提供開門期間的流熱條件。",
+      "機號有助識別，卻無法排除此混淆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3723",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3723,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／感測輻射偏差",
+    "question": "屋架下溫度記錄器正對紅外線供暖器，另一支在架柱陰影內。想知道是空氣溫差還是探頭受輻射，現場先怎麼做？",
+    "options": [
+      "以兩支讀值的平均代替剖面",
+      "並置比對並採遮輻射通風探頭",
+      "兩支都改壓在附近鋼構表面",
+      "只校正記錄器的時鐘"
+    ],
+    "answer": 1,
+    "solution": "輻射熱可直接改變溫度探頭自身的熱平衡，使讀值不同於附近空氣乾球溫度。適當的輻射遮蔽加通風，並將探頭先並置交叉比對，再回到指定測點，可分離儀器差異與照射造成的偏差。",
+    "explanation": "輻射熱可直接改變溫度探頭自身的熱平衡，使讀值不同於附近空氣乾球溫度。適當的輻射遮蔽加通風，並將探頭先並置交叉比對，再回到指定測點，可分離儀器差異與照射造成的偏差。",
+    "optionExplanations": [
+      "兩項不明偏差平均後，仍不能知是否為真實空氣溫度。",
+      "正確：先確認探頭一致，並降低受熱輻射偏差。",
+      "如此變成接觸表面測溫，非乾球溫度剖面。",
+      "時間同步有用途，但不解決探頭受輻射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3724",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3724,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／送風落點",
+    "question": "高棚熱風設備在同一負荷下回風偏熱、人員區偏冷。若打算改送風路徑而不是只添局部風扇，驗收最應先查哪一組？",
+    "options": [
+      "主機銘牌功率、上層吊架的重量",
+      "熱風是否達使用區、且未造成過度局部風速",
+      "循環風扇音色、維修梯總重量",
+      "屋面材料厚度、庫門密封條顏色"
+    ],
+    "answer": 1,
+    "solution": "熱風的浮力可能使送出後很快上升，離開人員區；提高出風溫度也不必然改善落點。改送風路徑後，應在代表使用區量測供暖是否到達與局部風速，確保溫度改善並未以過強吹風為代價。",
+    "explanation": "熱風的浮力可能使送出後很快上升，離開人員區；提高出風溫度也不必然改善落點。改送風路徑後，應在代表使用區量測供暖是否到達與局部風速，確保溫度改善並未以過強吹風為代價。",
+    "optionExplanations": [
+      "銘牌輸入不能說明熱風如何到達工作區。",
+      "正確：同時確認送熱落點與使用區吹風情形。",
+      "這些資料無法驗證溫度和速度是否合用。",
+      "屋面熱阻是其他議題，不會直接量到送風落點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3725",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3725,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／平均梯度規格",
+    "question": "關閉均溫設備時，同一立線 1 m 高 17°C、9 m 高 25°C；開啟後分別為 19°C、22°C。若工程約定平均梯度須不大於 0.40 K/m，該立線開啟後結果為何？",
+    "options": [
+      "1.000 K/m，通過",
+      "0.333 K/m，通過",
+      "0.375 K/m，通過",
+      "0.625 K/m，不通過"
+    ],
+    "answer": 2,
+    "solution": "要用前後相同測點高度：開啟後的上減下為三 K，測點間距八 m，平均梯度為零點三七五 K/m，低於工程約定零點四○。這不等於整座倉庫每一高度或每區都通過，也不是通用法規標準。",
+    "explanation": "要用前後相同測點高度：開啟後的上減下為三 K，測點間距八 m，平均梯度為零點三七五 K/m，低於工程約定零點四○。這不等於整座倉庫每一高度或每區都通過，也不是通用法規標準。",
+    "optionExplanations": [
+      "一點零是開啟前梯度，且大於題設門檻。",
+      "三除九是誤用上測點離地高度。",
+      "正確：三除八且小於等於門檻，符合本立線檢核。",
+      "零點六二五是梯度改善量，並非開啟後梯度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3726",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3726,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／貨架配置與局部旁通",
+    "question": "風扇供同一總循環量，庫房中央作業帶已均溫，滿載高架背面仍有冷滯區。尚未決定增設風扇前，哪一步最合理？",
+    "options": [
+      "用中央結果代替高架背面",
+      "先提高每一區的暖房設定",
+      "把風量以庫房面積均分",
+      "查貨架阻隔及回流路徑"
+    ],
+    "answer": 3,
+    "solution": "同一循環總量可以集中在阻力較小的路徑，並未平均穿過高架背面。先查看貨架滿載時的剖面、局部風速與可用回流路徑，才能判斷是需要改風扇導流、布點或改用區域送風。",
+    "explanation": "同一循環總量可以集中在阻力較小的路徑，並未平均穿過高架背面。先查看貨架滿載時的剖面、局部風速與可用回流路徑，才能判斷是需要改風扇導流、布點或改用區域送風。",
+    "optionExplanations": [
+      "中央均溫值不代表被貨架隔開的區域。",
+      "全場升溫可能在中央過熱，不能診斷分配。",
+      "設備風量不能用平面面積比例推定各區流量。",
+      "正確：查阻隔與實際路徑能辨認旁通或滯流。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3727",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3727,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／操作代價",
+    "question": "A、B 兩套暖房試驗條件可比，只計同價電力。相同時段 A 少用暖房電 36 kWh 但用風扇 20 kWh；B 少用 29 kWh、風扇用 9 kWh。問哪案淨節電較大及差額？",
+    "options": [
+      "A，多 11 kWh",
+      "B，多 20 kWh",
+      "A，多 7 kWh",
+      "B，多 4 kWh"
+    ],
+    "answer": 3,
+    "solution": "要先用兩方案各自節省的暖房用電扣除各自風扇用電。A 節省十六 kWh，B 節省二十 kWh，所以 B 較多四 kWh。此比較以暖房與風扇相同電價為前提，並未主張全年綜合經濟效益。",
+    "explanation": "要先用兩方案各自節省的暖房用電扣除各自風扇用電。A 節省十六 kWh，B 節省二十 kWh，所以 B 較多四 kWh。此比較以暖房與風扇相同電價為前提，並未主張全年綜合經濟效益。",
+    "optionExplanations": [
+      "十一是兩案風扇用電差，未計暖房。",
+      "二十是 B 的淨節電，不是兩案差。",
+      "七 kWh 只比較兩案暖房節省量。",
+      "正確：二十減十六四 kWh，B 淨節電較大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3728",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3728,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／剖面與人員舒適",
+    "question": "屋頂下與人員區溫差改善後，固定包裝工作台仍有人反映冷風。要辨識是否為風扇造成，應多保留哪組資料？",
+    "options": [
+      "包裝位置的風速、空氣溫度與風扇時序",
+      "暖房運轉指示燈與室外日平均濕度",
+      "屋頂附近平均氣溫與整棟地坪面積",
+      "風扇總送風量及貨架採購清單"
+    ],
+    "answer": 0,
+    "solution": "垂直溫度較接近並不保證使用者不受局部吹風。工位附近的風速、乾球溫度與風扇開關時序有助檢查冷風是否出現在設備運轉期間。若要正式評估舒適，還須考量輻射、衣著與活動等條件。",
+    "explanation": "垂直溫度較接近並不保證使用者不受局部吹風。工位附近的風速、乾球溫度與風扇開關時序有助檢查冷風是否出現在設備運轉期間。若要正式評估舒適，還須考量輻射、衣著與活動等條件。",
+    "optionExplanations": [
+      "正確：在實際工位以時間同步資料檢查局部冷風。",
+      "未測受抱怨位置的速度與溫度。",
+      "屋頂平均值無法說明工位暴露。",
+      "設備總量不告知固定工位的局部速度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3729",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3729,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／風扇控制回差",
+    "question": "試驗均溫控制：上下溫差達 4 K 啟動，低至 2 K 停機，兩值間維持原狀。風扇初為關閉，連續讀到 4.3、3.2、2.2、1.9 K。各時點動作後的狀態？",
+    "options": [
+      "開、開、開、關",
+      "關、開、開、關",
+      "開、開、關、關",
+      "開、關、關、關"
+    ],
+    "answer": 0,
+    "solution": "啟動門檻和停機門檻不同，是為避免小幅波動反覆切換。第一次超過四 K 就開，三點二與二點二仍在兩門檻間，保留開的狀態，最後低於二 K 才停。這兩個門檻只是本題控制條件。",
+    "explanation": "啟動門檻和停機門檻不同，是為避免小幅波動反覆切換。第一次超過四 K 就開，三點二與二點二仍在兩門檻間，保留開的狀態，最後低於二 K 才停。這兩個門檻只是本題控制條件。",
+    "optionExplanations": [
+      "正確：依控制回差，前三次開啟、最後停機。",
+      "第一次已超過啟動門檻。",
+      "二點二仍高於停機門檻。",
+      "第二次未低至停機條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3730",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3730,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／帳單歸因與度日",
+    "question": "同一庫房開風扇後月暖房電降了 18%，但該月寒冷程度較低、營業時數也短。若考察風扇單獨貢獻，哪一種分析較有力？",
+    "options": [
+      "僅對比每月屋架下的最高溫",
+      "以可比運轉區間或對氣候與時數正規化",
+      "只以風扇馬達額定耗電比例修正",
+      "將帳單降幅乘以原本室內面積"
+    ],
+    "answer": 1,
+    "solution": "暖房耗電同時受室外環境、使用時段、設備設定與門開啟等因素左右。應蒐集可比運轉區間，或建立基準模型先校正外氣寒冷程度和負荷時數，再比較風扇耗能與暖房減量。帳單降幅不能原樣當作因果效果。",
+    "explanation": "暖房耗電同時受室外環境、使用時段、設備設定與門開啟等因素左右。應蒐集可比運轉區間，或建立基準模型先校正外氣寒冷程度和負荷時數，再比較風扇耗能與暖房減量。帳單降幅不能原樣當作因果效果。",
+    "optionExplanations": [
+      "最高溫未描述暖房運轉或外部驅動。",
+      "正確：控制主要共變項，並維持一致的用能邊界。",
+      "只修正馬達用電仍無法消除天氣與時數差。",
+      "面積相同時這個乘法不會建立因果對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3731",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3731,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／代表溫度加權",
+    "question": "只估同一屋頂下的面積加權空氣溫度：400 m² 區為 18°C，600 m² 區為 23°C；兩區 U 值相同。代表溫度應取何者？",
+    "options": [
+      "21.0°C",
+      "21.5°C",
+      "20.5°C",
+      "23.0°C"
+    ],
+    "answer": 0,
+    "solution": "在各區 U 值相同且以各自頂部代表空氣溫度計屋頂傳熱時，溫度可按對應屋頂面積加權。四百乘十八加六百乘二十三為二萬一千，除以一千平方公尺為二十一度；此量不代表人員區平均。",
+    "explanation": "在各區 U 值相同且以各自頂部代表空氣溫度計屋頂傳熱時，溫度可按對應屋頂面積加權。四百乘十八加六百乘二十三為二萬一千，除以一千平方公尺為二十一度；此量不代表人員區平均。",
+    "optionExplanations": [
+      "正確：四成十八加六成二十三，等於二十一。",
+      "此值需給二十三度測區較大的權重，非題設。",
+      "二十點五是兩點等權平均，忽略面積差。",
+      "二十三是較暖單區，未納入另一區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3732",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3732,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／設定值與測點",
+    "question": "測試更換暖房控制器，原探頭在人員區，改版把它設於回風高處；兩次都設 20°C。為何不能直接把低處偏冷歸因於均溫風扇變更？",
+    "options": [
+      "高處回風溫度只能反映室外氣溫",
+      "新增探頭會直接增加供熱容量",
+      "控制量測高度變了，切停時機也可能不同",
+      "程式相同時低處溫度必差 2 K"
+    ],
+    "answer": 2,
+    "solution": "暖房控制器以其探頭讀值判斷是否還要供熱。當溫度垂直不均時，相同控制設定值搭配不同測點，可能在使用區尚未升溫時就停止暖房。應固定測點邏輯或並列讀值與開停時序再做比較。",
+    "explanation": "暖房控制器以其探頭讀值判斷是否還要供熱。當溫度垂直不均時，相同控制設定值搭配不同測點，可能在使用區尚未升溫時就停止暖房。應固定測點邏輯或並列讀值與開停時序再做比較。",
+    "optionExplanations": [
+      "回風含室內空氣，不能當成室外溫度。",
+      "探頭只提供量測，未改變設備額定供熱容量。",
+      "正確：暖房啟停同時受到控制探頭位置改變的影響。",
+      "設定相同並不決定測點差的固定大小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Handbook Fundamentals，Indoor Airflow Modeling，Thermal Destratification for Energy Savings",
+        "url": "https://handbook.ashrae.org/handbooks/A23/SI/a23_ch59/a23_ch59_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3733",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3733,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／分區平衡",
+    "question": "只假設短時封閉、兩空氣區不向外散熱、不另供熱，且有效熱容量分別為下區 2 MJ/K、上區 1 MJ/K；初始下區 16°C、上區 25°C。最後完全混合估計為何？",
+    "options": [
+      "19.0°C",
+      "20.5°C",
+      "16.0°C",
+      "22.0°C"
+    ],
+    "answer": 0,
+    "solution": "在題設的兩個熱容量內守恆，按熱容量對初溫加權。分子為二乘十六加一乘二十五，等於五十七；除以總熱容量三得十九度。真實暖房中的梁柱、表面與散熱未必可忽略，因此不是用來預言整天工況。",
+    "explanation": "在題設的兩個熱容量內守恆，按熱容量對初溫加權。分子為二乘十六加一乘二十五，等於五十七；除以總熱容量三得十九度。真實暖房中的梁柱、表面與散熱未必可忽略，因此不是用來預言整天工況。",
+    "optionExplanations": [
+      "正確：下區兩份、上區一份，加權為十九度。",
+      "二十點五誤當兩區熱容量相同。",
+      "十六是原下區，不符合由上區向下傳熱後的平衡。",
+      "二十二相當於將較大熱容量放在上區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3734",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3734,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／樣本外推",
+    "question": "某既有庫房採屋架旋轉風扇有良好均溫成效。新案比原館更窄、貨架更滿，且暖房由不同高度送入。將原場結果轉用時何者妥當？",
+    "options": [
+      "直接套用相同的節電百分比",
+      "只按屋高倍率改原節電百分比",
+      "用原場作參考，重查新案邊界與運轉",
+      "只比額定總風量即判同效"
+    ],
+    "answer": 2,
+    "solution": "均溫設備的表現受建築尺度、貨架阻力、送熱位置與滲風影響。案例可提供合理的機制與量測方法，但不能代替新案的剖面及能源驗證。用同樣的方法查清本案邊界條件比直接照抄節電率可靠。",
+    "explanation": "均溫設備的表現受建築尺度、貨架阻力、送熱位置與滲風影響。案例可提供合理的機制與量測方法，但不能代替新案的剖面及能源驗證。用同樣的方法查清本案邊界條件比直接照抄節電率可靠。",
+    "optionExplanations": [
+      "案例結果不保證不同表面與運轉條件下同效。",
+      "只縮放高度不能反映送風、設備與阻隔差異。",
+      "正確：保留方法與假設，重新查新案表現。",
+      "額定流量相同不代表實際循環一致。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3735",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3735,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冬季挑高空間去分層／混合與耗能是兩指標",
+    "question": "夜間需要維持最低溫的庫房，某方案把上下溫差由 7 K 壓到 2 K，但暖房加均溫設備的總用電反而上升。該如何報告？",
+    "options": [
+      "淨用電增加即代表分層更嚴重",
+      "剖面較均勻，未取得節電",
+      "溫差下降可取代總電表",
+      "均溫與節電均通過"
+    ],
+    "answer": 1,
+    "solution": "溫差描述垂直分布，不是電表指標。同一測試條件下，方案可以在改善上下溫差的同時，用較多的設備電力維持運轉。應分別報告均溫效果及總用電增加，並檢查控制時段、使用區舒適與節能設定。",
+    "explanation": "溫差描述垂直分布，不是電表指標。同一測試條件下，方案可以在改善上下溫差的同時，用較多的設備電力維持運轉。應分別報告均溫效果及總用電增加，並檢查控制時段、使用區舒適與節能設定。",
+    "optionExplanations": [
+      "增加的電不會抹煞已量到的剖面變化。",
+      "正確：溫差確有改善，整體卻沒有節電，兩者分列。",
+      "溫度差沒有包含所有設備耗能。",
+      "電表上升，不符合節電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wang、Li，A study of thermal destratification for large warehouse energy savings（2017）",
+        "url": "https://doi.org/10.1016/j.enbuild.2017.07.070"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4778",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4778,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜細部計畫待發布地區",
+    "question": "臺中某地區依法應辦細部計畫，但細部計畫尚未發布實施。私人向都發局申請區內一條非計畫道路用地的現有巷道改道，非目的事業主管機關申請。依第三點如何處理？",
+    "options": [
+      "得受理並略過公告",
+      "得受理，期滿無異議就核准",
+      "屬不予受理的地區",
+      "一律改移送地政事務所審查"
+    ],
+    "answer": 2,
+    "solution": "第三點所列限制除都市計畫道路用地內的既成道路廢道外，也涵蓋區域尚待細部計畫發布實施的普通現有巷道。題示為私人提出而非目的事業主管機關基於所管目的事業需要的例外，故本案在受理條件這一關就不符合。",
+    "explanation": "第三點所列限制除都市計畫道路用地內的既成道路廢道外，也涵蓋區域尚待細部計畫發布實施的普通現有巷道。題示為私人提出而非目的事業主管機關基於所管目的事業需要的例外，故本案在受理條件這一關就不符合。",
+    "optionExplanations": [
+      "不受理不等於受理後省略公告。",
+      "無異議規則是在進入公告程序後判斷，不能取代受理要件。",
+      "正確：細部計畫尚未發布且無機關例外，不予受理。",
+      "管轄並不因計畫尚未發布轉給地政事務所。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4779",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4779,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜會勘資料的核發新鮮度",
+    "question": "臺中巷道改道案持有一個月內核發的都市計畫土地使用分區證明及地籍圖謄本，土地登記謄本卻是四個月前核發。只就第四點的文件核發時間，何者正確？",
+    "options": [
+      "不必更新，地籍圖符合就可替代登記謄本",
+      "土地登記謄本須是三個月內核發",
+      "三項須全部更新，均應是一週內核發",
+      "不必更新，三個月內只限制分區證明"
+    ],
+    "answer": 1,
+    "solution": "第四點第二款要求準備特定期間內核發的會勘資料，三個月內核發的要求涵蓋分區證明、土地登記謄本及地籍圖謄本，不是只看其中一種。本案只有土地登記謄本超過期間，原已在一個月內核發的另外兩項並未因而逾期。",
+    "explanation": "第四點第二款要求準備特定期間內核發的會勘資料，三個月內核發的要求涵蓋分區證明、土地登記謄本及地籍圖謄本，不是只看其中一種。本案只有土地登記謄本超過期間，原已在一個月內核發的另外兩項並未因而逾期。",
+    "optionExplanations": [
+      "土地登記謄本與地籍圖謄本各有功能。",
+      "正確：四個月超過三個月，只有登記謄本須更新。",
+      "條文並未設定一週效期。",
+      "三個月條件也適用登記及地籍圖謄本。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4780",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4780,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜一般申請圖資的街廓範圍",
+    "question": "臺中某普通現有巷道改道送件，測量及會勘圖資只畫出擬改道的道路地號，未畫其所在街廓。依第四點第一項第二款，何種圖資範圍是明定要求？",
+    "options": [
+      "包括一個街廓及其鄰接計畫道路或分區界線",
+      "只畫道路剖面及兩側排水便足夠",
+      "只要包括申請路段，無須周邊",
+      "至少完整行政區及鄰區，不能只畫街廓"
+    ],
+    "answer": 0,
+    "solution": "第四點的申請基地及圖資標示應提供一個街廓的整體關係，並包含鄰接計畫道路或分區界線。這些資料用於把擬變動路段放入周邊都市紋理判讀，不能只畫個別地號或只畫剖面，也不是要求申請人畫完整行政區。",
+    "explanation": "第四點的申請基地及圖資標示應提供一個街廓的整體關係，並包含鄰接計畫道路或分區界線。這些資料用於把擬變動路段放入周邊都市紋理判讀，不能只畫個別地號或只畫剖面，也不是要求申請人畫完整行政區。",
+    "optionExplanations": [
+      "正確：完整一街廓與其鄰接邊界符合送件範圍。",
+      "剖面與排水不提供所要求的範圍。",
+      "漏掉至少一個街廓的必要脈絡。",
+      "本規則未要求完整行政區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4781",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4781,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜大街廓會勘半徑",
+    "question": "臺中某改道案所在街廓長邊二百四十公尺、短邊二百二十公尺。只依第五點第一款的大街廓圖資要求，申請基地周邊應標示多遠？",
+    "options": [
+      "只須標示周邊五十公尺",
+      "街廓長短邊都過二百，改標示周邊至少二百公尺",
+      "應標示周邊至少一百公尺的指定圖資",
+      "無須標周邊，原則只看一宗地"
+    ],
+    "answer": 2,
+    "solution": "第五點第一款針對街廓長短邊距離超過二百公尺者，要求標示申請基地周邊至少一百公尺的都市計畫位置範圍、道路及邊溝現況測量與地籍套繪資料。二百是觸發條件的街廓邊長，不是周邊圖資尺度。",
+    "explanation": "第五點第一款針對街廓長短邊距離超過二百公尺者，要求標示申請基地周邊至少一百公尺的都市計畫位置範圍、道路及邊溝現況測量與地籍套繪資料。二百是觸發條件的街廓邊長，不是周邊圖資尺度。",
+    "optionExplanations": [
+      "五十未達本款一百的最低值。",
+      "把觸發邊長當作周邊範圍。",
+      "正確：長、短邊皆逾二百，適用至少一百。",
+      "本款明確要求基地以外的區域資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4782",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4782,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜現況排水及各範圍著色",
+    "question": "臺中某巷道改道會勘圖將擬改道路、現況道路、邊溝及建物出入口都畫成同色，邊溝只標位置，不標排水方向。僅就第五點第二款，應如何改？",
+    "options": [
+      "分別著色標示指定範圍，並補標邊溝排水方向",
+      "只補排水方向即可，現況與擬改範圍不必區別",
+      "各圖層可維持同色，只補地號便可",
+      "應分別著色但可不標排水方向"
+    ],
+    "answer": 0,
+    "solution": "第五點第二款對會勘資料要求分別著色，讓擬廢改路段、現況道路與邊溝及毗鄰建物出入口可清楚區辨；其中道路邊溝還須標示邊界及排水方向。單補位置而不畫流向，或有畫方向卻不能區辨各範圍，都沒有滿足整組圖說條件。",
+    "explanation": "第五點第二款對會勘資料要求分別著色，讓擬廢改路段、現況道路與邊溝及毗鄰建物出入口可清楚區辨；其中道路邊溝還須標示邊界及排水方向。單補位置而不畫流向，或有畫方向卻不能區辨各範圍，都沒有滿足整組圖說條件。",
+    "optionExplanations": [
+      "正確：分色和排水方向兩項都要補。",
+      "範圍分別著色仍有必要。",
+      "地號不能替代分色及流向資訊。",
+      "規則明列邊溝排水方向。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4783",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4783,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜照片與圖上定位",
+    "question": "臺中某現有巷道廢道會勘資料有足以通視道路及兩旁建物入口的彩照，但現況圖上沒有照片拍攝位置和方向。僅就第五點第四款，何者正確？",
+    "options": [
+      "應在道路現況圖補標拍照位置及方向",
+      "彩照已清楚，不必再標示照片資訊",
+      "只能在地籍權利清冊中記載拍照位置",
+      "只在現況圖標拍照方向，位置不用標"
+    ],
+    "answer": 0,
+    "solution": "第五點第四款同時處理照片本身的取景完整性和圖面可追溯性。彩照原則須足以通視道路狀態及兩側建物出入口，並應在道路現況圖標示每張照片的拍照位置及方向。因此照片可見全貌並不消除圖面定位資料的必要性。",
+    "explanation": "第五點第四款同時處理照片本身的取景完整性和圖面可追溯性。彩照原則須足以通視道路狀態及兩側建物出入口，並應在道路現況圖標示每張照片的拍照位置及方向。因此照片可見全貌並不消除圖面定位資料的必要性。",
+    "optionExplanations": [
+      "正確：道路現況圖上的位置與方向都屬規定。",
+      "照片完整只是第一層條件。",
+      "不是在權利清冊中取代圖面標註。",
+      "方向之外仍須呈現拍攝位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4784",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4784,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜道路範圍不明時的再次會勘",
+    "question": "臺中某廢道案實地會勘後，現有巷道範圍不明確而無法當場確認。依第五點第五款，下一步為何？",
+    "options": [
+      "限期確認範圍，再重新會勘",
+      "只要求縮減申請範圍就可略過重新會勘",
+      "以申請人陳述的範圍直接核准",
+      "不查原範圍，改以公告期滿作替代"
+    ],
+    "answer": 0,
+    "solution": "第五點第五款把現勘不能確定範圍的處理分成釐清與再驗證。應限期由申請人依道路證明圖資範圍或相關主管機關確認，待道路範圍回復後重新會勘，而不是以公告或口頭陳述取代對所申請道路範圍的實地確認。",
+    "explanation": "第五點第五款把現勘不能確定範圍的處理分成釐清與再驗證。應限期由申請人依道路證明圖資範圍或相關主管機關確認，待道路範圍回復後重新會勘，而不是以公告或口頭陳述取代對所申請道路範圍的實地確認。",
+    "optionExplanations": [
+      "正確：資料或主管機關確認後仍應重新會勘。",
+      "縮小申請範圍不當然免重新會勘。",
+      "單方陳述不能確認原道路實際範圍。",
+      "公告是異議程序，不替代測繪確認。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4785",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4785,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜會勘的指界分工",
+    "question": "臺中某現有巷道改道會勘爭點是地籍圖和現地界線是否相符。就第六點的機關分工，應由哪一類單位負責這項指界工作？",
+    "options": [
+      "都市發展局城鄉計畫業務單位",
+      "市府交通局",
+      "市府建設局",
+      "地政事務所"
+    ],
+    "answer": 3,
+    "solution": "第六點將會勘依專業分工，其中地政事務所負責指界及圖地是否相符。交通局的區域交通業務、都發局的都市計畫符合性和建設局的市區道路交通或側溝審查雖也可能有關，但各自的會勘意見不能替代這項地籍指界。",
+    "explanation": "第六點將會勘依專業分工，其中地政事務所負責指界及圖地是否相符。交通局的區域交通業務、都發局的都市計畫符合性和建設局的市區道路交通或側溝審查雖也可能有關，但各自的會勘意見不能替代這項地籍指界。",
+    "optionExplanations": [
+      "土地使用管制審查不等於指界。",
+      "區域交通非地籍比對。",
+      "道路及側溝審查不負法定指界事項。",
+      "正確：指界與圖地一致是地政事務所分工。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4786",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4786,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜已核准建築基地通行會勘",
+    "question": "臺中擬廢巷案會勘時，某已核准建築基地可能因廢道而失去鄰接道路通行。依第六點第八款，應由都發局何單位負責該項審查？",
+    "options": [
+      "財政局財產管理業務單位",
+      "城鄉計畫業務科",
+      "都計測量工程科",
+      "建造管理科"
+    ],
+    "answer": 3,
+    "solution": "第六點把都發局內部審查再分層。已核准建築基地是否因案件導致未鄰接道路通行，屬建造管理科；都市計畫書及土地使用管制與廢改道綜合審核另有分工。基地合規通行是本題的具體判斷，不是詢問整個案件由誰彙整。",
+    "explanation": "第六點把都發局內部審查再分層。已核准建築基地是否因案件導致未鄰接道路通行，屬建造管理科；都市計畫書及土地使用管制與廢改道綜合審核另有分工。基地合規通行是本題的具體判斷，不是詢問整個案件由誰彙整。",
+    "optionExplanations": [
+      "財產管理單位不在本項分工。",
+      "城鄉計畫業務對應都市計畫及分區管制。",
+      "測量工程科負責綜合審核，非本項特定核對。",
+      "正確：已核准建築基地道路通行明列建造管理科。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4787",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4787,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜單向出口不可切斷計畫道路",
+    "question": "臺中一條單向出口現有巷道，目前只有一端接到計畫道路。申請人擬廢止該接通段，且沒有其他段可維持與計畫道路聯通。依第七點第五款，何者正確？",
+    "options": [
+      "不符合，廢道後仍須連通到計畫道路",
+      "符合，保留巷道其他段的地號即可",
+      "符合，只要未縮減其他段的既有寬度",
+      "符合，單向巷道出口不必連接計畫道路"
+    ],
+    "answer": 0,
+    "solution": "第七點第五款特別針對單向出口巷道廢道，要求廢道後不能造成現存巷道未連通至計畫道路。題設刪掉唯一的接通段且無替代聯接，因此直接違反連通條件；留存地號或維持其餘路段寬度，仍不能回復斷掉的路網關係。",
+    "explanation": "第七點第五款特別針對單向出口巷道廢道，要求廢道後不能造成現存巷道未連通至計畫道路。題設刪掉唯一的接通段且無替代聯接，因此直接違反連通條件；留存地號或維持其餘路段寬度，仍不能回復斷掉的路網關係。",
+    "optionExplanations": [
+      "正確：單向出口案件保留與計畫道路的連通是明文要求。",
+      "地號保留與道路通行連通不同。",
+      "寬度要求另有規定，不能替代出口連通。",
+      "單向是此一條款的觸發條件，不是免除條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4788",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4788,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜公有廢道地的確認路徑",
+    "question": "臺中廢道申請牽涉到一塊公有土地，毗鄰私人所有權人有意辦理。依處理原則第八點，都發局得如何查明是否同意？",
+    "options": [
+      "轉請該公有土地的管理機關確認",
+      "轉由申請人自行認定公有土地管理機關同意",
+      "視私人提出申請即推定同意",
+      "由兩旁私人地主多數投票替代公有管理機關"
+    ],
+    "answer": 0,
+    "solution": "第八點對申請廢道涉及公有土地，容許都發局轉請該公有土地管理機關，確認是否同意由該道路毗鄰的私有土地所有權人辦理。確認對象是經管這塊公有土地的機關，毗鄰私人的意願及是否構成人數多數，不是其同意的替代來源。",
+    "explanation": "第八點對申請廢道涉及公有土地，容許都發局轉請該公有土地管理機關，確認是否同意由該道路毗鄰的私有土地所有權人辦理。確認對象是經管這塊公有土地的機關，毗鄰私人的意願及是否構成人數多數，不是其同意的替代來源。",
+    "optionExplanations": [
+      "正確：由實際管理公有土地的機關確認。",
+      "私人不能自行作為經管機關確認者。",
+      "公有機關的同意不由私人申請推定。",
+      "兩旁地主投票無法代表公有管理機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4789",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4789,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜已開闢計畫道路兩側餘地",
+    "question": "臺中某現有巷道寬於已依都市計畫開闢的計畫道路，剩在兩側的地不是計畫道路用地，且不妨礙都市計畫也無供公眾通行必要。依第九點，哪組所列各方均可申請廢道？",
+    "options": [
+      "只有區公所，毗鄰土地所有權人不能申請",
+      "道路主管機關、當地區公所或毗鄰土地所有權人",
+      "僅道路主管機關和地政事務所",
+      "僅地政事務所和都市計畫委員會"
+    ],
+    "answer": 1,
+    "solution": "第九點對已開闢計畫道路窄於原現有巷道的兩側剩餘土地，另設可申請廢道的條件及主體。題幹符合不妨礙都市計畫與無通行必要的前提，得由道路主管機關、當地區公所或毗鄰土地所有權人提出，並非只有其中一個公部門。",
+    "explanation": "第九點對已開闢計畫道路窄於原現有巷道的兩側剩餘土地，另設可申請廢道的條件及主體。題幹符合不妨礙都市計畫與無通行必要的前提，得由道路主管機關、當地區公所或毗鄰土地所有權人提出，並非只有其中一個公部門。",
+    "optionExplanations": [
+      "排除了明文容許的毗鄰土地所有權人。",
+      "正確：三類可提出者均為第九點明列。",
+      "漏掉兩類並加入地政事務所。",
+      "這兩個機關並非本點所列組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4790",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4790,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜公告張貼點的完整性",
+    "question": "臺中一巷道廢道案進入公告徵詢異議，辦理人擬只在都發局及其網頁張貼。依第十點，實體公告應另到哪些地點？",
+    "options": [
+      "現場即可，其餘均可用網站代替",
+      "只須當地區公所，現場不必張貼",
+      "地政事務所、市議會、鄰近派出所",
+      "現場、區公所及里辦公室"
+    ],
+    "answer": 3,
+    "solution": "第十點規定公告徵求異議三十天，並要求在現場、當地區公所、里辦公室及都發局張貼。題設即使都發局已張貼，也仍需完成其餘指定地點；網路公告有助民眾查詢，但本點沒有規定它可免除其他實體張貼點。",
+    "explanation": "第十點規定公告徵求異議三十天，並要求在現場、當地區公所、里辦公室及都發局張貼。題設即使都發局已張貼，也仍需完成其餘指定地點；網路公告有助民眾查詢，但本點沒有規定它可免除其他實體張貼點。",
+    "optionExplanations": [
+      "網站不能依本點取代區公所及里辦。",
+      "漏掉現場及里辦等明列地點。",
+      "所列地點不符合此點列舉組合。",
+      "正確：加上現場、區公所及里辦即可湊齊明列地點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4791",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4791,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜兩側地主掛號通知與佐證",
+    "question": "臺中巷道廢道案開始公告，申請人應如何通知兩側地主並送佐證？",
+    "options": [
+      "公告期間口頭通知，期滿前以電話紀錄代替正本",
+      "公告徵求異議日起十日內掛號通知，公告期滿前送通知名冊及地址證明正本",
+      "公告日起三十日內自行貼紅紙，不用送都發局證明",
+      "公告期滿後十日內掛號，之後只把通知名冊留存"
+    ],
+    "answer": 1,
+    "solution": "第十一點把個別通知和資料送達訂成兩個期限。申請人自公告徵求異議之日起十日內，須用掛號通知廢止巷道所臨兩側土地所有權人；全部通知名冊及地址的證明文件正本，則在公告期滿前檢送都發局。兩項都不能被公開張貼取代。",
+    "explanation": "第十一點把個別通知和資料送達訂成兩個期限。申請人自公告徵求異議之日起十日內，須用掛號通知廢止巷道所臨兩側土地所有權人；全部通知名冊及地址的證明文件正本，則在公告期滿前檢送都發局。兩項都不能被公開張貼取代。",
+    "optionExplanations": [
+      "口頭通知與電話紀錄不符指定方式。",
+      "正確：通知與檢送的兩個時點都符合條文。",
+      "三十日公告不取代十日內個別掛號。",
+      "通知不是公告期滿才起算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4792",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4792,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜聯名異議的代表與名冊",
+    "question": "臺中某巷道廢道案公告中，三名居民共同提出異議，題示均依規備具通行事實證明。就第十二點，三人聯名還應如何辦理？",
+    "options": [
+      "到四人以上才須代表與名冊，三人不用",
+      "三人以上只能拆成三份獨立異議",
+      "只須代表人口頭報告，可免書面",
+      "指定代表人並製作異議人名冊"
+    ],
+    "answer": 3,
+    "solution": "第十二點的通常路徑是公告異議期間以書面向都發局提出相關理由與證明；三人以上聯名時，另應指定代表人及製作異議人名冊。三人剛好在包含等值的以上範圍，不能用一個人代為口頭說明取代完整的聯名文件。",
+    "explanation": "第十二點的通常路徑是公告異議期間以書面向都發局提出相關理由與證明；三人以上聯名時，另應指定代表人及製作異議人名冊。三人剛好在包含等值的以上範圍，不能用一個人代為口頭說明取代完整的聯名文件。",
+    "optionExplanations": [
+      "四人才適用不符三人以上文字。",
+      "條文允許聯名且規定整理方式。",
+      "指定代表不替代書面異議。",
+      "正確：三人以上包括三人，須有代表及名冊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 12 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4793",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4793,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜經確認妨礙公眾的處理",
+    "question": "臺中某普通巷道改道案於現場調查已由相關權責機關確認會妨礙公眾通行。僅按第十二點但書，可以採何處理路徑？",
+    "options": [
+      "仍必須完成公告，且無異議就必須核准",
+      "可免公告程序而直接核准申請",
+      "改由申請人自行公告後毋須主管機關處理",
+      "得免公告程序而直接退回申請"
+    ],
+    "answer": 3,
+    "solution": "第十二點但書的程序例外方向是退回而不是方便核准。當列舉相關機關或單位已確認有影響或妨礙公眾通行時，得免經公告程序直接退回申請。省卻後續徵詢不代表忽略不利調查，也不是將主管機關的決定權交給私人。",
+    "explanation": "第十二點但書的程序例外方向是退回而不是方便核准。當列舉相關機關或單位已確認有影響或妨礙公眾通行時，得免經公告程序直接退回申請。省卻後續徵詢不代表忽略不利調查，也不是將主管機關的決定權交給私人。",
+    "optionExplanations": [
+      "條文在特定確認結果有免公告例外。",
+      "將退回的規定反用為核准。",
+      "申請人不取代權責機關的行政程序。",
+      "正確：已確認妨礙通行的案件得免公告逕予退回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 12 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4794",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4794,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜公告期後異議的審議去向",
+    "question": "臺中一件普通廢道案公告結束後，有涉及公眾通行必要性之異議尚待審議。按處理原則第十三點，應交何機關且其審酌結果為何？",
+    "options": [
+      "交地政事務所，按原有地籍範圍當然准予廢道",
+      "交區公所投票，但不得調整原申請範圍",
+      "交都市更新及爭議處理審議會，只能同意或全部撤銷",
+      "交評審會，得修正或否准範圍"
+    ],
+    "answer": 3,
+    "solution": "第十三點按公告後有無異議分流。涉及通行必要性的異議應提出給市建築爭議事件評審委員會，該會可審酌有無供公眾通行必要，決定修正或不同意廢改範圍。這不是都市更新事業案件，也不是只憑地籍圖即可核准的登記事項。",
+    "explanation": "第十三點按公告後有無異議分流。涉及通行必要性的異議應提出給市建築爭議事件評審委員會，該會可審酌有無供公眾通行必要，決定修正或不同意廢改範圍。這不是都市更新事業案件，也不是只憑地籍圖即可核准的登記事項。",
+    "optionExplanations": [
+      "地政事務所指界不是異議審議。",
+      "區公所不是本點審議機關，也非只能照原申請。",
+      "誤選另一都市更新制度的審議機關。",
+      "正確：委員會名稱及其得調整或不予同意的權限均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4795",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4795,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜先完成供通行的新設巷道",
+    "question": "臺中普通巷道改道案已準備新巷道圖，但新巷道尚未開闢供民眾使用。依處理原則第十四點，什麼才是核准改道及核發廢道證明的依據？",
+    "options": [
+      "先取得原巷道廢道證明，再由申請人決定是否開闢新巷",
+      "開闢合規的新巷道供公眾通行，向都發局提出經建設局審查許可的文件",
+      "有新巷道圖即可由都發局立即核發原巷道廢道證明",
+      "新巷道開闢後只向區公所報告即可免建設局證明"
+    ],
+    "answer": 1,
+    "solution": "第十四點要求改道把合規的新設巷道實際開闢給公眾通行，且向都發局提出經建設局審查許可的證明文件，才進入核准改道與核發廢道證明。這條件是舊巷道用途終止之前的新舊銜接，不是紙上畫出替代路線就完成。",
+    "explanation": "第十四點要求改道把合規的新設巷道實際開闢給公眾通行，且向都發局提出經建設局審查許可的證明文件，才進入核准改道與核發廢道證明。這條件是舊巷道用途終止之前的新舊銜接，不是紙上畫出替代路線就完成。",
+    "optionExplanations": [
+      "先廢原巷才決定要不要開替代巷，顛倒順序。",
+      "正確：新巷供通行與審查許可文件均為前提。",
+      "圖面方案不能取代實際開闢及審查證明。",
+      "欠缺建設局審查許可的證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市實施都市計畫地區現有巷道廢道改道處理原則；市府法規資料庫載現行 110/04/22 府授都測字第1100100469號函修正；公開沿革未另列生效日，生效日期不作考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市實施都市計畫地區現有巷道廢道改道處理原則第 14 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4796",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4796,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜已養護且公共通行的村里道路",
+    "question": "臺中某已開闢村里道路供公眾通行並納入主管機關維護，且主管機關認定該情形。題設不是個別執照案內通路或私設通路。依建管自治條例第十九條第一項，何者正確？",
+    "options": [
+      "一律須先認定為都市計畫道路，不能是現有巷道",
+      "只有在私人提供捐地書後方可按該類型認定",
+      "可依已開闢且納管道路認定",
+      "既有道路須先有建築竣工證才能按該類型認定"
+    ],
+    "answer": 2,
+    "solution": "第十九條第一項第二款已把經認定為已興闢且納入維護或管理、供公眾通行的市區或村里道路納入現有巷道範圍。題示符合這一分類，既非要用私人路網圖的替代證據，也不需借用其他款的新設捐地或先核准建築程序。",
+    "explanation": "第十九條第一項第二款已把經認定為已興闢且納入維護或管理、供公眾通行的市區或村里道路納入現有巷道範圍。題示符合這一分類，既非要用私人路網圖的替代證據，也不需借用其他款的新設捐地或先核准建築程序。",
+    "optionExplanations": [
+      "都市計畫道路身分不是此款必備。",
+      "捐地是不同認定路徑的要素。",
+      "正確：已興闢且經認定納管公眾通行符合此款。",
+      "建築竣工不是此款要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4797",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4797,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜自行闢設通路的證明補救",
+    "question": "臺中某私人自行闢設的通路，題設不是建築執照案內通路或第二項排除的私設通路。申請人無法有效舉證，擬依第十九條第一項第三款主張現有巷道。應如何處理？",
+    "options": [
+      "製作路網圖，公告十日並通知最接近的一名地主",
+      "製作路網圖，由都發局公告三十日並通知全部巷道土地所有權人",
+      "由地政事務所張貼二十日，不必送都發局",
+      "只送一張建物門牌圖，不必公告或通知地主"
+    ],
+    "answer": 1,
+    "solution": "第十九條第一項第三款對私人或團體自行闢設、無法有效舉證的通路，開放以路網圖搭配都發局公告三十日徵求異議，且通知巷道土地全部所有權人。這個問題是巷道認定而不是廢道公告，不能混用後者個別掛號通知的十日規則。",
+    "explanation": "第十九條第一項第三款對私人或團體自行闢設、無法有效舉證的通路，開放以路網圖搭配都發局公告三十日徵求異議，且通知巷道土地全部所有權人。這個問題是巷道認定而不是廢道公告，不能混用後者個別掛號通知的十日規則。",
+    "optionExplanations": [
+      "十日混用不同程序，且不能只通知一名地主。",
+      "正確：路網圖、三十日公告和通知全部巷道地主均符合。",
+      "公告主體及期限均與條文不符。",
+      "門牌圖不取代條文明列之路網圖及公開程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4798",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4798,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜未達二公尺的現況保留",
+    "question": "臺中某基地臨接一條已認定的現有巷道，其寬只有一點八公尺。就建管自治條例第十九條規定，申請建築時如何對待這條巷道？",
+    "options": [
+      "逕以現況中心線指定建築線，因已認定即足夠",
+      "先在圖上退足四公尺，即可不受未滿二公尺規定",
+      "應以地籍邊界指定建築線，寬度不影響",
+      "按現況保留，不得以該條巷道指定建築線"
+    ],
+    "answer": 3,
+    "solution": "第十九條把是否已認定為現有巷道，和寬度能否進入建築線指定，分作兩個問題。臨接未達二公尺的現有巷道在建築時依現況保留，不能據此指定建築線。本題量得一點八公尺，不能先假設它符合第二十條針對二公尺以上的規則。",
+    "explanation": "第十九條把是否已認定為現有巷道，和寬度能否進入建築線指定，分作兩個問題。臨接未達二公尺的現有巷道在建築時依現況保留，不能據此指定建築線。本題量得一點八公尺，不能先假設它符合第二十條針對二公尺以上的規則。",
+    "optionExplanations": [
+      "獲得巷道認定不會使寬度限制消失。",
+      "四公尺退讓規則須先符合可指定的條件。",
+      "不能用地籍邊界取代二公尺條件。",
+      "正確：一點八未達二公尺，只能依現況保留。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 19 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4799",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4799,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜單向等值四十公尺退讓",
+    "question": "臺中都市計畫區一條非工業用地前現有巷道，僅一端接通計畫道路，自該出口量得長四十公尺，對稱現況巷寬三公尺，且無地形特別例外。依第二十條第一款，兩側均等各需退多少？",
+    "options": [
+      "各一點五公尺",
+      "各二公尺",
+      "各零點五公尺",
+      "各一公尺"
+    ],
+    "answer": 2,
+    "solution": "第二十條第一項第一款把單向出口長度四十公尺以下列入四公尺級距，現況寬不足時以中心線為準兩側等退。題示長度正好四十，不進入六公尺級距；四公尺減三公尺為一公尺，再分兩側得各零點五公尺。",
+    "explanation": "第二十條第一項第一款把單向出口長度四十公尺以下列入四公尺級距，現況寬不足時以中心線為準兩側等退。題示長度正好四十，不進入六公尺級距；四公尺減三公尺為一公尺，再分兩側得各零點五公尺。",
+    "optionExplanations": [
+      "乘入長度超過門檻的六公尺級距。",
+      "把中心線至指定建築線的半寬當成退讓增量。",
+      "正確：四公尺合計門檻扣現況三公尺，再平分。",
+      "把總差額一公尺當成單側退讓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 20 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4800",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4800,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜原有較大道路寬度不得縮回",
+    "question": "臺中一非工業用地建築基地臨接已認定現有巷道，依法適用第二十條合計至少四公尺的一般級距，實際巷寬已有五公尺，無其他例外。指定建築線時應如何？",
+    "options": [
+      "縮為四公尺，以中心線對稱配置新邊界",
+      "維持五公尺，但以巷道中心線作建築線",
+      "維持原有五公尺，以現有巷道邊界線作建築線",
+      "增加至六公尺，所有超過四公尺者都升級"
+    ],
+    "answer": 2,
+    "solution": "第二十條第二項要求巷道既有寬度大於適用級距時，應保持原有寬度並以現有巷道的邊界線作建築線。因此四公尺是本題一般級距，不是把已較寬的五公尺回縮到四公尺的指令，也不是見到超寬就提升另一長度級距。",
+    "explanation": "第二十條第二項要求巷道既有寬度大於適用級距時，應保持原有寬度並以現有巷道的邊界線作建築線。因此四公尺是本題一般級距，不是把已較寬的五公尺回縮到四公尺的指令，也不是見到超寬就提升另一長度級距。",
+    "optionExplanations": [
+      "本條不准回縮已有較大寬度。",
+      "應用巷道邊界而不是中心線。",
+      "正確：維持大於門檻的原有寬度並取其邊界。",
+      "目前較寬不會自動轉用六公尺級距。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 20 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4801",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4801,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜原使照已計法定空地的私設通路",
+    "question": "臺中一原建築執照依法留設的私設通路，原執照已計入法定空地，且現已依規認定為現有巷道。依第二十條第三項，對既有此條件的退讓土地何者正確？",
+    "options": [
+      "符合明列的得以法定空地計算例外",
+      "只要私設通路後來認定為現有巷道就絕不能計",
+      "必須先捐贈給市府，才可計入法定空地",
+      "只有原執照沒計入法定空地時才能計"
+    ],
+    "answer": 0,
+    "solution": "第二十條第三項原則上排除因指定建築線退讓的土地計法定空地。但第二款特別納入原建照案內通路或私設通路經認定為現有巷道，而且原建照內已計入法定空地的組合。題意兩條件都成立，不應一律按原則排除。",
+    "explanation": "第二十條第三項原則上排除因指定建築線退讓的土地計法定空地。但第二款特別納入原建照案內通路或私設通路經認定為現有巷道，而且原建照內已計入法定空地的組合。題意兩條件都成立，不應一律按原則排除。",
+    "optionExplanations": [
+      "正確：認定為現有巷道與原建照已計入均符合。",
+      "忽視第三項但書的明文例外。",
+      "沒有另設須捐贈市府的條件。",
+      "先前已計入才是本款條件，並非相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 20 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4802",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4802,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜成果圖已展延不得再展",
+    "question": "臺中某指定建築線成果圖原有效一年，申請人於期滿前依法獲一次六個月展延。展延屆滿前是否可依第二十一條再申請一次？",
+    "options": [
+      "得，可再展延一年而非六個月",
+      "得，只要每次申請均在當期期滿前",
+      "不得依該條再展，展延以一次為限",
+      "得，每次最多六個月但次數不限"
+    ],
+    "answer": 2,
+    "solution": "第二十一條分別規定原有效期限一年與期滿前得申請展延六個月，且展延明定以一次為限。題示已依法用掉一次，雖然又在這次展延的期滿之前提出，也只能表示時間早於屆期，不能因此重新起算一次展延額度。",
+    "explanation": "第二十一條分別規定原有效期限一年與期滿前得申請展延六個月，且展延明定以一次為限。題示已依法用掉一次，雖然又在這次展延的期滿之前提出，也只能表示時間早於屆期，不能因此重新起算一次展延額度。",
+    "optionExplanations": [
+      "第二次本來就不得，展延規格也不是一年。",
+      "期滿前為申請時點，不能突破次數。",
+      "正確：已用一次，達展延次數上限。",
+      "六個月正確但忽略一次上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 21 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4803",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4803,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜可通行計畫道路作替代",
+    "question": "臺中普通現有巷道案件以尚未徵收但已可通行的計畫道路作替代，擬改道。就建管自治條例第二十二條末項所定替代方式，哪一項正確？",
+    "options": [
+      "只要能通行即可，不必附土地所有權人同意",
+      "改附交通局道路命名證明即可取代地主同意",
+      "附該用地土地所有權人供公眾通行同意書，免依前項辦捐贈",
+      "需先將該計畫道路用地全部捐贈才能送案"
+    ],
+    "answer": 2,
+    "solution": "第二十二條末項針對未開闢或未徵收但可通行的計畫道路作替代道路的特殊路徑，不必依前項辦理捐贈，但仍要求取得該用地土地所有權人供公眾通行同意書。免除捐贈是一項特定程序效果，不會把權利人的通行同意一起免掉。",
+    "explanation": "第二十二條末項針對未開闢或未徵收但可通行的計畫道路作替代道路的特殊路徑，不必依前項辦理捐贈，但仍要求取得該用地土地所有權人供公眾通行同意書。免除捐贈是一項特定程序效果，不會把權利人的通行同意一起免掉。",
+    "optionExplanations": [
+      "可通行不是免附地主同意的理由。",
+      "道路命名不等同地主供公眾通行同意。",
+      "正確：同意書仍須提出，捐贈則有明文例外。",
+      "末項明定免依前項辦捐贈。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 22 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4804",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4804,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜面臨已指定建築線的巷道權證",
+    "question": "臺中某基地直接面臨一條已指定建築線的現有巷道而申請建築，並非透過另一私設通路接建築線。單依建管自治條例第二十三條，對該現有巷道土地權證怎麼處理？",
+    "options": [
+      "必須附該巷道所有權人同意書，沒有例外",
+      "得免附該現有巷道的土地權利證明",
+      "可免附申請建築基地自身的權證，而仍須附巷道權證",
+      "須先依增設私設通路原則取得另一通路權證"
+    ],
+    "answer": 1,
+    "solution": "第二十三條第一項針對建築基地已面臨指定建築線的現有巷道，允許免附該巷道土地權利證明。這與基地透過私設通路或基地內通路連接建築線的第二項情況不同；免附對象是巷道相關文件，也不及於申請建築基地自身的權利。",
+    "explanation": "第二十三條第一項針對建築基地已面臨指定建築線的現有巷道，允許免附該巷道土地權利證明。這與基地透過私設通路或基地內通路連接建築線的第二項情況不同；免附對象是巷道相關文件，也不及於申請建築基地自身的權利。",
+    "optionExplanations": [
+      "條文已就本類情形設有免附。",
+      "正確：符合直接臨接且指定建築線，可免附巷道權證。",
+      "免附的是巷道權證，並非本基地權證。",
+      "題設沒有透過另一私設通路，無須引進不同情形。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 23 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4805",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4805,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市現有巷道廢道與改道｜原合法留設私通路的原基地",
+    "question": "臺中一基地原面臨已依法申請建築所留設的私設通路，既有建築坐落於同一基地，現仍由該原基地申請建築並以原通路連接建築線。僅就第二十三條第二項，何者正確？",
+    "options": [
+      "例外只適用全新的鄰近基地，原基地反而不得適用",
+      "適用同一基地申請的權證例外",
+      "享有免附僅因申請人持原地址的門牌證明",
+      "既是私設通路，不論原基地是否存在均必須檢附"
+    ],
+    "answer": 1,
+    "solution": "第二十三條第二項原則要求以私設通路或基地內通路連接建築線者附權證，但對已依法留設之通路，原面臨該通路建造之建築物坐落基地申請建築，另有例外。題示特定舊有通路和原基地關聯都成立，不是僅以門牌或當事人身分判斷。",
+    "explanation": "第二十三條第二項原則要求以私設通路或基地內通路連接建築線者附權證，但對已依法留設之通路，原面臨該通路建造之建築物坐落基地申請建築，另有例外。題示特定舊有通路和原基地關聯都成立，不是僅以門牌或當事人身分判斷。",
+    "optionExplanations": [
+      "例外正是原建物所在基地，不是新加入的鄰地。",
+      "正確：依法留設與原建物坐落基地的兩項事實均符合例外。",
+      "門牌不等同法定的通路與基地關係。",
+      "把原則誤當不存在明文例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市建築管理自治條例；112/03/31 府授法規字第1120085363號令修正公布，依附則及地方制度法第三十二條計 112/04/02 生效；從現行條文判讀。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第 23 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4091",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4091,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "乾砌互鎖砌體的室內剪力研究靠砌塊的形狀相互接觸，而另一試件以常規砂漿層連接。兩組照片顯示同樣斜向壓縮，何種描述合宜？",
+    "options": [
+      "砂漿層不存在就代表所有塊間剪力為零",
+      "保留兩試件的接面傳力差，且需用量測比較",
+      "施力方向相同便可證明兩組的接面完全等價",
+      "只須查看外輪廓，不必另記塊體和灰縫條件"
+    ],
+    "answer": 1,
+    "solution": "斜向施力描述的是整體試件的受力方式，乾接面與有砂漿接面的局部傳力仍依各自的接觸、材料及配合作用。不能因兩件用同一種加載方向就假定界面模型相同。若要比較反應，應分開說明接面與試件幾何，據各組量測實際比較。",
+    "explanation": "斜向施力描述的是整體試件的受力方式，乾接面與有砂漿接面的局部傳力仍依各自的接觸、材料及配合作用。不能因兩件用同一種加載方向就假定界面模型相同。若要比較反應，應分開說明接面與試件幾何，據各組量測實際比較。",
+    "optionExplanations": [
+      "形狀接觸等也可能傳遞力量",
+      "正確：相同整體載入不會決定不同介面的局部特性",
+      "照片中的施力方向只是比較條件的一部分",
+      "外形資料不能替代接觸與灰縫定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4092",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4092,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "同一件矩形乾砌試牆沿對角壓力的 x、y 分量相對全局正軸均為 −12 kN。若分量正交，原施力幅值約為多少？",
+    "options": [
+      "17.0 kN",
+      "0 kN",
+      "12.0 kN",
+      "24.0 kN"
+    ],
+    "answer": 0,
+    "solution": "兩個方向垂直，因此需要把兩分量平方後相加再開根號，兩個負號都在平方後消去。所得為十二乘根號二，約十七千牛頓。同號本身不讓兩軸變成同一直線，也不能把較大的單一分量當作整個對角力。",
+    "explanation": "兩個方向垂直，因此需要把兩分量平方後相加再開根號，兩個負號都在平方後消去。所得為十二乘根號二，約十七千牛頓。同號本身不讓兩軸變成同一直線，也不能把較大的單一分量當作整個對角力。",
+    "optionExplanations": [
+      "正確：採正交分量的平方和開根號",
+      "並非同軸反向抵銷的兩力",
+      "未計入另一正交分量",
+      "把兩個互垂方向的幅值直接相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4093",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4093,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "假想乾砌牆試件以兩個對角測線量到一軸縮短，同時另一軸伸長。只憑這個觀測，可直接辨認「試件的沿灰縫單點剪位移」嗎？",
+    "options": [
+      "能，兩端線位移已經逐點量出中間所有灰縫",
+      "不能，整段讀值不代表單一灰縫",
+      "不能，因此兩個對角測線的紀錄也應刪去",
+      "能，只要把二組量其中之一改成局部名詞"
+    ],
+    "answer": 1,
+    "solution": "對角測線代表各自兩端標記間的距離總變化，可能包含多塊砌體和多個接面的共同變形。這不能代替一處灰縫左右界面的相對滑動。需要位置清楚的局部量具或合理模型來推估；原兩方向讀值仍可在原定義下保留。",
+    "explanation": "對角測線代表各自兩端標記間的距離總變化，可能包含多塊砌體和多個接面的共同變形。這不能代替一處灰縫左右界面的相對滑動。需要位置清楚的局部量具或合理模型來推估；原兩方向讀值仍可在原定義下保留。",
+    "optionExplanations": [
+      "端點相對變化無法唯一分給各灰縫",
+      "正確：全域測線和指定小接面的量測邊界不同",
+      "已量得的數據仍可解釋相應全局動作",
+      "改用名詞不會改變觀測範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4094",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4094,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "假想對角受壓的正方形乾砌牆，在兩互垂對角標段測得工程正應變 −900 與 +350 με。依課堂簡化，其中兩對角與牆面直交邊各成 45°，以兩對角應變差幅值表示面內工程剪應變，為何？",
+    "options": [
+      "900 με",
+      "625 με",
+      "550 με",
+      "1,250 με"
+    ],
+    "answer": 3,
+    "solution": "題設以兩正交對角方向的應變差幅值作面內工程剪應變。由正三百五十減去負九百，一共跨越一千兩百五十微應變。只將兩個絕對量相減會漏掉它們位在零的兩側。所得是題定的面內工程量，不是任一塊材的局部應變。",
+    "explanation": "題設以兩正交對角方向的應變差幅值作面內工程剪應變。由正三百五十減去負九百，一共跨越一千兩百五十微應變。只將兩個絕對量相減會漏掉它們位在零的兩側。所得是題定的面內工程量，不是任一塊材的局部應變。",
+    "optionExplanations": [
+      "只看壓縮方向，沒有配對伸長線",
+      "由工程剪應變換成另一張量尺度",
+      "將縮短與伸長的絕對值作差",
+      "正確：對角差使用原先帶符號的正應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4095",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4095,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "一塊假想乾砌牆試件壓縮對角量測長 500 mm、縮短 0.40 mm；另一對角長 400 mm、伸長 0.16 mm。題設指定沿面內 45° 的兩正交測線，以正應變的差幅值作這一筆剪切指標，應是多少？",
+    "options": [
+      "400 με",
+      "800 με",
+      "1,200 με",
+      "560 με"
+    ],
+    "answer": 2,
+    "solution": "先以縮短負號與伸長正號換算各自的對角應變。壓縮對角為負零點四除五百，即負八百微應變；伸長對角是零點一六除四百，得到正四百。兩方向的差幅值為一千兩百，不能先相加毫米再任意除較長的測距。",
+    "explanation": "先以縮短負號與伸長正號換算各自的對角應變。壓縮對角為負零點四除五百，即負八百微應變；伸長對角是零點一六除四百，得到正四百。兩方向的差幅值為一千兩百，不能先相加毫米再任意除較長的測距。",
+    "optionExplanations": [
+      "只算伸長的那一個對角",
+      "只算壓縮那一個對角",
+      "正確：各對角先以自己的標距正規化，再求有號差",
+      "將兩個毫米數相加後誤按未知比例換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4096",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4096,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "若一面乾砌試牆兩條對角線均依同一正負規則量到 −0.4 mm，且原長相同，按照兩方向做差的課堂剪切指標為零。這表示什麼？",
+    "options": [
+      "差量為零，兩線仍縮短",
+      "試樣沒有任何面內變形",
+      "兩條測線的位移都必須是零",
+      "總外力和各接觸內力都等於零"
+    ],
+    "answer": 0,
+    "solution": "相同數值相減為零，表示這兩條線沒有可彼此區分的差動伸縮。然而它們各自行程都是負零點四毫米，仍表示壓縮。這個差量指標不包含共同縮短成分，也不能從兩條線的一個比較直接宣布試件各位置靜止或外力全無。",
+    "explanation": "相同數值相減為零，表示這兩條線沒有可彼此區分的差動伸縮。然而它們各自行程都是負零點四毫米，仍表示壓縮。這個差量指標不包含共同縮短成分，也不能從兩條線的一個比較直接宣布試件各位置靜止或外力全無。",
+    "optionExplanations": [
+      "正確：零差不會將共同縮短抹成無運動",
+      "至少兩條測線已有縮短",
+      "題設兩線實測皆不是零",
+      "差量不足以獲知所有力是否為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4097",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4097,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "一塊假想方形乾砌試牆的兩條正交 45° 對角線，量到工程正應變 −700 與 +300 με。在面內小應變轉換中，兩對角正應變的和等於兩條直交邊向正應變的和。則邊向正應變之和為何？",
+    "options": [
+      "+1,000 με",
+      "+400 με",
+      "−1,000 με",
+      "−400 με"
+    ],
+    "answer": 3,
+    "solution": "所求是兩直交邊向正應變的總和，也就是面內應變張量的跡。把坐標旋至對角不改變此總和，所以帶號的負七百和正三百相加就是負四百。兩對角數值相減可用於另一類剪切指標，不應拿來回答本題所需的總正應變。",
+    "explanation": "所求是兩直交邊向正應變的總和，也就是面內應變張量的跡。把坐標旋至對角不改變此總和，所以帶號的負七百和正三百相加就是負四百。兩對角數值相減可用於另一類剪切指標，不應拿來回答本題所需的總正應變。",
+    "optionExplanations": [
+      "求的是剪切差的幅度而不是帶號和",
+      "將題給縮短與伸長總和的正負號倒置",
+      "將兩個對角改取差，混入剪切指標",
+      "正確：面內正應變的和不受同平面旋軸影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4098",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4098,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜對角正應變及剪切",
+    "question": "一份乾砌試體報告用對角加載位移作圖，另一份則用剪切應變作橫座標。比較曲線前首要釐清何事？",
+    "options": [
+      "兩橫軸的定義、標距、方向與對應換算條件",
+      "用各自最大點替代所有其他同位移狀態",
+      "兩圖只需顏色統一，不必保留原數據單位",
+      "只要橫軸位置相同就表示同一個力學狀態"
+    ],
+    "answer": 0,
+    "solution": "對角加載位移可能等於裝置行程或一條線的變形，而工程剪應變可由對角差及原標距定義。二者即使都隨加載而變，也不是同一物理量。若要對照曲線，須有明確的幾何定義與量測同步，不能僅從同一圖的位置做數字替換。",
+    "explanation": "對角加載位移可能等於裝置行程或一條線的變形，而工程剪應變可由對角差及原標距定義。二者即使都隨加載而變，也不是同一物理量。若要對照曲線，須有明確的幾何定義與量測同步，不能僅從同一圖的位置做數字替換。",
+    "optionExplanations": [
+      "正確：對照前必須釐清物理量，而非圖表位置",
+      "最大值不會補出不同位置的應變資料",
+      "單位與量測邊界都是必要資訊",
+      "橫軸定義不同便不能照刻度互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4099",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4099,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "假想乾砌牆跨某水平接觸面的兩列互鎖區平均剪應力各 1、2 MPa，採計面積各為 2,000、4,000 mm²。同方向合力為何？",
+    "options": [
+      "9 kN",
+      "8 kN",
+      "18 kN",
+      "10 kN"
+    ],
+    "answer": 3,
+    "solution": "兩區作用面積和名義平均應力不同，所以應各自換成力量。第一區一乘兩千得兩千牛頓，第二區二乘四千為八千，共一萬牛頓。先對應力等權平均再乘總面積，會把大小不同的兩區錯當有相等權重。",
+    "explanation": "兩區作用面積和名義平均應力不同，所以應各自換成力量。第一區一乘兩千得兩千牛頓，第二區二乘四千為八千，共一萬牛頓。先對應力等權平均再乘總面積，會把大小不同的兩區錯當有相等權重。",
+    "optionExplanations": [
+      "先等權平均而未依區域面積加權",
+      "只算較大區域力，漏第一區",
+      "將兩個應力相加後套用整個總面積",
+      "正確：各接面以自身平均應力乘面積後加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4100",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4100,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "某假想乾砌砌塊交接區，沿接面兩分區方向共線，第一處提供 +4 kN、第二處 −2 kN，另外同層未量第三處。若已知三區合力 +3 kN，第三區是多少？",
+    "options": [
+      "−1 kN",
+      "−3 kN",
+      "+5 kN",
+      "+1 kN"
+    ],
+    "answer": 3,
+    "solution": "三個分區的剪力都以同一坐標記號，因此先將兩個已知量加成正二千牛頓。原資料說總合力是正三，欠缺分項便由正三扣正二，得到正一。這是合力平衡所推回的量，若無直接量具，不應把它另標成原始實測。",
+    "explanation": "三個分區的剪力都以同一坐標記號，因此先將兩個已知量加成正二千牛頓。原資料說總合力是正三，欠缺分項便由正三扣正二，得到正一。這是合力平衡所推回的量，若無直接量具，不應把它另標成原始實測。",
+    "optionExplanations": [
+      "計算有號相減的次序倒置",
+      "總力非未知分區自己的力量",
+      "將第二處的相反方向漏掉或重算",
+      "正確：合力扣掉兩個已知帶號量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4101",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4101,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "乾砌互鎖試牆在圖中標出接面配合輪廓，但尚無接觸感測。哪項不能只靠圖面當作已確認？",
+    "options": [
+      "圖上已驗證比例尺時可讀的幾何尺度",
+      "各互鎖區實際分攤的剪力比例",
+      "圖面所繪接面相對方向",
+      "圖上已標位置的平面對應"
+    ],
+    "answer": 1,
+    "solution": "接面輪廓可描述幾何和各部位可能接觸的區域，並未給定那一處實際傳遞多少剪力。要量測接合受力或估算分攤，須補材料、載入和局部變形等證據或相應模型。已標出的幾何位置及尺寸仍可照其尺度解讀。",
+    "explanation": "接面輪廓可描述幾何和各部位可能接觸的區域，並未給定那一處實際傳遞多少剪力。要量測接合受力或估算分攤，須補材料、載入和局部變形等證據或相應模型。已標出的幾何位置及尺寸仍可照其尺度解讀。",
+    "optionExplanations": [
+      "有可靠比例尺可取得所問幾何量",
+      "正確：力分攤尚未被單純圖形所量測",
+      "方向屬於已顯示的幾何定義",
+      "由明確標定的圖可指出位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4102",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4102,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "試驗摘要稱乾砌牆只靠互鎖形狀，而同樣系列的另一件另有填充或金屬構件。兩圖都寫「乾砌」時，應如何比較？",
+    "options": [
+      "都用相同砌塊即可直接交換已量到的曲線",
+      "按各組實際配筋或填充情形比較",
+      "只要作者相同便不必準備不同資料欄",
+      "乾砌兩字已說明所有試件內都無其他材料"
+    ],
+    "answer": 1,
+    "solution": "「乾砌」描述砌塊接面的一種組裝條件，不一定告知其他填充或補強元件有無。不同內部配置會改變材料間傳力和觀測反應。跨試件整理時應如實保留所用配置，不能只以同一通稱，就判成兩曲線必須相同或可互填。",
+    "explanation": "「乾砌」描述砌塊接面的一種組裝條件，不一定告知其他填充或補強元件有無。不同內部配置會改變材料間傳力和觀測反應。跨試件整理時應如實保留所用配置，不能只以同一通稱，就判成兩曲線必須相同或可互填。",
+    "optionExplanations": [
+      "相同砌塊不會讓其他配置消失",
+      "正確：分類名稱不能取代具體試件資料",
+      "同一作者也會對照不同測試組",
+      "乾接合不等於整體只含單一材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4103",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4103,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "同一乾砌試牆對角總力在指定點為 40 kN，課堂定義名義面內應力為「總力乘 0.707，再除所報參考截面 0.05 m²」。求此指標約為何？",
+    "options": [
+      "1,132 kPa",
+      "28.3 kPa",
+      "800 kPa",
+      "566 kPa"
+    ],
+    "answer": 3,
+    "solution": "題目已明定這個課堂報表的方向換算係數和受力面積。四十千牛頓乘零點七零七得約二十八點二八，再除零點零五平方公尺即約五百六十六千帕。這不是引用任何通用規範門檻，其他參考分母不應擅自代入。",
+    "explanation": "題目已明定這個課堂報表的方向換算係數和受力面積。四十千牛頓乘零點七零七得約二十八點二八，再除零點零五平方公尺即約五百六十六千帕。這不是引用任何通用規範門檻，其他參考分母不應擅自代入。",
+    "optionExplanations": [
+      "重複少除面積一倍或多乘方向項",
+      "計了分量力但沒有除面積",
+      "漏乘零點七零七的方向係數",
+      "正確：依題指定分子換算及參考面積相除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4104",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4104,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "乾砌試牆的實驗用一對沿對角的壓板傳力。若報告在力位移圖只寫「下沉」，讀者應要求補什麼？",
+    "options": [
+      "標明量的是行程、對角或垂直位移",
+      "只要記錄毫米即可辨別位移方向",
+      "相同施力名稱可保證所有這些位移一致",
+      "只要電腦畫出下沉就不須看量具"
+    ],
+    "answer": 0,
+    "solution": "對角線可能和全局垂直方向不同，裝置推進也可能額外包含接觸座及機架變形。「下沉」如果未附定義，無法區分儀器所在、參考點及沿哪個方向。應保留圖上標距和被測的對應兩點，再將資料連到正確試驗曲線。",
+    "explanation": "對角線可能和全局垂直方向不同，裝置推進也可能額外包含接觸座及機架變形。「下沉」如果未附定義，無法區分儀器所在、參考點及沿哪個方向。應保留圖上標距和被測的對應兩點，再將資料連到正確試驗曲線。",
+    "optionExplanations": [
+      "正確：先辨別三種可能物理量與量測位置",
+      "毫米只說明單位，不說哪個方向",
+      "同載入方式也有多項不同運動量",
+      "模型畫面未必是感測器實測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4105",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4105,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "假想乾砌牆同一荷載下與邊軸各成 45° 的兩條正交對角應變由 −500、+250 με 變成 −650、+300 με。若使用伸長線減壓縮線的差來比較剪切變化，該指標增量是多少？",
+    "options": [
+      "+950 με",
+      "+50 με",
+      "+200 με",
+      "+150 με"
+    ],
+    "answer": 2,
+    "solution": "首時刻兩方向差為兩百五十減負五百，成七百五十微應變。末時刻三百減負六百五十等於九百五十，兩時刻差再取一次為正兩百。只看其中一個對角的變動並不能代表合成指標；末量也不是所問的增量。",
+    "explanation": "首時刻兩方向差為兩百五十減負五百，成七百五十微應變。末時刻三百減負六百五十等於九百五十，兩時刻差再取一次為正兩百。只看其中一個對角的變動並不能代表合成指標；末量也不是所問的增量。",
+    "optionExplanations": [
+      "屬末時剪切指標值，未減首時",
+      "只算了伸長線單一增量",
+      "正確：對角差各自形成一筆指標，再取兩時刻差",
+      "只算了壓縮線較大的讀值變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4106",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4106,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜接面與整體量測邊界",
+    "question": "某乾砌模型在同一標稱力時，其試件外框量到垂直壓縮 2.5 mm；此外機架參考相對地面同向移動 0.4 mm，且 2.5 mm 明指試件相對機架。若只求試件動點對地的同向移動，為何？",
+    "options": [
+      "2.5 mm",
+      "2.9 mm",
+      "0.4 mm",
+      "2.1 mm"
+    ],
+    "answer": 1,
+    "solution": "試件報表所列二點五毫米是對一個會移動的機架作基準。欲回到固定地面，須加上機架自身的同向位移零點四，因此為二點九。若題改成給對地總量再問局部，才從總量中扣除機架；此處不可不看報表定義就套減法。",
+    "explanation": "試件報表所列二點五毫米是對一個會移動的機架作基準。欲回到固定地面，須加上機架自身的同向位移零點四，因此為二點九。若題改成給對地總量再問局部，才從總量中扣除機架；此處不可不看報表定義就套減法。",
+    "optionExplanations": [
+      "省掉機架本身同向移動",
+      "正確：按參考鏈將兩段同向位移相加",
+      "這只給了機架而沒有試件相對量",
+      "錯用從絕對量回相對量的運算方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4107",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4107,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "假想乾砌試牆模型，以名義剪應力 0.6、1.0 MPa 分別對應工程剪應變 0.0010、0.0015。只問該段剪應力對剪應變的弦線斜率。",
+    "options": [
+      "667 MPa",
+      "1,000 MPa",
+      "800 MPa",
+      "600 MPa"
+    ],
+    "answer": 2,
+    "solution": "兩點的剪應力差是一點零減零點六為零點四兆帕，剪應變差為萬分之五。用前者除後者為八百兆帕。任一點連到原點會得到對應點的割線，不是兩個指定點之間；數字亦只代表這項試體實驗區間。",
+    "explanation": "兩點的剪應力差是一點零減零點六為零點四兆帕，剪應變差為萬分之五。用前者除後者為八百兆帕。任一點連到原點會得到對應點的割線，不是兩個指定點之間；數字亦只代表這項試體實驗區間。",
+    "optionExplanations": [
+      "是末端與原點連線的斜率",
+      "相當於沿用區間以外的應變分母",
+      "正確：採兩個讀數的差分相除",
+      "是首點與原點連線的斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4108",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4108,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "兩組假想乾砌組合使用同一名義剪應力 0.75 MPa。指定點的剪應變甲 0.0015、乙 0.0025。以割線量比較，何者較高以及比值約多少？",
+    "options": [
+      "甲較高，約為乙的 1.67 倍",
+      "乙較高，約為甲的 1.67 倍",
+      "甲較高，約為乙的 0.60 倍",
+      "兩件相同，因剪應力完全一致"
+    ],
+    "answer": 0,
+    "solution": "同一應力分子下，割線斜率隨量到的應變取反比。甲用零點七五除零點零零一五得到五百兆帕，乙為三百。五百除三百約一點六七。這只是同一讀點的割線比較，不能由此保證兩組曲線的所有區間都維持同一比例。",
+    "explanation": "同一應力分子下，割線斜率隨量到的應變取反比。甲用零點七五除零點零零一五得到五百兆帕，乙為三百。五百除三百約一點六七。這只是同一讀點的割線比較，不能由此保證兩組曲線的所有區間都維持同一比例。",
+    "optionExplanations": [
+      "正確：以相同力學定義換算後甲的斜率較高",
+      "將應變較大誤認成斜率較高",
+      "比例與題選擇的分子順序矛盾",
+      "同應力還可有不同變形，兩割線不一定相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4109",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4109,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "試驗研究一組有三件乾砌側向組合，另一份報告只列其中單件結果。如何避免把單點誤當整組證據？",
+    "options": [
+      "可忽略原試件數，所有觀察統一標為母體數",
+      "只要有一件量具清楚，稱作三件平均也合理",
+      "分清單件讀值與全組統計",
+      "單件出現於研究中便不再具有單件意義"
+    ],
+    "answer": 2,
+    "solution": "單一試樣可支持它本身所見的現象，但沒有提供其他兩件的反應。若要描述一組試樣的平均或變異，需要全部納入範圍明確的資料。報告宜保留原試件種類、組別和單筆來源，不能用同名的砌體組別補成未取得的原始數值。",
+    "explanation": "單一試樣可支持它本身所見的現象，但沒有提供其他兩件的反應。若要描述一組試樣的平均或變異，需要全部納入範圍明確的資料。報告宜保留原試件種類、組別和單筆來源，不能用同名的砌體組別補成未取得的原始數值。",
+    "optionExplanations": [
+      "有限試驗觀察不會變成母體本身",
+      "欠缺相應其餘樣本不能寫成三件平均",
+      "正確：樣本數及資料範圍需區分",
+      "仍保留試件單筆的可追溯性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4110",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4110,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "假想乾砌砌體對照中，模型幾何外框與材料都沒變。但一次先施加豎載，另一次先開始斜向控制。比較兩次同一末點力量前，須先做什麼？",
+    "options": [
+      "把順序刪掉，因幾何相同就是同一試驗",
+      "只需將兩荷載絕對值相加即可比較歷程",
+      "先比對各組載入順序",
+      "選較大的一次，就可當任何次序的量測"
+    ],
+    "answer": 2,
+    "solution": "即使最終數字看似一樣，先施作的荷載可能先改變接觸條件與初期變形。所比較的路徑需要逐項對應各時刻施力方向、位移及讀值順序。僅有末狀態的力量不充分，仍可把原有兩條流程按各自歷程妥善保存。",
+    "explanation": "即使最終數字看似一樣，先施作的荷載可能先改變接觸條件與初期變形。所比較的路徑需要逐項對應各時刻施力方向、位移及讀值順序。僅有末狀態的力量不充分，仍可把原有兩條流程按各自歷程妥善保存。",
+    "optionExplanations": [
+      "幾何相同不表示施力路徑也相同",
+      "絕對量加法不能保存時間順序和方向",
+      "正確：因載入歷程可能影響組合反應，須保留順序",
+      "較大讀值也屬於自己那一條路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4111",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4111,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "假想某次對照在兩個指定斜向位移讀點，模型分別偏高 3 kN、偏低 1 kN。若報告要並列「有號平均」和「平均絕對差」，其值各為何？",
+    "options": [
+      "+2 kN、1 kN",
+      "+1 kN、2 kN",
+      "+1 kN、1 kN",
+      "−1 kN、2 kN"
+    ],
+    "answer": 1,
+    "solution": "偏高與偏低先依符號用正三和負一表達。有號平均為兩者相加得正二再除二，即正一。若比較誤差幅值，各先取絕對量成三和一，再除以筆數二得到二。兩種摘要不能互相代換，後者不讓方向反向的誤差彼此抵銷。",
+    "explanation": "偏高與偏低先依符號用正三和負一表達。有號平均為兩者相加得正二再除二，即正一。若比較誤差幅值，各先取絕對量成三和一，再除以筆數二得到二。兩種摘要不能互相代換，後者不讓方向反向的誤差彼此抵銷。",
+    "optionExplanations": [
+      "顛倒兩個量的計算對應",
+      "正確：兩指標使用同一筆數但保留不同符號處理",
+      "把帶號平均再次當成幅值平均",
+      "顛倒模型偏差的既定正向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4112",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4112,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "原始乾砌牆研究有完整對照的斜向壓縮曲線，但未測某組牆製品的鋪面裝飾。能否用既有曲線證明新構造所有斷面處都有同樣剪切反應？",
+    "options": [
+      "可以，同稱乾砌即可拿曲線當全部實測",
+      "不能，因此來源研究無法說明該試體的機制",
+      "不能，應核對新構造",
+      "可以，原研究有足尺試件便能覆蓋不同構形"
+    ],
+    "answer": 2,
+    "solution": "已有試驗可以解釋樣本在相應器具、荷載及材料條件下的觀察。新的構造若改變材料、接觸或飾面，而且未經相應量測，就不能把原曲線做為新件的實測場。引用時可以說明可能機制與比對限制，不必否定來源對原試體的證據價值。",
+    "explanation": "已有試驗可以解釋樣本在相應器具、荷載及材料條件下的觀察。新的構造若改變材料、接觸或飾面，而且未經相應量測，就不能把原曲線做為新件的實測場。引用時可以說明可能機制與比對限制，不必否定來源對原試體的證據價值。",
+    "optionExplanations": [
+      "同稱傳統乾法不會恢復缺失的實驗",
+      "對原先量過的樣本仍有直接的適用性",
+      "正確：適用范围須有可比條件才能延伸",
+      "足尺只是尺度，沒有決定各種新構形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4113",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4113,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "在假想乾砌試牆測線上，模型展現負向軸縮但測到的第二個正交對角也因基線錯置被填為相同負值。若要修正剪切差，最先需補何種資料？",
+    "options": [
+      "從照片顏色推測漏掉的樣本讀值",
+      "只查總外力最大量便可重建二條線",
+      "用兩個絕對應變直接相加即可固定修正",
+      "取相同時刻兩條線原始讀值及有號基準"
+    ],
+    "answer": 3,
+    "solution": "剪切差以兩條線各自的有號相對變形來建立，若第二個值記錯，單看最大力無法補回它真正的量。需要同期讀值、各自方向與原標距，確認是否擷取錯時點或符號。應保留原始資料及修正依據，而不是直接替未知方向填數。",
+    "explanation": "剪切差以兩條線各自的有號相對變形來建立，若第二個值記錯，單看最大力無法補回它真正的量。需要同期讀值、各自方向與原標距，確認是否擷取錯時點或符號。應保留原始資料及修正依據，而不是直接替未知方向填數。",
+    "optionExplanations": [
+      "可見影像顏色不提供所需的顯示量",
+      "力量不能唯一決定兩條線的變形",
+      "絕對值無法識別漏填位置的真實符號",
+      "正確：兩個相應觀測必須獨立保存並核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4114",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4114,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "乾砌互鎖砌體對角試驗｜組合比較及資料證據",
+    "question": "同一乾砌牆試件假想報告「強度高」及「變形較少」，一項取用兩次不同載入的峰值、一項取指定力級的位移。最重要的修正為何？",
+    "options": [
+      "分別列出各指標取值基準",
+      "將荷載值與位移相加即可做較準確單一值",
+      "若不同圖皆越高越好，便可不保留原物理量",
+      "只留最高力量便可當成指定荷載下位移較小"
+    ],
+    "answer": 0,
+    "solution": "峰值尺度涉及最大力，而固定力級對應位移是另一種觀測和取樣位置，不能由其中一項直接決定另一項。若研究要說明某組較理想，需要分別明確報在哪種條件、哪種指標有何差異，並保有原實驗曲線可供核對。",
+    "explanation": "峰值尺度涉及最大力，而固定力級對應位移是另一種觀測和取樣位置，不能由其中一項直接決定另一項。若研究要說明某組較理想，需要分別明確報在哪種條件、哪種指標有何差異，並保有原實驗曲線可供核對。",
+    "optionExplanations": [
+      "正確：分開明示峰值與共同力級的兩條證據",
+      "力與位移不同量綱不可直接相加",
+      "指標方向與量綱都應保留以免誤讀",
+      "最高力未決定固定力級的形變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 第505卷（2025）作者原始研究：乾砌互鎖混凝土砌體面內剪切與壓縮試驗",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2025.144278"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
