@@ -7398,5 +7398,3737 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5196",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5196,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：粗裝與成品分批",
+    "question": "新建大廳擬用 Draper Type D，天花還未封板、工作面易落塵，但捲簾布已到。怎樣分批最符合系統原廠定位？",
+    "options": [
+      "將布永久接到天花副架，再把空盒套上",
+      "盒體和布必須同日進場，不能分批安排",
+      "先裝盒體，後裝成品捲簾",
+      "布與捲筒先露置，等天花封後才核對型槽"
+    ],
+    "answer": 2,
+    "solution": "此產品把天花內的鋁盒與後續要裝入的捲簾分開，原廠特別說可在建造階段先處理盒體、再安排成品安裝，以減少工地對布與機構的損傷。施工分界仍需留下正確的後續安裝界面，不是先封掉等待使用的位置。",
+    "explanation": "此產品把天花內的鋁盒與後續要裝入的捲簾分開，原廠特別說可在建造階段先處理盒體、再安排成品安裝，以減少工地對布與機構的損傷。施工分界仍需留下正確的後續安裝界面，不是先封掉等待使用的位置。",
+    "optionExplanations": [
+      "把成品錯固定在天花架",
+      "原廠明確提供分期安裝的用途",
+      "正確：符合盒體先行、成品後裝的系統安排",
+      "把需保護的成品先暴露在工地"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D Pocket 原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/38/type-d-pocket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5197",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5197,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：天花承邊角色",
+    "question": "Type D 剖面標示下緣固定托邊與可取底蓋。繪圖員將鄰接的明架天花板改支在底蓋上。應如何查核？",
+    "options": [
+      "切掉固定托邊，再用底蓋替代盒壁一側",
+      "復核固定托邊承天花板，底蓋保持可取",
+      "把天花板嵌入盒內上方，由簾布下垂定位",
+      "將兩者固定在底蓋，連同天花整組抽換"
+    ],
+    "answer": 1,
+    "solution": "固定托邊和底蓋雖然都在盒體下側，但用途不能互換。此型的托邊是鄰接置入式天花板的承接面，底蓋則是可移出的封遮零件；把天花板的承接責任轉到底蓋，會使其取下時牽動旁邊板材並改變原廠節點。",
+    "explanation": "固定托邊和底蓋雖然都在盒體下側，但用途不能互換。此型的托邊是鄰接置入式天花板的承接面，底蓋則是可移出的封遮零件；把天花板的承接責任轉到底蓋，會使其取下時牽動旁邊板材並改變原廠節點。",
+    "optionExplanations": [
+      "刪掉型槽已設的托邊功能",
+      "正確：維持兩個零件的用途分界",
+      "簾布不是天花定位或承接件",
+      "拆蓋就使天花失去原支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D Pocket 原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/38/type-d-pocket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5198",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5198,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：外形與淨空期限",
+    "question": "Type D 預留帶封板後淨高 139 mm、進深 125 mm，只比較型錄盒體名義高 137 mm、深 127 mm，不計施工公差。什麼先要改？",
+    "options": [
+      "進深短少 2 mm，高度有 2 mm 名義餘量",
+      "高深都短少 2 mm，兩方向都加大",
+      "高深總和相同，可把尺寸差互相抵換",
+      "高度短少 2 mm，進深有 2 mm 名義餘量"
+    ],
+    "answer": 0,
+    "solution": "盒體剖面的高和深各受自己的天花開口限制。用預留尺度各扣原廠名義外形，高是二毫米的正餘量，深是負二毫米；即使總和恰好相同，也不能把高向空間轉到水平深度。本題仍未計入真實安裝活動、公差或其他配件。",
+    "explanation": "盒體剖面的高和深各受自己的天花開口限制。用預留尺度各扣原廠名義外形，高是二毫米的正餘量，深是負二毫米；即使總和恰好相同，也不能把高向空間轉到水平深度。本題仍未計入真實安裝活動、公差或其他配件。",
+    "optionExplanations": [
+      "正確：兩個方向分別比較外形尺寸",
+      "高度名義尺寸並未短少",
+      "不同方向的空間不能互換",
+      "正負差值與維度顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D Pocket 原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/38/type-d-pocket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5199",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5199,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：獨立牆夾與整盒",
+    "question": "既有天花已留妥凹龕，只需要相容的 Draper 支件與底部封遮，不準新增完整鋁盒。產品資料指向哪個機制？",
+    "options": [
+      "給既有凹龕用的牆夾與相符底蓋",
+      "以鋁端蓋串接成連續天花下的封遮帶",
+      "原先獨立的可見前飾板而非下部閉合件",
+      "一組 Type D 空盒與原廠單捲端部構件"
+    ],
+    "answer": 0,
+    "solution": "Draper 對現場已形成凹槽者另有牆夾與底封板的配法，這與用整段擠型本身形成盒體是不同的構造。只補現有凹龕的支承與封遮，應明確標出牆夾及底蓋的配對；端蓋或前立面的飾板不等於承接下部蓋板。",
+    "explanation": "Draper 對現場已形成凹槽者另有牆夾與底封板的配法，這與用整段擠型本身形成盒體是不同的構造。只補現有凹龕的支承與封遮，應明確標出牆夾及底蓋的配對；端蓋或前立面的飾板不等於承接下部蓋板。",
+    "optionExplanations": [
+      "正確：符合預留凹龕而不另裝整盒的限制",
+      "端蓋只能處理端部",
+      "前飾板不是題目的底封遮",
+      "仍增設完整盒體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D 或牆夾底蓋原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/217/closures-for-type-d-pockets-or-wall-clip"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5200",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5200,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：五吋底蓋相容性",
+    "question": "採購確認 Draper C044.211.21 標為 5 英吋底蓋，工頭想配一模一樣 5 英吋深的 Type D 盒。依零件頁哪個判定正確？",
+    "options": [
+      "該底蓋同時供兩類，只要取消末端飾片即可",
+      "該底蓋只需改向安裝，原配件限制便不再適用",
+      "該底蓋列為 Type D 專用，同深就是相容",
+      "該底蓋列為牆夾專用，盒深相同不代表可插用"
+    ],
+    "answer": 3,
+    "solution": "五英吋在一處是特定底蓋的標稱寬，在另一處是盒體的標稱進深。兩個尺寸相等不代表掛接界面同型；零件表將此五英吋蓋列為牆夾專用。應先按型錄所列的接收配件與型號比對，再查現地外形是否合得上。",
+    "explanation": "五英吋在一處是特定底蓋的標稱寬，在另一處是盒體的標稱進深。兩個尺寸相等不代表掛接界面同型；零件表將此五英吋蓋列為牆夾專用。應先按型錄所列的接收配件與型號比對，再查現地外形是否合得上。",
+    "optionExplanations": [
+      "取消端飾不會解除掛接限制",
+      "改方向並不改零件的接合截面",
+      "把牆夾專用分類顛倒",
+      "正確：五英吋底蓋的限定用途與尺寸須分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D 或牆夾底蓋原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/217/closures-for-type-d-pockets-or-wall-clip"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5201",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5201,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：相鄰長型槽接縫",
+    "question": "兩段 Draper Type D 盒要成直線接長，設計未用原廠對位銷。監工看到班組準備讓盒段上下疊邊。依該配件施工圖應怎麼調整？",
+    "options": [
+      "在兩段之間安一塊端蓋，再以端蓋互疊",
+      "在縫口套一片底蓋，盒體搭接不必更動",
+      "讓上段壓下段，保留成一層搭接台階",
+      "讓兩段端邊相互端對，不做外形重疊"
+    ],
+    "answer": 3,
+    "solution": "原廠在未採對位銷的接長條件下，指示段件端邊相碰且不重疊。這是擠型盒直線接縫，與板材順水搭接或角端封遮不是同一個界面；現場若做出疊高，還可能讓整條底部承邊及蓋件掛接標高不連續。",
+    "explanation": "原廠在未採對位銷的接長條件下，指示段件端邊相碰且不重疊。這是擠型盒直線接縫，與板材順水搭接或角端封遮不是同一個界面；現場若做出疊高，還可能讓整條底部承邊及蓋件掛接標高不連續。",
+    "optionExplanations": [
+      "兩端都加端蓋非此接長方式",
+      "底蓋不能修正兩盒疊高",
+      "正是本條件未採用的重疊",
+      "正確：符合原廠不重疊的接長說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 配件施工圖：Type D 與牆夾",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FlexShadeAccessories_Inst.pdf&path=WindowShades%2Finstructions#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5202",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5202,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：到場分箱保護",
+    "question": "盒體、蓋板與角段提早到場，抽查配件型號後本週不會裝。依 Draper 配件手冊最妥當的是？",
+    "options": [
+      "抽出底蓋靠牆立放，端角攤到地面便於取用",
+      "確認各箱零件正確，檢查後把箱子重新封合",
+      "先把盒端立起整排拆包，交由後續班組分料",
+      "檢查外箱完好後不必核對盒型與附件"
+    ],
+    "answer": 1,
+    "solution": "拆箱驗料的目的在於在施工前找出錯配或少件，不代表看過就要長時間裸放。配件手冊要求核對紙箱內的部件，若未立即安裝則把箱子重新封好。因此應按區位記下查驗結果並恢復包裝，避免角段或蓋板在交接期間受碰撞。",
+    "explanation": "拆箱驗料的目的在於在施工前找出錯配或少件，不代表看過就要長時間裸放。配件手冊要求核對紙箱內的部件，若未立即安裝則把箱子重新封好。因此應按區位記下查驗結果並恢復包裝，避免角段或蓋板在交接期間受碰撞。",
+    "optionExplanations": [
+      "長時間裸放易使端件受碰撞",
+      "正確：完成查驗且按要求復原保護",
+      "把清點責任後移並未完成本次查驗",
+      "外箱狀態不能證明零件型號正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 配件施工圖：Type D 與牆夾",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FlexShadeAccessories_Inst.pdf&path=WindowShades%2Finstructions#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5203",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5203,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：配件名稱辨識",
+    "question": "Draper 送審文件同時列 Surface Headbox 和 Pocket Style Headbox。現場要求開口下方為獨立可動蓋，哪組名詞才對應文件所列？",
+    "options": [
+      "內嵌款只需表面飾板、前背兩支壓條",
+      "內嵌款是擠型盒、獨立底蓋與端件",
+      "兩款皆以單片前飾板當底蓋，不分剖面",
+      "表面款是擠型盒、獨立底蓋與端件"
+    ],
+    "answer": 1,
+    "solution": "在這份手動款送審圖中，明裝盒列前飾板與後頂蓋，內嵌款另列擠型腔、下封蓋和端件。採購需把外部飾面與可取底蓋視為不同零件，才能避免收到看起來能遮住捲簾、卻沒有圖說要求之底面收口構成的組合。",
+    "explanation": "在這份手動款送審圖中，明裝盒列前飾板與後頂蓋，內嵌款另列擠型腔、下封蓋和端件。採購需把外部飾面與可取底蓋視為不同零件，才能避免收到看起來能遮住捲簾、卻沒有圖說要求之底面收口構成的組合。",
+    "optionExplanations": [
+      "沒有列出獨立底蓋",
+      "正確：組成符合該文件對內嵌款的列項",
+      "兩款的蓋件構成不同",
+      "把內嵌款清單錯給明裝款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 手動款送審技術文件 FS_CL_Sub26",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FS_CL_Sub.pdf&path=WindowShades%2Fsubmittals#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5204",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5204,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：段長衝突的文件核准",
+    "question": "同一 Type D 盒的舊配件說明寫擠型段長 12 英尺，當前型錄寫 12 英尺 3 英吋。承包商要按料長預先確定不可外移的接縫，應採哪個方式？",
+    "options": [
+      "直接把兩個長度平均後訂成共用標準",
+      "按新資料假定舊庫存也一律等長，不驗料",
+      "按舊說明認定所有收到的料必有相同段長",
+      "核定當前段長和實物後再放樣"
+    ],
+    "answer": 3,
+    "solution": "同名系列的新舊文件有不同的段長記載，兩數值並非公英制四捨五入可以互換。定不可移接縫之前應使送審型號、交貨批次、實測和使用版本一致，再在圖上規劃段料；平均兩個規格並不會產生製造商實際供貨尺寸。",
+    "explanation": "同名系列的新舊文件有不同的段長記載，兩數值並非公英制四捨五入可以互換。定不可移接縫之前應使送審型號、交貨批次、實測和使用版本一致，再在圖上規劃段料；平均兩個規格並不會產生製造商實際供貨尺寸。",
+    "optionExplanations": [
+      "平均兩值沒有訂貨依據",
+      "新資料也不足證明舊庫存長度",
+      "舊文件不能代替現批實物",
+      "正確：核實產品版本和供貨後才定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D Pocket 原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/38/type-d-pocket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5205",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5205,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：角件端件預扣減",
+    "question": "Draper Type D 一段直料的控制總長為 2760 mm。核准加工圖指定左控制點至直料接縫有 85 mm 角段占位，右側端件占位 14 mm，均內含在控制長內。直料名義加工長？",
+    "options": [
+      "2675 mm",
+      "2746 mm",
+      "2859 mm",
+      "2661 mm"
+    ],
+    "answer": 3,
+    "solution": "配件說明提醒計料需納入角件與端件，不能把一條外包尺寸全部給直料。由本題控制總長依次扣去左端角段八十五及右端端件十四，得到二千六百六十一毫米；這是題設核准圖的尺寸鏈，不是通用的原廠角件扣除值。",
+    "explanation": "配件說明提醒計料需納入角件與端件，不能把一條外包尺寸全部給直料。由本題控制總長依次扣去左端角段八十五及右端端件十四，得到二千六百六十一毫米；這是題設核准圖的尺寸鏈，不是通用的原廠角件扣除值。",
+    "optionExplanations": [
+      "漏扣右端端件占位",
+      "漏扣左側角段占位",
+      "把原本已含在總長內的配件再加入",
+      "正確：將左右占位都從同一控制長扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 配件施工圖：Type D 與牆夾",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FlexShadeAccessories_Inst.pdf&path=WindowShades%2Finstructions#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5206",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5206,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：牆夾有無托邊",
+    "question": "既有木作凹槽相鄰面完全為實心飾板，不需要承置入式天花板，核准截面也不容外凸托唇。依 Draper 牆夾選項怎麼核對？",
+    "options": [
+      "採有托邊款後把托唇壓向木作藏起",
+      "取完整盒體的固定托沿，代替成品牆夾",
+      "確認無托邊款且與所選蓋板的掛口相配",
+      "採有托邊款作通用件，不需核對截面"
+    ],
+    "answer": 2,
+    "solution": "原廠牆夾有帶托唇與不帶托唇的兩種，是否需承置入式板和是否有外凸空間須一起核對。本案旁邊是實心飾面，保留外凸托唇會偏離已核准截面；不能任意折件或將整盒的構件當成牆夾掛口。",
+    "explanation": "原廠牆夾有帶托唇與不帶托唇的兩種，是否需承置入式板和是否有外凸空間須一起核對。本案旁邊是實心飾面，保留外凸托唇會偏離已核准截面；不能任意折件或將整盒的構件當成牆夾掛口。",
+    "optionExplanations": [
+      "折彎會改變原件幾何",
+      "整盒邊沿不等於此獨立牆夾",
+      "正確：兼顧已知剖面和蓋板的配合",
+      "既已知道不容凸唇便不能免查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D 或牆夾底蓋原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/217/closures-for-type-d-pockets-or-wall-clip"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5207",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5207,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：舊凹槽工序跳轉",
+    "question": "Lutron WHR 手動捲簾裝在原有合格盒內，沒採購新盒。流程表仍把端蓋與整個盒體重裝列成必要工作。怎麼修正？",
+    "options": [
+      "保留新盒段，只把布簾本身改為後裝",
+      "跳過新盒也跳過支架尺寸，按舊孔掛簾",
+      "原盒內先裝一個新盒，再照訂單定位支架",
+      "跳過新盒安裝段，按原訂單續定位支架"
+    ],
+    "answer": 3,
+    "solution": "Lutron 安裝指南把盒體工序限定於適用新盒的情況。沒有盒或沿用現成合格盒時，流程轉到標支架位置，仍須照訂單及使用的現地界面核對。跳過一個不適用的材料分項，不代表可跳過捲簾本身的放樣與檢驗。",
+    "explanation": "Lutron 安裝指南把盒體工序限定於適用新盒的情況。沒有盒或沿用現成合格盒時，流程轉到標支架位置，仍須照訂單及使用的現地界面核對。跳過一個不適用的材料分項，不代表可跳過捲簾本身的放樣與檢驗。",
+    "optionExplanations": [
+      "只改布簾裝期沒有移除錯誤工項",
+      "不能因此略掉支架定位",
+      "重疊盒體不是沿用舊盒做法",
+      "正確：吻合原廠明示的下一工序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5208",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5208,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：盒體直線不扭曲",
+    "question": "WHR 盒體兩端的頂線讀值都水平，但在中段兩側井壁方向有明顯扭轉。普通樣板驗收哪個判定正確？",
+    "options": [
+      "只要窗框垂直便合格，盒體扭轉可忽略",
+      "沿盒長驗盒頂水平、側壁鉛直",
+      "兩端讀值相同就合格，側壁只涉及外觀",
+      "若底蓋有裝上便合格，不必再量盒壁"
+    ],
+    "answer": 1,
+    "solution": "原廠對盒體有水平、無扭曲及前後壁鉛直的要求，並指示沿長度檢查。兩端頂線讀值相同只覆蓋少數取樣點，也沒有反映兩側壁是否旋轉；下緣能遮住中段變形更不等於部件接合所需的幾何已正確。",
+    "explanation": "原廠對盒體有水平、無扭曲及前後壁鉛直的要求，並指示沿長度檢查。兩端頂線讀值相同只覆蓋少數取樣點，也沒有反映兩側壁是否旋轉；下緣能遮住中段變形更不等於部件接合所需的幾何已正確。",
+    "optionExplanations": [
+      "窗框品質不代替盒體自己的檢查",
+      "正確：沿長度兼查平面與垂直面",
+      "端點不能代表中段或側壁",
+      "裝蓋不是驗證盒體幾何的工具"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5209",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5209,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：成對佈點模式",
+    "question": "對指定 Lutron WHR 盒，承包商圖將兩列固定位置錯開成鋸齒配置，雖總件數相同。原廠的查驗意見為何？",
+    "options": [
+      "調整成中軸單排，總數不變即可避免扭轉",
+      "將固定全部移至後壁側，前壁靠底蓋定位",
+      "前後成對固定，不採錯列",
+      "同數量即可，鋸齒固定與成對模式等效"
+    ],
+    "answer": 2,
+    "solution": "原廠明列該盒的頂部固定位置以前後配對排列，並明確排除了單排及鋸齒排列。這是盒壁幾何的控制條件之一，不能只以固定件總數核銷；若擬換配置，需回到製造商批准的構造及專業校核，而不是用數量自行判等。",
+    "explanation": "原廠明列該盒的頂部固定位置以前後配對排列，並明確排除了單排及鋸齒排列。這是盒壁幾何的控制條件之一，不能只以固定件總數核銷；若擬換配置，需回到製造商批准的構造及專業校核，而不是用數量自行判等。",
+    "optionExplanations": [
+      "單排是另一個明確不採的模式",
+      "蓋板不能替代盒體壁向控制",
+      "正確：保留原廠要求的成對排列",
+      "原文明確排除鋸齒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5210",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5210,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：兩端熱位移公差鏈",
+    "question": "WHR 盒裝於兩個平行窗側之間，兩硬側間距 1870 mm，依產品表的公制標注每端留 3 mm。題目不計其餘誤差，盒外廓最長可訂多少？",
+    "options": [
+      "1864 mm",
+      "1867 mm",
+      "1876 mm",
+      "1873 mm"
+    ],
+    "answer": 0,
+    "solution": "此處的三毫米是每個端面各一筆，不是對整個盒僅扣一次。將兩側合計六毫米從實量淨距扣去，得一千八百六十四毫米。原廠說留量是讓盒在被限制的兩硬邊間可吸收熱位移，不能作為事後對插不進去的修正備用。",
+    "explanation": "此處的三毫米是每個端面各一筆，不是對整個盒僅扣一次。將兩側合計六毫米從實量淨距扣去，得一千八百六十四毫米。原廠說留量是讓盒在被限制的兩硬邊間可吸收熱位移，不能作為事後對插不進去的修正備用。",
+    "optionExplanations": [
+      "正確：量值扣去兩端共六毫米",
+      "只扣了一端",
+      "加了兩端間隙而不是減去",
+      "把應保留的間隙反向增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5211",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5211,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：近端邊的支架干涉",
+    "question": "WHR 型指定天花盒，首個盒體固定點距一端軸距 65 mm。放樣單只勾選長向節距合格。按原廠所列的 76 mm 條件，還應如何記錄？",
+    "options": [
+      "端部保留超出 11 mm，與支架空間條件相符",
+      "已納入盒體的平均節距，端部局部點無獨立條件",
+      "端部保留不足 11 mm，須另查與支架就位的相容性",
+      "距端部已大於 25 mm，故可不查這一項"
+    ],
+    "answer": 2,
+    "solution": "此項七十六毫米保留區是避免盒體固定位置與捲簾支架安裝位置打架，不等同於沿盒長的固定間隔或前後向尺寸。六十五小於七十六，差十一毫米；即使長向節距檢查過關，也需要在近端工序衝突尚能修正時獨立提出。",
+    "explanation": "此項七十六毫米保留區是避免盒體固定位置與捲簾支架安裝位置打架，不等同於沿盒長的固定間隔或前後向尺寸。六十五小於七十六，差十一毫米；即使長向節距檢查過關，也需要在近端工序衝突尚能修正時獨立提出。",
+    "optionExplanations": [
+      "把差值方向反解",
+      "合格節距沒有取消近端避讓",
+      "正確：端部淨保留的短差為十一毫米",
+      "前後壁邊距條件與端部避讓不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5212",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5212,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：型錄塗裝範圍",
+    "question": "Draper FS_CL_Sub26 專案表的通用五金顏色有多種，但設計把通用霧黑直接勾到 Type D 內嵌盒。哪個查核最合適？",
+    "options": [
+      "任何盒體都按通用色勾選，不另查專項說明",
+      "先查盒體的專用白色規格",
+      "改勾同一表面的明裝盒色仍視為原來 Type D",
+      "把端件塗黑即等同整個 Type D 盒符合霧黑"
+    ],
+    "answer": 1,
+    "solution": "表格的通用五金顏色欄明示不適用 Type D，且該款在同一文件另標白色。覆核應讓品名、擠型盒專項和樣品一致；若設計要不同外觀，須另核准可供應的系統或收口，不以其他五金色名推定特定盒身也能供應。",
+    "explanation": "表格的通用五金顏色欄明示不適用 Type D，且該款在同一文件另標白色。覆核應讓品名、擠型盒專項和樣品一致；若設計要不同外觀，須另核准可供應的系統或收口，不以其他五金色名推定特定盒身也能供應。",
+    "optionExplanations": [
+      "忽略通用欄明列的適用範圍",
+      "正確：有該型號的專用塗裝列項與排除註記",
+      "明裝盒並非同一內嵌盒選項",
+      "單一端件黑色不證明整盒塗裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 手動款送審技術文件 FS_CL_Sub26",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FS_CL_Sub.pdf&path=WindowShades%2Fsubmittals#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5213",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5213,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：端蓋接合工法區分",
+    "question": "在 WHR 盒的原廠圖，標準端蓋有兩個插舌，飾面看起來應與外盒齊。另一品牌同樓層也使用端蓋，監工想一律按螺絲固定查驗。應怎麼判斷？",
+    "options": [
+      "WHR 端蓋一律追加兩顆螺絲才能使外端齊平",
+      "WHR 插舌僅作定位，須以飾面黏膠粘上端木",
+      "兩舌插入、端面齊平，靠摩擦留置",
+      "WHR 不用核對插舌，只要螺絲頭與外表齊平"
+    ],
+    "answer": 2,
+    "solution": "WHR 描述的端蓋裝到與外表齊，靠兩個插舌和摩擦保持位置，原件不需額外固定件。即使同案另有外觀看起來相似而採螺絲的盒，也應分型號標出端部做法；檢查的主體是正確接合與端面位置，不是所有產品都有同一零件。",
+    "explanation": "WHR 描述的端蓋裝到與外表齊，靠兩個插舌和摩擦保持位置，原件不需額外固定件。即使同案另有外觀看起來相似而採螺絲的盒，也應分型號標出端部做法；檢查的主體是正確接合與端面位置，不是所有產品都有同一零件。",
+    "optionExplanations": [
+      "把別種系統的螺絲規則套進本款",
+      "原文沒有此端木黏膠做法",
+      "正確：正確反映此款插舌、齊平和摩擦留置",
+      "用不需要的螺絲掩蓋插舌合位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5214",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5214,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：明裝端板遮露",
+    "question": "Hunter Douglas Standard+ 5.25 英吋雙盒樣板裝在明露側，端部鎖件完好但端面配件未裝。圖中附的端板是什麼用途？",
+    "options": [
+      "支架側另以端板遮露",
+      "擱在底蓋上使底蓋兼作兩捲筒固定件",
+      "插在窗玻璃側作軌道，讓簾布沿端板運動",
+      "黏到天花內側來固定整個盒的主支承"
+    ],
+    "answer": 0,
+    "solution": "這份雙盒施工說明把遮端板和安裝支架分開。端板接到支架位置是為遮露端，不是用端板的黏貼手法取代固定整個盒或支架的做法。查驗可把外觀終端與內部安裝各列一欄，避免遮端做完就把支架也視為已查。",
+    "explanation": "這份雙盒施工說明把遮端板和安裝支架分開。端板接到支架位置是為遮露端，不是用端板的黏貼手法取代固定整個盒或支架的做法。查驗可把外觀終端與內部安裝各列一欄，避免遮端做完就把支架也視為已查。",
+    "optionExplanations": [
+      "正確：符合原廠所列的遮露端用途",
+      "沒把支承功能交給底面端飾",
+      "端板非簾布運行軌道",
+      "附端飾不應改成主要支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas RB500 Standard+ 5.25 英吋雙捲簾盒原廠安裝指南",
+        "url": "https://www.hunterdouglashospitality.com/wp-content/uploads/2019/04/RB_5.25_Pocket_Standard_Installation_02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5215",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5215,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：雙筒在盒內的組裝先後",
+    "question": "施工排程把窗側和室內側的兩套捲筒都列在同一工序。試裝發現若先裝室內側，手無法接近窗側支架。依指定 Hunter Douglas 雙捲筒盒的手冊，應如何排先後？",
+    "options": [
+      "由施工人員自由選兩個順序，安裝皆等效",
+      "先就位前捲筒，再由成品後面塞入後捲筒",
+      "兩捲筒在盒外先並成一件，再整組入盒",
+      "先就位後捲筒，再按指定工序裝前捲筒"
+    ],
+    "answer": 3,
+    "solution": "雙盒前後兩捲不等於各自都能以相同次序接近。該手冊先列後方捲筒，再列前方捲筒；模型預演所見的遮擋也說明前件完成後會占去可工作的空間。應把這項先後寫進安裝與交接條件，不宜視為可任意交換。",
+    "explanation": "雙盒前後兩捲不等於各自都能以相同次序接近。該手冊先列後方捲筒，再列前方捲筒；模型預演所見的遮擋也說明前件完成後會占去可工作的空間。應把這項先後寫進安裝與交接條件，不宜視為可任意交換。",
+    "optionExplanations": [
+      "原廠不是並列可交換步驟",
+      "顛倒製造商列出的組裝順序",
+      "原文件沒有盒外合成一件的工序",
+      "正確：符合文件先後及其實際接近性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas RB500 Standard+ 5.25 英吋雙捲簾盒原廠安裝指南",
+        "url": "https://www.hunterdouglashospitality.com/wp-content/uploads/2019/04/RB_5.25_Pocket_Standard_Installation_02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5216",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5216,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：完成裝入前的臨時保護",
+    "question": "Hunter Douglas 雙盒樣板的捲筒還未完全安裝，工班為看清顏色想把所有固定布卷的出貨膠帶先撕掉。指南中的檢查要點是？",
+    "options": [
+      "靠束帶吊住已進半邊的捲筒，藉膠帶取代支架",
+      "全部先解除束帶，以布自由下垂輔助掛上支架",
+      "捲筒裝妥後依工序拆束帶",
+      "前後捲筒完全裝入後，出貨束帶永遠留在布上"
+    ],
+    "answer": 2,
+    "solution": "這裡的出貨束帶是暫時管理布捲，不是正式掛接件。原廠提醒束帶要保留到對應捲筒已完全裝妥才取除；在凹槽安裝前先放開布會失去這個工序控制，而留到完工也會與排定的裝設和查驗步驟不合。",
+    "explanation": "這裡的出貨束帶是暫時管理布捲，不是正式掛接件。原廠提醒束帶要保留到對應捲筒已完全裝妥才取除；在凹槽安裝前先放開布會失去這個工序控制，而留到完工也會與排定的裝設和查驗步驟不合。",
+    "optionExplanations": [
+      "膠帶非任何形式的支承件",
+      "提前去掉了工序暫時控制",
+      "正確：在相應部件完全掛裝後再移束帶",
+      "臨時運輸保護並非永久組件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas RB500 Standard+ 5.25 英吋雙捲簾盒原廠安裝指南",
+        "url": "https://www.hunterdouglashospitality.com/wp-content/uploads/2019/04/RB_5.25_Pocket_Standard_Installation_02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5217",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5217,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：雙盒的終端鎖定查驗",
+    "question": "Standard+ 雙盒內一支捲筒的空轉端已入座，但鎖定螺帽與管端還有明顯距離。需怎麼記錄？",
+    "options": [
+      "鎖定須確認螺帽接觸管端",
+      "已入座即完成，螺帽和管端是否接觸無關",
+      "螺帽應壓住端飾片，不須與管端相接",
+      "管端在支架中便可以底蓋扣住代替鎖定"
+    ],
+    "answer": 0,
+    "solution": "同一空轉端可以先插進固定位置，之後才完成防脫的鎖定狀態。原廠圖以螺帽與管端接觸區分開與鎖；試裝可查外觀證據，但不能將另一件飾板或封蓋當成替代。裝入與鎖定分別記錄，才能避免在外觀相似時提前放行。",
+    "explanation": "同一空轉端可以先插進固定位置，之後才完成防脫的鎖定狀態。原廠圖以螺帽與管端接觸區分開與鎖；試裝可查外觀證據，但不能將另一件飾板或封蓋當成替代。裝入與鎖定分別記錄，才能避免在外觀相似時提前放行。",
+    "optionExplanations": [
+      "正確：按圖查到裝入之外尚有鎖定條件",
+      "把兩個不同工序狀態合併",
+      "端飾片不是圖示鎖定接觸面",
+      "底蓋無法替代捲筒的鎖定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Hunter Douglas RB500 Standard+ 5.25 英吋雙捲簾盒原廠安裝指南",
+        "url": "https://www.hunterdouglashospitality.com/wp-content/uploads/2019/04/RB_5.25_Pocket_Standard_Installation_02.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5218",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5218,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：既有盒內的支架固定界面",
+    "question": "WHR 內嵌盒設計將整個簾的支架只鎖在薄盒皮，未呈現與核可基材的連接。現場驗收應作什麼判斷？",
+    "options": [
+      "把底蓋加厚，能替代原支架所缺的接點",
+      "查支架穿過盒皮接到核可支承",
+      "只要薄盒皮沒有變形即可免查螺絲後方",
+      "把端蓋改成有螺絲後就能替代簾支架"
+    ],
+    "answer": 1,
+    "solution": "WHR 明說盒體本身不能承接整個捲簾，簾支架固定須穿過盒體到適用的基底。檢驗圖不能以盒皮外觀沒有變形當作固定證據；需在遮蔽前確認符合核定的界面，由有資格方核准，不能以任意增厚飾蓋或端封代替。",
+    "explanation": "WHR 明說盒體本身不能承接整個捲簾，簾支架固定須穿過盒體到適用的基底。檢驗圖不能以盒皮外觀沒有變形當作固定證據；需在遮蔽前確認符合核定的界面，由有資格方核准，不能以任意增厚飾蓋或端封代替。",
+    "optionExplanations": [
+      "封蓋和支架不共用此承接角色",
+      "正確：正確區分裝飾外罩與簾的固定基底",
+      "短期外觀不代表符合固定界面",
+      "端件緊固不代替簾支架的接點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5219",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5219,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：盒體固定前的配件水平",
+    "question": "Draper 牆夾底蓋的舊凹槽外觀有一條向下傾斜的裝飾線，設計另要求固定配件水平。工班想按飾線斜度追線，應如何處理？",
+    "options": [
+      "只量短段飾線坡度等於設計值，牆夾就放行",
+      "分開驗飾線和配件水平",
+      "只改封蓋斜度，整條牆夾可不用核對",
+      "把飾線當唯一基準，牆夾亦跟著向下"
+    ],
+    "answer": 1,
+    "solution": "配件手冊要求括架、飾板、盒體及牆夾等保持水平，外部裝飾線卻可以有自己的造型幾何。兩者不沿同一水準時，應由詳圖協調收縫並先驗配件本身，不能用飾線的斜度證明配件水準，也不應私自彎蓋取代協調。",
+    "explanation": "配件手冊要求括架、飾板、盒體及牆夾等保持水平，外部裝飾線卻可以有自己的造型幾何。兩者不沿同一水準時，應由詳圖協調收縫並先驗配件本身，不能用飾線的斜度證明配件水準，也不應私自彎蓋取代協調。",
+    "optionExplanations": [
+      "飾線讀值沒有量出牆夾的狀態",
+      "正確：分別採用各自設計基準",
+      "單改蓋板不等於夾件水準合格",
+      "飾線有坡不是配件可斜裝的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 配件施工圖：Type D 與牆夾",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FlexShadeAccessories_Inst.pdf&path=WindowShades%2Finstructions#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5220",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5220,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：同套件內部蓋板掛接",
+    "question": "Draper 牆夾型封蓋樣板已備有工廠指定掛口，工班想提高安裝速度，直接把底蓋表面黏到牆夾外側封齊。依配件說明怎麼核對？",
+    "options": [
+      "改用黏著即可，蓋和夾的外觀標高一樣就合格",
+      "讓蓋板擠在鄰接板下，以摩擦取代掛口",
+      "依原掛口把底蓋扣到牆夾",
+      "拆掉牆夾後以端蓋支住中段，效果相同"
+    ],
+    "answer": 2,
+    "solution": "此處配件說明指定的是牆夾與封蓋的扣掛界面，不是普通飾條的膠貼。樣板外表齊平仍要確認蓋的截面實際扣在指定之處，否則會改變後續拆裝和承接方式；端部暫時不掉落也不能代表整條的接合已完成。",
+    "explanation": "此處配件說明指定的是牆夾與封蓋的扣掛界面，不是普通飾條的膠貼。樣板外表齊平仍要確認蓋的截面實際扣在指定之處，否則會改變後續拆裝和承接方式；端部暫時不掉落也不能代表整條的接合已完成。",
+    "optionExplanations": [
+      "外觀齊平不能取代截面咬合",
+      "鄰接板壓住不等於有指定掛接",
+      "正確：保存原廠所列牆夾與蓋的接合方式",
+      "端蓋不是長向掛接支件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 配件施工圖：Type D 與牆夾",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FlexShadeAccessories_Inst.pdf&path=WindowShades%2Finstructions#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5221",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5221,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：捲筒版本與盒的配對",
+    "question": "Draper FS_CL_Sub26 同份文件列多種捲管徑，設計圖已勾選三英吋捲管及 Type D 盒。送審檢查應怎樣做？",
+    "options": [
+      "標為不相容組合，依該送審表另配支承與盒型",
+      "把安裝方案改成相同盒加五英吋底蓋即可",
+      "名義五英吋盒深大於三英吋，確認可直接用",
+      "只要多一件端蓋，便可移除三英吋配對限制"
+    ],
+    "answer": 0,
+    "solution": "同頁中的總產品選項並非都能彼此組合。這個送審表對選 Type D 有不與三英吋捲管相容的註記，名義盒深較大也不能證明整組相合，因為仍有支架及裝入介面。適當做法是標註這一送審衝突並重新送核相容組合。",
+    "explanation": "同頁中的總產品選項並非都能彼此組合。這個送審表對選 Type D 有不與三英吋捲管相容的註記，名義盒深較大也不能證明整組相合，因為仍有支架及裝入介面。適當做法是標註這一送審衝突並重新送核相容組合。",
+    "optionExplanations": [
+      "正確：先遵照機型組合表的明列限制",
+      "五英吋底蓋也非本盒的可選配件",
+      "只比兩個標稱外徑忽略組裝介面",
+      "端蓋數量不能解除文件列出的限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper FlexShade 手動款送審技術文件 FS_CL_Sub26",
+        "url": "https://www.draperinc.com/documentdownload.aspx?file=FS_CL_Sub.pdf&path=WindowShades%2Fsubmittals#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5222",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5222,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：兩類端件的部件層級",
+    "question": "Draper 懸盒材料清單同時列單捲的安裝端件與 Type D Pocket End Cap Kit。採購想用後者替掉前者以免重複。哪項評估正確？",
+    "options": [
+      "核對簾組端件和盒端件，各用其位",
+      "保留盒端套件就可取消所有簾安裝支件",
+      "兩個都是鋁盒端飾件，任留一組即可",
+      "保留簾安裝端件即完成鋁盒側邊的封口"
+    ],
+    "answer": 0,
+    "solution": "產品頁說此盒能與單捲端件或安裝支架配合，另將盒端套件列作一項配件。端部雖同名，所隸屬的組件層級卻不同：一個屬捲簾就位界面，另一個屬盒體本身的端頭收口。採購不得在未確認兩種功能時刪項。",
+    "explanation": "產品頁說此盒能與單捲端件或安裝支架配合，另將盒端套件列作一項配件。端部雖同名，所隸屬的組件層級卻不同：一個屬捲簾就位界面，另一個屬盒體本身的端頭收口。採購不得在未確認兩種功能時刪項。",
+    "optionExplanations": [
+      "正確：把簾組界面與盒體端收分開",
+      "盒端收口不形成簾安裝支承",
+      "同名端件的部件層級不同",
+      "簾安裝端不自動封住盒端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Draper Type D Pocket 原廠規格",
+        "url": "https://www.draperinc.com/windowshades/productdetail/38/type-d-pocket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5223",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5223,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "內嵌手動捲簾盒：前後壁邊距的維度",
+    "question": "WHR 指南的頂部成對位置，距相應前後壁各最多 25 mm。某一組前側孔距前壁 24 mm，後側孔距後壁 29 mm。水平與其他節距已合格。怎麼判定？",
+    "options": [
+      "兩者平均 26.5 mm，可同時視為符合",
+      "兩者皆不合格，後側值會讓前側也超限",
+      "前側超出 1 mm，後側符合",
+      "前側符合，後側超出 4 mm"
+    ],
+    "answer": 3,
+    "solution": "此前後壁值是每一件相對於其相應側壁的最大距離，不是兩孔合計或平均。前側二十四毫米比限值小一毫米，後側二十九毫米卻比限值大四毫米。應在後側所在點記錄超限，前側則仍可就該獨立項目判為符合。",
+    "explanation": "此前後壁值是每一件相對於其相應側壁的最大距離，不是兩孔合計或平均。前側二十四毫米比限值小一毫米，後側二十九毫米卻比限值大四毫米。應在後側所在點記錄超限，前側則仍可就該獨立項目判為符合。",
+    "optionExplanations": [
+      "平均不代表任一側符合且也超值",
+      "後側不合格不會改變前側實測值",
+      "把前側方向與後側結果弄反",
+      "正確：分別與同一最大值比較，後距超四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lutron WHR 手動捲簾原廠安裝指南 045971 Rev A",
+        "url": "https://www.lutron.com/TechnicalDocumentLibrary/045725.pdf#page=1"
+      },
+      {
+        "title": "同份 Lutron 原廠指南 045971，經銷商可閱備援",
+        "url": "https://newwaykl.com/resources/lutron/roller-shades/sivoia-qs/lutron-sivoia-qs-manual-clutch-shade-installation-guide-045971/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3956",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3956,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜照度與亮度的量測面",
+    "question": "圖書館工作面驗收表要填桌面收到的光，工班卻把亮度計從走道瞄準桌面並填入數字。哪項處理正確？",
+    "options": [
+      "將亮度計的 cd/m² 讀數直接改標成 lx",
+      "用桌面反射率乘照度表的目標值，當成實測照度",
+      "保持亮度計不變，只將視線改成正對桌面",
+      "改用接收面與桌面平行的照度計，以 lx 記錄"
+    ],
+    "answer": 3,
+    "solution": "照度是指定工作面每單位面積收到的光通量，接收面的方向會影響結果。亮度描述表面在某個觀察方向呈現的光強密度，與表面反射和觀察方向相關。先確定量測對象是工作面入射光，再將照度計接收面對齊該面。",
+    "explanation": "照度是指定工作面每單位面積收到的光通量，接收面的方向會影響結果。亮度描述表面在某個觀察方向呈現的光強密度，與表面反射和觀察方向相關。先確定量測對象是工作面入射光，再將照度計接收面對齊該面。",
+    "optionExplanations": [
+      "兩者物理量不同，換寫單位不會轉換量測。",
+      "反射率及目標值都不等於現地收到的照度。",
+      "觀察方向改正對，亮度計仍測的是亮度。",
+      "正確：接收面與量測工作面方向相同，結果以勒克斯表示。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO/CIE 19476，照度與亮度計的性能特性",
+        "url": "https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3957",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3957,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜光譜品質指標的解讀",
+    "question": "照度計規格列 f₁′＝3%。有人將報告中所有燈的讀值一律乘 0.97，認為三個百分點就是這批的固定正偏差。哪項看法正確？",
+    "options": [
+      "f₁′ 直接表示任何光源的讀值固定高出百分之三",
+      "f₁′ 是滿刻度讀值誤差，但低照度不用處理",
+      "f₁′ 是一般光譜失配指標，不能當成各光源的帶號偏差",
+      "f₁′ 表示受光角變動造成的三個百分點誤差"
+    ],
+    "answer": 2,
+    "solution": "這個品質指標概括儀表光譜響應偏離明視覺效率函數的程度，並不是對一盞指定燈所求出的帶符號校正。實際光源的相對光譜分布與儀表響應如何重疊，才決定讀值偏高、偏低與應用的修正。",
+    "explanation": "這個品質指標概括儀表光譜響應偏離明視覺效率函數的程度，並不是對一盞指定燈所求出的帶符號校正。實際光源的相對光譜分布與儀表響應如何重疊，才決定讀值偏高、偏低與應用的修正。",
+    "optionExplanations": [
+      "偏差的符號和大小要看測試光譜，不能一律為正。",
+      "這不是按滿刻度定義的固定讀值誤差。",
+      "正確：整體品質指標不等於對特定光源的校正量。",
+      "受光方向是另一項儀表特性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST，f₁′ 指標量測與比較",
+        "url": "https://www.nist.gov/publications/f1-evaluation-and-measurement-comparison"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3958",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3958,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜溫度響應方向",
+    "question": "一支照度計以 20°C 的響應度換算。在 30°C 實驗時，實際響應度依假定線性關係每升 1°C 降 0.10%，螢幕仍顯示 495 lx。忽略其他誤差，該光場照度最接近多少？",
+    "options": [
+      "490 lx",
+      "550 lx",
+      "495 lx",
+      "500 lx"
+    ],
+    "answer": 3,
+    "solution": "較高溫讓同樣照度只輸出校正時百分之九十九的訊號，因此沿用低溫響應度估出的四百九十五勒克斯是偏低的。應以顯示照度除以零點九九，得到五百勒克斯；不能再乘同一衰減倍率。",
+    "explanation": "較高溫讓同樣照度只輸出校正時百分之九十九的訊號，因此沿用低溫響應度估出的四百九十五勒克斯是偏低的。應以顯示照度除以零點九九，得到五百勒克斯；不能再乘同一衰減倍率。",
+    "optionExplanations": [
+      "再乘零點九九反而會加重偏低。",
+      "此修正量遠大於題設百分之一的響應變動。",
+      "忽略已知的響應度改變。",
+      "正確：顯示值是正確估計值的百分之九十九。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3959",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3959,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜同色溫不等同校正",
+    "question": "兩盞 LED 型錄同寫 4000 K、同一額定流明，但一盞強藍峰、另一盞紅色成分較多。想知道同一照度計的光譜修正係數能否共用，最需要什麼資料？",
+    "options": [
+      "桌面顏色以及每盞燈的保固年限",
+      "型錄色溫等於 4000 K 的頁面截圖",
+      "兩燈相對光譜及該照度計的光譜響應",
+      "兩燈的額定功率和燈具覆蓋面積"
+    ],
+    "answer": 2,
+    "solution": "色溫只概括光色，流明則是按視覺權重積分後的總量，兩者都不能重建各波長的相對分布。兩盞燈即使型錄兩項都相同，儀表偏離理想的區段仍可能受到不同程度的照射，要用光譜資料確認。",
+    "explanation": "色溫只概括光色，流明則是按視覺權重積分後的總量，兩者都不能重建各波長的相對分布。兩盞燈即使型錄兩項都相同，儀表偏離理想的區段仍可能受到不同程度的照射，要用光譜資料確認。",
+    "optionExplanations": [
+      "現場物件和保固不能描述儀表光譜誤差。",
+      "同一色溫值無法分辨藍峰或紅光強度差別。",
+      "正確：兩個資訊一起決定各自的光譜失配修正。",
+      "用電功率與配光面積不足以求波長加權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV，照度計光譜失配修正係數 F* 定義",
+        "url": "https://cie.co.at/eilvterm/17-25-115"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3960",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3960,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜修正係數乘算",
+    "question": "同燈、同儀表的報告已算出 CIE 定義之光譜失配修正係數 F* 為 1.04。工作面原讀值 250 lx、其他修正忽略。應報告多少？",
+    "options": [
+      "254 lx",
+      "250.04 lx",
+      "240 lx",
+      "260 lx"
+    ],
+    "answer": 3,
+    "solution": "題目已提供定義為乘在讀值上的校正係數，所以把二百五十乘一點零四，增量是二百五十的百分之四，即十勒克斯。結果為二百六十勒克斯，不能把倍率與勒克斯數值直接相加或只加四。",
+    "explanation": "題目已提供定義為乘在讀值上的校正係數，所以把二百五十乘一點零四，增量是二百五十的百分之四，即十勒克斯。結果為二百六十勒克斯，不能把倍率與勒克斯數值直接相加或只加四。",
+    "optionExplanations": [
+      "把百分之四誤讀成固定四勒克斯。",
+      "無單位校正係數不能直接加到照度。",
+      "這是扣去百分之四，方向與題目係數相反。",
+      "正確：初值乘一點零四為二百六十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV，照度計光譜失配修正係數 F* 定義",
+        "url": "https://cie.co.at/eilvterm/17-25-115"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3961",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3961,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜可見光與輻射能量",
+    "question": "兩個窄頻源的輻照度相同。照度計已理想匹配明視覺函數；甲波長的 V(λ) 是乙的兩倍，其他條件相同。兩個照度應如何比較？",
+    "options": [
+      "只能用照度計的取樣時間排序",
+      "甲約為乙的兩倍",
+      "甲約為乙的一半",
+      "兩者相等，瓦數相同"
+    ],
+    "answer": 1,
+    "solution": "輻照度按入射的輻射功率計量，光度量還要按明視覺效率對波長加權。窄頻且輻照度相同時，其照度之比直接等於兩波長的視覺權重之比，不能由相同的每平方米瓦數推出相同勒克斯。",
+    "explanation": "輻照度按入射的輻射功率計量，光度量還要按明視覺效率對波長加權。窄頻且輻照度相同時，其照度之比直接等於兩波長的視覺權重之比，不能由相同的每平方米瓦數推出相同勒克斯。",
+    "optionExplanations": [
+      "題目是穩定光的對比，取樣時間並非已知排序因子。",
+      "正確：相同輻射功率乘兩倍視覺權重，得兩倍照度。",
+      "它倒置了題目給定的視覺權重。",
+      "相等的是輻射量，不是人眼加權後的量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3962",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3962,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜單角度餘弦誤差",
+    "question": "在固定光源與距離下，照度計正向讀 600 lx；光源改為相對受光面法線 60°，實測 330 lx。相對理想餘弦讀值的偏差是多少？",
+    "options": [
+      "+10%",
+      "−10%",
+      "+55%",
+      "+5%"
+    ],
+    "answer": 0,
+    "solution": "先用正向讀值乘六十度餘弦，得理想斜入射三百勒克斯。實測三百三十較理想高三十，用三百而非正向六百作為分母，求得偏差為正百分之十；這是特定角度的誤差，不是整體方向評級。",
+    "explanation": "先用正向讀值乘六十度餘弦，得理想斜入射三百勒克斯。實測三百三十較理想高三十，用三百而非正向六百作為分母，求得偏差為正百分之十；這是特定角度的誤差，不是整體方向評級。",
+    "optionExplanations": [
+      "正確：理想分母為三百，超出三十是正百分之十。",
+      "實測高於理想餘弦讀值，符號不是負。",
+      "三百三十除六百是讀值比，不是偏差。",
+      "用六百正向讀值作分母才得到百分之五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 技術報告，測光接收器方向響應誤差",
+        "url": "https://www.nist.gov/system/files/documents/pml/div685/grp05/21-Tech_Note_1621.pdf#page=221"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3963",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3963,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜單一方向角測試邊界",
+    "question": "照度計在沿東西線的 60° 斜射測試讀得很準。顧問要將結論寫成「對任一方位與傾角誤差都可以忽略」，還需要哪種證據？",
+    "options": [
+      "同一方向同一角度再量十次",
+      "多個傾角及方位的角響應測試",
+      "增加一次低照度正向校正",
+      "增加正向測試的曝光時間"
+    ],
+    "answer": 1,
+    "solution": "方位角不同時，採光罩、支架或感測器的實際角響應可能改變。單一方向的單一斜角只能支持那個條件，增加重複次數可以降低該點的隨機成分，卻不能驗證其他角度或方位。",
+    "explanation": "方位角不同時，採光罩、支架或感測器的實際角響應可能改變。單一方向的單一斜角只能支持那個條件，增加重複次數可以降低該點的隨機成分，卻不能驗證其他角度或方位。",
+    "optionExplanations": [
+      "同點重複不能證實未測的角度。",
+      "正確：須覆蓋主張中涉及的不同入射條件。",
+      "正向低照度驗證不會顯示側光差異。",
+      "延長曝光不會擴張測試涵蓋範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 技術報告，測光接收器方向響應誤差",
+        "url": "https://www.nist.gov/system/files/documents/pml/div685/grp05/21-Tech_Note_1621.pdf#page=221"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3964",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3964,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜方位響應不對稱",
+    "question": "同一支照度計用相同光源、相同 45° 入射，讓光從兩個相差 90° 的方位射向探頭；兩讀值明顯不同。先查哪一項最切題？",
+    "options": [
+      "照度報告是否需要改寫成亮度單位",
+      "光源色溫是否符合辦公照明偏好",
+      "兩次測試所在城市的氣象日較差",
+      "接收頭在不同方位的方向響應"
+    ],
+    "answer": 3,
+    "solution": "理想平面照度的投影權重由偏離法線的傾角決定，同傾角下轉變方位不應單靠餘弦項造成差異。若光源、距離和強度都不變，應查入射方位是否遇到探頭遮擋、安裝方向性或感測器的不對稱響應。",
+    "explanation": "理想平面照度的投影權重由偏離法線的傾角決定，同傾角下轉變方位不應單靠餘弦項造成差異。若光源、距離和強度都不變，應查入射方位是否遇到探頭遮擋、安裝方向性或感測器的不對稱響應。",
+    "optionExplanations": [
+      "換成另一物理量的單位不能找出探頭原因。",
+      "照明偏好不能解釋同一光源的方位差。",
+      "題目指定固定測試光源，室外氣溫日較差不是所查變因。",
+      "正確：原條件下差異主要指向接收頭的方位響應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 技術報告，測光接收器方向響應誤差",
+        "url": "https://www.nist.gov/system/files/documents/pml/div685/grp05/21-Tech_Note_1621.pdf#page=221"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3965",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3965,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜照度校正斜率單位",
+    "question": "儀器已扣暗電流，測得 2.40 μA。適用於該光源的照度響應度為 0.0080 μA/lx，不考慮其餘修正。照度應為多少？",
+    "options": [
+      "0.0192 lx",
+      "30 lx",
+      "300 lx",
+      "192 lx"
+    ],
+    "answer": 2,
+    "solution": "照度響應度是每一勒克斯所對應的訊號增量，並不是每微安所對應的照度。因此應用量得的微安數除以微安每勒克斯；微安單位消去，二點四除以零點零零八等於三百勒克斯。",
+    "explanation": "照度響應度是每一勒克斯所對應的訊號增量，並不是每微安所對應的照度。因此應用量得的微安數除以微安每勒克斯；微安單位消去，二點四除以零點零零八等於三百勒克斯。",
+    "optionExplanations": [
+      "相乘的單位不是勒克斯。",
+      "小數位少除一位，結果差十倍。",
+      "正確：使用訊號除響應度，微安單位消去。",
+      "不是題給響應度下的訊號商。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3966",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3966,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜暗零位與低照度",
+    "question": "在低照度對照試驗，照度表亮時顯示 13 lx，遮住探頭穩定顯示 1 lx。已確認黑暗讀值是同檔位固定零位，而非漏光；其餘誤差忽略。淨讀值為何？",
+    "options": [
+      "13 lx",
+      "13.1 lx",
+      "12 lx",
+      "14 lx"
+    ],
+    "answer": 2,
+    "solution": "既已確認同一檔位的暗讀值是加在量測訊號上的零位，應從亮態讀值扣除，而不是把暗讀當成另一個照明來源或乘數。對低照度尤其要記錄遮光狀態與零位，以免小訊號被固定偏置扭曲。",
+    "explanation": "既已確認同一檔位的暗讀值是加在量測訊號上的零位，應從亮態讀值扣除，而不是把暗讀當成另一個照明來源或乘數。對低照度尤其要記錄遮光狀態與零位，以免小訊號被固定偏置扭曲。",
+    "optionExplanations": [
+      "未扣除已知固定零位。",
+      "沒有理由把一勒克斯零位改成十分之一。",
+      "正確：亮態十三扣暗態一，得到十二。",
+      "相加會把零位重複計入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3967",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3967,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜量程銜接與線性",
+    "question": "同一穩定光場在兩檔量程的重疊範圍，照度計分別讀 193 lx 與 210 lx；已確認探頭位置與角度不變。哪項後續最能判別切檔問題？",
+    "options": [
+      "在重疊區做多個光級，比較各檔讀值和參考表",
+      "以同一盞燈更換色溫標示，不再重測",
+      "選數字較大的檔位作為所有照度的標準",
+      "把兩個讀值直接平均，將平均視為正確"
+    ],
+    "answer": 0,
+    "solution": "同點切檔差異不必然代表哪個檔位正確，也不能憑平均消除檔位偏差。應在共同有效的照度區取多點，和穩定參考量做成對比較，以區分固定偏移、比例差或只有某一檔邊界不線性。",
+    "explanation": "同點切檔差異不必然代表哪個檔位正確，也不能憑平均消除檔位偏差。應在共同有效的照度區取多點，和穩定參考量做成對比較，以區分固定偏移、比例差或只有某一檔邊界不線性。",
+    "optionExplanations": [
+      "正確：重疊區多點加上參考，可追出檔位差的性質。",
+      "色溫標示不是兩量程的量值校驗。",
+      "讀值較大不代表高準確度。",
+      "兩檔可能同向偏高，平均不一定接近真值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO/CIE 19476，照度與亮度計的性能特性",
+        "url": "https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3968",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3968,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜測量高度與方位記錄",
+    "question": "教室量水平桌面、展示牆與垂直講台板時，巡檢員都把探頭朝天，後續只有一欄「平均照度」。要讓量測可複核，應先改什麼？",
+    "options": [
+      "只補上相機曝光值，不改照度量測方式",
+      "各測面分開記錄，探頭方向依指定測面設置",
+      "探頭維持朝天，只多記錄每點的房間名稱",
+      "用距離平方把所有水平照度換成牆面照度"
+    ],
+    "answer": 1,
+    "solution": "同一空間水平面與垂直面接收的角分布光不同，即使座標相近也不能以同一朝向代測。應把測面的高度、方向、位置和當時光源狀態列清楚，分別量測並整理，才能讓下一次按同條件複核。",
+    "explanation": "同一空間水平面與垂直面接收的角分布光不同，即使座標相近也不能以同一朝向代測。應把測面的高度、方向、位置和當時光源狀態列清楚，分別量測並整理，才能讓下一次按同條件複核。",
+    "optionExplanations": [
+      "相機曝光不是這項照度資料的替代品。",
+      "正確：接收面應代表被驗證的實際平面。",
+      "備註房名不能把朝天探頭變成垂直接收面。",
+      "距離平方不能把未知角分布的光一律換作另一平面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO/CIE 19476，照度與亮度計的性能特性",
+        "url": "https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3969",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3969,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜遮蔽引入的假誤差",
+    "question": "窗邊測點在單人手持時讀數偏低；將相同探頭固定且操作者退開，讀值恢復。兩次位置、角度、燈光時間都相同，首先該驗證什麼？",
+    "options": [
+      "把窗邊垂直面和水平面的結果混成平均",
+      "人體或手是否遮擋到達探頭的光路",
+      "照度計廠牌是否與其他工程恰好相同",
+      "應不應把直接讀值再乘固定光譜倍率"
+    ],
+    "answer": 1,
+    "solution": "若移開操作者是唯一刻意變動，位置附近的身體、手臂或讀表姿勢可能剛好切入窗光來向。應以遠端讀值或固定支架做重複比較，隔開量測布置的影響，再判斷是否真為儀表角度或光譜誤差。",
+    "explanation": "若移開操作者是唯一刻意變動，位置附近的身體、手臂或讀表姿勢可能剛好切入窗光來向。應以遠端讀值或固定支架做重複比較，隔開量測布置的影響，再判斷是否真為儀表角度或光譜誤差。",
+    "optionExplanations": [
+      "混合兩種測面會失去測點所代表的物理量。",
+      "正確：先驗證已知動作是否改變探頭收到的光。",
+      "廠牌相同與操作者是否遮光無直接關係。",
+      "不能用光譜倍率消除外物遮擋。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO/CIE 19476，照度與亮度計的性能特性",
+        "url": "https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3970",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3970,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜混合光分量校正",
+    "question": "同一線性照度計分開量到甲燈 180 lx、乙燈 120 lx；按兩光源光譜取得 F* 分別為 1.05 與 0.95。兩燈同開互不改變輸出，不計其他修正，總真值估計為何？",
+    "options": [
+      "303 lx",
+      "285 lx",
+      "300 lx",
+      "315 lx"
+    ],
+    "answer": 0,
+    "solution": "各燈光譜和校正因子不同，先把甲燈的一百八十乘一點零五、乙燈的一百二十乘零點九五，再相加。結果一百八十九與一百一十四勒克斯合成三百零三。不可把兩倍率簡單平均後套到不等大小的分量。",
+    "explanation": "各燈光譜和校正因子不同，先把甲燈的一百八十乘一點零五、乙燈的一百二十乘零點九五，再相加。結果一百八十九與一百一十四勒克斯合成三百零三。不可把兩倍率簡單平均後套到不等大小的分量。",
+    "optionExplanations": [
+      "正確：各燈修正後求和，結果為三百零三。",
+      "等於把較低的係數誤套到全部讀值。",
+      "把兩係數簡單平均為一，忽略兩分量權重不同。",
+      "等於把較高的係數誤套到全部讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV，照度計光譜失配修正係數 F* 定義",
+        "url": "https://cie.co.at/eilvterm/17-25-115"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3971",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3971,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜整體指標與單一誤差",
+    "question": "兩支照度計的規格中，甲的光譜等級較好，乙的方向響應等級較好。展廳燈多從斜向打到被測面，光譜與校正光也相差大。可據此直接選出哪一支一定誤差較小嗎？",
+    "options": [
+      "能，選光譜等級較佳者即可忽略方向",
+      "不能，須依入射條件和光譜估算各自誤差",
+      "能，將兩個等級各換成數字平均後比較",
+      "能，斜向照明時方向等級可以代表一切"
+    ],
+    "answer": 1,
+    "solution": "CIE 的分類可分別呈現儀器在不同品質指標的等級，並不是任何測量場景下的同一誤差值。題中同時有非典型光譜及斜入射，應依儀表各項響應和實際場景建立不確定度，不能只拿一項排名替代。",
+    "explanation": "CIE 的分類可分別呈現儀器在不同品質指標的等級，並不是任何測量場景下的同一誤差值。題中同時有非典型光譜及斜入射，應依儀表各項響應和實際場景建立不確定度，不能只拿一項排名替代。",
+    "optionExplanations": [
+      "光譜級別不能代替斜入射響應。",
+      "正確：兩種失配同時存在，需結合場景與儀表資料。",
+      "等級不是可拿來算平均誤差的數值。",
+      "方向性能較好也不等於光譜修正較小。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE 231，照度計與亮度計的品質分類",
+        "url": "https://cie.co.at/publications/cie-classification-system-illuminance-and-luminance-meters"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3972",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3972,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜結果與不確定度的寫法",
+    "question": "校正後工作面讀值為 498 lx，報告估計擴充不確定度 12 lx（k＝2）。若以估計值加減該不確定度表達，呈現何者正確？",
+    "options": [
+      "498 lx，擴充不確定度 ±12 lx（約 486–510 lx）",
+      "498 lx，固定把不確定度改成 ±24 lx",
+      "498 lx，報表上下限 492–504 lx",
+      "510 lx，無需另列不確定度"
+    ],
+    "answer": 0,
+    "solution": "擴充不確定度十二勒克斯已經包含所宣告的涵蓋因子，報表應寫出估計值、單位與該不確定度的意義。因此以四百九十八加減十二呈現，不是再乘二、除二或把上界冒充量得的照度。",
+    "explanation": "擴充不確定度十二勒克斯已經包含所宣告的涵蓋因子，報表應寫出估計值、單位與該不確定度的意義。因此以四百九十八加減十二呈現，不是再乘二、除二或把上界冒充量得的照度。",
+    "optionExplanations": [
+      "正確：估計值在區間中央，邊界是四百八十六與五百一十。",
+      "把已套入的涵蓋因子重複乘算。",
+      "將已擴充的不確定度又除以二。",
+      "把區間上限誤當作最佳估計值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3973",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3973,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜相對差與參考分母",
+    "question": "用校正基準表標出 320 lx 的光場，待驗表同時讀 304 lx。以基準表作為分母且不討論不確定度，待驗表的相對偏差是多少？",
+    "options": [
+      "−5.0%",
+      "−16.0%",
+      "−5.26%",
+      "+5.0%"
+    ],
+    "answer": 0,
+    "solution": "偏差先用待驗值減參考值得到負十六勒克斯，表示待驗表讀低。題目要求用基準值作分母，故以負十六除以三百二十，再轉為百分比，得到負百分之五。不能改用待驗讀值作分母。",
+    "explanation": "偏差先用待驗值減參考值得到負十六勒克斯，表示待驗表讀低。題目要求用基準值作分母，故以負十六除以三百二十，再轉為百分比，得到負百分之五。不能改用待驗讀值作分母。",
+    "optionExplanations": [
+      "正確：負十六除三百二十是負百分之五。",
+      "負十六是勒克斯差，不是百分比。",
+      "約負百分之五點二六以待驗值作分母。",
+      "待驗值較低，符號不應為正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST SP 250-95，光度量校正與量測不確定度",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-95.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3974",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3974,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜未知光譜的報告邊界",
+    "question": "現場一批老舊彩光燈沒有光譜，也無法取得儀表的光譜響應。客戶希望報告寫「已完整校正光譜誤差」。最合理處理是什麼？",
+    "options": [
+      "先將數字換成整數，便可視為誤差已移除",
+      "從燈外殼肉眼顏色直接估算通用修正係數",
+      "用同廠同外觀新燈的校正值直接填入",
+      "不宣稱已修正，明列缺少資料和結果的限制"
+    ],
+    "answer": 3,
+    "solution": "計算特定光源的失配修正至少需要對應的光譜資訊與儀表響應資料。缺少資料時，可以記錄測量儀器和讀值、原校正條件與未知量，必要時用具足夠能力的參考儀器重測；不能把尚未做的修正寫成完成。",
+    "explanation": "計算特定光源的失配修正至少需要對應的光譜資訊與儀表響應資料。缺少資料時，可以記錄測量儀器和讀值、原校正條件與未知量，必要時用具足夠能力的參考儀器重測；不能把尚未做的修正寫成完成。",
+    "optionExplanations": [
+      "四捨五入不會消除系統誤差。",
+      "肉眼顏色不等於相對光譜。",
+      "外觀一樣不證明發光材料、老化或光譜相同。",
+      "正確：沒有修正的依據就要保留可追溯的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CIE e-ILV，照度計光譜失配修正係數 F* 定義",
+        "url": "https://cie.co.at/eilvterm/17-25-115"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3975",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3975,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "照度計量測與校正｜強光方向與極限",
+    "question": "以理想照度計測桌面，光線從法線夾角 60° 射入。換上另一具儀表，軸向校正一致，但其角響應額外衰減，使同角度只讀理想值的 80%。正向參考 800 lx，第二具應讀多少？",
+    "options": [
+      "640 lx",
+      "400 lx",
+      "320 lx",
+      "720 lx"
+    ],
+    "answer": 2,
+    "solution": "理想表在六十度時只收到正向的餘弦投影，即四百勒克斯。實際儀表另在這個方向相對理想減少百分之二十，應將四百再乘零點八，得三百二十勒克斯；兩個作用都要在同一角度條件下納入。",
+    "explanation": "理想表在六十度時只收到正向的餘弦投影，即四百勒克斯。實際儀表另在這個方向相對理想減少百分之二十，應將四百再乘零點八，得三百二十勒克斯；兩個作用都要在同一角度條件下納入。",
+    "optionExplanations": [
+      "只用額外響應乘正向讀值，漏做斜射投影。",
+      "只做投影，漏掉儀表的額外衰減。",
+      "正確：先做幾何投影，再乘偏離理想的儀表響應。",
+      "把兩項的損失按錯誤基準合成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST 技術報告，測光接收器方向響應誤差",
+        "url": "https://www.nist.gov/system/files/documents/pml/div685/grp05/21-Tech_Note_1621.pdf#page=221"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5114",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5114,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜供民眾使用的範圍",
+    "question": "某臺中市屬機關規劃兩間依法設置的廁所，一間供洽公民眾使用，另一間僅內部員工使用。只看市府附設廁所基準第2點，哪一間符合此基準所稱廁所的一般條件？",
+    "options": [
+      "兩者皆因依法應設而當然納入",
+      "僅內部員工使用且依法應設的廁所",
+      "供民眾使用且依法應設的洽公廁所",
+      "兩者均未設在學校，故不適用基準"
+    ],
+    "answer": 2,
+    "solution": "第2點並列依建築技術規則應設及供民眾使用兩項特性，並將場所、類別和管理機關等細目交附表一核對。題示只問一般定義，機關員工專用的廁所欠缺供民眾使用的條件，而不是一見機關建物就全部納入。",
+    "explanation": "第2點並列依建築技術規則應設及供民眾使用兩項特性，並將場所、類別和管理機關等細目交附表一核對。題示只問一般定義，機關員工專用的廁所欠缺供民眾使用的條件，而不是一見機關建物就全部納入。",
+    "optionExplanations": [
+      "是否應設不是唯一條件。",
+      "題示排除洽公民眾，不足以符合定義。",
+      "正確：同時符合使用對象及應設兩項要求。",
+      "市府及所屬各機關也在基準對象，不限學校。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5115",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5115,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜有效通風面積",
+    "question": "臺中市屬機關新建一間民眾廁所，樓地板面積四十八平方公尺。圖上自然通風有效面積二點一平方公尺。只查第3點第二款有效面積，何者正確？",
+    "options": [
+      "已有自然通風圖說，無須核對有效面積",
+      "最低應為二平方公尺，已多零點一平方公尺",
+      "最低應為二點四平方公尺，尚少零點三平方公尺",
+      "最低應為四點八平方公尺，尚少二點七平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第3點第二款對新建廁所的自然通風條件，要求有效通風面積不得小於廁所樓地板面積百分之五。四十八乘零點零五是二點四，現有二點一相差零點三。要核對的是有效面積，不能只確認圖上有寫自然通風。",
+    "explanation": "第3點第二款對新建廁所的自然通風條件，要求有效通風面積不得小於廁所樓地板面積百分之五。四十八乘零點零五是二點四，現有二點一相差零點三。要核對的是有效面積，不能只確認圖上有寫自然通風。",
+    "optionExplanations": [
+      "有自然通風設計不免除面積核對。",
+      "錯把四十八的百分之五當成二。",
+      "正確：計算下限與差額均相符。",
+      "誤用百分之十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5116",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5116,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜引導與位置標誌",
+    "question": "臺中市屬機關新建公眾廁所。設計團隊把位置記在供承辦人保管的竣工圖，現場沒有公眾能看到的指引。就第3點第三款，應怎麼補？",
+    "options": [
+      "只標設備的管線編號即可",
+      "設置明顯位置標示及引導標誌",
+      "以專責人員週檢紀錄替代所有現場指引",
+      "只要備存竣工圖，無須現場標示"
+    ],
+    "answer": 1,
+    "solution": "第3點第三款要求新建廁所設有明顯的位置標示及引導標誌，讓使用者可在場內辨識及找到廁所。竣工資料、管線編號或日後管理紀錄可供行政使用，但都不是專門提供使用民眾尋路或識別廁所的現場標誌。",
+    "explanation": "第3點第三款要求新建廁所設有明顯的位置標示及引導標誌，讓使用者可在場內辨識及找到廁所。竣工資料、管線編號或日後管理紀錄可供行政使用，但都不是專門提供使用民眾尋路或識別廁所的現場標誌。",
+    "optionExplanations": [
+      "管線編號是施工維護辨識。",
+      "正確：位置識別與引導均按要求補足。",
+      "週檢服務維護目的，不能替代引導。",
+      "備查的技術圖不對等於現場指引。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5117",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5117,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜集中使用時的廁間配置",
+    "question": "臺中市屬一公共活動空間的新建廁所已確認屬集中時間使用，擬設三間男性廁間。依現行第4點第一項，未設性別友善廁間時女性廁間最少幾間？",
+    "options": [
+      "十五間",
+      "十八間",
+      "十二間",
+      "九間"
+    ],
+    "answer": 0,
+    "solution": "第4點第一項依是否具有集中時間使用性質訂比例。題目已確認具有這種性質，每一間男性廁間至少五間女性廁間，三乘五為十五；不是不集中時的一比四，也不是每一棟建物或整個園區只計算一次固定間數。",
+    "explanation": "第4點第一項依是否具有集中時間使用性質訂比例。題目已確認具有這種性質，每一間男性廁間至少五間女性廁間，三乘五為十五；不是不集中時的一比四，也不是每一棟建物或整個園區只計算一次固定間數。",
+    "optionExplanations": [
+      "正確：三間按一比五算出十五。",
+      "這是每間六間，不是法定最低數。",
+      "這是按不集中類別的一比四。",
+      "相當於一比三，未達要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5118",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5118,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜坐與蹲的配置比較",
+    "question": "臺中市屬一間新建廁所依圖安排坐式十間、蹲式兩間，並未涉及其他面積或數量規定。僅依第4點第二項，何者恰當？",
+    "options": [
+      "坐式與蹲式為五比一，符合且優先設置坐式",
+      "坐式與蹲式為一比五，以蹲式為優先",
+      "比率為四比一，且未優先設置坐式",
+      "坐式與蹲式雖五比一，但應優先設蹲式"
+    ],
+    "answer": 0,
+    "solution": "十間坐式除以兩間蹲式等於五比一，明確大於四比一。條文同時以優先設置坐式廁間為原則，不能將分母與分子倒置而判為蹲式優先。題目也刻意避免剛好四比一的文字邊界。",
+    "explanation": "十間坐式除以兩間蹲式等於五比一，明確大於四比一。條文同時以優先設置坐式廁間為原則，不能將分母與分子倒置而判為蹲式優先。題目也刻意避免剛好四比一的文字邊界。",
+    "optionExplanations": [
+      "正確：計算順序、結果、優先原則均符合。",
+      "把坐蹲分子與分母顛倒。",
+      "錯算間數比例且忽略坐式居多。",
+      "五比一計算正確，但優先的型式說反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5119",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5119,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜性別友善數量列計",
+    "question": "臺中市屬機關新建、非集中時間使用的附設廁所，設男性二間、女性六間，並另有二間符合第5點的無性別使用限制性別友善廁間。就最低女性廁間數核對，何者正確？",
+    "options": [
+      "友善廁間得計入男性數；女性仍須另做十六間",
+      "友善廁間只作總數統計，女性缺兩間仍不能計入",
+      "此案必須採集中時間一比五，計入後仍至少缺兩間",
+      "友善廁間得計入；六加二等於八，滿足最低數"
+    ],
+    "answer": 3,
+    "solution": "非集中時間的新建廁所依第4點應按一比四核對，兩間男性須八間女性。第5點允許無性別使用限制的性別友善廁間計入這項女性廁間數，所以六間專用加兩間得列計者正好八間，計算無須改採集中使用門檻。",
+    "explanation": "非集中時間的新建廁所依第4點應按一比四核對，兩間男性須八間女性。第5點允許無性別使用限制的性別友善廁間計入這項女性廁間數，所以六間專用加兩間得列計者正好八間，計算無須改採集中使用門檻。",
+    "optionExplanations": [
+      "不能把性別友善數硬性轉入男性分母。",
+      "第5點明文准用於女性間數檢核。",
+      "題設已確認非集中，不可換用一比五。",
+      "正確：正確用女性列計規則與非集中比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5120",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5120,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜既有廁所的改善方案",
+    "question": "臺中某市屬建物既有廁所已達男女一比四設置規模，但基準實施後查明自然通風有效面積不符合第3點第二款；題設屬第6點第一項範圍，應如何處理？",
+    "options": [
+      "等管理機關自願全面重建時才檢查",
+      "直接改套新建規定，不得作分年改善方案",
+      "因已達一比四就不需處理其他缺失",
+      "管理機關訂定改善方案，逐年執行"
+    ],
+    "answer": 3,
+    "solution": "第6點針對基準實施前且已達題示規模的既有廁所，若未符合所列安全、通風或間數要求，責成管理機關訂改善方案並逐年執行。已達一比四不是對其他條件的免除，逐年改善也不是允許只列計畫而不執行。",
+    "explanation": "第6點針對基準實施前且已達題示規模的既有廁所，若未符合所列安全、通風或間數要求，責成管理機關訂改善方案並逐年執行。已達一比四不是對其他條件的免除，逐年改善也不是允許只列計畫而不執行。",
+    "optionExplanations": [
+      "本點有改善責任，不以全面重建為前提。",
+      "忽略既有設施明列的改善途徑。",
+      "間數達標和通風符合是不同問題。",
+      "正確：管理機關與逐年實施程序均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5121",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5121,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜改善前配置調撥",
+    "question": "臺中機關既有廁所具集中時間使用性質，改善方案已排定但尚未執行。依第6點第二項，何項是條文允許的過渡安排？",
+    "options": [
+      "取消改善方案，永久以臨時指引代替",
+      "禁止任何使用安排，直到整批完工",
+      "送會計機關認養後即視同改善已完成",
+      "於正式改善前先採引導或調撥"
+    ],
+    "answer": 3,
+    "solution": "第6點第二項允許具集中使用性質的既有廁所在依前項改善之前，先以引導或調撥因應使用需求。時間條件是正式改善前，臨時管理不能變更前項逐年改善義務，也不表示任何排定的改造工作均可因調撥而撤除。",
+    "explanation": "第6點第二項允許具集中使用性質的既有廁所在依前項改善之前，先以引導或調撥因應使用需求。時間條件是正式改善前，臨時管理不能變更前項逐年改善義務，也不表示任何排定的改造工作均可因調撥而撤除。",
+    "optionExplanations": [
+      "過渡措施不是永久免除改善。",
+      "條文明文留有暫行管理的選擇。",
+      "認養與是否達成改善是兩個問題。",
+      "正確：過渡期得採引導或調撥。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5122",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5122,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜三十日修復與替代",
+    "question": "臺中市屬機關附設廁所的硬體故障，業者告知零件交期超過三十日。依第7點第1項第2款，機關確知無法依限修復時，應採哪項管理？",
+    "options": [
+      "採取其他替代措施，不能只空等零件",
+      "由清潔人員作周檢，即代替故障設備措施",
+      "只要承商沒有責任，即取消修復期限",
+      "只立案登記即可，等零件到場不須替代"
+    ],
+    "answer": 0,
+    "solution": "第7點要求硬體維持正常使用，故障或損壞原則上須在三十日內完成修復。若客觀不能依限完成，條文要求採取其他替代措施，並不是讓無故障設備的要求失效，亦不能用行政登記、契約歸責或檢查表取代。",
+    "explanation": "第7點要求硬體維持正常使用，故障或損壞原則上須在三十日內完成修復。若客觀不能依限完成，條文要求採取其他替代措施，並不是讓無故障設備的要求失效，亦不能用行政登記、契約歸責或檢查表取代。",
+    "optionExplanations": [
+      "正確：符合期限內不能完成時的法定處理。",
+      "週檢與故障替代措施屬不同工作。",
+      "責任歸屬不解除管理機關的義務。",
+      "立案是紀錄，不提供替代措施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5123",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5123,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜清理與自主檢查的頻率",
+    "question": "臺中市屬機關要為附設廁所設清潔及巡查行事表。依第7點，何者正確區分負責角色與紀錄？",
+    "options": [
+      "清潔人員每週清理，專責人員每日查驗而免填表",
+      "清潔人員每日清理，專責人員每週查驗並填紀錄",
+      "清潔人員每日填抽檢表，專責人員每月清理一次",
+      "清潔人員每月集中清理，專責人員只在故障時查驗"
+    ],
+    "answer": 1,
+    "solution": "第7點把每日實際清理與每週自主檢查區分為兩個工作，前者由指派清潔人員執行，後者由專責人員檢查硬體及清潔維護並填寫紀錄表。環保機關不定期的外部檢查也不會代替這些日常安排。",
+    "explanation": "第7點把每日實際清理與每週自主檢查區分為兩個工作，前者由指派清潔人員執行，後者由專責人員檢查硬體及清潔維護並填寫紀錄表。環保機關不定期的外部檢查也不會代替這些日常安排。",
+    "optionExplanations": [
+      "頻率的分工錯置，且法定週檢須紀錄。",
+      "正確：角色、頻率、填表均相配。",
+      "月度實際清理不符合每日清理。",
+      "平時週檢不以發生故障為前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5124",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5124,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜外部檢查與限期改善",
+    "question": "臺中市屬機關的附設廁所發現環境髒亂，依第8點哪一項是外部查核程序？",
+    "options": [
+      "認養團體自行調查，再由其直接作成行政罰",
+      "都發局得不定期檢查，但不得要求限期改善",
+      "環保局只得每年查一次，髒亂時只能先註記",
+      "環保局得不定期檢查並命管理機關限期改善"
+    ],
+    "answer": 3,
+    "solution": "第8點指定環保局可不定期查核環境整潔，遇有髒亂或惡臭等污染情形得命管理機關限期改善。若屆期仍未改善，再依廢棄物清理法相關規定處理；這與管理機關內部每週自主檢查的角色及頻率不同。",
+    "explanation": "第8點指定環保局可不定期查核環境整潔，遇有髒亂或惡臭等污染情形得命管理機關限期改善。若屆期仍未改善，再依廢棄物清理法相關規定處理；這與管理機關內部每週自主檢查的角色及頻率不同。",
+    "optionExplanations": [
+      "認養不是行政稽查或直接裁罰授權。",
+      "把相關主管機關與權限內容弄錯。",
+      "條文無每年一次的排班限制。",
+      "正確：機關、查核時間及改善方式均正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5125",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5125,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜設備品質與使用者回饋",
+    "question": "臺中市屬機關已用感測設備管理附設廁所環境品質，但未建立收集使用者意見的機制。依第9點，何項正確？",
+    "options": [
+      "若具整潔巡檢制度，智慧科技及意見機制都可省略",
+      "需先有認養團體，才能建立滿意度調查機制",
+      "仍應建立滿意度調查機制，不能由感測資料取代",
+      "只要有即時設備數據，即可認定意見調查已完成"
+    ],
+    "answer": 2,
+    "solution": "第9點要求在管理廁所環境品質時導入智慧科技，並建立滿意度調查機制。感測設備可提供物理環境的客觀數值，卻不會自動收集民眾體驗。兩種工具服務不同管理需求，不能以已具前者作為減去後者的依據。",
+    "explanation": "第9點要求在管理廁所環境品質時導入智慧科技，並建立滿意度調查機制。感測設備可提供物理環境的客觀數值，卻不會自動收集民眾體驗。兩種工具服務不同管理需求，不能以已具前者作為減去後者的依據。",
+    "optionExplanations": [
+      "巡檢存在不會免除第9點。",
+      "自願認養與這項要求無隸屬關係。",
+      "正確：智慧科技和滿意度機制同時要求。",
+      "感測值不是民眾滿意度意見。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5126",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5126,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜認養是得採手段",
+    "question": "臺中市屬機關擬引入社會團體協助附設廁所維護。依第10點，關於認養方案何者正確？",
+    "options": [
+      "社會團體宣布認養即可代替機關維護管理",
+      "各機關須一律把廁所交外部認養方可啟用",
+      "管理機關得結合社會資源訂定認養方案",
+      "認養由使用人組成，管理機關不得訂方案"
+    ],
+    "answer": 2,
+    "solution": "第10點使用「得」，表示管理機關可選擇結合社會資源訂定認養方案，而非每一機關依法必須辦理。這種手段是協助維護的治理選項，並不當然讓外部團體接手原本規定的專責人員、清理及定期查驗等管理責任。",
+    "explanation": "第10點使用「得」，表示管理機關可選擇結合社會資源訂定認養方案，而非每一機關依法必須辦理。這種手段是協助維護的治理選項，並不當然讓外部團體接手原本規定的專責人員、清理及定期查驗等管理責任。",
+    "optionExplanations": [
+      "認養不是法定維護責任移轉證明。",
+      "把「得」錯讀成「應」，且無啟用門檻。",
+      "正確：措施有選擇性，主體為管理機關。",
+      "條文正面授權管理機關訂方案。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5127",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5127,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "機關學校附設廁所｜市府持股準用門檻",
+    "question": "某公營事業由臺中市府投資持股正好百分之五十，管理的一處民眾廁所不屬附表一原列場所。依第11點，如何判斷？",
+    "options": [
+      "只能對附表一所列場所準用，表外一律排除",
+      "持股必須過半，剛好百分之五十不能準用",
+      "持股已達門檻，其管理的廁所準用基準",
+      "除非市府獨資，任何投資持股都不算"
+    ],
+    "answer": 2,
+    "solution": "第11點包含市府獨資與其投資持股比例達百分之五十以上的公營事業。在題目設定的非附表一場所，持股正好百分之五十即達門檻，應對其管理的廁所準用。切勿把「達」讀成嚴格大於，也不應只找有無獨資。",
+    "explanation": "第11點包含市府獨資與其投資持股比例達百分之五十以上的公營事業。在題目設定的非附表一場所，持股正好百分之五十即達門檻，應對其管理的廁所準用。切勿把「達」讀成嚴格大於，也不應只找有無獨資。",
+    "optionExplanations": [
+      "題設表外正是判斷準用的情況。",
+      "「達百分之五十以上」並非嚴格超過。",
+      "正確：百分之五十等於最低界線。",
+      "投資持股達門檻也是明定種類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準；114年9月1日府授都建字第11402659841號令修正第四點，政府公報明載自即日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府及所屬各機關學校建築物附設廁所設置及管理維護基準第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004045"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5128",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5128,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜開放與租借空間分類",
+    "question": "臺中市兒童青少年福利服務中心的設施公告要分清一般開放與申請租借。依使用要點第2點，何者正確？",
+    "options": [
+      "二樓禮堂開放使用，六樓會議室及大廳均僅租借",
+      "大廳開放使用，二樓禮堂及六樓會議室提供租借",
+      "大廳和禮堂自由使用，僅六樓會議室提供租借",
+      "大廳提供租借，禮堂及會議室不列開放項目"
+    ],
+    "answer": 1,
+    "solution": "第2點不是把建物中的所有公用空間放在同一種取得方式，而是指定大廳為開放使用，二樓禮堂與六樓會議室為提供租借的場地。設施設在同一中心仍有不同的使用管理入口，不能只以門是否上鎖判斷可否租借。",
+    "explanation": "第2點不是把建物中的所有公用空間放在同一種取得方式，而是指定大廳為開放使用，二樓禮堂與六樓會議室為提供租借的場地。設施設在同一中心仍有不同的使用管理入口，不能只以門是否上鎖判斷可否租借。",
+    "optionExplanations": [
+      "錯認大廳及禮堂，僅會議室吻合。",
+      "正確：三處空間都按條文所列方式分類。",
+      "二樓禮堂不是一般開放空間。",
+      "大廳與兩間租借空間的類型顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5129",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5129,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜活動用途優先與可申請資格",
+    "question": "臺中某民間社團要申請兒青福利中心場地做不涉及營利的活動，承辦稱「只有經社會局核准的公益活動可提出申請」。依第3點何者正確？",
+    "options": [
+      "所有活動一律依先到先審，社會局不得優先",
+      "其他民間社團亦得申請，但保留社會局優先使用權",
+      "非兒少福利用途一律不能提出場地申請",
+      "民間社團繳費後取得比兒少公益活動更高順位"
+    ],
+    "answer": 1,
+    "solution": "第3點對兒少及相關公益活動先設優先使用的方向，再明定其他單位、民間社團仍得提出租用申請，並保留本局優先使用權。得申請不等於排在最優先，也不能因為政策保障特定類型的活動就一概拒絕其他資格。",
+    "explanation": "第3點對兒少及相關公益活動先設優先使用的方向，再明定其他單位、民間社團仍得提出租用申請，並保留本局優先使用權。得申請不等於排在最優先，也不能因為政策保障特定類型的活動就一概拒絕其他資格。",
+    "optionExplanations": [
+      "忽略本局明文優先權。",
+      "正確：區分一般申請資格與優先順位。",
+      "優先並不代表其他申請人全部排除。",
+      "繳費不是取得優先順位的法定原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5130",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5130,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜申請與繳費時間分離",
+    "question": "臺中民間團體已決定租用市兒青福利中心會議室。僅就第4點，哪一組時序符合申請、核准及開始使用的安排？",
+    "options": [
+      "使用前二星期送申請書及計畫，核准後在使用前七日繳費",
+      "中心口頭同意後才補送計畫，使用後七日內繳費",
+      "使用前七日送申請書及計畫，活動當日再繳費",
+      "使用前二星期直接繳費，不須經中心核准"
+    ],
+    "answer": 0,
+    "solution": "依第4點，欲使用場地者須在使用日前二星期提出申請書及活動計畫書，並經中心核准；租借者另須在使用日前七日繳清費用才得使用。申請期限和繳費期限分別管制兩個動作，不可把數字互換，也不能提前繳費就省略核准。",
+    "explanation": "依第4點，欲使用場地者須在使用日前二星期提出申請書及活動計畫書，並經中心核准；租借者另須在使用日前七日繳清費用才得使用。申請期限和繳費期限分別管制兩個動作，不可把數字互換，也不能提前繳費就省略核准。",
+    "optionExplanations": [
+      "正確：申請、核准與付款三項順序一致。",
+      "活動計畫與繳款都須在使用前完成。",
+      "混淆提前七日的繳款與提前二星期的申請。",
+      "付款不能當作核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5131",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5131,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜平日與週末場次",
+    "question": "臺中市兒青福利中心會議室若遇一般非假日週三與週六，團體想要十八時開始借場。就第5點排定的通常場次，何者正確？",
+    "options": [
+      "週三有十八至二十一時場，週六無例行夜間場",
+      "週三無例行夜間場，週六有十八至二十一時場",
+      "週三、週六均有十八至二十一時場",
+      "一般工作日和週末都只能租上午與下午場"
+    ],
+    "answer": 0,
+    "solution": "第5點把週二至週五排為上午、下午及夜間各一場，夜間為十八至二十一時；週六與週日常態只排上午和下午兩場。題目只核對例行時段、不涉及是否已被預訂，故即使是同一會議室，兩天對夜間申請的答案不同。",
+    "explanation": "第5點把週二至週五排為上午、下午及夜間各一場，夜間為十八至二十一時；週六與週日常態只排上午和下午兩場。題目只核對例行時段、不涉及是否已被預訂，故即使是同一會議室，兩天對夜間申請的答案不同。",
+    "optionExplanations": [
+      "正確：週三在星期二至五範圍，週六僅兩場。",
+      "把平日與週末場次倒置。",
+      "週六沒有規定例行夜間場。",
+      "週二至五另有第三場夜間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5132",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5132,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜逾時場次加收",
+    "question": "臺中市兒青福利中心某借用人依允許排程延用，一場原定結束後多用一小時十五分鐘。只問第5點場次加收門檻，何者正確？",
+    "options": [
+      "已超出一小時，應加收一場次費用",
+      "不滿兩小時，依此點不加收場次費",
+      "僅按額外十五分鐘折算較小金額",
+      "按延用八分之一日平均金額收費"
+    ],
+    "answer": 0,
+    "solution": "第5點以場次為計費單位，規定每場超出一小時者加收一個場次。一小時十五分是七十五分鐘，比六十分鐘門檻多十五分鐘，因此適用加收一次。它不是只針對超過後半段的十五分鐘作比例計費。",
+    "explanation": "第5點以場次為計費單位，規定每場超出一小時者加收一個場次。一小時十五分是七十五分鐘，比六十分鐘門檻多十五分鐘，因此適用加收一次。它不是只針對超過後半段的十五分鐘作比例計費。",
+    "optionExplanations": [
+      "正確：七十五分鐘超過六十，增加一場。",
+      "門檻不是兩小時。",
+      "計費單位是場次，而非按分鐘。",
+      "沒有使用八分之一日的計算口徑。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5133",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5133,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜一般兒少非營利優惠",
+    "question": "臺中市兒青福利中心某借用案只符合兒少相關非營利活動，不屬立案公益團體、社會福利機構或政府委補助方案。原場地維護費二千元，依第6點是多少？",
+    "options": [
+      "二千元",
+      "六百元",
+      "四百元",
+      "一千四百元"
+    ],
+    "answer": 1,
+    "solution": "第6點對兒童及青少年相關非營利活動有三折的場地維護費規定。題目刻意排除另兩種二折條件，故以二千乘零點三計為六百元。三折指支付原價百分之三十，不是從原價減去百分之三十，亦不會直接變成免收。",
+    "explanation": "第6點對兒童及青少年相關非營利活動有三折的場地維護費規定。題目刻意排除另兩種二折條件，故以二千乘零點三計為六百元。三折指支付原價百分之三十，不是從原價減去百分之三十，亦不會直接變成免收。",
+    "optionExplanations": [
+      "忽略題目給定的三折優惠條件。",
+      "正確：二千元的百分之三十。",
+      "這是其他身分類別的二折結果。",
+      "把三折誤讀成只減三成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5134",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5134,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜所在地區公所主辦",
+    "question": "臺中市兒青福利中心所在地的區公所，要借場主辦一項活動。只問第7點場地維護費，處置為何？",
+    "options": [
+      "得借用但只能以二折計費",
+      "只能使用三折身分優惠",
+      "凡區公所主辦即須支付原價",
+      "屬得免收場地維護費情形"
+    ],
+    "answer": 3,
+    "solution": "場地使用要點第7點把中心所在地區公所主辦的各項活動列為得免收維護費的情況。這不同於第6點中以二折或三折計算的優惠，也只處理場地維護費，不能由此推論任何其他費用或借用審查一律免除。",
+    "explanation": "場地使用要點第7點把中心所在地區公所主辦的各項活動列為得免收維護費的情況。這不同於第6點中以二折或三折計算的優惠，也只處理場地維護費，不能由此推論任何其他費用或借用審查一律免除。",
+    "optionExplanations": [
+      "不應以另一條二折取代免收規定。",
+      "三折是另一種活動優惠。",
+      "忽略第7點第二款明列身分。",
+      "正確：符合所在地區公所主辦的免收類別。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5135",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5135,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜時間衝突退款例外",
+    "question": "臺中市兒青福利中心原核准並已收取維護費，後來社會局為配合政策須優先使用，與原申請時間衝突。依第8點何者正確？",
+    "options": [
+      "仍一律不退，原借用人未提前三日通知",
+      "只可更改時間，不得依本點視為退款例外",
+      "屬「繳後不退款」的列舉例外",
+      "僅天災才有例外，政策使用不在其內"
+    ],
+    "answer": 2,
+    "solution": "第8點以繳費後無論有無使用原則不退為起點，另列主管機關辦重要活動或配合政策須優先使用而與原時段衝突的退款例外。這一項與申請人特殊事故需提前三日通知是並列事由，不能把後者的時間條件搬過來。",
+    "explanation": "第8點以繳費後無論有無使用原則不退為起點，另列主管機關辦重要活動或配合政策須優先使用而與原時段衝突的退款例外。這一項與申請人特殊事故需提前三日通知是並列事由，不能把後者的時間條件搬過來。",
+    "optionExplanations": [
+      "三日通知屬申請人特殊事故，而非本案。",
+      "排除不退款限制，非只許更改時間。",
+      "正確：主管機關優先使用衝突是所列例外。",
+      "不可抗力不是唯一列舉項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5136",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5136,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜獲准後私自轉讓",
+    "question": "臺中市兒青福利中心一個已核准的場地借用人把相同時段私下轉給其他團體，活動內容雖仍非營利。依第9點，應如何處理？",
+    "options": [
+      "僅活動內容不符時才限制，私下轉讓不在此限",
+      "已核准但私自轉讓者應立即停止使用",
+      "若活動仍不營利，僅需使用後備查",
+      "只要繳足場地費，不影響原核准效力"
+    ],
+    "answer": 1,
+    "solution": "第9點第五款同時列活動項目與申請登記不符，以及私自轉讓他人使用兩種情形。題目明示私下轉讓，已符合後一種，即使接手者的活動仍非營利，也不能借此繼續使用原許可申請人得到的場地。",
+    "explanation": "第9點第五款同時列活動項目與申請登記不符，以及私自轉讓他人使用兩種情形。題目明示私下轉讓，已符合後一種，即使接手者的活動仍非營利，也不能借此繼續使用原許可申請人得到的場地。",
+    "optionExplanations": [
+      "把並列的兩個理由縮為其中一個。",
+      "正確：私下轉讓本身即構成應停用的原因。",
+      "非營利是不同要求，不能免除轉讓限制。",
+      "繳費不能替換核准的申請人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5137",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5137,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜中心設備啟用授權",
+    "question": "臺中市兒青福利中心借用人已核准使用場地，但沒有取得中心同意啟用固定設備。只問第11點，何者正確？",
+    "options": [
+      "場地核准不能代替設備同意，不得擅自啟用",
+      "使用期間自行檢查後便可啟用，不須中心同意",
+      "只要設備沒有毀損，便可事前不經同意自行使用",
+      "支付場地維護費即取得全部設備的啟用權"
+    ],
+    "answer": 0,
+    "solution": "第11點就場地內的各項設施設備另訂使用邊界，未經中心同意不得擅自啟用。批准入場與准許使用設備不是同一層次的許可，使用人即使願意事後賠償，也不能替代事前取得同意的程序。",
+    "explanation": "第11點就場地內的各項設施設備另訂使用邊界，未經中心同意不得擅自啟用。批准入場與准許使用設備不是同一層次的許可，使用人即使願意事後賠償，也不能替代事前取得同意的程序。",
+    "optionExplanations": [
+      "正確：有場地核准仍需另行取得設備同意。",
+      "自行檢查不能取代中心的同意。",
+      "是否發生毀損不決定能否先行啟用。",
+      "場地維護費不代表總括設備使用權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5138",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5138,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜設備缺件與修復責任",
+    "question": "活動結束交還場地時，臺中市兒青福利中心清點發現少了一件配件，且已確認由借用期間遺失。即使該器材事前獲准使用，第11點仍怎麼規定？",
+    "options": [
+      "經中心同意開機後即免維護責任",
+      "可用場地使用費抵充而自動免再處理",
+      "借用人應依市價賠償或修復",
+      "只有明顯破裂才須處理，部件短少不算"
+    ],
+    "answer": 2,
+    "solution": "第11點把未經同意不得啟用，和取得同意後仍應善盡維護分開。設備發生毀損或短少時，由申請使用者依市價賠償或修復；是否准用不改變使用中應注意的保管責任，也不能推定場地維護費已含損失。",
+    "explanation": "第11點把未經同意不得啟用，和取得同意後仍應善盡維護分開。設備發生毀損或短少時，由申請使用者依市價賠償或修復；是否准用不改變使用中應注意的保管責任，也不能推定場地維護費已含損失。",
+    "optionExplanations": [
+      "中心同意不是責任豁免。",
+      "沒有場地費自動抵充的規定。",
+      "正確：短少也是條文要求補償或修復的事實。",
+      "短少與毀損都是規範事由。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5139",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5139,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜海報位置及復原",
+    "question": "臺中市兒青福利中心租借活動想張貼宣傳海報。承辦已給指定位置，借用人打算在活動結束後把海報留給下一場。依第12點，哪項處理正確？",
+    "options": [
+      "指定位置既確定，即可不用許可並留到下次活動",
+      "依法申請許可並在指定位置張貼，使用完即回復原狀",
+      "只須申請張貼，經許可即可自行決定牆面位置",
+      "借用期限內可張貼，期限後僅須自行拍照留存"
+    ],
+    "answer": 1,
+    "solution": "第12點對場地內海報、標語及臨時建物，各要求依法申請許可、依中心指定的地點處理，以及場地使用完畢後回復原狀。取得指定的位置不會取代申請或免除撤場；將海報留給下一場未履行本次回復義務。",
+    "explanation": "第12點對場地內海報、標語及臨時建物，各要求依法申請許可、依中心指定的地點處理，以及場地使用完畢後回復原狀。取得指定的位置不會取代申請或免除撤場；將海報留給下一場未履行本次回復義務。",
+    "optionExplanations": [
+      "缺少許可且不應擅自留置。",
+      "正確：事前許可、指定位置和事後復原都符合。",
+      "雖有許可但地點仍不能任選。",
+      "照片僅能記錄狀態，不等於復原。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5140",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5140,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜場地維護費公共帳務",
+    "question": "臺中市兒青福利中心收到依法應繳的場地維護費，承辦打算只登在內部簿冊、以收入直接購買耗材。依第13點，應怎樣辦理？",
+    "options": [
+      "先扣本次耗材，再將淨額繳交市庫",
+      "只作中心內部登帳，可全數作現場臨時採購",
+      "申請人要求才開收據，其他費用可留由中心統籌",
+      "開立收據予申請使用者，將費用全數解繳市庫"
+    ],
+    "answer": 3,
+    "solution": "第13點明列兩個帳務行為：向申請使用者開立收據，並將收取的場地維護費全數解繳市庫。所謂全數不能改為先行扣成本後的淨額，是否開立收據亦不是看申請人有無特別要求。這不排除另按合法預算辦理耗材。",
+    "explanation": "第13點明列兩個帳務行為：向申請使用者開立收據，並將收取的場地維護費全數解繳市庫。所謂全數不能改為先行扣成本後的淨額，是否開立收據亦不是看申請人有無特別要求。這不排除另按合法預算辦理耗材。",
+    "optionExplanations": [
+      "全數繳庫不准先以當次耗材沖抵。",
+      "內部登帳不能替代收據及繳庫。",
+      "收據不是申請人請求後才須開立。",
+      "正確：兩個程序與繳庫範圍均完整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5141",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5141,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "兒少福利服務中心空間使用｜安寧勸導後未改善",
+    "question": "臺中市兒青福利中心一個已核准活動影響週邊社區安寧，經勸導仍不改善。依第9點第4款，哪項處置適合？",
+    "options": [
+      "只有設備已損壞，才可停止該場使用",
+      "先等原活動結束，不得中止",
+      "只是未來借用的參考，不影響本次",
+      "依要點應立即停止使用"
+    ],
+    "answer": 3,
+    "solution": "第9點第四款對影響週邊安寧並經勸導仍未改善的情形，使用資格本身即受限制；已經核准者亦應立即停止使用。規定看的是安寧影響與勸導未改善兩項事實，不須另外證明設備損壞或等待活動自然結束。",
+    "explanation": "第9點第四款對影響週邊安寧並經勸導仍未改善的情形，使用資格本身即受限制；已經核准者亦應立即停止使用。規定看的是安寧影響與勸導未改善兩項事實，不須另外證明設備損壞或等待活動自然結束。",
+    "optionExplanations": [
+      "設備損害屬不同管理問題。",
+      "不可把立即停止延至活動結束。",
+      "本次使用本身正受該規則限制。",
+      "正確：經勸導仍未改善，已核准也應停用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點；112年10月11日中市社少字第1120142815號函修正，官方現行沿革未另列效力日；不測日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府社會局所屬兒童青少年福利服務中心場地開放使用管理及收費要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000834"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4379",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4379,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "軟木積木原型將上部荷重經木圈梁傳入軟木砌塊。若只知軟木材料具有保溫表現，能否由此確認荷重傳遞方式？",
+    "options": [
+      "不能，因此這些砌塊必無任何結構作用",
+      "可以，軟木標示保溫即表示不承受任何壓力",
+      "須確認圈梁與砌塊的傳力路徑",
+      "可以，低熱傳代表板與塊間均勻傳力"
+    ],
+    "answer": 2,
+    "solution": "熱傳與力學是兩種不同性質。一種材料既可在構造中保溫，也可能經木圈梁及接觸面承受壓力；要確認荷重路徑須查剖面及受力資訊，不能用保溫標示決定它是否承重。",
+    "explanation": "熱傳與力學是兩種不同性質。一種材料既可在構造中保溫，也可能經木圈梁及接觸面承受壓力；要確認荷重路徑須查剖面及受力資訊，不能用保溫標示決定它是否承重。",
+    "optionExplanations": [
+      "沒有力學證據不代表必不承重",
+      "保溫與承壓可以並存",
+      "正確：荷重路徑需有幾何與接觸證據",
+      "熱傳不能決定接觸壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4380",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4380,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜兩支承反力的平衡",
+    "question": "假想的水平木圈梁僅由左右兩組軟木砌塊承托。扣除圈梁自重後，新加的集中荷載造成兩組反力合計增加 18 kN；右組讀值增加 11 kN。左組增加多少？",
+    "options": [
+      "11 kN",
+      "9 kN",
+      "29 kN",
+      "7 kN"
+    ],
+    "answer": 3,
+    "solution": "圈梁已扣除自重，且題設只有兩處承托，所以新增的荷載只能由兩組向上的反力變化共同平衡。用十八扣掉右組十一，得到左組增加七千牛頓；這是整組反力，不能由此推出各塊內的應力。",
+    "explanation": "圈梁已扣除自重，且題設只有兩處承托，所以新增的荷載只能由兩組向上的反力變化共同平衡。用十八扣掉右組十一，得到左組增加七千牛頓；這是整組反力，不能由此推出各塊內的應力。",
+    "optionExplanations": [
+      "把右組讀數誤當成左組。",
+      "平均分配與右組讀到十一的前提不符。",
+      "加總了外力與其中一組反力，不符合平衡式。",
+      "正確：兩組新增反力相加須等於十八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4381",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4381,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "同一條受壓軟木壁頂部沿木圈梁設三處承座訊號。載入初段只有兩側接觸，中間探針尚有空隙；之後中間首次接觸。何者最直接說明整體反應可能分段？",
+    "options": [
+      "有新接觸點開始分攤荷載",
+      "圈梁的材料彈性模數必在該刻跳增",
+      "兩側既有反力在中間接觸後必全歸零",
+      "中間接觸訊號代表兩側位置必已脫開"
+    ],
+    "answer": 0,
+    "solution": "若中間在初期存在間隙便暫不能提供該處正向反力。位移增加後它參與接觸，分載的條件已與原先不同，因而可能產生分段反應；不能把這種邊界改變誤認為材料模數必然突變。",
+    "explanation": "若中間在初期存在間隙便暫不能提供該處正向反力。位移增加後它參與接觸，分載的條件已與原先不同，因而可能產生分段反應；不能把這種邊界改變誤認為材料模數必然突變。",
+    "optionExplanations": [
+      "正確：接觸集合改變可使受力分段",
+      "沒有材料模數量測",
+      "新接觸不表示舊接觸全失去",
+      "沒有兩側脫開的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4382",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4382,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "在木圈梁支承的軟木壁段中，外觀照片看似梁底完全水平。研究要確認圈梁是否跨過缺少接觸的區域，下列哪項最直接？",
+    "options": [
+      "查梁底與各塊頂面的接觸",
+      "確認拍攝相機沒有自動調白平衡",
+      "只核對離支承最遠的屋頂材料",
+      "從木材顏色推定砌塊列反力"
+    ],
+    "answer": 0,
+    "solution": "圈梁外形看起來水平未必表示每一塊都與梁底完整接觸。若要辨識其是否跨越某個尚未接觸的區域，須有各塊頂面與梁底的間距或接觸資料，才能判讀實際承力區域。",
+    "explanation": "圈梁外形看起來水平未必表示每一塊都與梁底完整接觸。若要辨識其是否跨越某個尚未接觸的區域，須有各塊頂面與梁底的間距或接觸資料，才能判讀實際承力區域。",
+    "optionExplanations": [
+      "正確：直接檢查梁底有無接觸",
+      "與材料是否接觸無關",
+      "屋頂材料不給局部支承位置",
+      "色彩不是反力量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4383",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4383,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "測木圈梁到軟木砌塊的交界，壓力標記只在部分表面顯現。若報告以名義完整面積計算平均壓力，如何註明範圍？",
+    "options": [
+      "名義面積可證試件全表面都已接觸",
+      "名義平均一定等於所有接觸位置的同一壓力",
+      "全截面平均，不是局部峰壓",
+      "此值既是平均，故受力面沒有任何高低差"
+    ],
+    "answer": 2,
+    "solution": "名義截面面積是都採同一幾何範圍的比較尺度，不等於實際接觸足跡。當接觸只在一部分表面發生，局部壓力可大於或小於該名義平均，須用可分辨分布的量測補查。",
+    "explanation": "名義截面面積是都採同一幾何範圍的比較尺度，不等於實際接觸足跡。當接觸只在一部分表面發生，局部壓力可大於或小於該名義平均，須用可分辨分布的量測補查。",
+    "optionExplanations": [
+      "影像已顯示未全接觸",
+      "平均不能保證逐點相等",
+      "正確：分清名義平均和真實局部分布",
+      "平均值不排除變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4384",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4384,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜接觸合力的位置",
+    "question": "課堂把木圈梁下的承壓簡化為兩塊區域。左區中心在坐標 0 m，承受 4 kN；右區中心在 0.6 m，承受 8 kN。各區合力視為作用於區中心，兩力同向。合力作用坐標為何？",
+    "options": [
+      "0.30 m",
+      "0.40 m",
+      "0.60 m",
+      "0.20 m"
+    ],
+    "answer": 1,
+    "solution": "合力位置要維持分力對共同原點的力矩總和。右區的力矩是八乘零點六，左區在原點不貢獻力矩；再除以兩區合力十二，結果為零點四公尺。兩區承受的力不同，不應只取兩個中心的幾何中點。",
+    "explanation": "合力位置要維持分力對共同原點的力矩總和。右區的力矩是八乘零點六，左區在原點不貢獻力矩；再除以兩區合力十二，結果為零點四公尺。兩區承受的力不同，不應只取兩個中心的幾何中點。",
+    "optionExplanations": [
+      "零點三是兩中心的幾何中點，沒有按力加權。",
+      "正確：總力矩四點八除以合力十二，得零點四公尺。",
+      "零點六是右區中心，忽略了左區傳力。",
+      "把較小與較大的分區力對調才得到零點二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4385",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4385,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "軟木積木研究圖上有上方木圈梁及下方軟木壁。若模型只將砌塊視為一條均質連續帶，和逐塊接觸模型相比，最直接忽略哪一項？",
+    "options": [
+      "全棟建築可另外有窗戶和外裝",
+      "各塊相鄰接觸面可能有不同開合與位移",
+      "木材和軟木外觀顏色有差別",
+      "材料標示可使用兩種不同字體"
+    ],
+    "answer": 1,
+    "solution": "均質連續帶可以用來表示平均力學反應，但不會自然給出每一道砌塊接觸面在何處發生開合或相對移動。若研究題目要解讀單一接頭，需提高模型細節或使用局部試驗數據。",
+    "explanation": "均質連續帶可以用來表示平均力學反應，但不會自然給出每一道砌塊接觸面在何處發生開合或相對移動。若研究題目要解讀單一接頭，需提高模型細節或使用局部試驗數據。",
+    "optionExplanations": [
+      "與假設忽略的尺度不同",
+      "正確：連續理想化消去離散接頭",
+      "色彩不決定離散接頭",
+      "字體不是物理條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4386",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4386,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜木圈梁與砌塊承壓路徑",
+    "question": "軟木壁與木圈梁的局部承托試驗中，剛性壓頭和可彎曲木圈梁試驗施加了相同總力。是否可把壓頭下讀到的壓縮直接當成木圈梁下每塊縮短？",
+    "options": [
+      "可以，軟木種類相同便共享同一曲線",
+      "可以，相同總力保證各點垂直反力相等",
+      "否，兩種加載方式的分載可能不同",
+      "不能，因此木圈梁試驗的全域反力應必為零"
+    ],
+    "answer": 2,
+    "solution": "剛性壓頭與柔性圈梁可以有不同接觸面形狀及共同變形條件。即使總合力相同，反力在各塊的配置不一定相同，各塊壓縮歷程也未必一致，因此需要量測實際分載狀態。",
+    "explanation": "剛性壓頭與柔性圈梁可以有不同接觸面形狀及共同變形條件。即使總合力相同，反力在各塊的配置不一定相同，各塊壓縮歷程也未必一致，因此需要量測實際分載狀態。",
+    "optionExplanations": [
+      "同材種不代表荷載一樣",
+      "只有總合力才由題目控制",
+      "正確：指出撓曲和分載條件不同",
+      "試驗仍可承受給定外力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4387",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4387,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "軟木小試塊在壓縮時，記錄由兩個表面標記讀出的縮短。堆砌試體下也取得總縮短。哪項差異會使堆砌縮短不能直接由單塊讀值倍乘？",
+    "options": [
+      "砌縫閉合及塊件相容性",
+      "堆砌試體也有軟木材料",
+      "兩組峰值力的顯示字體不一樣",
+      "兩組讀值都使用公制毫米"
+    ],
+    "answer": 0,
+    "solution": "堆砌試體的壓縮可包含多塊材料變形和各道接觸處的閉合或局部擠壓。單塊試驗量得的是指定材料標距的變形，不能自動帶入這些界面效果，需分別觀察材料本身及砌縫相對變形。",
+    "explanation": "堆砌試體的壓縮可包含多塊材料變形和各道接觸處的閉合或局部擠壓。單塊試驗量得的是指定材料標距的變形，不能自動帶入這些界面效果，需分別觀察材料本身及砌縫相對變形。",
+    "optionExplanations": [
+      "正確：指出堆砌額外變形來源",
+      "同材不表示接觸條件一致",
+      "字體與變形機制無關",
+      "同單位不證兩試驗等效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4388",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4388,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "假想一列由兩塊軟木上下堆疊的中心壓縮對照。全列縮短五毫米，兩個塊內標距合計縮短三點三毫米，另校正壓頭接觸貢獻零點四毫米；題設不含其他來源。中間砌縫閉合多少？",
+    "options": [
+      "一點七毫米",
+      "二點一毫米",
+      "八點七毫米",
+      "一點三毫米"
+    ],
+    "answer": 3,
+    "solution": "同一直線上所觀測的總縮短由塊內、壓頭接觸及中間砌縫三項相加。既然總量及前兩項已有獨立量測，餘量就是砌縫閉合。計算時應先使用同一時刻及同一個正向符號。",
+    "explanation": "同一直線上所觀測的總縮短由塊內、壓頭接觸及中間砌縫三項相加。既然總量及前兩項已有獨立量測，餘量就是砌縫閉合。計算時應先使用同一時刻及同一個正向符號。",
+    "optionExplanations": [
+      "漏扣壓頭接觸量",
+      "將壓頭項變成加項",
+      "錯將所有已知變形相加",
+      "正確：五減三點三再減零點四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4389",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4389,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "軟木承壓後卸除外力，剛卸載量到保留壓縮一點二毫米，十分鐘後保留零點八毫米。若問題問這十分鐘的回復量，應如何報告？",
+    "options": [
+      "十分鐘後總回復量只可能為零點八毫米",
+      "十分鐘內相對增加壓縮零點四毫米",
+      "立即卸載到十分鐘後共增加壓縮兩毫米",
+      "同一參考基準下再回復零點四毫米"
+    ],
+    "answer": 3,
+    "solution": "題目給的是兩個時點相對初始的剩餘壓縮。因剩餘量由一點二變小至零點八毫米，表示待測區間內另回復兩者的差。這不是自峰值荷載卸到零力整一過程已回復的總量。",
+    "explanation": "題目給的是兩個時點相對初始的剩餘壓縮。因剩餘量由一點二變小至零點八毫米，表示待測區間內另回復兩者的差。這不是自峰值荷載卸到零力整一過程已回復的總量。",
+    "optionExplanations": [
+      "零點八是後期剩餘量",
+      "符號方向取反",
+      "兩狀態讀值不能相加成增量",
+      "正確：一點二減零點八為回復量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4390",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4390,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "同時對軟木牆段兩個標距做壓縮紀錄，一個跨過一條砌縫，另一個同樣長但完全落在單塊內。若前者縮短較大，可直接寫成何者？",
+    "options": [
+      "兩個標距長度相同便默認縮短量相等",
+      "跨縫區域的平均變形較大，原因仍需分解",
+      "跨縫單塊材料的彈性模數一定較低",
+      "單塊區間無任何壓縮變形"
+    ],
+    "answer": 1,
+    "solution": "相同標距長度便於比較平均變形，但跨縫讀值包含可能的接觸閉合，而單塊讀值只跨材料。差異先按原量測範圍描述，不能不分辨砌縫與材料縮短就反推單塊軟木的彈性模數。",
+    "explanation": "相同標距長度便於比較平均變形，但跨縫讀值包含可能的接觸閉合，而單塊讀值只跨材料。差異先按原量測範圍描述，不能不分辨砌縫與材料縮短就反推單塊軟木的彈性模數。",
+    "optionExplanations": [
+      "等標距不能保證等應變",
+      "正確：支持量測區域的差異，不唯一歸因",
+      "跨縫量不是純材料量",
+      "較小並不等於零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4391",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4391,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "比較兩批軟木砌塊時，一批為原始單塊，另一批利用三塊堆砌。若都在相同名義應力下讀到二毫米壓縮，是否可立即宣稱兩批軟木材料的壓縮應變一樣？",
+    "options": [
+      "先分開標距與砌縫變形",
+      "可以，只要量到的壓縮毫米數一樣",
+      "可以，因施加的名義應力是一樣的",
+      "不可，因此兩批材料應變一定符號相反"
+    ],
+    "answer": 0,
+    "solution": "壓縮位移與壓縮應變不同，後者還需要以適當初始標距作分母。堆砌可能有砌縫額外閉合，故兩種試驗讀到相同位移和名義應力，也不能在沒有同一材料量測範圍的情況下宣稱材料應變一致。",
+    "explanation": "壓縮位移與壓縮應變不同，後者還需要以適當初始標距作分母。堆砌可能有砌縫額外閉合，故兩種試驗讀到相同位移和名義應力，也不能在沒有同一材料量測範圍的情況下宣稱材料應變一致。",
+    "optionExplanations": [
+      "正確：必須比較同定義的材料量",
+      "位移相同不保證應變相同",
+      "應力一致不會消除尺度差別",
+      "不能由資料欠缺推出必反向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4392",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4392,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "教學軟木牆段同一壓縮力下，若已扣掉某道砌縫閉合，材料合計仍縮短二點四毫米；該道砌縫另閉合零點六毫米。以兩者合計作分母，該縫閉合占幾成？",
+    "options": [
+      "二成半",
+      "四成",
+      "一成半",
+      "兩成"
+    ],
+    "answer": 3,
+    "solution": "題目將兩部分的合計變形定為分母。合計三毫米，指定砌縫部分是零點六毫米，因此比例為五分之一。若用材料縮短當分母，問題則變成砌縫相對於材料縮短的比，不是占總量比例。",
+    "explanation": "題目將兩部分的合計變形定為分母。合計三毫米，指定砌縫部分是零點六毫米，因此比例為五分之一。若用材料縮短當分母，問題則變成砌縫相對於材料縮短的比，不是占總量比例。",
+    "optionExplanations": [
+      "用二點四作分母",
+      "比例計算不符所給資料",
+      "另取不明的總量",
+      "正確：零點六除三"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4393",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4393,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "軟木在不同載荷歷程的壓縮曲線，不同試樣均在一階段讀到相同力與相同縮短。可否據此判定兩者卸載後回復也相同？",
+    "options": [
+      "可以，只要兩個試樣的高度相同",
+      "可以，相同力與變形就保證材料已是同一狀態",
+      "單點不能代表回復歷程",
+      "不能，因此可以直接推定一件完全不回復"
+    ],
+    "answer": 2,
+    "solution": "同一力位移點只有當下兩項讀數相同，並未揭示之前負載時間或材料狀態。回復須從卸載及後續讀值來判斷；既不能把同一點當作同一整條曲線，也不能憑資料不足推定完全不回復。",
+    "explanation": "同一力位移點只有當下兩項讀數相同，並未揭示之前負載時間或材料狀態。回復須從卸載及後續讀值來判斷；既不能把同一點當作同一整條曲線，也不能憑資料不足推定完全不回復。",
+    "optionExplanations": [
+      "初始高度不是歷時觀測",
+      "路徑依賴不能由兩數判定",
+      "正確：還欠卸載和時間資訊",
+      "不能從未知推出特定結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4394",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4394,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜材料縮短與堆砌分量",
+    "question": "試驗報告同時公開軟木小塊壓縮及堆疊牆段的兩張曲線。哪一項最有助於讀者判斷兩圖能否並列比較？",
+    "options": [
+      "列出受力區、標距及接觸條件",
+      "把庫存編號印在兩圖相同位置",
+      "只保留兩張圖外觀相同的線條顏色",
+      "把兩圖的橫軸上限設成相同位移"
+    ],
+    "answer": 0,
+    "solution": "不同試驗尺度的力和位移可能由不同支承方式、受力面及量測基準構成。圖面線型或座標上限統一並不足以讓所畫的量成為同一物理量，報告須明確定義測到哪一段及接觸如何配置。",
+    "explanation": "不同試驗尺度的力和位移可能由不同支承方式、受力面及量測基準構成。圖面線型或座標上限統一並不足以讓所畫的量成為同一物理量，報告須明確定義測到哪一段及接觸如何配置。",
+    "optionExplanations": [
+      "正確：有足夠資訊核對物理量",
+      "圖面位置不改變量測方法",
+      "圖形美觀不等於同試驗範圍",
+      "上限相同不能對齊標距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4395",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4395,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "乾砌軟木試驗將兩塊積木的尖凸輪廓在剖面上畫相合，但表面輪廓實測可見局部間隙。用模型試算初始傳力時，下列何者合理？",
+    "options": [
+      "實際接觸不等於名義輪廓",
+      "局部間隙必然使整個界面零反力",
+      "直接把所有畫到的輪廓都視為初始承壓",
+      "只要兩塊厚度相同就不再需要接觸資料"
+    ],
+    "answer": 0,
+    "solution": "幾何圖面表示名義的咬合方式，實際部件因表面偏差可能只在其中一部分先接觸。初始受力分析若忽略此差異，會把未接觸處誤當成可以立即承壓，因此宜保留裝配後的界面證據。",
+    "explanation": "幾何圖面表示名義的咬合方式，實際部件因表面偏差可能只在其中一部分先接觸。初始受力分析若忽略此差異，會把未接觸處誤當成可以立即承壓，因此宜保留裝配後的界面證據。",
+    "optionExplanations": [
+      "正確：圖樣和真實承托是不同資訊",
+      "其他區域仍可先接觸",
+      "不能將所有畫出輪廓視為已接觸",
+      "相同厚度未定義部件相對位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4396",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4396,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "兩軟木塊界面出現的切向反力，試驗甲的法向壓力由上部裝置保持不變，乙同時改變法向壓緊。兩者曲線不同，怎樣寫比較較完整？",
+    "options": [
+      "只要兩件外形一樣就能證明差異全由材種造成",
+      "用兩組峰值平均即可消除法向條件差異",
+      "法向荷載不影響任何接觸反應，故不用存取",
+      "同步比對法向力及切向曲線"
+    ],
+    "answer": 3,
+    "solution": "若接觸界面存在摩擦或因壓緊程度變動，其相對運動和反力可能受法向條件影響。應把切向反應和同步法向資訊分開記錄，待有可比邊界再討論材性差異，不能只憑兩條曲線下結論。",
+    "explanation": "若接觸界面存在摩擦或因壓緊程度變動，其相對運動和反力可能受法向條件影響。應把切向反應和同步法向資訊分開記錄，待有可比邊界再討論材性差異，不能只憑兩條曲線下結論。",
+    "optionExplanations": [
+      "兩件邊界也不相同",
+      "平均不能修正不同載入條件",
+      "忽略接觸及摩擦的條件依賴",
+      "正確：把影響切向反應的法向條件一併保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4397",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4397,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "教學界面試驗在初始法向力下量得初次滑動門檻二點四千牛頓；再將法向力加倍，門檻變三點六千牛頓。以門檻除以當下法向力作表觀比值，第二次是第一次的幾倍？",
+    "options": [
+      "兩倍",
+      "零點七五倍",
+      "一點五倍",
+      "一點三三倍"
+    ],
+    "answer": 1,
+    "solution": "分子與分母在二次條件下都改變，不能只比較門檻力本身。門檻增加至原來的一點五倍，但法向力是兩倍，兩種表觀比值之比為一點五除以二；這不等於任何場合都可用的材料常數。",
+    "explanation": "分子與分母在二次條件下都改變，不能只比較門檻力本身。門檻增加至原來的一點五倍，但法向力是兩倍，兩種表觀比值之比為一點五除以二；這不等於任何場合都可用的材料常數。",
+    "optionExplanations": [
+      "只比法向壓力",
+      "正確：一點五除以二就是零點七五",
+      "只比切向門檻",
+      "顛倒了兩次比值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4398",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4398,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "有齒形軟木砌塊界面試驗觀測到切向反力，機制可能同時包括接觸摩擦與形狀的幾何互鎖。為了辨識幾何貢獻，下列對照何者較有效？",
+    "options": [
+      "同時換材料、輪廓及法向壓力再比峰值",
+      "把有輪廓的切向反力全部當成摩擦力",
+      "只將試塊色澤一致就當作幾何對照",
+      "維持同等法向力，對比有無互鎖"
+    ],
+    "answer": 3,
+    "solution": "要探討輪廓的影響，應使法向條件及可比材料保持一致，只將符合題意的幾何互鎖條件作為主要差異。若其他變數一起改變，峰值差就可能由多種來源共同造成。",
+    "explanation": "要探討輪廓的影響，應使法向條件及可比材料保持一致，只將符合題意的幾何互鎖條件作為主要差異。若其他變數一起改變，峰值差就可能由多種來源共同造成。",
+    "optionExplanations": [
+      "混入多個其他因素",
+      "尚有幾何承托可能",
+      "外觀不控制力學條件",
+      "正確：對照隔離目標變因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4399",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4399,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "相鄰軟木砌塊接觸面以光學方式看到局部離開。根據此單項觀測可確定的是哪一項？",
+    "options": [
+      "整條砌縫同時自兩端到中央完全離開",
+      "只能確定觀測點局部離開",
+      "其他垂直砌縫已同步出現同樣開口",
+      "任何仍在接觸的部分都已失去全部反力"
+    ],
+    "answer": 1,
+    "solution": "接觸局部張開只指出該觀測位置的間距變大。尚未量測的區域可能維持接觸或出現不同程度的變化；若需描述整條砌縫或鄰近接頭，應另有空間範圍足夠的獨立觀測。",
+    "explanation": "接觸局部張開只指出該觀測位置的間距變大。尚未量測的區域可能維持接觸或出現不同程度的變化；若需描述整條砌縫或鄰近接頭，應另有空間範圍足夠的獨立觀測。",
+    "optionExplanations": [
+      "不能由一處推全縫",
+      "正確：符合局部量測的空間界線",
+      "沒有別條砌縫的觀測",
+      "尚接觸區反力不能據此刪除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4400",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4400,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "乾接觸軟木砌塊在卸除剪力時，界面切向位移剩餘零點一毫米，法向壓力仍保持。若要知道這個殘留滑移是否繼續回復，要如何觀察？",
+    "options": [
+      "把裝置的法向縮短直接當成切向回復",
+      "只要切向外力回零就不需看位移",
+      "維持法向力，連續量切向位移",
+      "立即以法向壓力除以零點一毫米判定沒有滑移"
+    ],
+    "answer": 2,
+    "solution": "切向力回到零並不等於切向位置已返回初始。若要判讀是否尚會回復，應在明確維持的法向條件下，用同一界面切向量測持續觀察，保留時間與基準以比較兩個時點。",
+    "explanation": "切向力回到零並不等於切向位置已返回初始。若要判讀是否尚會回復，應在明確維持的法向條件下，用同一界面切向量測持續觀察，保留時間與基準以比較兩個時點。",
+    "optionExplanations": [
+      "兩方向不等同",
+      "零力不代表零位移",
+      "正確：直接確認量測量隨時間的變化",
+      "物理量不同，該商不判斷滑移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4401",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4401,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "同一軟木砌塊在兩組乾接觸試驗，法向力相同，但接觸面的切向方向改變。若要確認接合的方向性，應額外確保何者？",
+    "options": [
+      "用同一塊砌塊的重量代替方向記錄",
+      "紀錄相對於輪廓的推動方向",
+      "把法向載荷相同當作切向反應必相同",
+      "兩組照片必採取同一顏色白平衡"
+    ],
+    "answer": 1,
+    "solution": "砌塊乾接頭的輪廓可以隨方位顯示不同的相互拘束。比較切向方向時，除了控制法向力，也須註明推動方向相對齒形或接觸紋理的方位，否則即使有曲線也難以解讀方向效應。",
+    "explanation": "砌塊乾接頭的輪廓可以隨方位顯示不同的相互拘束。比較切向方向時，除了控制法向力，也須註明推動方向相對齒形或接觸紋理的方位，否則即使有曲線也難以解讀方向效應。",
+    "optionExplanations": [
+      "重量不能記錄施力方位",
+      "正確：保留接觸幾何與載向的對應",
+      "同法向仍可能有切向方向差異",
+      "影像顏色非受力方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4402",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4402,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "承壓軟木砌塊與木圈梁｜乾式接觸與摩擦觀測",
+    "question": "課堂討論假想軟木牆接頭的量測：兩個分開的側推階段在相同峰值滑移，但甲由連續單調位移達到，乙先往返一次再達到。想將兩組末端力差視為磨耗量，需要什麼？",
+    "options": [
+      "力差除以共同滑移即是材料減少厚度",
+      "只要峰值滑移一致就已量得磨耗深度",
+      "控制並另行量測表面磨耗",
+      "在圖上保留力絕對值便能消除歷程差異"
+    ],
+    "answer": 2,
+    "solution": "往返歷程可能改變接觸、材料變形與參考位置，末端力差是多項反應的合成。磨耗是表面材料狀態的改變，需有可對應的表面觀測及明確的控制試驗，不能單用一個力差命名。",
+    "explanation": "往返歷程可能改變接觸、材料變形與參考位置，末端力差是多項反應的合成。磨耗是表面材料狀態的改變，需有可對應的表面觀測及明確的控制試驗，不能單用一個力差命名。",
+    "optionExplanations": [
+      "力除位移的量綱是剛度",
+      "同位移不等於量了厚度",
+      "正確：分開力學訊號與表面磨耗量",
+      "取絕對值不抹除歷程依賴"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wilton 與 Barnett Howland，Cork Construction 建造原型與軟木砌塊研究，Bartlett 原作者報告",
+        "url": "https://www.bartlettdesignresearchfolios.com/media/folio_docs/Design-Research-Wilton-Barnett-Howland-Cork-Construction-04.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
