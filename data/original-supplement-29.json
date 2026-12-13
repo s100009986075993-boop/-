@@ -7626,5 +7626,3933 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5308",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5308,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：供料成對與延長米",
+    "question": "某矮砌牆的 Logan Clay 直段需完整覆蓋 34 英尺。原廠說一個出貨成對坯塊拆開後共可作 4 線性英尺，不計零件或切耗。至少訂幾個成對坯塊？",
+    "options": [
+      "9 個坯塊",
+      "8 個坯塊",
+      "17 個坯塊",
+      "18 個坯塊"
+    ],
+    "answer": 0,
+    "solution": "這個陶土牆帽的包裝坯塊長度不能直接當成可安裝的單根長度，只看兩英尺會把兩片混為一片。按原廠每個成對坯塊拆分後有四英尺的線性用量，三十四除四為八點五，備整件須向上，最少九個才有足夠長度。",
+    "explanation": "這個陶土牆帽的包裝坯塊長度不能直接當成可安裝的單根長度，只看兩英尺會把兩片混為一片。按原廠每個成對坯塊拆分後有四英尺的線性用量，三十四除四為八點五，備整件須向上，最少九個才有足夠長度。",
+    "optionExplanations": [
+      "正確：用每個坯塊的有效供料長度並向上取整",
+      "八個只能提供三十二英尺",
+      "把兩英尺的單片量錯用於計坯塊",
+      "把所供片數當成了成對坯塊數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5309",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5309,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：原廠預劃線判定",
+    "question": "Superior Clay 到料有兩個直段仍按出貨形態連在一起，側邊有整齊對稱的預劃線。箱中沒有明顯裂損。查驗如何判讀？",
+    "options": [
+      "用填縫料蓋住整道預劃線，視為無痕完成品",
+      "應把這兩片完整視為一個成品，原預劃線不需處理",
+      "按預劃位置與文件確認成對出貨",
+      "凡見一道連續預劃線即退整批，因那必為裂縫"
+    ],
+    "answer": 2,
+    "solution": "這一款的直段原廠以相連的兩片出貨，且在應分開的地方預先成形記號，所以有規律的預劃不等於隨機破裂。先按產品包裝與核定樣件辨認，分片後另確認必要的截面與端面；不能在尚未辨識組件時把出廠支承形態當完成品。",
+    "explanation": "這一款的直段原廠以相連的兩片出貨，且在應分開的地方預先成形記號，所以有規律的預劃不等於隨機破裂。先按產品包裝與核定樣件辨認，分片後另確認必要的截面與端面；不能在尚未辨識組件時把出廠支承形態當完成品。",
+    "optionExplanations": [
+      "填除記號不能代替辨認零件",
+      "成對出貨仍需分成可使用主件",
+      "正確：同時辨認成對交貨與工廠預劃特徵",
+      "預製劃線不能一律列為破損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠玻化陶土牆帽及附件施工說明",
+        "url": "https://superiorclay.com/other-clay-products/wall-coping/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5310",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5310,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：實體套口的放樣方向",
+    "question": "Logan Clay 套口式牆帽用在沿長度緩下的矮牆。樣段的各塊帽都能嵌入，但套口朝高處。依原廠方向要求，哪個判定正確？",
+    "options": [
+      "隔一塊就反轉套口，可增加兩側外觀對稱",
+      "套口應朝上坡，這樣雨水先進入接點再排",
+      "套口朝向只看牆的兩個側面，不需順長向坡",
+      "套口應朝下坡，檢查排樣方向"
+    ],
+    "answer": 3,
+    "solution": "在有長向坡度的牆頂，手冊把套口安排朝下坡，是為避免流下來的水迎著套口進接點。帽型能互嵌也只能證明尺寸可合，不證明它朝對了方向；應沿牆高低核對整排，相對有坡或沒坡的牆不能用同一箭頭記錄。",
+    "explanation": "在有長向坡度的牆頂，手冊把套口安排朝下坡，是為避免流下來的水迎著套口進接點。帽型能互嵌也只能證明尺寸可合，不證明它朝對了方向；應沿牆高低核對整排，相對有坡或沒坡的牆不能用同一箭頭記錄。",
+    "optionExplanations": [
+      "交互倒置會製造迎水接點",
+      "與原廠的防迎水方向相反",
+      "牆側面不決定沿牆長的朝向",
+      "正確：符合坡牆套口方向的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5311",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5311,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：出廠端件不是直段縮尺",
+    "question": "Superior Clay 直線矮牆在入口前終止，設計要求以原廠閉口端型收頭。採購只列整批直段，說裁短就有端件外觀。怎麼查最合適？",
+    "options": [
+      "以直件截下的短料可一律替代原廠端件",
+      "任何一件轉角可翻過來充當閉口端件",
+      "用同線米計算補滿直料，端部件數不需記",
+      "另核原廠端件，不以裁短件取代"
+    ],
+    "answer": 3,
+    "solution": "原廠把直段、起始、端件與轉角件分開提供，在需要之處應對應專用末端。直件裁短只改變平面長度，還未證明截面封閉、外露面造型或接合方向等同於指定端件。進場應逐個檢查端件數量與節點，不以總長就發料。",
+    "explanation": "原廠把直段、起始、端件與轉角件分開提供，在需要之處應對應專用末端。直件裁短只改變平面長度，還未證明截面封閉、外露面造型或接合方向等同於指定端件。進場應逐個檢查端件數量與節點，不以總長就發料。",
+    "optionExplanations": [
+      "能裁短不等於有正確端面",
+      "轉角形狀與閉口末端的用途不等同",
+      "線米不能算出指定特殊件是否齊",
+      "正確：分開核對成形端件和一般直料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠玻化陶土牆帽及附件施工說明",
+        "url": "https://superiorclay.com/other-clay-products/wall-coping/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5312",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5312,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：不同型號標稱大寬",
+    "question": "選單指定 Superior Clay 原廠 18 英吋級的已列常規形狀，不做訂製。目錄另有 Camelback、Streamline、Single Slant。哪個選擇能繼續核對？",
+    "options": [
+      "Single Slant 依同材質即具有全部目錄尺寸",
+      "Camelback 按所有形狀都供 18 英吋來訂",
+      "Streamline 把 13 英吋件現場延伸至 18 英吋",
+      "Double Slant 按 18 英吋列項核對實物"
+    ],
+    "answer": 3,
+    "solution": "原廠列的常見寬度對各形狀有九與十三英吋兩級，另對 Double Slant 單獨增加十八英吋。型式數量和可訂尺寸並不是矩陣裡所有組合都成立，採購應以交集核定型號，不能拿一款的加寬供貨當成本系列的通用供應。",
+    "explanation": "原廠列的常見寬度對各形狀有九與十三英吋兩級，另對 Double Slant 單獨增加十八英吋。型式數量和可訂尺寸並不是矩陣裡所有組合都成立，採購應以交集核定型號，不能拿一款的加寬供貨當成本系列的通用供應。",
+    "optionExplanations": [
+      "共同材質不代表有相同尺寸列項",
+      "原廠沒說所有形狀都有十八英吋",
+      "現場延伸不是原廠常規成品",
+      "正確：十八英吋列項限定到這一形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠玻化陶土牆帽及附件施工說明",
+        "url": "https://superiorclay.com/other-clay-products/wall-coping/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5313",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5313,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：釉色裝飾不可替代構造",
+    "question": "Logan Clay 的矮牆帽收貨有上釉款和無釉款，工班提議上釉款的接點可省原核定收面，理由是釉面提高本系統耐候。依該廠資料應怎麼看？",
+    "options": [
+      "釉色差異不能支持免做接點",
+      "上釉件應另靠自身釉面，取代接點完整性查驗",
+      "無釉就不算玻化陶土，須另加一層金屬帽",
+      "只查釉面連續性，實際接點有缺口可以不處理"
+    ],
+    "answer": 0,
+    "solution": "Logan 資料明說釉層不增加此玻化陶土牆帽的一般耐久或耐候性。帽體表面外觀與已裝接點是否完整是不同項目，不能因材料表層有釉就讓砂漿接點的驗收失效；無釉亦不等於不經玻化處理。",
+    "explanation": "Logan 資料明說釉層不增加此玻化陶土牆帽的一般耐久或耐候性。帽體表面外觀與已裝接點是否完整是不同項目，不能因材料表層有釉就讓砂漿接點的驗收失效；無釉亦不等於不經玻化處理。",
+    "optionExplanations": [
+      "正確：釉面狀態不是原接點做法的替代證據",
+      "把材料外觀當作接點功能",
+      "錯把是否施釉視為是否玻化",
+      "漏掉原廠要求的實際接點查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5314",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5314,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：套口方向對件",
+    "question": "Superior Streamline 牆帽的兩個段件已對好牆中線，卻將兩片相同凹口端互碰。要使此系列的成形套接成立，應核對哪個界面？",
+    "options": [
+      "兩件尾部對尾壓緊，抵掉原先設計的凹槽",
+      "兩件凹口完全相同，即可視為一個完整插接",
+      "一件尾部插入形與另一件的對應凹槽相配",
+      "把兩端都切平，再算為原廠的互搭構造"
+    ],
+    "answer": 2,
+    "solution": "本系列的接合是成形的尾插片與配合的槽口作互搭，不是兩個同形端面只相碰。全排中心線位置正確，只代表兩段對上原有牆體軸線，尚未證明接頭截面能互嵌；材料安裝方向和配件形狀都要從端部實物查到。",
+    "explanation": "本系列的接合是成形的尾插片與配合的槽口作互搭，不是兩個同形端面只相碰。全排中心線位置正確，只代表兩段對上原有牆體軸線，尚未證明接頭截面能互嵌；材料安裝方向和配件形狀都要從端部實物查到。",
+    "optionExplanations": [
+      "兩尾互壓也少了接受尾片的槽",
+      "兩凹口沒有原設計的插入端",
+      "正確：符合公尾與對口凹槽的形狀對應",
+      "切平會消掉指定的重疊幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠玻化陶土牆帽及附件施工說明",
+        "url": "https://superiorclay.com/other-clay-products/wall-coping/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5315",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5315,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：Périgord 牆厚配品",
+    "question": "按 Tuilerie Lambert Périgord 原廠建議牆厚配品，矮牆實厚 200 mm。只比較資料的建議牆厚，現貨 280、330、600 mm 哪個列項直接相符？",
+    "options": [
+      "280 與 600 mm 款皆相符",
+      "330 mm 款",
+      "600 mm 款",
+      "280 mm 款"
+    ],
+    "answer": 1,
+    "solution": "此產品頁分開列有產品自身尺寸及適用牆厚，兩欄不能望文視為同一數字。三百三十毫米款對應零點二公尺牆，兩百八十毫米款對應零點一五公尺，六百毫米款所列條件是大於零點二公尺，嚴格比較時不把等於混入大於。",
+    "explanation": "此產品頁分開列有產品自身尺寸及適用牆厚，兩欄不能望文視為同一數字。三百三十毫米款對應零點二公尺牆，兩百八十毫米款對應零點一五公尺，六百毫米款所列條件是大於零點二公尺，嚴格比較時不把等於混入大於。",
+    "optionExplanations": [
+      "兩個不同條件都不是等於二百毫米的列項",
+      "正確：原廠列項的建議牆厚正是二百毫米",
+      "原廠對這款標示大於二百毫米",
+      "此款對應一百五十毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert Périgord 原廠陶土低牆壓頂",
+        "url": "https://en.tuilerielambert.fr/page/49/couvre-mur-perigord.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5316",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5316,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：訂貨形狀分流",
+    "question": "Superior Clay 低矮牆帽圖中，同一名義寬度有左轉角和右轉角。材料員已知需 12 左、8 右，清單只填「轉角 20」。哪個補項最能降低送錯？",
+    "options": [
+      "維持 20 不分向，現場轉動各件即可混配",
+      "只把兩型加重後算成總棧板重量，不記件數",
+      "一律訂 20 右，左轉角改由直段兩片填補",
+      "左右分列，保留寬度與直段長度"
+    ],
+    "answer": 3,
+    "solution": "原廠型錄的計量同時要線米、寬度、左右手角件與起端和末端資料，總件數不是手性的替代。角配件即使名義寬一致，接入方向不同仍會影響形面及端部相合；應按實際圖面逐方向列數，讓供貨與現場點收都能追溯。",
+    "explanation": "原廠型錄的計量同時要線米、寬度、左右手角件與起端和末端資料，總件數不是手性的替代。角配件即使名義寬一致，接入方向不同仍會影響形面及端部相合；應按實際圖面逐方向列數，讓供貨與現場點收都能追溯。",
+    "optionExplanations": [
+      "旋轉不必然保留正面及接合方向",
+      "重量不能反推出應有的左右數量",
+      "擅改左轉角做法不符核准圖",
+      "正確：符合原廠按左右分類的訂貨方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠玻化牆帽斷面及訂貨型錄",
+        "url": "https://superiorclay.com/wp-content/uploads/2021/05/Superior-Clay-Wall-Coping-Brochure-21.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5317",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5317,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：有釉樣板送審欄",
+    "question": "Superior Clay 的參考規格要求燒釉 Camelback 樣品。採購送了一張印刷釉色色卡，另附一張直頭照片，沒有實體胎土。要補哪一種樣品，資料才相符？",
+    "options": [
+      "一張平面色票加尺寸紙，毋須接觸實際質地",
+      "一塊四乘四英吋實物，能辨胎土、釉色和質地",
+      "一塊同尺寸無釉料，單看胎土就可批准燒釉面",
+      "一片現場塗色水泥板，顏色接近可當原樣品"
+    ],
+    "answer": 1,
+    "solution": "參考規格將有釉與無釉的樣品都列為實體，但有釉件要同時呈現胎土及面釉的顏色與質地。印刷色卡或一般照片可用於初選，難取代陶質表面、基材與釉面搭在一起的確認，供貨驗收才能拿批准件作比較。",
+    "explanation": "參考規格將有釉與無釉的樣品都列為實體，但有釉件要同時呈現胎土及面釉的顏色與質地。印刷色卡或一般照片可用於初選，難取代陶質表面、基材與釉面搭在一起的確認，供貨驗收才能拿批准件作比較。",
+    "optionExplanations": [
+      "色票無法代表燒成品實體組合",
+      "正確：與所列尺寸及材質表面特徵一致",
+      "缺少要核定的釉與其質地",
+      "其他基材塗色不代表此件胎釉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5318",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5318,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：送審斷面尺寸鏈",
+    "question": "Superior Clay 矮牆帽送審只有產品品名與正面彩色照，現場要核對是否包得住牆厚。依參考規格，最直接需要補何種文件？",
+    "options": [
+      "更近拍攝的一張相同顏色正面照",
+      "一張訂貨清單只記總線米和箱數",
+      "可核對各向尺寸的原廠產品圖",
+      "同廠其他帽型的照片不附尺寸即可"
+    ],
+    "answer": 2,
+    "solution": "圖面送審項要求製造商資料包含可辨認牆帽設計和整體尺寸的圖，而非僅有色樣或品名。低牆能否被罩到仍要分辨外廓和內部開口，只有照片沒有尺寸基準，就不能把實際砌牆量測與產品正確地放在同一尺寸鏈內核對。",
+    "explanation": "圖面送審項要求製造商資料包含可辨認牆帽設計和整體尺寸的圖，而非僅有色樣或品名。低牆能否被罩到仍要分辨外廓和內部開口，只有照片沒有尺寸基準，就不能把實際砌牆量測與產品正確地放在同一尺寸鏈內核對。",
+    "optionExplanations": [
+      "照片較清楚卻依然未給比例與尺寸",
+      "線米及箱數未提供剖面介面",
+      "正確：為現場斷面比對提供可量尺寸",
+      "別的帽型不能代替本件的幾何證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5319",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5319,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：驗貨書面時限",
+    "question": "本案採 Superior Clay 參考規格的 72 小時交貨檢查窗。週二 14:00 收貨，疑似到場缺角。最遲必須在何時的窗口內書面反映，且發現應立即通知？",
+    "options": [
+      "週四 14:00 前",
+      "週五 14:00 前",
+      "週五 18:00 前",
+      "下週一 14:00 前"
+    ],
+    "answer": 1,
+    "solution": "參考規格把檢查時窗從收貨起算，任何不符發現需即時書面告知賣方，不能把通知拖到時窗之後。七十二小時就是完整三天，週二下午二時起至週五同時刻；這是特定規格記錄的時窗，不是所有陶土材料都一律適用。",
+    "explanation": "參考規格把檢查時窗從收貨起算，任何不符發現需即時書面告知賣方，不能把通知拖到時窗之後。七十二小時就是完整三天，週二下午二時起至週五同時刻；這是特定規格記錄的時窗，不是所有陶土材料都一律適用。",
+    "optionExplanations": [
+      "只經過四十八小時",
+      "正確：從收貨時刻加滿三天",
+      "比七十二小時界線又晚四小時",
+      "把小時換成工作週而非連續時間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5320",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5320,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：棧板存放姿態",
+    "question": "採 Superior Clay 參考規格的低牆帽到貨後兩週才施作，倉管想拆包後兩個棧板上下疊放，稱可增加防潮。哪種作法相符？",
+    "options": [
+      "保留原包裝及棧板原立向，不堆疊",
+      "將原包未開即平放地上，不必查地面是否平整",
+      "先拆掉原材包覆，再將未用棧板上下相壓",
+      "只在上層加防雨袋，棧板可傾斜疊成一高垛"
+    ],
+    "answer": 0,
+    "solution": "原廠規格對工地保管分別要求原包裝保留到待用時、棧板保持放置姿態不可疊放、支承面穩固平順且避免天候污染。用疊高聲稱防潮並不能抵消另一條限制，也不能只留一個防護做法就忽略其餘。",
+    "explanation": "原廠規格對工地保管分別要求原包裝保留到待用時、棧板保持放置姿態不可疊放、支承面穩固平順且避免天候污染。用疊高聲稱防潮並不能抵消另一條限制，也不能只留一個防護做法就忽略其餘。",
+    "optionExplanations": [
+      "正確：包裝、棧板及地面條件都符合",
+      "保持包裝不會取消支承面的要求",
+      "違反保包裝及不疊放兩項",
+      "雨袋不會使傾斜或層疊合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5321",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5321,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：尺寸公差按方向計",
+    "question": "本案僅採 Superior Clay 參考規格中相對指定尺寸的 ±5% 作這批幾何檢查，某件指定 240×100 mm，實測 250×106 mm。哪項記錄正確？",
+    "options": [
+      "兩方向都合格，因為絕對差相加未達 20 mm",
+      "240 方向合格，100 方向超過上限 1 mm",
+      "240 方向不合，100 方向合格",
+      "兩方向都不合，任一個尺寸超差會改變另一讀值"
+    ],
+    "answer": 1,
+    "solution": "百分比公差應各自套到該方向的指定尺寸，不能拿兩個方向的公差做平均。二百四十的上限為二百五十二，二百五十不超過；一百毫米的上限是一百零五，實測一百零六多一毫米。整件需處置也不會把第一個實測值改為超差。",
+    "explanation": "百分比公差應各自套到該方向的指定尺寸，不能拿兩個方向的公差做平均。二百四十的上限為二百五十二，二百五十不超過；一百毫米的上限是一百零五，實測一百零六多一毫米。整件需處置也不會把第一個實測值改為超差。",
+    "optionExplanations": [
+      "合計偏差不是來源所列的逐向要求",
+      "正確：按各方向分配不同的百分比界線",
+      "兩個方向判定完全顛倒",
+      "整件不放行與各向度量測結果是不同層級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5322",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5322,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：觀看面分界",
+    "question": "依 Superior Clay 參考規格做出廠面目視查驗時，工班只從上方看屋帽頂，而低牆側邊的凸滴線與弧形側面也會外露。哪項改法才完整？",
+    "options": [
+      "把所有完工外露面列入檢查",
+      "只把頂面看清，側面都是構造件可免視檢",
+      "全改為隱蔽底面優先，頂面以黏著遮住",
+      "只量尺寸可取代露面外觀，崩角不再另列"
+    ],
+    "answer": 0,
+    "solution": "原廠參考格式所說的是成品安裝後會露出的面，不只製造時看起來像正面的頂板。低牆可以從側邊被看見，應依該規格的目視條件檢查所有指定可見面是否有影響外觀的崩缺或起泡，尺寸測量則另列證據。",
+    "explanation": "原廠參考格式所說的是成品安裝後會露出的面，不只製造時看起來像正面的頂板。低牆可以從側邊被看見，應依該規格的目視條件檢查所有指定可見面是否有影響外觀的崩缺或起泡，尺寸測量則另列證據。",
+    "optionExplanations": [
+      "正確：對應裝好後的實際可見範圍",
+      "可外露側面也在本項範圍內",
+      "底部隱蔽與露面檢驗不是同一項",
+      "尺寸數值沒有證明表面未崩缺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Superior Clay 原廠 Camelback 牆帽參考規格 SECTION 04220",
+        "url": "https://superiorclay.com/wp-content/uploads/2020/06/Coping-spec.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5323",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5323,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：配對包箱不是混向零購",
+    "question": "Logan 9 英吋 Streamline 角件整箱 60 片，配為 30 左、30 右。已知現場需 31 左與 27 右，僅准買整箱且不混料。最低整箱數？",
+    "options": [
+      "4 箱",
+      "1 箱",
+      "3 箱",
+      "2 箱"
+    ],
+    "answer": 3,
+    "solution": "應先對左右件各驗總供應，不能只看需要五十八片少於一箱六十片。一箱左件只有三十，仍比需要少一，而右件會多三；兩箱才能各供六十片，同時滿足不同方向需求。餘件是否調撥是另外的物料安排，不改變本題最少整箱數。",
+    "explanation": "應先對左右件各驗總供應，不能只看需要五十八片少於一箱六十片。一箱左件只有三十，仍比需要少一，而右件會多三；兩箱才能各供六十片，同時滿足不同方向需求。餘件是否調撥是另外的物料安排，不改變本題最少整箱數。",
+    "optionExplanations": [
+      "可滿足但不是最低箱數",
+      "總件夠但左件短一片",
+      "可滿足卻多買一箱",
+      "正確：左件的需求先限制整箱數為二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5324",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5324,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：有坡導尺查驗",
+    "question": "Lambert Périgord 核定的外排導尺必須滿最小 15% 坡。兩支樣板各量測相同水平行程 200 mm：一處落差 29 mm，另一處 31 mm。只按此數值核對，如何記錄？",
+    "options": [
+      "兩樣板皆不達，必須能達 35 mm 落差",
+      "29 mm 達標，31 mm 因太陡不合這個最低值",
+      "兩樣板皆達，兩落差合計平均剛好達標",
+      "29 mm 樣板未達，31 mm 樣板達標"
+    ],
+    "answer": 3,
+    "solution": "文件的十五百分點為每支該處實際坡的最低值，不是兩處坡度平均。二百毫米水平段要有三十毫米升降差；二十九少一，三十一多一。此答案僅檢討導尺的幾何設定，並不單以坡值核可低牆其他排水或支承情形。",
+    "explanation": "文件的十五百分點為每支該處實際坡的最低值，不是兩處坡度平均。二百毫米水平段要有三十毫米升降差；二十九少一，三十一多一。此答案僅檢討導尺的幾何設定，並不單以坡值核可低牆其他排水或支承情形。",
+    "optionExplanations": [
+      "三十五並非本件指定最低差",
+      "最低值不會因多一毫米判未達",
+      "另一處較大不能補掉局部不足",
+      "正確：各處與三十毫米界線比較後分判"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert Périgord 原廠陶土低牆壓頂",
+        "url": "https://en.tuilerielambert.fr/page/49/couvre-mur-perigord.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5325",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5325,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：收面留小空腔",
+    "question": "Périgord 以原廠局部座墊及導尺就位後，工班擬將下部所有空隙灌死以追求實心外觀。原廠最後動作應如何理解？",
+    "options": [
+      "先拆取全部座墊，再以薄封一層把洞完全藏住",
+      "將每個接觸間留空，不需要原廠所列的座墊",
+      "整條下方完全灌滿，確保通氣可以由帽體釉面完成",
+      "外緣收面，按指引保留帽下通氣"
+    ],
+    "answer": 3,
+    "solution": "此型原廠收邊次序雖有拆除導尺後修收下部的程序，但同一步也要求保留小空間以通氣。支承與填滿所有空間不能混成同一概念。圖面應保有指定座墊與下方留空的關係，不能以全實心外觀任意改變工法。",
+    "explanation": "此型原廠收邊次序雖有拆除導尺後修收下部的程序，但同一步也要求保留小空間以通氣。支承與填滿所有空間不能混成同一概念。圖面應保有指定座墊與下方留空的關係，不能以全實心外觀任意改變工法。",
+    "optionExplanations": [
+      "拆座墊加全封不是該工序的調整",
+      "留空不等於取消承接部位",
+      "全灌滿恰好破壞指定空間且釉面非通氣",
+      "正確：同時保留接觸支承和產品指定的通氣空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert Périgord 原廠陶土低牆壓頂",
+        "url": "https://en.tuilerielambert.fr/page/49/couvre-mur-perigord.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5326",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5326,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：座墊列數的工程量",
+    "question": "Périgord 試牆按核准圖每一側第 0 點起、每 180 mm 一點，直到 900 mm 端點也設一點。照原廠示意簷帽前後側設兩列，兩列合計多少點？",
+    "options": [
+      "5 點",
+      "12 點",
+      "6 點",
+      "10 點"
+    ],
+    "answer": 1,
+    "solution": "九百除以一百八十為五個間隔，但兩端都有點，所以每列實際是六點。Lambert 示意在矮牆前後各有一列，依題設不合併即為十二點。估算間距的數目不能直接當成安裝點的數目，也不能把作業圖中的前後兩列合計以前後只設一列計。",
+    "explanation": "九百除以一百八十為五個間隔，但兩端都有點，所以每列實際是六點。Lambert 示意在矮牆前後各有一列，依題設不合併即為十二點。估算間距的數目不能直接當成安裝點的數目，也不能把作業圖中的前後兩列合計以前後只設一列計。",
+    "optionExplanations": [
+      "只計一列的間隔，雙重漏算",
+      "正確：每列六點再乘兩列",
+      "只計一列而未乘前後兩列",
+      "以五個區間誤作每列五點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert 原廠陶土牆帽施工剖面 2025",
+        "url": "https://en.tuilerielambert.fr/img/file/fiches_2025/MISE_EN_OEUVRE_COUVRES_MUR.PDF"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5327",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5327,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：單片上限檢核",
+    "question": "本案明定以 Périgord 官網標示的 ±2 mm 檢查 330 mm 方向。現場挑三片分別量 328、331、333 mm。哪個判讀正確？",
+    "options": [
+      "前兩片通過此項，333 mm 那片超出 1 mm",
+      "328 不通過，其餘兩片通過",
+      "全部通過，三片平均值未超上限即可",
+      "只有 331 通過，兩端都不能等於極限"
+    ],
+    "answer": 0,
+    "solution": "本題使用的是原廠網頁列的尺寸量差界線，三百三十毫米正負二形成含端值的區間三百二十八至三百三十二。前三個量測中的前兩片落在區間，而三百三十三超上限一毫米；平均值落在範圍內也不能代替單件檢查。",
+    "explanation": "本題使用的是原廠網頁列的尺寸量差界線，三百三十毫米正負二形成含端值的區間三百二十八至三百三十二。前三個量測中的前兩片落在區間，而三百三十三超上限一毫米；平均值落在範圍內也不能代替單件檢查。",
+    "optionExplanations": [
+      "正確：逐片比較範圍，最後一片超界一毫米",
+      "上下限讀反，三百二十八包含在區間",
+      "平均不代表每片都在容許範圍",
+      "正負二的兩端也是允許值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert Périgord 原廠陶土低牆壓頂",
+        "url": "https://en.tuilerielambert.fr/page/49/couvre-mur-perigord.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5328",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5328,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：棧板整倍數與規格",
+    "question": "Périgord 工程用 600 mm 款，現場需 321 片，材料商只供完整原棧板且不跨款混出。按技術表列每棧板 160 片，最少訂多少？",
+    "options": [
+      "3 棧板",
+      "1 棧板",
+      "2 棧板",
+      "4 棧板"
+    ],
+    "answer": 0,
+    "solution": "這個件數必須套用所選六百毫米款的包裝規格，不可拿同系列較短產品每棧板的片數代算。每板一百六十，兩板最多三百二十而比需求少一片，且無法補購散片，故須下單三板。是否可回收餘量不影響本題最低整板計算。",
+    "explanation": "這個件數必須套用所選六百毫米款的包裝規格，不可拿同系列較短產品每棧板的片數代算。每板一百六十，兩板最多三百二十而比需求少一片，且無法補購散片，故須下單三板。是否可回收餘量不影響本題最低整板計算。",
+    "optionExplanations": [
+      "正確：三百二十一除一百六十須向上至三",
+      "一板遠低於需求",
+      "兩板正好比需求少一片",
+      "可達需求但不是最少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tuilerie Lambert Périgord 原廠 2026 技術頁",
+        "url": "https://en.tuilerielambert.fr/img/file/fiches_2026/COUVRE%20MUR%20MODELE%20PERIGORD_0726.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5329",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5329,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：末端長度配料不是單片毛長",
+    "question": "Logan 9 英吋 Camelback 直段每棧板核列 112 英尺，9 英吋 Double Slant 每棧板 96 英尺。設計有兩列各 100 英尺，分別採一種，兩種材料各一板已到。哪段必須先安排補料？",
+    "options": [
+      "Double Slant 欠 4 英尺，Camelback 仍餘 12",
+      "兩段皆夠，合計 208 超過 200",
+      "Camelback 欠 4 英尺，Double Slant 餘 12",
+      "兩段皆欠，因兩種尺寸都是 9 英吋"
+    ],
+    "answer": 0,
+    "solution": "同標稱寬的兩個型式每板供貨量並不相同，且成形輪廓不能任意互補。依型錄對各列所需一百英尺分別扣減，Camelback 的一百一十二尚餘十二；Double Slant 的九十六還差四。兩板合計就算足夠也不能補掉錯型的短料。",
+    "explanation": "同標稱寬的兩個型式每板供貨量並不相同，且成形輪廓不能任意互補。依型錄對各列所需一百英尺分別扣減，Camelback 的一百一十二尚餘十二；Double Slant 的九十六還差四。兩板合計就算足夠也不能補掉錯型的短料。",
+    "optionExplanations": [
+      "正確：分系統核算供料得到十二與負四",
+      "總量足不能用不同斷面互補",
+      "把棧板供料量分配錯型",
+      "名義寬不決定每板長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5330",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5330,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：兩系統細節孔槽不能通用",
+    "question": "施工標準化會議擬將 Logan 套口及 Lambert Périgord 低牆帽的任何凹處一律填滿作共同標準。按兩家文件要如何改？",
+    "options": [
+      "Logan 的接點留空通氣，Lambert 的下方全部填實",
+      "兩產品均只留空即可，套口與帽下均不處理",
+      "Logan 套口依指南填實；Lambert 帽下留通氣",
+      "兩產品均用相同封料填滿，不需辨認空間功能"
+    ],
+    "answer": 2,
+    "solution": "比較的不是黏土材料名稱，而是兩個不同位置的孔槽用途。Logan 吩咐套接縫內完整填塞，Lambert 這款在帽下卻留小通氣空間。一張標準表應標出產品、接點及留空位置，才能避免把一個要求搬到另一個本來有相反功能的孔隙。",
+    "explanation": "比較的不是黏土材料名稱，而是兩個不同位置的孔槽用途。Logan 吩咐套接縫內完整填塞，Lambert 這款在帽下卻留小通氣空間。一張標準表應標出產品、接點及留空位置，才能避免把一個要求搬到另一個本來有相反功能的孔隙。",
+    "optionExplanations": [
+      "把兩個位置的規定對調",
+      "取消 Logan 套口填塞的指定工作",
+      "正確：相同材質下仍按各個界面所需處理",
+      "消除 Lambert 的帽下通氣區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Logan Clay 原廠陶土牆帽施工與尺寸表",
+        "url": "https://loganclaymasonry.com/wall-copings/"
+      },
+      {
+        "title": "Tuilerie Lambert Périgord 原廠陶土低牆壓頂",
+        "url": "https://en.tuilerielambert.fr/page/49/couvre-mur-perigord.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5331",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5331,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：瓷質砂漿界面層",
+    "question": "Castle 瓷質牆帽原廠列了砂漿及自家牆帽黏著材兩法。現場已確定按砂漿法送審，工序圖只畫瓷帽直接碰砂漿。依說明須補註哪項？",
+    "options": [
+      "只把過渡層刷在日後的填縫表面，背面不用",
+      "砂漿法仍須畫出瓷帽背面的黏結層",
+      "兩種施工法都可直接省略過渡層，差異只在顏色",
+      "把過渡層改塗在成品頂面，貼合面仍維持裸露"
+    ],
+    "answer": 1,
+    "solution": "這一瓷質產品允許兩種經核定做法，而在採砂漿時原廠另列瓷帽背面的黏結過渡層。若採其自家黏著材可以有另一條施工流程，但那不代表既選砂漿法便可取消背部介面；送審須標出所選方法、所在表面與材料文件。",
+    "explanation": "這一瓷質產品允許兩種經核定做法，而在採砂漿時原廠另列瓷帽背面的黏結過渡層。若採其自家黏著材可以有另一條施工流程，但那不代表既選砂漿法便可取消背部介面；送審須標出所選方法、所在表面與材料文件。",
+    "optionExplanations": [
+      "填縫料所在位置無法代替背面過渡",
+      "正確：保留砂漿法所列的背部接合界面",
+      "錯將某一法的例外擴大為所有方法",
+      "過渡層位置錯到外露頂面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Castle Porcelain Coping 原廠兩種安裝方法",
+        "url": "https://www.castlecomposites.co.uk/wp-content/uploads/2019/09/Porcelain-Coping-Installation-Methods.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5332",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5332,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：基面起伏與方法擇別",
+    "question": "Castle 本案的低牆頂已有顯著起伏，只在檢討瓷帽兩種已列的施作方式，不討論其他結構問題。原廠的適用選擇提醒是什麼？",
+    "options": [
+      "基面是否平順只影響最後釉色，不影響方法",
+      "讓瓷帽直接乾放，砂漿及黏著材都不在此兩法",
+      "基面起伏大時，先評估砂漿找平",
+      "基面起伏越大越適用自家黏著材薄層直接跨越"
+    ],
+    "answer": 2,
+    "solution": "原廠把自家牆帽黏著材列為適合相當平整的基面，而較大起伏交由接近其砂漿法的界面思考。方法選擇不能只看班組手邊有什麼材料；若底面有高低，應先核對其程度和核准工序，不以薄層填滿假定可忽略尺寸控制。",
+    "explanation": "原廠把自家牆帽黏著材列為適合相當平整的基面，而較大起伏交由接近其砂漿法的界面思考。方法選擇不能只看班組手邊有什麼材料；若底面有高低，應先核對其程度和核准工序，不以薄層填滿假定可忽略尺寸控制。",
+    "optionExplanations": [
+      "基面是方法決策的明列條件",
+      "乾放未出現在所列的兩個方法",
+      "正確：符合原廠依牆面起伏區分的建議",
+      "將黏著法的平順前提反向理解"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Castle Porcelain Coping 原廠兩種安裝方法",
+        "url": "https://www.castlecomposites.co.uk/wp-content/uploads/2019/09/Porcelain-Coping-Installation-Methods.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5333",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5333,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：後成形邊線分面",
+    "question": "Castle 瓷質牆帽成品愈看愈接近，但圓邊一側有原廠提到的細微加工線。牆上各件朝向應怎麼記錄？",
+    "options": [
+      "只要牆帽同色便在全部外露邊打磨到線消失",
+      "工廠已說可有線，所以完工不需看哪些邊朝主視面",
+      "試排核對兩個長邊，統一可視方向",
+      "每片隨機翻面，因細線出現在哪邊無須管理"
+    ],
+    "answer": 2,
+    "solution": "廠商指出瓷帽圓邊是後加工，一側可能留有細線，並提醒就位時盡量相配。這不代表隨機朝外或自行再磨都合規，較合理的是先在可逆的試排階段辨識視面，再使相鄰片外觀方向依核准樣板相稱。",
+    "explanation": "廠商指出瓷帽圓邊是後加工，一側可能留有細線，並提醒就位時盡量相配。這不代表隨機朝外或自行再磨都合規，較合理的是先在可逆的試排階段辨識視面，再使相鄰片外觀方向依核准樣板相稱。",
+    "optionExplanations": [
+      "再磨可能改變已製成的外觀",
+      "可有細線不等於可忽略對邊一致",
+      "正確：把原廠明列的邊緣差異加入試排",
+      "隨機方向會使連續的視面不一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Castle Composites 原廠低牆用瓷質壓頂規格",
+        "url": "https://www.castlecomposites.co.uk/product/porcelain-coping-stones/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5334",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5334,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：接合料污染露面",
+    "question": "Castle 以砂漿法施工時，背面過渡材料已有一點沾到帽體可見頂面。依原廠說明，最適當的查驗節點？",
+    "options": [
+      "蓋臨時保護紙即可，直到使用後才辨污點",
+      "把同樣材料抹滿可見面，讓污染色差統一",
+      "逐塊查沾污，未凝結就清理",
+      "等全部凝結後才做清單，均以刮硬表處理"
+    ],
+    "answer": 2,
+    "solution": "施工說明提醒過渡材料應留在瓷件背面，並要在鋪放每片時確認可見面的痕跡、趁未凝結處理。這個時點能在接頭還看得見且污染未硬化時完成，引用此步驟不能當作允許抹上整個可見面，或拖到養護過程後才檢驗。",
+    "explanation": "施工說明提醒過渡材料應留在瓷件背面，並要在鋪放每片時確認可見面的痕跡、趁未凝結處理。這個時點能在接頭還看得見且污染未硬化時完成，引用此步驟不能當作允許抹上整個可見面，或拖到養護過程後才檢驗。",
+    "optionExplanations": [
+      "保護紙可能藏污但不移除污點",
+      "增加污染面積與原廠目的相反",
+      "正確：符合逐片檢查及凝結前清理",
+      "把源頭控制錯放到材料硬化後"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Castle Porcelain Coping 原廠兩種安裝方法",
+        "url": "https://www.castlecomposites.co.uk/wp-content/uploads/2019/09/Porcelain-Coping-Installation-Methods.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5335",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5335,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "低矮砌牆陶質壓頂：試驗子件與完成界面",
+    "question": "Castle 瓷質牆帽原廠單片材料報表列吸水率小於 0.10%。有人想據此把完工低牆接點的濕痕列為無需查驗。依證據範圍如何回覆？",
+    "options": [
+      "吸水率低即證明牆帽搭口無縫，可取消接點檢查",
+      "單片吸水率不能代替成品接點查驗",
+      "整體濕痕必由縫料配方引起，只需改縫料不必觀察",
+      "把吸水上限改填成牆帽縫寬的百分比，直接算允差"
+    ],
+    "answer": 1,
+    "solution": "原廠的吸水率資料描述的是受測瓷質片材，不是包含座漿、邊角、接縫與牆體的完成組合。材料吸水少不能排除在交界出現局部濕痕，應按核准詳圖查明實際接點狀態和標記位置，再以證據判定來源，而非跳到取消檢查或擅改用料。",
+    "explanation": "原廠的吸水率資料描述的是受測瓷質片材，不是包含座漿、邊角、接縫與牆體的完成組合。材料吸水少不能排除在交界出現局部濕痕，應按核准詳圖查明實際接點狀態和標記位置，再以證據判定來源，而非跳到取消檢查或擅改用料。",
+    "optionExplanations": [
+      "測試沒有涵蓋中心接點的施工成果",
+      "正確：正確區分原廠試驗材料和現場組裝界面",
+      "未查證就指定材料原因不屬可靠診斷",
+      "吸水百分率不能當作幾何公差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Castle 瓷質牆帽原廠材料數據表",
+        "url": "https://www.castlecomposites.co.uk/wp-content/uploads/2019/08/Porcelain-Coping-Data-Sheet.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4036",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4036,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜反轉循環的室內效果",
+    "question": "空氣源熱泵原在供暖，監測確認它短暫切入逆循環除霜。若不另假設有輔助熱源，此時應如何解讀室內側？",
+    "options": [
+      "除霜只增加室內風量，不改熱流方向",
+      "兩側都繼續原供暖，不影響有效供熱",
+      "原供暖會中斷，可能出現負供熱",
+      "改送更多暖氣，室外盤管靠冰點下降融霜"
+    ],
+    "answer": 2,
+    "solution": "逆循環除霜把原本的冷媒熱運輸方向短暫反轉，重點是向結霜的室外換熱盤管供熱。設備仍耗電，但室內側不一定仍有暖氣，某些區段甚至從室內取熱。實測分析應以室內淨熱量為準，並獨立確認輔助加熱有沒有同時投入。",
+    "explanation": "逆循環除霜把原本的冷媒熱運輸方向短暫反轉，重點是向結霜的室外換熱盤管供熱。設備仍耗電，但室內側不一定仍有暖氣，某些區段甚至從室內取熱。實測分析應以室內淨熱量為準，並獨立確認輔助加熱有沒有同時投入。",
+    "optionExplanations": [
+      "改變室內風量本身不能說明逆循環的熱流。",
+      "兩個換熱端的角色不能都保持原模式。",
+      "正確：短時反轉讓室外盤管得熱，室內供熱不是原狀。",
+      "除霜不是靠增加室內供熱或改冰點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4037",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4037,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜帶符號的週期供熱",
+    "question": "某教學資料以入室為正：一次完整供暖加除霜觀察窗，正常供熱 12.0 kWh，除霜期間向室內取 0.6 kWh；整窗耗電 3.8 kWh。系統整窗的供暖 COP 為何？",
+    "options": [
+      "3.16",
+      "3.00",
+      "0.33",
+      "3.32"
+    ],
+    "answer": 1,
+    "solution": "先跨整個時間窗按同一正方向累加熱量：負的零點六須從十二扣掉，得到十一點四千瓦時。再用這個淨輸出除該窗總耗電三點八，得三點零。把負段忽略或加成正值，會高估這次含除霜的現場供暖表現。",
+    "explanation": "先跨整個時間窗按同一正方向累加熱量：負的零點六須從十二扣掉，得到十一點四千瓦時。再用這個淨輸出除該窗總耗電三點八，得三點零。把負段忽略或加成正值，會高估這次含除霜的現場供暖表現。",
+    "optionExplanations": [
+      "以十二直接除，漏計取熱。",
+      "正確：淨熱十一點四除耗電三點八。",
+      "把 COP 的分子分母顛倒。",
+      "把除霜取出的熱誤算成供入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4038",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4038,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜跨時段不可平均 COP",
+    "question": "同一熱泵兩段供暖資料的 COP 分別為 4.0 和 2.0，對應耗電量分別為 1 和 3 kWh。用兩段的總熱量與總電量求合併 COP，結果如何？",
+    "options": [
+      "3.5",
+      "6.0",
+      "2.5",
+      "3.0"
+    ],
+    "answer": 2,
+    "solution": "熱量應分別由各段耗電乘以各自 COP 還原，所以兩段輸出為四和六千瓦時，合計十。耗電合計四，合併 COP 為二點五。分別算好的 COP 可以用電量當權重，但若直接平均，就是假設兩段電量相同，和題設不符。",
+    "explanation": "熱量應分別由各段耗電乘以各自 COP 還原，所以兩段輸出為四和六千瓦時，合計十。耗電合計四，合併 COP 為二點五。分別算好的 COP 可以用電量當權重，但若直接平均，就是假設兩段電量相同，和題設不符。",
+    "optionExplanations": [
+      "不是只把高 COP 那段給較大權重。",
+      "不能直接把已算的比值相加。",
+      "正確：十除以四得二點五。",
+      "兩段簡單平均忽略投入不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4039",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4039,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜輔助熱源的量表邊界",
+    "question": "除霜期間確知電阻輔助加熱器也啟動。編報告時，分子採含輔助熱的室內淨供熱，分母卻只讀壓縮機及風機的耗電。此系統 COP 應怎麼修正？",
+    "options": [
+      "分母補入輔助加熱耗電",
+      "保留原口徑，稱為完整系統 COP",
+      "把除霜熱量與電量整段一起刪掉",
+      "分子再加一次輔助供熱"
+    ],
+    "answer": 0,
+    "solution": "若聲稱評估完整系統，分子和分母要包住同一套設備及同一時段。既然室內熱量已包含輔助裝置送入的熱，電量也要包含該裝置的耗電；否則同一項熱只增加成效、不列成本，計出的數字不是完整系統效率。",
+    "explanation": "若聲稱評估完整系統，分子和分母要包住同一套設備及同一時段。既然室內熱量已包含輔助裝置送入的熱，電量也要包含該裝置的耗電；否則同一項熱只增加成效、不列成本，計出的數字不是完整系統效率。",
+    "optionExplanations": [
+      "正確：統一分子和分母的設備邊界。",
+      "名稱改成完整不會補回缺失用電。",
+      "刪除除霜就不能代表原完整週期。",
+      "已有的供熱不能再加一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4040",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4040,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜基準室外條件不能只有乾球",
+    "question": "兩次試驗室外乾球溫度同為 2°C，但甲的露點較低、乙接近飽和。其他紀錄尚未整理。能否只以乾球相同認定兩者結霜風險一定相同？",
+    "options": [
+      "不能，濕度與盤管表面狀態也相關",
+      "可以，只要兩次都沒有量到室外降雨",
+      "不能，因乾球只在夏季才有物理意義",
+      "可以，乾球一樣就保證各面含水量一樣"
+    ],
+    "answer": 0,
+    "solution": "結霜涉及空氣中水分與盤管表面溫度，而不是室外乾球溫度的單一函數。同乾球下，露點或其他含濕資訊不同就意味可供沉積的水分可能不同；還須核對盤管狀態和工況，不能直接把兩次觀察視為同一結霜負荷。",
+    "explanation": "結霜涉及空氣中水分與盤管表面溫度，而不是室外乾球溫度的單一函數。同乾球下，露點或其他含濕資訊不同就意味可供沉積的水分可能不同；還須核對盤管狀態和工況，不能直接把兩次觀察視為同一結霜負荷。",
+    "optionExplanations": [
+      "正確：有水分條件及冷表面，才可合理比較。",
+      "水分可由空氣而來，沒有降雨不等於不會結霜。",
+      "乾球在不同季節都能描述空氣溫度。",
+      "同乾球可以有不同露點與含濕量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4041",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4041,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜觀測窗的完整性",
+    "question": "實驗報告從除霜前一分鐘開始，於逆循環停止時立刻截斷；但設備幾分鐘後才恢復原出風供熱。若題目要比較「事件及恢復對供熱的影響」，宜怎麼取資料？",
+    "options": [
+      "用第一筆供暖量乘整段時數",
+      "把恢復段也納入並統一起迄定義",
+      "回復段視為下一次無關測試",
+      "只取開關閥動作當下的最大電流"
+    ],
+    "answer": 1,
+    "solution": "控制狀態切回供暖，不代表同一時刻出風熱量已回到此前的運轉水準。若目的包括恢復期，就用有定義的起點與回復終點納入平穩前的資料；兩台設備需使用一致規則並交代是否另有輔助熱，所得事件數據才可比較。",
+    "explanation": "控制狀態切回供暖，不代表同一時刻出風熱量已回到此前的運轉水準。若目的包括恢復期，就用有定義的起點與回復終點納入平穩前的資料；兩台設備需使用一致規則並交代是否另有輔助熱，所得事件數據才可比較。",
+    "optionExplanations": [
+      "不能假設暫態與首筆輸出相同。",
+      "正確：事件後的短期恢復屬本題觀測範圍。",
+      "這會漏掉題目明確要求的效應。",
+      "電流單點沒有提供恢復期熱量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4042",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4042,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜功率段換成電量",
+    "question": "某除霜模擬時段的總輸入維持 2.4 kW，持續 7.5 分鐘；之後電表另記輔助裝置單獨使用 0.12 kWh，兩段不重疊。總電量是多少？",
+    "options": [
+      "18.12 kWh",
+      "0.30 kWh",
+      "0.12 kWh",
+      "0.42 kWh"
+    ],
+    "answer": 3,
+    "solution": "功率要乘以小時才會換成千瓦時。七點五分鐘除六十為零點一二五小時，乘二點四得到零點三零千瓦時，再加上已用相同單位標示、且不重疊的零點一二，總共零點四二千瓦時。不能直接以分鐘乘千瓦後就當千瓦時。",
+    "explanation": "功率要乘以小時才會換成千瓦時。七點五分鐘除六十為零點一二五小時，乘二點四得到零點三零千瓦時，再加上已用相同單位標示、且不重疊的零點一二，總共零點四二千瓦時。不能直接以分鐘乘千瓦後就當千瓦時。",
+    "optionExplanations": [
+      "把分鐘直接乘功率，漏換時間單位。",
+      "只算到除霜段本身。",
+      "只採用了輔助段讀值。",
+      "正確：零點三零加零點一二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4043",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4043,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜事件率的時間分母",
+    "question": "甲機在 20 小時壓縮機供暖運轉期間有 5 次除霜，乙機在 10 小時類似運轉期間有 4 次。只比較每壓縮機供暖運轉小時的事件頻率，哪一項正確？",
+    "options": [
+      "乙較高，甲 0.25、乙 0.40 次／時",
+      "甲較高，因五次比四次多",
+      "甲較高，甲 4、乙 2.5 次／時",
+      "兩機相同，都是每小時 0.30 次"
+    ],
+    "answer": 0,
+    "solution": "原始次數沒有除以比較的暴露時間：甲除以二十得到每小時四分之一，乙除以十得到每小時零點四。事件率較高的是乙，不能單看總次數。這還不能推出乙全年總能耗較高，因為事件長度、能耗與現場環境尚未一起比較。",
+    "explanation": "原始次數沒有除以比較的暴露時間：甲除以二十得到每小時四分之一，乙除以十得到每小時零點四。事件率較高的是乙，不能單看總次數。這還不能推出乙全年總能耗較高，因為事件長度、能耗與現場環境尚未一起比較。",
+    "optionExplanations": [
+      "正確：按相同定義用事件數除實際運轉小時。",
+      "比較總次數忽略了運轉時間相差一倍。",
+      "四和二點五是小時除次數，不是次數除小時。",
+      "兩個分母各自不同，算出的比率不相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4044",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4044,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜相同頻率不同每次電量",
+    "question": "兩套設備的除霜事件率都是每壓縮機供暖小時 0.5 次。若甲每次耗電 0.26 kWh，乙是 0.18 kWh，且這些電量定義相同。平均每個供暖運轉小時，甲的除霜輸入比乙多多少？",
+    "options": [
+      "0.08 kWh",
+      "0.50 kWh",
+      "0.22 kWh",
+      "0.04 kWh"
+    ],
+    "answer": 3,
+    "solution": "以每次電量乘每小時平均事件數，可得到這個運轉小時歸屬的電量。兩機每次相差零點零八千瓦時，乘同一個每小時零點五次，平均每供暖運轉小時差零點零四。事件率相同只描述次數，不會讓每小時電量自動相同。",
+    "explanation": "以每次電量乘每小時平均事件數，可得到這個運轉小時歸屬的電量。兩機每次相差零點零八千瓦時，乘同一個每小時零點五次，平均每供暖運轉小時差零點零四。事件率相同只描述次數，不會讓每小時電量自動相同。",
+    "optionExplanations": [
+      "這是每次差，不是每運轉小時差。",
+      "零點五是事件率，不是電量。",
+      "把兩機一小時的平均總量加在一起。",
+      "正確：每次差乘每小時次數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4045",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4045,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜兩處探頭的熱輸出符號",
+    "question": "室內空氣量測以送風溫度減回風溫度表示溫升；除霜點位送風 17°C、回風 21°C，且有正向風量。忽略其他熱源時，能說明哪項？",
+    "options": [
+      "溫差為 −4 K，但供熱必為正",
+      "溫差為零，因設備仍然耗電",
+      "空氣溫差為 −4 K，室內側顯熱供應為負",
+      "溫差為 +4 K，室內側顯熱供應為正"
+    ],
+    "answer": 2,
+    "solution": "按題目選定的正方向與測點，十七減二十一為負四開爾文。當空氣確實沿原風向流過，並只討論題定顯熱，風量和熱容為正，因此熱量傳遞的符號跟著溫差為負。設備有電力輸入不代表當時仍把熱輸送到室內。",
+    "explanation": "按題目選定的正方向與測點，十七減二十一為負四開爾文。當空氣確實沿原風向流過，並只討論題定顯熱，風量和熱容為正，因此熱量傳遞的符號跟著溫差為負。設備有電力輸入不代表當時仍把熱輸送到室內。",
+    "optionExplanations": [
+      "忽略正風量與溫差的乘積符號。",
+      "耗電不限於產生正的室內熱量。",
+      "正確：先確認測點順序，再以同一方向解讀熱量。",
+      "將送風與回風錯置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4046",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4046,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜採樣間隔與短時事件",
+    "question": "一套供暖紀錄每 15 分鐘只留平均電功率，想辨認常小於 5 分鐘的逆循環事件起止。另一套保留原始 5 秒資料及送回風溫度。哪套較適合這次工作？",
+    "options": [
+      "只用整季電表，不必讀細資料",
+      "兩套都能確定事件的同一秒起點",
+      "十五分鐘平均，因時距愈長定位愈準",
+      "五秒資料，可和同步溫度交叉判讀"
+    ],
+    "answer": 3,
+    "solution": "短於平均區段的事件可能和前後供暖混在同一筆資料裡，平均量不能可靠還原發生的確切位置。保留較高時間解析度和同步的不同量測，可用來區別除霜、一般壓縮機操作與其他用電。五秒仍表示可用時間格距，並非無誤差定位。",
+    "explanation": "短於平均區段的事件可能和前後供暖混在同一筆資料裡，平均量不能可靠還原發生的確切位置。保留較高時間解析度和同步的不同量測，可用來區別除霜、一般壓縮機操作與其他用電。五秒仍表示可用時間格距，並非無誤差定位。",
+    "optionExplanations": [
+      "整季電量更不含個別事件的時序。",
+      "較粗資料本身沒有同秒起止資訊。",
+      "較粗的區段把信號混在平均值。",
+      "正確：保留短事件的時序及輔助證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      },
+      {
+        "title": "PNNL 寒冷氣候熱泵現地量測原始報告",
+        "url": "https://www.pnnl.gov/publications/performance-results-doe-cold-climate-heat-pump-challenge-field-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4047",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4047,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜功率尖峰的錯誤標記",
+    "question": "一台風管式熱泵記錄到電功率突然升高，其他通道還沒比對。維護員把所有這種尖峰都標記成逆循環除霜，較好的修正為何？",
+    "options": [
+      "把每次峰值除以戶數即得除霜狀態",
+      "改只看月耗電，就能對回每次尖峰",
+      "核對送回風或其他狀態，區別輔助加熱",
+      "電功率有峰就已足以分辨所有運轉模式"
+    ],
+    "answer": 2,
+    "solution": "功率跳升只是設備狀態改變的線索，可能也來自輔助加熱器、壓縮機調速或其他模式。實際場測以電力與空氣側測點的時間變化配合判斷；如無足夠資訊，應留作未分類的事件，不據一項量測直接替控制器命名。",
+    "explanation": "功率跳升只是設備狀態改變的線索，可能也來自輔助加熱器、壓縮機調速或其他模式。實際場測以電力與空氣側測點的時間變化配合判斷；如無足夠資訊，應留作未分類的事件，不據一項量測直接替控制器命名。",
+    "optionExplanations": [
+      "分母增加戶數不能提供模式資訊。",
+      "月累積值失去了個別事件時序。",
+      "正確：不同模式可有相似功率形狀，須搭配其他量測。",
+      "單一信號不足以唯一區分各模式。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      },
+      {
+        "title": "PNNL 寒冷氣候熱泵現地量測原始報告",
+        "url": "https://www.pnnl.gov/publications/performance-results-doe-cold-climate-heat-pump-challenge-field-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4048",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4048,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜同時啟動的輔助熱",
+    "question": "室外見盤管正在除霜，室內風管送風仍比回風暖。若本機允許輔助電阻在除霜期間投入，單看正溫升能否否定正在除霜？",
+    "options": [
+      "可以，正溫升只能由正常壓縮機供暖",
+      "不能，輔助加熱可維持淨正供熱",
+      "不能，因為溫升與空氣熱量完全無關",
+      "可以，逆循環時所有室內熱源必停機"
+    ],
+    "answer": 1,
+    "solution": "送回風正溫差表示整個測點邊界上的空氣有淨加熱，在已知有風量的前提下，不能將它單獨歸因於壓縮機。若室內電阻補熱與除霜並行，它可以抵銷逆循環的室內取熱，甚至讓淨出風仍暖。因此應查分路用電和設備狀態。",
+    "explanation": "送回風正溫差表示整個測點邊界上的空氣有淨加熱，在已知有風量的前提下，不能將它單獨歸因於壓縮機。若室內電阻補熱與除霜並行，它可以抵銷逆循環的室內取熱，甚至讓淨出風仍暖。因此應查分路用電和設備狀態。",
+    "optionExplanations": [
+      "把整體溫升錯認成壓縮機單獨輸出。",
+      "正確：同時存在的補熱和逆循環可疊加。",
+      "有風量時，溫升可用於空氣側顯熱判讀。",
+      "題設允許兩者並行，不能假定切掉補熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4049",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4049,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜條件分層與樣本數",
+    "question": "一份實測報告把寒冷乾燥的三天和較潮濕的十天放在同一欄，直接據結果比較兩機除霜事件率。要減少外氣條件差造成的誤判，宜怎麼調整？",
+    "options": [
+      "保留日曆天平均，忽略各日外氣與運轉時長",
+      "把兩機的除霜次數都除以十三",
+      "合計兩機總次數後再平均分給兩台",
+      "按可比外氣區間分層，另報各層暴露時間"
+    ],
+    "answer": 3,
+    "solution": "除霜事件出現的機會隨溫濕環境和壓縮機有效運轉時間改變。以可比的條件分層，寫出各機在這些條件中實際有多少運轉時間或樣本，就能看出比較的基礎強弱。沒有足夠重疊的區間應保留限制，而不是硬排順序。",
+    "explanation": "除霜事件出現的機會隨溫濕環境和壓縮機有效運轉時間改變。以可比的條件分層，寫出各機在這些條件中實際有多少運轉時間或樣本，就能看出比較的基礎強弱。沒有足夠重疊的區間應保留限制，而不是硬排順序。",
+    "optionExplanations": [
+      "平均跨不同條件仍可能混淆。",
+      "共同日曆天數不等於兩機可比較時數。",
+      "平均分配會抹去每台的真實紀錄。",
+      "正確：分層及暴露時間能避免不同環境直接混比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4050",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4050,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜時鐘偏移的假順序",
+    "question": "測試專員發現電表時鐘比風溫記錄器快 45 秒，事件期間兩套資料各採 5 秒。想用它解釋「用電先升，其後才降風溫」。第一步為何？",
+    "options": [
+      "把風溫序列每筆一律向後 5 秒",
+      "以共同時間基準校正再判斷先後",
+      "因採樣皆為五秒可直接逐欄對齊",
+      "取兩套資料各自的整日平均去推先後"
+    ],
+    "answer": 1,
+    "solution": "資料取樣間隔相同，不代表兩台儀器使用同一時鐘。已知四十五秒偏移比單一樣本格距大，若不先依可靠基準對齊，有可能把同步事件誤判成先後或反過來。保留校正紀錄和原資料，才能判斷剩下的差是否由物理過程引起。",
+    "explanation": "資料取樣間隔相同，不代表兩台儀器使用同一時鐘。已知四十五秒偏移比單一樣本格距大，若不先依可靠基準對齊，有可能把同步事件誤判成先後或反過來。保留校正紀錄和原資料，才能判斷剩下的差是否由物理過程引起。",
+    "optionExplanations": [
+      "五秒不是題定的四十五秒偏移。",
+      "正確：需先解除兩個時間軸的固定偏移。",
+      "相同的步距不能校正不同起點。",
+      "整日平均無法保存事件先後。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      },
+      {
+        "title": "PNNL 寒冷氣候熱泵現地量測原始報告",
+        "url": "https://www.pnnl.gov/publications/performance-results-doe-cold-climate-heat-pump-challenge-field-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4051",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4051,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜遺失資料不能當作零",
+    "question": "逐秒資料中有三次被分類的除霜事件，但其中一次的電表資料缺漏了整個事件。若要報平均單次除霜能耗，哪種做法適當？",
+    "options": [
+      "用月耗電平均取代缺失事件並標實測",
+      "缺漏電量補零後除以三",
+      "將可用兩筆相加，仍除以三",
+      "列明一次缺漏，完整樣本單獨統計"
+    ],
+    "answer": 3,
+    "solution": "缺漏只表示資料未記到，不能推論事件不耗電。最透明的做法是交代事件總數與可計算電量的樣本數，完整樣本可先給平均；若另有可信補值方法，必須說明並區分估計值。直接補零會把平均向下拉，卻沒有量測依據。",
+    "explanation": "缺漏只表示資料未記到，不能推論事件不耗電。最透明的做法是交代事件總數與可計算電量的樣本數，完整樣本可先給平均；若另有可信補值方法，必須說明並區分估計值。直接補零會把平均向下拉，卻沒有量測依據。",
+    "optionExplanations": [
+      "月總值無法還原該事件，補值也非實測。",
+      "缺測和耗電零是兩種狀況。",
+      "只累加兩筆卻除三，等同把第三筆當零。",
+      "正確：保留樣本缺失，避免製造不存在的零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      },
+      {
+        "title": "PNNL 寒冷氣候熱泵現地量測原始報告",
+        "url": "https://www.pnnl.gov/publications/performance-results-doe-cold-climate-heat-pump-challenge-field-validation"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4052",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4052,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜事件與整季份額",
+    "question": "一戶整季熱泵電量為 360 kWh，其中事件標記下歸屬除霜的電量已包含在總量內，共 18 kWh。就題定的單一電量指標，哪個數字正確？",
+    "options": [
+      "除霜電量占 5%",
+      "整季 COP 因此必下降 5%",
+      "除霜電量占 5.3%",
+      "除霜電量占 18%"
+    ],
+    "answer": 0,
+    "solution": "題意要求的是電量分攤，直接用十八除以包含它的三百六十，得到百分之五。不可再把十八加進總量，也不可把它從總量拿掉後作為同一指標分母。這份量測沒有說明室內淨熱輸出，不能由它獨立推知整季 COP 改變多少。",
+    "explanation": "題意要求的是電量分攤，直接用十八除以包含它的三百六十，得到百分之五。不可再把十八加進總量，也不可把它從總量拿掉後作為同一指標分母。這份量測沒有說明室內淨熱輸出，不能由它獨立推知整季 COP 改變多少。",
+    "optionExplanations": [
+      "正確：對應題定整季總用電當分母。",
+      "效率還需要供熱量與可比基準。",
+      "以三百四十二作分母是另一種比率。",
+      "把事件電量的數字直接讀作比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4053",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4053,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜附加熱與整窗比較",
+    "question": "兩個觀察窗等長，也有相同總耗電 4.0 kWh。甲和乙的正常段供熱各為 11.4 與 10.8 kWh，而含補熱與反轉效應的其他段淨供熱分別為 −0.6 與 +0.4 kWh。哪個整窗 COP 較高？",
+    "options": [
+      "乙，2.80 對甲 2.70",
+      "甲，2.85 對乙 2.70",
+      "兩者皆為 2.85",
+      "甲，3.00 對乙 2.60"
+    ],
+    "answer": 0,
+    "solution": "甲應以十一點四扣掉零點六，得十點八千瓦時；乙以十點八加上零點四，得十一點二。兩者電量都為四，依序得到二點七與二點八。甲的正常段輸出較大，但完整窗需納入反轉與輔助熱等共同觀測結果，排序因而改變。",
+    "explanation": "甲應以十一點四扣掉零點六，得十點八千瓦時；乙以十點八加上零點四，得十一點二。兩者電量都為四，依序得到二點七與二點八。甲的正常段輸出較大，但完整窗需納入反轉與輔助熱等共同觀測結果，排序因而改變。",
+    "optionExplanations": [
+      "正確：按符號累加，乙的淨熱分子較大。",
+      "只用正常段比較，漏了其他運轉熱量。",
+      "分子不是同一數值，所得比值不同。",
+      "把兩台其他段的符號都看反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4054",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4054,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜相同型錄與量測區別",
+    "question": "兩台設備標稱穩態供暖 COP 都為 3.5。業主想知道夜間實務操作有沒有明顯差別，尤其是凝霜天。哪一組證據較能回答？",
+    "options": [
+      "只比較輔助電阻的最大額定功率",
+      "相同定義下的含除霜實測淨熱量和耗電",
+      "兩台出廠型錄的穩態頁即可",
+      "外殼尺寸比與設定溫度文字"
+    ],
+    "answer": 1,
+    "solution": "型錄上穩態測點對了解特定條件下的供暖能力有用，但不包含每一現場時段的除霜事件、恢復與輔助加熱。若比較夜間實際表現，應在可比條件及同一計量邊界下看淨熱量和總用電，並記錄運轉模式分布以說明原因。",
+    "explanation": "型錄上穩態測點對了解特定條件下的供暖能力有用，但不包含每一現場時段的除霜事件、恢復與輔助加熱。若比較夜間實際表現，應在可比條件及同一計量邊界下看淨熱量和總用電，並記錄運轉模式分布以說明原因。",
+    "optionExplanations": [
+      "額定輔助功率不表示使用時數和室內淨熱。",
+      "正確：實測供熱和用電都納入，正面回答效率問題。",
+      "穩態值相同不能保證暫態表現一致。",
+      "尺寸及設定只能補充背景，欠缺能量量測。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4055",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4055,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "空氣源熱泵除霜｜只涵蓋觀察到的氣候",
+    "question": "一組寒冷地區住宅實測數據顯示，某台熱泵冬季某溫度區間的除霜時間占比偏高。能否直接把這個比例當作臺灣另一城市同型設備的全年值？",
+    "options": [
+      "可，同型設備的全年占比不受外氣影響",
+      "可，只要兩地冬季最低氣溫同一值",
+      "不可，須看場站、氣候與實際運轉範圍",
+      "不可，因每台設備都不能量測除霜時數"
+    ],
+    "answer": 2,
+    "solution": "實測占比描述的是特定設備、場站和受觀測的工況，包含該地溫濕分布、房屋負荷與控制歷程。另一城市的全年比例需要相對應的場站資料、氣候分布或經驗證的模型，不能只因型號或一次最低溫相同就把既有觀測整個移用。",
+    "explanation": "實測占比描述的是特定設備、場站和受觀測的工況，包含該地溫濕分布、房屋負荷與控制歷程。另一城市的全年比例需要相對應的場站資料、氣候分布或經驗證的模型，不能只因型號或一次最低溫相同就把既有觀測整個移用。",
+    "optionExplanations": [
+      "設備即使相同，運轉條件也可能不同。",
+      "極低溫單一點不能代表全年溫濕分布。",
+      "正確：只在原有條件解讀觀測值，外推需另有證據。",
+      "當量測與分類定義清楚，時數仍可記錄。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Keene 等：寒冷氣候住宅熱泵除霜的原始場測",
+        "url": "https://link.springer.com/article/10.1007/s12053-026-10424-7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5226",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5226,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜重建概念含部分改建",
+    "question": "某臺中合法建築物因震災損毀，已領合適的第4條證明，現申請保留未毀部分並就部分拆除範圍改建。只問第3條定義，何者正確？",
+    "options": [
+      "只要辦外觀油漆，無需證明即屬重建",
+      "必須全棟拆除重建，任何部分改建均非重建",
+      "部分拆除改建也可能是本辦法所稱重建",
+      "合法建物僅可完全改建，不得保留未毀範圍"
+    ],
+    "answer": 2,
+    "solution": "第3條把因震災損毀的合法建物取得第4條證明後，申請全部拆除重行建築，或部分拆除改建兩種情形均納入。認定屬於重建定義只是本辦法適用的第一步，不能據此省略後續申請條件或技術審查。",
+    "explanation": "第3條把因震災損毀的合法建物取得第4條證明後，申請全部拆除重行建築，或部分拆除改建兩種情形均納入。認定屬於重建定義只是本辦法適用的第一步，不能據此省略後續申請條件或技術審查。",
+    "optionExplanations": [
+      "單純維護及缺少法定證明不合指定定義。",
+      "誤把全拆誤作唯一途徑。",
+      "正確：條文明列部分拆除改建。",
+      "保留未拆部分與部分改建可並存。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5227",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5227,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜里長證明及公會鑑定",
+    "question": "臺中有一合法建物因震災損毀，並無全倒、半倒房屋證明，也無區公所拆除證明。若擬依第4條第2款文件途徑，何者正確？",
+    "options": [
+      "里長證明，加上列舉公會鑑定不能繼續使用",
+      "只要所有權人提出切結，就視為專業鑑定完成",
+      "只需公安申報紀錄，無須與震災損毀建立關連",
+      "僅當地里長確認受損就足夠，免另有鑑定"
+    ],
+    "answer": 0,
+    "solution": "第4條第二款是里長出具證明再加專業公會鑑定的組合途徑，且須鑑定係因震災損毀而不堪繼續使用。題目排除另外兩種證明入口，故不能只拿里長或所有人片面的現況陳述取代列舉公會的鑑定。",
+    "explanation": "第4條第二款是里長出具證明再加專業公會鑑定的組合途徑，且須鑑定係因震災損毀而不堪繼續使用。題目排除另外兩種證明入口，故不能只拿里長或所有人片面的現況陳述取代列舉公會的鑑定。",
+    "optionExplanations": [
+      "正確：兩種文件及鑑定結論均已涵蓋。",
+      "當事人切結不具此款公會鑑定身分。",
+      "定期申報無法證明個案地震受損原因。",
+      "少公會鑑定這個必要要件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5228",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5228,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜區公所拆除證明的角色",
+    "question": "臺中合法建物持有區公所發給的震災拆除證明，未取得全倒或半倒房屋證明。就第4條列舉可適用對象，下列如何判斷？",
+    "options": [
+      "只能持全倒、半倒證明才進入適用對象",
+      "區公所證明僅能替代建物所有權登記",
+      "區公所發給的證明是另列的適用途徑",
+      "仍須在每件區公所證明上附當地里長證明才可適用"
+    ],
+    "answer": 2,
+    "solution": "第4條將合法建物持不同類型證明設為數項入口，第三款列區公所發給的震災拆除證明。題設確認建物合法，不能要求第一款全半倒證明或第二款里長加公會鑑定一律附在第三款上，否則會把擇一途徑誤為累積條件。",
+    "explanation": "第4條將合法建物持不同類型證明設為數項入口，第三款列區公所發給的震災拆除證明。題設確認建物合法，不能要求第一款全半倒證明或第二款里長加公會鑑定一律附在第三款上，否則會把擇一途徑誤為累積條件。",
+    "optionExplanations": [
+      "忽略第三款的獨立入口。",
+      "所有權登記是另一層合法性判斷。",
+      "正確：第三款明列區公所的證明。",
+      "不應把第二款的里長文件再加給第三款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5229",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5229,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜建築管理地區合法性",
+    "question": "臺中震災前已實施建築管理之區域，某建物確已完成建築物所有權登記，但未尋得使用執照。只核對第5條第1項第1款證明，何者正確？",
+    "options": [
+      "須改按未實施建築管理的個案證明途徑",
+      "只能以水電證明取代，所有權登記毫無效力",
+      "所有權登記已屬本款證明之一",
+      "須登記且有使用執照兩條件同時具備"
+    ],
+    "answer": 2,
+    "solution": "第5條第一項第一款對已實施建築管理地區，列完成建築物所有權登記或領有使用執照。文字上的「或」有選擇關係，題設的所有權登記已涵蓋該一路徑，並不要求兩種證據同時提出；其他受災相關文件仍另行核對。",
+    "explanation": "第5條第一項第一款對已實施建築管理地區，列完成建築物所有權登記或領有使用執照。文字上的「或」有選擇關係，題設的所有權登記已涵蓋該一路徑，並不要求兩種證據同時提出；其他受災相關文件仍另行核對。",
+    "optionExplanations": [
+      "不能將已實施區錯列未實施前完工個案。",
+      "水電證明並不排除正式登記的證明效力。",
+      "正確：擇一中的登記條件已具備。",
+      "把規定的「或」改為「且」。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5230",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5230,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜災損致原文件滅失",
+    "question": "臺中一件建物確於實施建築管理前完工，原有第5條第1項第2款之文件因震災毀損無法提出。依第5條第2項如何辦理？",
+    "options": [
+      "由代辦設計人開證後直接核發使用執照",
+      "由區公所補證，再按第7條第2款認定",
+      "所有人出具普通繳稅切結，即自動認定原建物全部面積",
+      "里辦公處重發地籍圖即可，同時免去第7條面積認定"
+    ],
+    "answer": 1,
+    "solution": "第5條第二項處理文件因震災毀損而不能檢具的例外。區公所可出具證明建物先於實施建管完成的文件，替代原件，但仍須依第7條第二款程序認定原基地與原樓地板面積。文件遺失不能讓既有面積自動照申請數值認列。",
+    "explanation": "第5條第二項處理文件因震災毀損而不能檢具的例外。區公所可出具證明建物先於實施建管完成的文件，替代原件，但仍須依第7條第二款程序認定原基地與原樓地板面積。文件遺失不能讓既有面積自動照申請數值認列。",
+    "optionExplanations": [
+      "設計人不能自發證明並免去權責機關審查。",
+      "正確：行政替代文件及後續面積認定均正確。",
+      "所有人聲明不能取代區公所文件和會勘。",
+      "里辦公處不是出具該替代文件的明定機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5231",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5231,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜共鄰地合併條件",
+    "question": "臺中毗鄰兩筆基地各原有合法建物，均領第4條適用證明，兩建物均已拆除。就第6條第1款，是否可申請合併為一宗基地？",
+    "options": [
+      "只能按每筆分別申請，條文無合併所列途徑",
+      "只須土地有相鄰即可合併，另一側原建物是否合法不影響",
+      "雖已拆除，仍要將兩宗改為非相鄰才可合併",
+      "得合併申請；證明及拆除條件均具備"
+    ],
+    "answer": 3,
+    "solution": "第6條第一款以震災前合法建物坐落整筆土地為一宗基地的原則，另為毗鄰且各原建物領適用證明者留合併路徑，須原有合法建物拆除後才可申請。題中三項事實已給定，故可以提出合併而非當然必須合併。",
+    "explanation": "第6條第一款以震災前合法建物坐落整筆土地為一宗基地的原則，另為毗鄰且各原建物領適用證明者留合併路徑，須原有合法建物拆除後才可申請。題中三項事實已給定，故可以提出合併而非當然必須合併。",
+    "optionExplanations": [
+      "忽略相鄰土地的合併例外。",
+      "相鄰不會取代合法建物及證明要件。",
+      "非相鄰不是條文列舉合併對象。",
+      "正確：符合原建物證明與拆除條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5232",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5232,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜建蔽率舊值較高的界線",
+    "question": "臺中某原地重建舊建蔽率為百分之六十五，高於現行百分之五十五；新方案基地面積不變，擬設百分之六十八。只按第6條第2款比較舊建蔽率上限，何者正確？",
+    "options": [
+      "已超過原百分之六十五上限",
+      "既然舊比率已超現行標準，新方案就無建蔽率上限",
+      "新建蔽率最高仍只能百分之五十五，不得使用舊比率",
+      "可自行取原法規及現行法規平均後加十個百分點"
+    ],
+    "answer": 0,
+    "solution": "第6條第二款在震災前原建蔽率或建築面積大於現行時，以原建蔽率或原建築面積為上限。題中基地面積不變，舊比率六十五仍可作上限，但六十八超出三個百分點；利用舊值並不是放棄一切建蔽管制。",
+    "explanation": "第6條第二款在震災前原建蔽率或建築面積大於現行時，以原建蔽率或原建築面積為上限。題中基地面積不變，舊比率六十五仍可作上限，但六十八超出三個百分點；利用舊值並不是放棄一切建蔽管制。",
+    "optionExplanations": [
+      "正確：先用舊值再核對新設計，超三個百分點。",
+      "即使舊高於現行仍受舊值上限。",
+      "忽略舊值較高的特別規定。",
+      "條文並未採平均或再加百分點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5233",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5233,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜小於現行建蔽率時調整基地",
+    "question": "臺中原地重建舊建築面積一百平方公尺，原基地二百五十平方公尺，舊建蔽率四成，現行為五成。僅依第6條第2款，新基地調為二百平方公尺且仍只建一百平方公尺是否合這一項？",
+    "options": [
+      "合於本項，且得一併無條件提高建築面積至一百二十",
+      "不合，一百除以二百只有原建蔽率的四成",
+      "不合，原地重建在任何情況都不得調整基地面積",
+      "合於本項，不增加原建築面積且調整後為現行五成"
+    ],
+    "answer": 3,
+    "solution": "第6條第二款在舊建蔽率低於現行時，容許不超過震前原建築面積下調整基地面積達法定比率。一百除二百五十是四成，改為一百除二百即五成，且建築面積仍一百。本問只檢核此款，不推論長寬等基地其他要求。",
+    "explanation": "第6條第二款在舊建蔽率低於現行時，容許不超過震前原建築面積下調整基地面積達法定比率。一百除二百五十是四成，改為一百除二百即五成，且建築面積仍一百。本問只檢核此款，不推論長寬等基地其他要求。",
+    "optionExplanations": [
+      "增至一百二十會突破原面積與題設新建蔽率。",
+      "新比率為二分之一，非四成。",
+      "該款明許在所列條件下調整。",
+      "正確：原面積未增且新比率達法定值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5234",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5234,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜樓層面積不可搬移",
+    "question": "臺中震災基地原有地下層樓地板面積六十平方公尺。重建方案取消地下層，想將該六十平方公尺移置地上且保持總量不變。依第6條第3款，何者正確？",
+    "options": [
+      "只要總樓地板面積不增，地下轉地上必然可行",
+      "地下原面積不得移到地上",
+      "允許移至地上，條件是計畫書註明原地下室用途",
+      "可移至地上，但只要沒有申請停車空間就可全數移置"
+    ],
+    "answer": 1,
+    "solution": "第6條第三款除總樓地板面積限制，也另列原地下層樓地板面積不得移置地上層興建。總量沒有增加不表示位置合乎規定，應分別審查樓地板面積的總數和地下額度是否被錯誤拿到地上使用。",
+    "explanation": "第6條第三款除總樓地板面積限制，也另列原地下層樓地板面積不得移置地上層興建。總量沒有增加不表示位置合乎規定，應分別審查樓地板面積的總數和地下額度是否被錯誤拿到地上使用。",
+    "optionExplanations": [
+      "只有看總量而漏掉樓層位置限制。",
+      "正確：地下額度另有不得移用的限制。",
+      "圖書註明原用途不解除規定。",
+      "停車申請與地下轉地上禁限不是此款例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5235",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5235,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜停車面積列入方式",
+    "question": "臺中一原地重建案的法定停車空間按現行規定最小面積計算完成。僅依第6條第3款，此法定面積在本款總樓地板面積怎樣處理？",
+    "options": [
+      "依現行最小面積計算，不計入本款總樓地板面積",
+      "依原地下層全部面積認列，一律計入總量",
+      "不須按最小面積計算，只要有一個車位就免計",
+      "依現行最小面積計算，但一律計入總量"
+    ],
+    "answer": 0,
+    "solution": "第6條第三款對法定停車空間明定按現行規定最小面積計算，並在該款總樓地板面積檢核不計入。這題只測法定面積的計算及入帳，不是判斷車位是否足額，也不把任意加大的停車空間都認成此款免計。",
+    "explanation": "第6條第三款對法定停車空間明定按現行規定最小面積計算，並在該款總樓地板面積檢核不計入。這題只測法定面積的計算及入帳，不是判斷車位是否足額，也不把任意加大的停車空間都認成此款免計。",
+    "optionExplanations": [
+      "正確：法定最小計算與不計入兩層均正確。",
+      "原地下層不是法定停車面積的直接基準。",
+      "免計不表示不必按法定最小面積核對。",
+      "漏掉明文不計入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5236",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5236,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜現有巷道退讓的高度例外",
+    "question": "臺中某原地重建基地面臨現有巷道，已依法退讓，設計要將恰由這個退讓造成的樓地板面積移至原高以上。僅依第6條第4款，何者精確？",
+    "options": [
+      "仍無例外，任何情況均不得超過原有高度",
+      "只有退讓所減面積的移置可用高度例外",
+      "任何樓地板面積都能作退讓對價而無限加高",
+      "只要臨現有巷道，不必依規定退讓也可移置"
+    ],
+    "answer": 1,
+    "solution": "第6條第四款原則不超過原高，另就面臨現有巷道依法退讓者，容許該退讓部分的樓地板面積移到原有高度以上而不受所述高度限制。例外針對該退讓部分，不能任意把其他區域加量或只因臨巷道便直接主張。",
+    "explanation": "第6條第四款原則不超過原高，另就面臨現有巷道依法退讓者，容許該退讓部分的樓地板面積移到原有高度以上而不受所述高度限制。例外針對該退讓部分，不能任意把其他區域加量或只因臨巷道便直接主張。",
+    "optionExplanations": [
+      "排除了條文確有的例外。",
+      "正確：退讓、面積及高度例外三項限縮都正確。",
+      "範圍只對應該退讓部分。",
+      "依規定退讓是例外前提。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5237",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5237,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜原使用執照的車位標準",
+    "question": "臺中震災前原合法建築領有使用執照，現申請原地重建。僅就第6條第5款選擇附設停車空間的基準，何者正確？",
+    "options": [
+      "只要災前有執照，完全無須附設任何停車空間",
+      "一律依原使用執照，不得選用現行標準",
+      "一律採現行標準，原使用執照不得作依據",
+      "原使照所列空間或現行第59條標準"
+    ],
+    "answer": 3,
+    "solution": "第6條第五款對原領使用執照建物提供兩個選定基準，原使用執照的停車空間，或現行建築設計施工編第五十九條相關設置標準。這是基準選擇，不是免設停車的許可，也未要求所有案例只能使用其中一套。",
+    "explanation": "第6條第五款對原領使用執照建物提供兩個選定基準，原使用執照的停車空間，或現行建築設計施工編第五十九條相關設置標準。這是基準選擇，不是免設停車的許可，也未要求所有案例只能使用其中一套。",
+    "optionExplanations": [
+      "有執照不等於免附設。",
+      "漏掉選用現行規定途徑。",
+      "漏掉舊使用執照途徑。",
+      "正確：舊照與現行規定二擇一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5238",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5238,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜舊建築線需現場確認",
+    "question": "臺中原地重建基地面臨現有巷道。圖說顯示舊建築線可保留，並假設不影響現況通行且不危公共安全，但還沒有主管機關會勘。依第6條第7款，何者正確？",
+    "options": [
+      "由起造人同意保留便可，通行安全不用確認",
+      "設計人圖面相符即得用舊線，毋須會勘",
+      "一律不得用舊建築線，即使會勘認定不妨礙也一樣",
+      "仍須主管機關現勘確認"
+    ],
+    "answer": 3,
+    "solution": "第6條第七款讓面對現有巷道的基地，在不影響通行且無公共安全問題時，經相關主管機關現場會勘確認後，得依震災前建築線。題中雖有圖面判讀，卻少現場確認，不能以單方繪圖或起造人同意視同完成。",
+    "explanation": "第6條第七款讓面對現有巷道的基地，在不影響通行且無公共安全問題時，經相關主管機關現場會勘確認後，得依震災前建築線。題中雖有圖面判讀，卻少現場確認，不能以單方繪圖或起造人同意視同完成。",
+    "optionExplanations": [
+      "通行及公共安全為明文前提。",
+      "圖面資料和正式現場會勘不同。",
+      "條文留有合規條件下沿用舊線的機會。",
+      "正確：會勘是採舊建築線的前置條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5239",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5239,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜以水電證明面積的會勘",
+    "question": "臺中合法農舍在實施建管前完工，申請人以災前電費單證明合法建物。依第7條第2款，如何認定原基地和樓地板面積？",
+    "options": [
+      "起造人切結；都發局邀地政、區公所及農業機關會勘",
+      "由地政單位單獨直接認列，不需切結及農業機關",
+      "由建築師對電費單簽證量測，不需會勘",
+      "只要電費金額符合農舍常態，即按帳單直接認列面積"
+    ],
+    "answer": 0,
+    "solution": "以用水用電證明走第五條第一項第二款第六目時，要轉用第七條第二款的切結加實地會勘方式，不能從費用回推面積。該程序都發局邀地政機關及區公所，合法建物為農舍時再加邀農業主管機關。",
+    "explanation": "以用水用電證明走第五條第一項第二款第六目時，要轉用第七條第二款的切結加實地會勘方式，不能從費用回推面積。該程序都發局邀地政機關及區公所，合法建物為農舍時再加邀農業主管機關。",
+    "optionExplanations": [
+      "正確：文件路徑及農舍會勘分工完整。",
+      "會勘主體及農舍的加邀要件不可省略。",
+      "建築師圖面量測簽證是另一項圖資路徑。",
+      "電費不含足以直接認定的面積資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5240",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5240,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜圖資面積由誰量測簽證",
+    "question": "臺中重建案的合法建物在實施建管前完成，依第5條第1項第2款第8目提出機關測繪的航照圖。依第7條第3款，圖面量測認定怎樣辦？",
+    "options": [
+      "由電力公司按過往用電紀錄認定面積",
+      "由建築師簽證認定圖面量測",
+      "由里長目測後口頭認定面積",
+      "先照航照比例概略估算，無須專業簽證"
+    ],
+    "answer": 1,
+    "solution": "第7條將不同來源文件分流處理。以機關圖資或航照主張者，第三款明定圖面量測由建築師簽證認定。不能把具有引用價值的圖資直接等同精確面積，也不能以里長的輔助會勘角色或用電證明代替這條程序。",
+    "explanation": "第7條將不同來源文件分流處理。以機關圖資或航照主張者，第三款明定圖面量測由建築師簽證認定。不能把具有引用價值的圖資直接等同精確面積，也不能以里長的輔助會勘角色或用電證明代替這條程序。",
+    "optionExplanations": [
+      "用電資料不是航照圖面量測方式。",
+      "正確：圖面量測有明確專業簽證人。",
+      "里長口頭估算不是圖資面積簽證。",
+      "略估不能取代法定簽證。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5241",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5241,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜同一震災次數",
+    "question": "臺中某所有權人已就同一建物與同一震災完成一次本辦法的原地重建，現又以原震災請求第二次原地重建。依第8條原則，何者正確？",
+    "options": [
+      "同一震災原地重建以一次為限，不得再按同條重複",
+      "只要每次面積不超原面積，重建次數無上限",
+      "每提出新設計即可再享一次重建機會",
+      "只要第二次改由新所有權人申請即不受限制"
+    ],
+    "answer": 0,
+    "solution": "第8條的次數限制用同一震災作為基準，題中同一事件已完成一次，不能用另一份圖說或相同的樓地板面積多申請一次。次數要求與面積、基地、權利人等具體要件是分開的判斷，並非其他資料齊備就能放寬。",
+    "explanation": "第8條的次數限制用同一震災作為基準，題中同一事件已完成一次，不能用另一份圖說或相同的樓地板面積多申請一次。次數要求與面積、基地、權利人等具體要件是分開的判斷，並非其他資料齊備就能放寬。",
+    "optionExplanations": [
+      "正確：同一事件以一次為限。",
+      "面積控制不會消滅次數管制。",
+      "新圖說不是新的震災。",
+      "條文未設所有人變更的重置例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5242",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5242,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜特別條件的用途及戶數",
+    "question": "臺中一件震災原地重建案已確認屬第9條適用範圍，原合法建物四戶，申請人擬規劃五戶全自用。只問第9條第4款，何者正確？",
+    "options": [
+      "只要全部自用，戶數可不限",
+      "原合法戶數僅供參考，優先計算基地面積即可",
+      "自用住宅用途相符，但五戶仍超過原四戶上限",
+      "戶數可以五戶，但使用用途應改為出租住宅"
+    ],
+    "answer": 2,
+    "solution": "第9條第四款在適用該特別情形時，同時要求自用住宅與重建戶數不得超過申請重建之原合法建物戶數。新案用途雖是自用住宅，但五大於四，不能因用途合格便跳過戶數，也不能由地面積門檻取代舊合法戶數。",
+    "explanation": "第9條第四款在適用該特別情形時，同時要求自用住宅與重建戶數不得超過申請重建之原合法建物戶數。新案用途雖是自用住宅，但五大於四，不能因用途合格便跳過戶數，也不能由地面積門檻取代舊合法戶數。",
+    "optionExplanations": [
+      "自用不會放寬戶數。",
+      "戶數上限不是參考值。",
+      "正確：有兩個獨立條件，新戶數違反其中一項。",
+      "出租不是本款適用用途。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5243",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5243,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中震災原地重建｜特別案件仍須結構審查",
+    "question": "臺中一件震災原地重建適用第9條且其他建築設計及用途條件皆已提出，起造人認為原地重建的特別規定等於不用委託結構審查。依第9條第5款何者正確？",
+    "options": [
+      "持震災拆除證明即可免除所有結構審查",
+      "只有原建物從未結構簽證時才啟動委託審查",
+      "有自用住宅切結便改由里辦公處代行結構審查",
+      "仍應依臺中特殊結構建築物委託審查辦法辦理"
+    ],
+    "answer": 3,
+    "solution": "第9條是帶有設計、用途及程序條件的特殊規定，第五款明確要求依市府特殊結構建築物委託審查辦法辦理。原地重建不是對專業審查的全面豁免，持受災文件、原有結構資料或自用聲明也不能代替委託審查。",
+    "explanation": "第9條是帶有設計、用途及程序條件的特殊規定，第五款明確要求依市府特殊結構建築物委託審查辦法辦理。原地重建不是對專業審查的全面豁免，持受災文件、原有結構資料或自用聲明也不能代替委託審查。",
+    "optionExplanations": [
+      "文件只能證明受災等事實，並非審查結果。",
+      "原建物簽證有無不是本款前提。",
+      "里辦公處沒有本款所列專業審查角色。",
+      "正確：明確轉介該委託審查制度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市震災災區原地重建建築管理簡化作業辦法；111年6月8日府授法規字第1110142545號令修正第9條，依第12條與地方制度法第32條，111年6月10日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市震災災區原地重建建築管理簡化作業辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001276"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5244",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5244,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜審查人員全體名單備查",
+    "question": "臺中受託團體已備查特殊結構審查人員名單，近日換了一人。依第4條應如何更新？",
+    "options": [
+      "由團體內部簽到表註記，不需要對都發局辦理",
+      "只通知變動一人的姓名，不必報備其餘人員",
+      "異動後全體名單重新報備查",
+      "下一年度案件清冊繳交時再一併更改即可"
+    ],
+    "answer": 2,
+    "solution": "第4條人員名單異動時，要求檢具異動後全體審查人員名單重新備查，而非單報新增或離開者。案件執行清冊是另一個按年度履行的備查事項，不能拿年末或次年案件統計代替人員資格名單的更新。",
+    "explanation": "第4條人員名單異動時，要求檢具異動後全體審查人員名單重新備查，而非單報新增或離開者。案件執行清冊是另一個按年度履行的備查事項，不能拿年末或次年案件統計代替人員資格名單的更新。",
+    "optionExplanations": [
+      "內部註記不等於向都發局備查。",
+      "條文要求的不是單獨增減名單。",
+      "正確：異動後全體名單重新備查符合。",
+      "年度案件清冊與人員名單更新不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5245",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5245,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜前年度案件清冊報備",
+    "question": "臺中一所依法受託審查的學校整理今年案件全年執行清冊。依第4條第四項，次年度應在何期限前向都發局報備前年度清冊？",
+    "options": [
+      "次年三月三十一日前",
+      "次年一月三十一日前",
+      "不須送年清冊，只須留下委員名單",
+      "案件完工後三年內"
+    ],
+    "answer": 1,
+    "solution": "第4條第四項對受託審查的學校或團體設年度備查責任，應於次年度一月三十一日前，把上一年度案件執行清冊報都發局。它不是工程實際完工才起算，也不以委員名單已備查便免除案件執行紀錄。",
+    "explanation": "第4條第四項對受託審查的學校或團體設年度備查責任，應於次年度一月三十一日前，把上一年度案件執行清冊報都發局。它不是工程實際完工才起算，也不以委員名單已備查便免除案件執行紀錄。",
+    "optionExplanations": [
+      "截止時間延後了兩個月。",
+      "正確：機關、文件、截止時間都符合。",
+      "人員名單不能替代年度案件清冊。",
+      "不是以個案完工後的三年為週期。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5246",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5246,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜起造人委託及利益隔離",
+    "question": "臺中須辦特殊結構審查之案件，起造人擬依第5條交給法定受託團體，但希望原結構設計人直接當這案的審查人。下列何者正確？",
+    "options": [
+      "原設計者可代替外部團體，惟應自備資格證件",
+      "都發局應一律指定法院審查，起造人不能自行委託",
+      "起造人委託適格團體，設計者不參與同案審查",
+      "原設計者得當審查人，只要審查費不由其支付"
+    ],
+    "answer": 2,
+    "solution": "第5條由起造人自行委託第四條第一項適格機關學校或團體並送審相關書圖，但對同案設計者與審查人角色作隔離。原結構設計者熟悉文件並不產生審查資格；費用由誰支付也不解除不得參與同案審查的明文。",
+    "explanation": "第5條由起造人自行委託第四條第一項適格機關學校或團體並送審相關書圖，但對同案設計者與審查人角色作隔離。原結構設計者熟悉文件並不產生審查資格；費用由誰支付也不解除不得參與同案審查的明文。",
+    "optionExplanations": [
+      "設計者不取代適格受託審查主體。",
+      "條文明訂起造人自行委託，而非法院指定。",
+      "正確：法定受託來源和利益隔離要件均符合。",
+      "設計者不得審自己的案，不以付款者而變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5247",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5247,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜一般變更與重新設計",
+    "question": "臺中某特殊結構案過去已由適格團體審查，現辦普通的變更設計，題設未涉及結構重新設計。只問第5條第二項，應如何選受託團體？",
+    "options": [
+      "可以任意另選，原受託審查者一律不適用",
+      "必須由原設計人改任審查員才可繼續辦",
+      "由都發局直接免除所有變更設計審查",
+      "由原受託審查的機關學校或團體辦理"
+    ],
+    "answer": 3,
+    "solution": "第5條第二項原則要求變更設計案循原受託審查機關學校或團體處理，但結構重新設計者不在此限。題中排除重新設計，故沒有改用例外的前提；這個組織承接要求也不代表原設計人可以直接轉成案件審查人。",
+    "explanation": "第5條第二項原則要求變更設計案循原受託審查機關學校或團體處理，但結構重新設計者不在此限。題中排除重新設計，故沒有改用例外的前提；這個組織承接要求也不代表原設計人可以直接轉成案件審查人。",
+    "optionExplanations": [
+      "把重新設計例外擴到普通變更。",
+      "原設計人利益隔離仍存在。",
+      "換設計不是免辦審查的自動理由。",
+      "正確：適用原團體接續的一般規則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5248",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5248,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜審查團隊人數與資格",
+    "question": "臺中某受託團體擬安排五人審查，沒有大地技師，但其中一人為現職大地工程相關科系副教授。僅按第6條第1款，是否符合團隊最低要求？",
+    "options": [
+      "符合，但實際最低只有四人，也不查專業資格",
+      "不符，一律要有大地技師而不能以大地相關教職替代",
+      "符合五人及至少一名適格大地專業者",
+      "不符，最低需七人才可把大地教職納入"
+    ],
+    "answer": 2,
+    "solution": "第6條第一款要求每案至少五名審查人員，其中至少一人具大地技師資格或為現職相關科系助理教授以上。五人達下限，現職副教授高於助理教授層級，滿足題問的替代資格；尚不因此判定其他名單及行政要件皆合格。",
+    "explanation": "第6條第一款要求每案至少五名審查人員，其中至少一人具大地技師資格或為現職相關科系助理教授以上。五人達下限，現職副教授高於助理教授層級，滿足題問的替代資格；尚不因此判定其他名單及行政要件皆合格。",
+    "optionExplanations": [
+      "四人未達五名規定。",
+      "大地工程現職教職是明文替代資格。",
+      "正確：人數及大地教職替代資格都達標。",
+      "本款未規定七人或增加人數才採替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5249",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5249,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜公開會議的一般邊界",
+    "question": "臺中有一件新建特殊結構審查案，不是較單純的局部變更。受託團體想用封閉書面傳閱，不准公眾旁聽。依第6條第2款如何判斷？",
+    "options": [
+      "允許旁聽只限較單純局部變更，新案反而全免",
+      "受託團體可一律用內部書面審查取代公開會議",
+      "只要設計人同意書面審查，即可不公開",
+      "應舉行公開形式會議並允許自由旁聽"
+    ],
+    "answer": 3,
+    "solution": "第6條第二款就普通委託審查要求公開形式會議並允許自由旁聽，例外僅是較單純的局部變更設計。題設新建案未落到例外，故不能以設計人同意或團體便利為由，把公開會議換成無旁聽的封閉書面往返。",
+    "explanation": "第6條第二款就普通委託審查要求公開形式會議並允許自由旁聽，例外僅是較單純的局部變更設計。題設新建案未落到例外，故不能以設計人同意或團體便利為由，把公開會議換成無旁聽的封閉書面往返。",
+    "optionExplanations": [
+      "把例外與一般程序方向倒置。",
+      "僅局部簡單變更有明列彈性。",
+      "設計人同意不能創設程序例外。",
+      "正確：符合非例外案件的公開程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5250",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5250,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜放樣勘驗前的替代文件",
+    "question": "臺中一件特殊結構審查案將申報放樣勘驗，完整審查文件尚未備齊，但受託審查團體已正式出具同意先行申報文件。依第7條第1項，何者正確？",
+    "options": [
+      "先送同意文件備查，完整書件須再補",
+      "有同意文件後，完整審查書件可以永久免補",
+      "起造人只要口頭告知有同意書，就不必報都發局",
+      "須由施工人簽同意即可，受託團體的文件無作用"
+    ],
+    "answer": 0,
+    "solution": "第7條第一項當放樣勘驗前的文件，設完整書件與先行申報同意文件兩種替代入口，後者仍應正式檢送都發局備查。它只是特定階段容許先行的處理，不能將口頭告知當成檢送，也未讓完整審查書件永久失其義務。",
+    "explanation": "第7條第一項當放樣勘驗前的文件，設完整書件與先行申報同意文件兩種替代入口，後者仍應正式檢送都發局備查。它只是特定階段容許先行的處理，不能將口頭告知當成檢送，也未讓完整審查書件永久失其義務。",
+    "optionExplanations": [
+      "正確：明確對應第二款同意文件與備查。",
+      "後段仍需補齊完整文件。",
+      "同意必須檢送，不是口頭轉述。",
+      "同意先申報的文件需由受託審查者出具。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5251",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5251,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜先報放樣之後的補件節點",
+    "question": "臺中受託審查案已憑團體同意文件先申報放樣勘驗，尚未交經簽章及意見書的完整文件。依第7條第2項，最晚應在什麼階段補送？",
+    "options": [
+      "工程保固期屆滿前",
+      "申報基礎勘驗前",
+      "使用執照核發後",
+      "報請竣工勘驗後"
+    ],
+    "answer": 1,
+    "solution": "都發局備查同意先行放樣的文件，不表示完整結構審查材料已交齊。第7條第二項明列，選該途徑者需在基礎勘驗申報前把第一項第一款材料補送備查，不能等待更晚的工程節點，以便前置審查資料有明確期限。",
+    "explanation": "都發局備查同意先行放樣的文件，不表示完整結構審查材料已交齊。第7條第二項明列，選該途徑者需在基礎勘驗申報前把第一項第一款材料補送備查，不能等待更晚的工程節點，以便前置審查資料有明確期限。",
+    "optionExplanations": [
+      "保固是更後階段且非規定期限。",
+      "正確：申報基礎勘驗之前為法定節點。",
+      "使用執照經過後續多個勘驗階段。",
+      "竣工遠晚於基礎勘驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5252",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5252,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜審查完成時計及通知",
+    "question": "臺中一個特殊結構案件，起造人委託審查來函已正式送達受託團體。依第8條，何種期限及行政通知適當？",
+    "options": [
+      "文到後三個月內審查完成並函知都發局",
+      "自工程施工日起三個月內審查，僅通知承造人",
+      "自首次開會日起三個月完成，不必向都發局函知",
+      "自核發使用執照起三十日完成並報區公所"
+    ],
+    "answer": 0,
+    "solution": "特殊結構建築物委託審查辦法第8條以起造人函請委託審查的文件送達時點起算，要求受託機關學校或團體三個月內完成，並函知都發局。會議召開、施工開工或使用執照不是此期限起點，也不能只向私人第三方通知。",
+    "explanation": "特殊結構建築物委託審查辦法第8條以起造人函請委託審查的文件送達時點起算，要求受託機關學校或團體三個月內完成，並函知都發局。會議召開、施工開工或使用執照不是此期限起點，也不能只向私人第三方通知。",
+    "optionExplanations": [
+      "正確：期限起點、期間、通知對象均符合。",
+      "開工非起算點，且漏通知都發局。",
+      "首次開會非起算點，也不能省略函告。",
+      "起算、期間以及受文機關全錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5253",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5253,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中特殊結構審查｜審查完成後簡報",
+    "question": "臺中特殊結構委託審查已結束，都發局認有必要聽受託團體說明結果。依第6條第3款，可採何方式？",
+    "options": [
+      "受託團體每案一律須開簡報，不得由都發局判斷必要性",
+      "邀請受託機關學校或團體於完成後舉行簡報說明",
+      "只准在審查開始前請原設計人口頭說明，完成後不能開簡報",
+      "應以簡報代替審查結果函知，所以無須書面通知"
+    ],
+    "answer": 1,
+    "solution": "第6條第三款在都發局認有必要時，允許邀請審查機關學校或團體於審查完成後舉行簡報。它和審查案件應有的會議程序、結果函知分屬不同安排，並非每案強制的實體審查入口，也不會以簡報替代正式結果。",
+    "explanation": "第6條第三款在都發局認有必要時，允許邀請審查機關學校或團體於審查完成後舉行簡報。它和審查案件應有的會議程序、結果函知分屬不同安排，並非每案強制的實體審查入口，也不會以簡報替代正式結果。",
+    "optionExplanations": [
+      "是否有必要由都發局判斷。",
+      "正確：受託機構及完成後時點符合。",
+      "條文說完成後，並非只能在開始前。",
+      "書面結果函知仍另有規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市特殊結構建築物委託審查辦法；108年11月20日府授法行字第1080277722號令修正；依第9條與地方制度法第32條，108年11月22日起發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市特殊結構建築物委託審查辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000974"
+      },
+      {
+        "title": "地方制度法第32條：自治法規生效",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4475",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4475,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "椰木由同一樹幹取樣，研究想比較接近外圍和接近中心的材料。若兩類試片分別取自不同高度，為何難判斷僅有徑向效應？",
+    "options": [
+      "樹幹高度和徑向位置其實是同一坐標",
+      "不同高度的試片一定都具有相同組織",
+      "徑向位置與取樣高度同時改變",
+      "試片來自同一樹即可排除所有位置影響"
+    ],
+    "answer": 2,
+    "solution": "接近外圍與中心是徑向座標的不同，樹幹高低則是另一個可能和材料性質相關的變因。若比較組的兩種位置一起改變，資料便不能說明差異源於哪一方向；可在同高度做配對。",
+    "explanation": "接近外圍與中心是徑向座標的不同，樹幹高低則是另一個可能和材料性質相關的變因。若比較組的兩種位置一起改變，資料便不能說明差異源於哪一方向；可在同高度做配對。",
+    "optionExplanations": [
+      "兩方向並不相同",
+      "尚未量測不能先宣稱相同",
+      "正確：兩個空間因素未被分離",
+      "同一來源不排除幹內變異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4476",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4476,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "椰木研究從一個樹幹截面等距選四個徑向點，想用它們代表整個圓形截面木材的平均密度。若按圓環區域面積估算，哪個原則妥當？",
+    "options": [
+      "只要密度測成同單位，不必定義代表面積",
+      "按各圓環代表面積加權",
+      "僅最靠中心的取點可代表全部環域",
+      "徑向點數相同即須一律視為面積相同"
+    ],
+    "answer": 1,
+    "solution": "等距的徑向厚度帶對應到不同周長的圓環，外側一圈通常比內側等厚一圈包含較大面積。若目標是截面面積平均，應以各點所代表的環域面積加權，而不能直接用等距取點保證等權。",
+    "explanation": "等距的徑向厚度帶對應到不同周長的圓環，外側一圈通常比內側等厚一圈包含較大面積。若目標是截面面積平均，應以各點所代表的環域面積加權，而不能直接用等距取點保證等權。",
+    "optionExplanations": [
+      "單位統一不提供加權範圍",
+      "正確：面積比例依環域幾何決定",
+      "中心點不能替代較大外圈",
+      "等厚不等於面積相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4477",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4477,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "教學以椰木截面同心分區，外半徑為百毫米，內界半徑五十毫米；內域平均密度四百、外環平均密度六百公斤每立方公尺，並假設每區沿相同厚度均勻。全截面體積加權密度為何？",
+    "options": [
+      "五百五十公斤每立方公尺",
+      "六百公斤每立方公尺",
+      "四百五十公斤每立方公尺",
+      "五百公斤每立方公尺"
+    ],
+    "answer": 0,
+    "solution": "內域只占整個圓截面的四分之一，因為面積隨半徑平方改變。外環占剩餘四分之三。兩域厚度相同可用對應面積權重換算體積比例，故全域密度不是兩個分區讀值直接平均。",
+    "explanation": "內域只占整個圓截面的四分之一，因為面積隨半徑平方改變。外環占剩餘四分之三。兩域厚度相同可用對應面積權重換算體積比例，故全域密度不是兩個分區讀值直接平均。",
+    "optionExplanations": [
+      "正確：四分之一乘四百加四分之三乘六百",
+      "只取外環密度",
+      "把兩區權重對調",
+      "誤用相等的分區比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4478",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4478,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "實驗從兩棵椰樹不同部位各拿一支試片，甲高密度、乙低密度。想檢查這是否真為標準徑向位置差異，下一步哪種資料有用？",
+    "options": [
+      "只把兩個原始試片的密度取平均",
+      "各多量一支但仍不記錄靠外或靠內",
+      "以樹齡相近即假定沒有個體差異",
+      "多棵樹同高取樣，作樹內配對"
+    ],
+    "answer": 3,
+    "solution": "不同樹之間可以有其自身的密度分布，從兩棵樹只各量一點無法區分個體與徑向差。讓多棵樹各自包含不同徑向位置，且匹配取樣高度，就可以檢查趨勢是否在個體內重現。",
+    "explanation": "不同樹之間可以有其自身的密度分布，從兩棵樹只各量一點無法區分個體與徑向差。讓多棵樹各自包含不同徑向位置，且匹配取樣高度，就可以檢查趨勢是否在個體內重現。",
+    "optionExplanations": [
+      "合併數字隱藏個體資訊",
+      "不記徑向仍無法回答位置問題",
+      "近似樹齡不能排除個體變異",
+      "正確：兼顧樹內對照及跨樹重複"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4479",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4479,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "椰木樹幹試片出廠標籤只有密度高低級，未列取樣位置。哪種敘述最恰當？",
+    "options": [
+      "同級試片必採自同一根樹的相同點",
+      "必可由高密度直接精確推回離外表幾毫米",
+      "低密度試片必取自離地面最高的地方",
+      "可辨密度級，不能追溯徑向位置"
+    ],
+    "answer": 3,
+    "solution": "密度分級可以提供材料批次的性質摘要，但不代表每片試材的原木座標。不同樹幹或不同高度可能形成相近密度；若要回答來源位置，仍應保存木材取樣圖或批次追溯資料。",
+    "explanation": "密度分級可以提供材料批次的性質摘要，但不代表每片試材的原木座標。不同樹幹或不同高度可能形成相近密度；若要回答來源位置，仍應保存木材取樣圖或批次追溯資料。",
+    "optionExplanations": [
+      "同級不等於同一來源點",
+      "分級沒有如此高的位置解析度",
+      "沒有高度資料不能推定",
+      "正確：位置須由獨立紀錄支持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4480",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4480,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "兩組椰木試片用相同原始體積分級，但第一組密度按調濕後質量，第二組按完全乾燥後質量計。能否直接把分級差全歸給樹幹位置？",
+    "options": [
+      "可以，分母原始體積一樣便不受質量影響",
+      "可以，兩者密度單位相同即可",
+      "不能，因此兩組樹幹的取樣位置一定一樣",
+      "不能，含水狀態造成的質量差異也須核對"
+    ],
+    "answer": 3,
+    "solution": "密度是質量除以所定義的體積。即使分母相同，含水狀態也可能改變量得質量，使相同原料在不同基準下取得不同密度；要討論位置作用，應採一致的調濕及量測定義。",
+    "explanation": "密度是質量除以所定義的體積。即使分母相同，含水狀態也可能改變量得質量，使相同原料在不同基準下取得不同密度；要討論位置作用，應採一致的調濕及量測定義。",
+    "optionExplanations": [
+      "質量正是密度分子",
+      "單位相同不等於量測條件相同",
+      "未控制水分不足以推定位置相同",
+      "正確：可避免把含水效應誤認為位置效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4481",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4481,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "椰木試驗的肉眼斑點密度高，但標示有兩類節段切面方向。若影像顯示斑點數一樣，能由此宣稱兩組木材的力學各向異性相同嗎？",
+    "options": [
+      "可以，外觀斑點就是各方向應變的直接量測",
+      "不能，切面方向與內部纖維構造需另確認",
+      "不能，因此兩組試片可確定為完全等向",
+      "可以，斑點數量相同就決定所有方向剛度"
+    ],
+    "answer": 1,
+    "solution": "表面斑點是特定切面的圖像特徵，與內含的纖維或維管束沿不同方向的排列不是同一資訊。若要推估不同方向的剛度或強度，仍應註明試片取向並有對應方向的材料試驗支持。",
+    "explanation": "表面斑點是特定切面的圖像特徵，與內含的纖維或維管束沿不同方向的排列不是同一資訊。若要推估不同方向的剛度或強度，仍應註明試片取向並有對應方向的材料試驗支持。",
+    "optionExplanations": [
+      "影像點數不是測得應變",
+      "正確：切面可見特徵不能替代力學量測",
+      "資料不足不支持斷定等向",
+      "斑點數未完整描述構造和方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4482",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4482,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜樹幹徑向分級與取樣",
+    "question": "想把椰木試片「靠外」與「靠中心」標記搬到切成板後的機械試驗紀錄。若只在照片記錄試片較亮或較暗，不保存取料坐標，主要損失什麼？",
+    "options": [
+      "試驗的公制單位因此會改變",
+      "板片從此不再具有實際厚度",
+      "可能無法追溯試片對應的樹幹空間位置",
+      "力計從此不能輸出任何力讀數"
+    ],
+    "answer": 2,
+    "solution": "力計和位移計仍可取得材料反應，但必須知道每片來自何處，才可和樹幹分區或高度關聯。若只留下明暗照片而無對應的取料標記，之後難以重建位置，不應用色澤代替來源紀錄。",
+    "explanation": "力計和位移計仍可取得材料反應，但必須知道每片來自何處，才可和樹幹分區或高度關聯。若只留下明暗照片而無對應的取料標記，之後難以重建位置，不應用色澤代替來源紀錄。",
+    "optionExplanations": [
+      "測量單位和來源追溯是不同事項",
+      "實際幾何不會因文件缺漏改變",
+      "正確：缺少可追蹤的來源欄",
+      "力感測器仍可工作"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4483",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4483,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "兩片椰木層片厚度一樣，密度級不同。在同一木質疊板中，若交換面層和芯層的密度級，面板總材量保持一樣。可否說兩者的層間配置也相同？",
+    "options": [
+      "不可，因交換後總材量必增加",
+      "可以，只要成品總質量不變即可",
+      "可以，密度級仍使用同一套名稱",
+      "不可，密度等級相對板面的位置已互換"
+    ],
+    "answer": 3,
+    "solution": "兩片同尺寸材料交換位置，不改整板使用的材料清單或總質量，卻會改變密度級和板面距離的分布。若要解讀配置是否影響變形，仍需保存每一層的實際所在位置及取向。",
+    "explanation": "兩片同尺寸材料交換位置，不改整板使用的材料清單或總質量，卻會改變密度級和板面距離的分布。若要解讀配置是否影響變形，仍需保存每一層的實際所在位置及取向。",
+    "optionExplanations": [
+      "交換位置不會憑空增加材量",
+      "總質量不是層序",
+      "級名不表示所在位置",
+      "正確：同總量仍可有不同厚度分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4484",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4484,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "教學用椰木三層板，各層面積同為一平方公尺，厚度由一表面至另一表面為十、二十、十毫米；各層密度依序六百、四百、六百公斤每立方公尺。兩個面層合計質量占全板多少？",
+    "options": [
+      "百分之四十",
+      "約百分之六十七",
+      "百分之六十",
+      "百分之五十"
+    ],
+    "answer": 2,
+    "solution": "兩個面層合計厚度二十毫米、密度各六百，因此質量合計十二公斤。中層同為二十毫米，但密度四百，質量八公斤。兩面層質量除以全板二十公斤，比例高於其一半的厚度占比。",
+    "explanation": "兩個面層合計厚度二十毫米、密度各六百，因此質量合計十二公斤。中層同為二十毫米，但密度四百，質量八公斤。兩面層質量除以全板二十公斤，比例高於其一半的厚度占比。",
+    "optionExplanations": [
+      "是中層的質量比例",
+      "依層數比例，未按厚度和密度",
+      "正確：十二除以二十為百分之六十",
+      "只比較厚度忽略兩個密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4485",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4485,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "若實驗把同一棵椰樹的相鄰層片分派到兩種層序，每對中的內部位置盡量相近。相較隨機只選一片代表各板，這樣做降低了什麼？",
+    "options": [
+      "原料來源差異混入層序效應的機會",
+      "必然消除全部裝配接著的變異",
+      "任何後續的量測誤差都會變成零",
+      "必然使全板所有層的密度完全相同"
+    ],
+    "answer": 0,
+    "solution": "相鄰位置來源的配對可以使比較組的原料狀況較為接近，降低樹幹內部密度梯度造成的差異。不過組裝、接著和試驗量測仍可能不同，因此配對是控制部分變因，不是消除所有誤差。",
+    "explanation": "相鄰位置來源的配對可以使比較組的原料狀況較為接近，降低樹幹內部密度梯度造成的差異。不過組裝、接著和試驗量測仍可能不同，因此配對是控制部分變因，不是消除所有誤差。",
+    "optionExplanations": [
+      "正確：控制與取料來源有關的變異",
+      "沒有直接控制全部組裝過程",
+      "每個量測系統仍可能有誤差",
+      "不同層給予不同級別仍可存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4486",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4486,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "由椰木製成正交層材的研究，選外面層密度較高的組別，欲確認壓縮性質是否因此改善。最公平的基本對照為何？",
+    "options": [
+      "同時換掉面層密度及厚度、跨度，再比單一峰值",
+      "固定尺寸、載向與層序，只變密度級",
+      "讓較高密度組總是用不同夾具，再把結果直接相除",
+      "兩組試板只量木材顏色，不做壓縮試驗"
+    ],
+    "answer": 1,
+    "solution": "要檢查特定面層密度的影響，應讓其他可能改變結果的因素如厚度、方向及邊界盡量匹配。並行改變多項條件會讓觀察差異混入多因子，非同一條件的數值也不能由簡單相除排除差別。",
+    "explanation": "要檢查特定面層密度的影響，應讓其他可能改變結果的因素如厚度、方向及邊界盡量匹配。並行改變多項條件會讓觀察差異混入多因子，非同一條件的數值也不能由簡單相除排除差別。",
+    "optionExplanations": [
+      "兩種以上條件一起改",
+      "正確：比較中只刻意改變目標因子",
+      "夾具和密度因素共變",
+      "外觀不足以取得壓縮反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4487",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4487,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "兩片椰木正交層材的平均密度相同。甲各層密度很接近，乙外面層高、內層低。若要輸入具有分層材料性質的有限元素試算，哪項資訊較有用？",
+    "options": [
+      "只使用最外層密度代表其餘全部層面",
+      "各層的獨立密度、取向及相應力學參數",
+      "把外層密度與內層密度直接相加為每層值",
+      "兩板的共同總平均密度一律填入每層"
+    ],
+    "answer": 1,
+    "solution": "分層模型的目的就是保留在厚度方向的性質分布。全板平均密度僅記錄總量，不能重現甲的相近配置與乙的梯度；須分層輸入方向和經量測的材料參數，密度也不能替代全部力學資訊。",
+    "explanation": "分層模型的目的就是保留在厚度方向的性質分布。全板平均密度僅記錄總量，不能重現甲的相近配置與乙的梯度；須分層輸入方向和經量測的材料參數，密度也不能替代全部力學資訊。",
+    "optionExplanations": [
+      "外層不能代表實際芯層",
+      "正確：支援模型的分層定義",
+      "加總不會成為個別密度",
+      "會抹掉欲研究的分布差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4488",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4488,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "一小片外層椰木被夾具壓縮；另一組為多層膠合試板，受壓方向與第一組局部層片相同。單層和整板的每單位面積反力不同。何者解讀恰當？",
+    "options": [
+      "整板另含層片與界面，差值不是膠層分力",
+      "平均應力不同表示木材名稱一定標錯",
+      "差值全部來自膠層自己承擔的力",
+      "單層應力必永遠大於整板反力除面積"
+    ],
+    "answer": 0,
+    "solution": "多層試板的反應是各方向層片和膠接共同作用的結果，也會受試樣尺寸及夾具條件影響。與單片材料試驗相比，只能描述試驗體系差異；若要把反力歸給膠層，還須另作界面觀測。",
+    "explanation": "多層試板的反應是各方向層片和膠接共同作用的結果，也會受試樣尺寸及夾具條件影響。與單片材料試驗相比，只能描述試驗體系差異；若要把反力歸給膠層，還須另作界面觀測。",
+    "optionExplanations": [
+      "正確：說明模型所含因素不一致",
+      "同材種可有不同試驗反應",
+      "未隔離界面作用",
+      "資料不能給永遠成立的大小排序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4489",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4489,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "椰木膠合板的外高、寬度與總體積都一樣，兩板也使用相同裝置。文中說密度級較高的板等於某項力學強度也一定同比放大。如何評價？",
+    "options": [
+      "可以，尺寸一樣就讓強度成為密度的固定倍數",
+      "不能只以密度比例代替有方向的力學量測",
+      "可以，密度和任何強度總是同一單位",
+      "不能，所以密度永遠與木材性質無關"
+    ],
+    "answer": 1,
+    "solution": "密度與力學反應可能有相關性，但強度仍會受材料構造、取向及界面影響。即使樣品幾何一致也不表示比例固定，應依相同方向及試驗標準量測，而不能把相關性寫成恒等關係。",
+    "explanation": "密度與力學反應可能有相關性，但強度仍會受材料構造、取向及界面影響。即使樣品幾何一致也不表示比例固定，應依相同方向及試驗標準量測，而不能把相關性寫成恒等關係。",
+    "optionExplanations": [
+      "同幾何不決定材料比例",
+      "正確：力學關係須有方向及測試證據",
+      "密度與強度量綱不同",
+      "不能固定換算不代表沒有關聯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4490",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4490,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜層片密度分布與材料配置",
+    "question": "教學試板記錄全高密度組的壓縮反力十，低面層高芯層組反力八。若另想知道交換成高面層低芯層會怎樣，僅依這兩筆數據能得到什麼？",
+    "options": [
+      "因總體積可能相同，所以新板一定等於八",
+      "由兩值相差二可確定新板反力一定十二",
+      "只能比較已試組別，未試層序仍需資料",
+      "依兩值平均即可確定交換層序的結果為九"
+    ],
+    "answer": 2,
+    "solution": "已量得的兩項只能對照各自配置。把高低密度移到不同層位，會形成新的材料分布及可能不同的傳力方式；沒有該配置試驗或經核對的模型，不能由舊兩個反力直接內插或外推。",
+    "explanation": "已量得的兩項只能對照各自配置。把高低密度移到不同層位，會形成新的材料分布及可能不同的傳力方式；沒有該配置試驗或經核對的模型，不能由舊兩個反力直接內插或外推。",
+    "optionExplanations": [
+      "同體積不替代層序及材性分布",
+      "差值不是移層後的已知增量",
+      "正確：資料未涵蓋新的配置",
+      "平均可能不是線性對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4491",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4491,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "椰木試驗的兩種正交板外形相同，一件在最大荷載前因某層的壓縮讀數變大，另一件先出現明顯界面滑移。只比較最大力可否區分兩種歷程？",
+    "options": [
+      "不足，須查局部變形與滑移的時序",
+      "可以，峰值大小可唯一辨識所有先後事件",
+      "可以，兩板質量一致表示發展順序也必一致",
+      "不能，因此局部讀數都應刪除只留全板曲線"
+    ],
+    "answer": 0,
+    "solution": "峰值反映最大的整體荷載，並不包含哪個部位先變化或哪一項位移先發展。將局部壓縮、界面滑移與載重歷程同步排列，才可描述先後及區分可能造成整體曲線差異的機制。",
+    "explanation": "峰值反映最大的整體荷載，並不包含哪個部位先變化或哪一項位移先發展。將局部壓縮、界面滑移與載重歷程同步排列，才可描述先後及區分可能造成整體曲線差異的機制。",
+    "optionExplanations": [
+      "正確：機制判讀需要事件時間及位置",
+      "單一極值無法重建過程",
+      "總質量不控制局部事件順序",
+      "局部資料正是區辨歷程所需"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4492",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4492,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "椰木試樣的縱向抗壓較大。研究者想把這個結果直接用來敘述同一板件垂直層面的支承壓縮。關鍵是什麼？",
+    "options": [
+      "兩者都壓縮，故各方向反應必相同",
+      "密度編號不變即可忽略載荷方向",
+      "須有對應受載方向與板件層序的資料",
+      "有縱向壓縮便不需要看板件的組合狀態"
+    ],
+    "answer": 2,
+    "solution": "木材屬方向性材料，沿木紋方向的壓縮數據不能直接拿去描述垂直層面受壓。板件支承處的接觸範圍和各層取向也可能介入反應，宜從相應方向及尺度的實驗尋找證據。",
+    "explanation": "木材屬方向性材料，沿木紋方向的壓縮數據不能直接拿去描述垂直層面受壓。板件支承處的接觸範圍和各層取向也可能介入反應，宜從相應方向及尺度的實驗尋找證據。",
+    "optionExplanations": [
+      "力的種類相同不等於方向性質相同",
+      "密度不能消除材料異向性",
+      "正確：受壓方向與組合方式皆重要",
+      "板件比單一材料多層序與界面效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4493",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4493,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "椰木實驗報告將同一批試片依機械量測前登記的密度級分組。後來有人想根據抗壓結果重新調整部分試片所在密度組，以便各組強度差變大。此作法的問題為何？",
+    "options": [
+      "只要重排後每組試片相同數量，便不影響解讀",
+      "因為力學試驗後任何密度資料都不能讀取",
+      "重新分組即表示原始抗壓值會改變",
+      "以強度重分密度會扭曲比較"
+    ],
+    "answer": 3,
+    "solution": "原密度分組的目的，是用獨立量到的性質建立事先可辨認的對照。若看完抗壓再為強化差距重新分組，結果已用來選擇分析方式，可能誇大關聯。應保留原分級並揭露另做的探索分析。",
+    "explanation": "原密度分組的目的，是用獨立量到的性質建立事先可辨認的對照。若看完抗壓再為強化差距重新分組，結果已用來選擇分析方式，可能誇大關聯。應保留原分級並揭露另做的探索分析。",
+    "optionExplanations": [
+      "同組樣本數不消除事後選擇",
+      "密度原始數據依然可讀",
+      "改欄位不一定改變實測數字",
+      "正確：避免用被解釋結果重定義原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4494",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4494,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "椰木試材的研究分成觀察樹幹各區密度、再試做正交板。若同一團隊兩份報告中，樹幹試片平均值比成板某一方向的抗壓結果高，須先核對哪點？",
+    "options": [
+      "所比較的量、單位與試驗尺度究竟是否相容",
+      "只要較早公開的報告一定更可信",
+      "只要兩份都說椰木便視為同一試樣",
+      "任取兩張圖的峰值做比例即可"
+    ],
+    "answer": 0,
+    "solution": "樹幹分區密度的數據與成板抗壓反應不是同一物理量，即使都描述椰木也不可直接按數字大小比較。應先核對變數定義、量綱、載入方向與試件組成，再決定兩份資料可如何關聯。",
+    "explanation": "樹幹分區密度的數據與成板抗壓反應不是同一物理量，即使都描述椰木也不可直接按數字大小比較。應先核對變數定義、量綱、載入方向與試件組成，再決定兩份資料可如何關聯。",
+    "optionExplanations": [
+      "正確：先辨識是不是同一種量",
+      "發表先後不決定可比性",
+      "原料與加工板屬不同測試尺度",
+      "不同量的峰值不能隨意比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4495",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4495,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "教學椰木試片中的深度密度級共有十二片；其中相同試片在兩方向各測一次無損反應，得到二十四筆記錄。若要報告獨立試片數以及可配對的方向比較有幾對，應填何者？",
+    "options": [
+      "二十四片與二十四對",
+      "十二片與十二對",
+      "二十四片與十二對",
+      "十二片與二十四對"
+    ],
+    "answer": 1,
+    "solution": "每個試片提供兩筆方向不同的讀值，但這兩筆共享同一材料來源及幾何特徵，並不是兩個獨立試片。方向對照應按同一試片的兩筆組成一對，因此資料列有二十四筆、獨立試片及配對均十二。",
+    "explanation": "每個試片提供兩筆方向不同的讀值，但這兩筆共享同一材料來源及幾何特徵，並不是兩個獨立試片。方向對照應按同一試片的兩筆組成一對，因此資料列有二十四筆、獨立試片及配對均十二。",
+    "optionExplanations": [
+      "同時重複計數試片及配對",
+      "正確：按實體試片計數，每片形成一對",
+      "把讀值筆數誤當試片數",
+      "同一對的兩條觀測不能拆成兩對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4496",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4496,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "同批椰木層片在強度試驗中有一支出現與其他數值差很大的結果，並記有端面偏斜的量測註記。合理的做法是什麼？",
+    "options": [
+      "只因值偏低便刪除且不附原因",
+      "直接把該值加到其他試片並當作補償",
+      "只因值偏高便當成該批所有代表值",
+      "保留原始紀錄並依預定品質規則判定是否納入"
+    ],
+    "answer": 3,
+    "solution": "偏離其他結果可來自實際材料變異，也可能涉及端面與試驗條件。應保存原始紀錄和可能原因，依事前一致的品質準則決定是否排除及其報告方式，避免因數值高低選擇性調整結果。",
+    "explanation": "偏離其他結果可來自實際材料變異，也可能涉及端面與試驗條件。應保存原始紀錄和可能原因，依事前一致的品質準則決定是否排除及其報告方式，避免因數值高低選擇性調整結果。",
+    "optionExplanations": [
+      "偏低與否不是排除理由",
+      "相加沒有校正物理基礎",
+      "高點不能代替分布",
+      "正確：符合方法一致與可追溯原始資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4497",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4497,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "測椰木面層與芯層密度時，研究為減少批次差異希望每張板的兩面層明確來自同一匹配組。哪份紀錄最重要？",
+    "options": [
+      "逐板記錄層片來源、編號和密度",
+      "整批外箱共用一個產品編號但不列各層跟來源",
+      "將報告所有密度數字保留相同小數位數",
+      "工地完成照片的天空與拍攝時間"
+    ],
+    "answer": 0,
+    "solution": "匹配要能在成板後回溯它使用的哪一片材料，並確認該片的來源及已量性質。整批批號和數字格式只能提供很粗的識別，不足以證明同一板的兩個面層符合實驗設定。",
+    "explanation": "匹配要能在成板後回溯它使用的哪一片材料，並確認該片的來源及已量性質。整批批號和數字格式只能提供很粗的識別，不足以證明同一板的兩個面層符合實驗設定。",
+    "optionExplanations": [
+      "正確：層級的追溯紀錄可直接核對",
+      "整批編號可能涵蓋多個來源區域",
+      "格式一致不表示來源匹配",
+      "不能辨識板內材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4498",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4498,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "椰木分區與正交層材試驗｜試驗可比性及資料品質",
+    "question": "因椰木可來自多種種植地與成熟狀態，一份報告的試件都來自同一地區及同一收集期。關於跨產地使用該報告，何者合理？",
+    "options": [
+      "同一物種的所有產地都能沿用完全相同分布",
+      "只要以名稱為椰木就可作通用材料允許值",
+      "僅限受測來源；跨產地須再驗證",
+      "受測來源單一代表試驗數值全部無用"
+    ],
+    "answer": 2,
+    "solution": "來源單一的資料可描述該批樣品，仍有對照和學習價值。但若其他產地的原料成熟狀態、密度分布或加工經歷不同，須做補充觀測以支持外推，不能按物種名稱直接套用通用結論。",
+    "explanation": "來源單一的資料可描述該批樣品，仍有對照和學習價值。但若其他產地的原料成熟狀態、密度分布或加工經歷不同，須做補充觀測以支持外推，不能按物種名稱直接套用通用結論。",
+    "optionExplanations": [
+      "未涵蓋跨產地離散",
+      "物種名稱不是允許值驗證",
+      "正確：清楚界定樣本的代表範圍",
+      "限定適用範圍不等於否認結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wood Research：椰木樹幹不同高度與徑向位置的原始材料試驗",
+        "url": "https://www.woodresearch.sk/cms/wp-content/uploads/2024/03/some-physical-and-mechanical-properties-of-coconut-palm-cocos-nucifera-stem-in-hainan-island-china.pdf"
+      },
+      {
+        "title": "University of Canterbury：混合密度椰木正交層材原始試驗",
+        "url": "https://ir.canterbury.ac.nz/bitstreams/6c495217-415d-4e0f-8967-d3788ccfee37/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
