@@ -3823,5 +3823,3809 @@ if (typeof originalBank !== "undefined" && originalBank.length === 18841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5280",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5280,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：用途按實際側別",
+    "question": "Woodtone Shiplap 採購表指定室內牆頂板，有人建議把剩料轉到無玻璃封閉的門廊底面，理由是屋簷可遮雨。應怎麼判讀？",
+    "options": [
+      "在同批補同色面漆，就等同原廠准用外部",
+      "將原件正反面對調，便能取得外部使用資格",
+      "只要不被雨正面淋濕，即可當作室內天花板",
+      "仍屬外部用途，不能用這款的室內指引核可"
+    ],
+    "answer": 3,
+    "solution": "原廠明確把這一型號限定在室內牆面或頂面，不是寫成凡有屋頂的空間都能使用。有遮簷的開放門廊仍可能處於外部溫濕變化，並不會因剖面有頂、有面漆或板材予以倒置，就改成該產品已核准的室內用途。",
+    "explanation": "原廠明確把這一型號限定在室內牆面或頂面，不是寫成凡有屋頂的空間都能使用。有遮簷的開放門廊仍可能處於外部溫濕變化，並不會因剖面有頂、有面漆或板材予以倒置，就改成該產品已核准的室內用途。",
+    "optionExplanations": [
+      "一般補漆無法更改型號適用範圍",
+      "反面裝不會擴大原廠用途",
+      "受直接淋水不是文件唯一判準",
+      "正確：依產品實際安裝環境判定範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5281",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5281,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：縫影是否外加墊片",
+    "question": "Timeless Nickel Gap 木板貼合時，樣板已形成型材預留的 1/8 英吋縫影。工班還要插同厚墊片再加寬，因為一般木板相靠沒有縫。適當判斷？",
+    "options": [
+      "型材已留縫仍一律另加一段相同空隙才正確",
+      "先磨除板肩讓兩板密碰，施工完用塗料畫縫",
+      "型材自帶間距，不另任意加墊片",
+      "全部填平原先可視縫，另從背面挖出同深陰影"
+    ],
+    "answer": 2,
+    "solution": "原廠說 Timeless 的縫影間距已做進板的截面，不必把其他沒有可視縫的傳統疊口板做法加到本品上。樣板形成的縫是面層設計的一部分，額外墊開或事後填平都會改變原來的視覺及簧口咬接位置，而非重複一道必要工序。",
+    "explanation": "原廠說 Timeless 的縫影間距已做進板的截面，不必把其他沒有可視縫的傳統疊口板做法加到本品上。樣板形成的縫是面層設計的一部分，額外墊開或事後填平都會改變原來的視覺及簧口咬接位置，而非重複一道必要工序。",
+    "optionExplanations": [
+      "等於把型材既有設計再加一次",
+      "磨肩與畫線不能替代實體縫影",
+      "正確：依已預成形的剖面控制間距",
+      "填平會抹除原設計的可視縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge Timeless 凹縫板產品規格",
+        "url": "https://www.ufpedge.com/products/timeless-nickel-gap-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5282",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5282,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：水平與豎鋪背條改圖",
+    "question": "原按 ARAUCO Light MDF Nickel Gap 水平鋪板編施工圖，後來改為豎鋪。背板詳圖仍沿用全高豎龍骨直接固定而無新背條。按該原廠指南，應增加哪種介面？",
+    "options": [
+      "對應豎鋪的垂直背條，與長板方向重合",
+      "對應豎鋪的水平背條，先裝再定位飾面板",
+      "在兩長邊之間只加縫影墊片，背部仍照舊",
+      "將豎向長板旋成水平再裁，各區不變更背條"
+    ],
+    "answer": 1,
+    "solution": "原廠文件不是對任意鋪向都只使用原有豎龍骨。它對同款垂直施作明列橫向背條先行，使縱向長板可在長度上有相交的承接位置。應在改鋪向後同步修訂基層做法，不是只改立面線條或板的方向而沿用原剖面。",
+    "explanation": "原廠文件不是對任意鋪向都只使用原有豎龍骨。它對同款垂直施作明列橫向背條先行，使縱向長板可在長度上有相交的承接位置。應在改鋪向後同步修訂基層做法，不是只改立面線條或板的方向而沿用原剖面。",
+    "optionExplanations": [
+      "沿板長重合不是原廠豎鋪細節",
+      "正確：符合該款豎鋪所指定的橫向背條",
+      "可見縫墊片不能補上後方界面",
+      "擅改方向離開已核准豎鋪設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5283",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5283,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：第一排榫槽方向",
+    "question": "第一排 MDF 疊口板準備水平施工，工班畫的基準線在牆腳，剖面卻把母槽畫朝上。依 ARAUCO 的 Light MDF 指引，這一排的榫槽該朝哪邊？",
+    "options": [
+      "將母槽朝地，但把上緣公榫切除再開始接片",
+      "母槽朝地，公榫朝頂，再確認首排的水平線",
+      "母槽朝頂，公榫朝地，再以背膠固定第二排",
+      "公榫朝外牆面，母槽朝屋內，兩片平對貼"
+    ],
+    "answer": 1,
+    "solution": "同樣是橫向掛板，首排的公母方向與後續板是否可按既定方式插合直接相關。此指南指定母側向地面、公側朝天花，並查第一排線位；不能把其他型材看似相反的安裝習慣移植來用，也不應先拿掉要接續使用的公榫。",
+    "explanation": "同樣是橫向掛板，首排的公母方向與後續板是否可按既定方式插合直接相關。此指南指定母側向地面、公側朝天花，並查第一排線位；不能把其他型材看似相反的安裝習慣移植來用，也不應先拿掉要接續使用的公榫。",
+    "optionExplanations": [
+      "先切榫破壞下一塊的接入界面",
+      "正確：同時符合產品方向及起始線位確認",
+      "將該款公母側放反",
+      "公母側描述的是板邊不是前後表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5284",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5284,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：底部空隙起算",
+    "question": "ARAUCO 同款首排的板最低緣距完成地板 5/8 英吋。按手冊的下方最小留量，還差多少才能通過這一項？",
+    "options": [
+      "1/8 英吋",
+      "0 英吋",
+      "1/4 英吋",
+      "3/8 英吋"
+    ],
+    "answer": 0,
+    "solution": "首排不應直接承坐在地面，這份原廠指南把下緣留量寫成至少四分之三英吋。化成同分母，最低標是六個八分之一，實測只有五個，短少一個八分之一。應以板底和已知的完成地坪為基準核對，不能把原本的基層未完高度當成同一測值。",
+    "explanation": "首排不應直接承坐在地面，這份原廠指南把下緣留量寫成至少四分之三英吋。化成同分母，最低標是六個八分之一，實測只有五個，短少一個八分之一。應以板底和已知的完成地坪為基準核對，不能把原本的基層未完高度當成同一測值。",
+    "optionExplanations": [
+      "正確：四分之三減八分之五等於八分之一",
+      "實測未到最低值",
+      "比原差一倍，非實測短少",
+      "混用了其他接縫或間距規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5285",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5285,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：榫肩突出頭部",
+    "question": "ARAUCO 試牆次片在某固定點無法滑入，但剩餘長度可順利就合。哪個可見證據最值得檢查？",
+    "options": [
+      "榫舌區無露頭但牆面太淺，應改板的表面色",
+      "次片總長合圖且未見變色，足以排除局部干涉",
+      "外側乾淨的板背留有品名，不需量其導入路徑",
+      "榫舌區有突出釘頭，會占用次片的導入空間"
+    ],
+    "answer": 3,
+    "solution": "手冊提醒穿過榫舌的固定若露頭，下一片就不能順利滑入。局部卡點應回查交會位置是否有釘頭占空，依核准安裝細節處理並再次試合，不能先以大力壓板或改顏色遮掩；頭部與榫舌的空間關係才是此一失敗的直接證據。",
+    "explanation": "手冊提醒穿過榫舌的固定若露頭，下一片就不能順利滑入。局部卡點應回查交會位置是否有釘頭占空，依核准安裝細節處理並再次試合，不能先以大力壓板或改顏色遮掩；頭部與榫舌的空間關係才是此一失敗的直接證據。",
+    "optionExplanations": [
+      "色彩不影響槽內可用空間",
+      "名義全長與局部突出可同時存在",
+      "標籤不是局部卡住的證據",
+      "正確：與原廠指出的局部導入受阻機制相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5286",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5286,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：直對接的例外間距",
+    "question": "ARAUCO 原廠不建議端對接，核准例外使用時限 1/32 至 1/16 英吋。四個樣板端部縫值中哪一個合格？",
+    "options": [
+      "6/64 英吋",
+      "3/64 英吋",
+      "1/64 英吋",
+      "5/64 英吋"
+    ],
+    "answer": 1,
+    "solution": "這個數值是不可避免採端對接時的長向端口留量，不是長邊縫影寬，也不是地面下方空隙。把範圍改寫為六十四分之二到六十四分之四，只有六十四分之三在兩端之間；先辨縫的位置再比對尺寸，才能解讀這張樣板記錄。",
+    "explanation": "這個數值是不可避免採端對接時的長向端口留量，不是長邊縫影寬，也不是地面下方空隙。把範圍改寫為六十四分之二到六十四分之四，只有六十四分之三在兩端之間；先辨縫的位置再比對尺寸，才能解讀這張樣板記錄。",
+    "optionExplanations": [
+      "更超出指定的最大端縫",
+      "正確：介在二份與四份六十四分之一之間",
+      "低於二份六十四分之一",
+      "大於四份六十四分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5287",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5287,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：陰角填縫分界",
+    "question": "UFP-Edge Timeless 樣板的長邊要保留一整道製造時便形成的縫影，側端與鄰牆卻有可按細節收整的線縫。填縫工項應如何劃分？",
+    "options": [
+      "僅收端縫及角線，留長邊縫影",
+      "去掉板端成型收邊，以加寬長邊縫補回視覺",
+      "沿所有凹槽都打填料，使板端和長邊都一樣",
+      "將長邊全部填平，只保留牆面交接處大縫"
+    ],
+    "answer": 0,
+    "solution": "原廠的填縫作法針對板端碰牆、陰角或飾條時的收面縫，不是把 Timeless 剖面刻意留出的可視長縫抹掉。兩種縫有不同功能，樣板應讓施工者能在同一立面清楚辨認哪些按圖收整、哪些是設計要求保留的線條。",
+    "explanation": "原廠的填縫作法針對板端碰牆、陰角或飾條時的收面縫，不是把 Timeless 剖面刻意留出的可視長縫抹掉。兩種縫有不同功能，樣板應讓施工者能在同一立面清楚辨認哪些按圖收整、哪些是設計要求保留的線條。",
+    "optionExplanations": [
+      "正確：區分收口縫和產品自帶可見縫影",
+      "用另一位置的縫改寬不等於修好端口",
+      "無差別填縫會抹除設計線紋",
+      "將裝飾縫反當作應消除的部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠填縫說明",
+        "url": "https://www.ufpedge.com/blog/caulking-shiplap-seams"
+      },
+      {
+        "title": "UFP-Edge Timeless 凹縫板產品規格",
+        "url": "https://www.ufpedge.com/products/timeless-nickel-gap-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5288",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5288,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：牆高多點讀值",
+    "question": "UFP Timeless 豎向板需補長時，現場沿整牆僅在入口量了地至頂的高度。遠端可見樓面與頂面略不平行。應先補哪張量測記錄？",
+    "options": [
+      "沿牆分段量地至頂高度，標位置",
+      "只重測入口的牆高三次，取平均給全牆",
+      "用首塊板試到能裝，再複製它裁剪所有板",
+      "量整面牆對角線並當成每塊板的長度"
+    ],
+    "answer": 0,
+    "solution": "原廠在豎向板長不及整面高度時提醒，地與頂不是必然水平，須沿牆多點量測。相同一點反覆量只會增加該點的把握，不會發現遠端差異；記錄不同位置的實際高度，才有辦法配出正確段長與可接受的端部收口。",
+    "explanation": "原廠在豎向板長不及整面高度時提醒，地與頂不是必然水平，須沿牆多點量測。相同一點反覆量只會增加該點的把握，不會發現遠端差異；記錄不同位置的實際高度，才有辦法配出正確段長與可接受的端部收口。",
+    "optionExplanations": [
+      "正確：可反映牆高沿長向變化",
+      "重測同點不增加位置資料",
+      "首板可裝不代表其他位置同高",
+      "對角線與豎向淨高不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠垂直 Shiplap 施工說明",
+        "url": "https://www.ufpedge.com/blog/how-to-install-vertical-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5289",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5289,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：末列剩寬變化",
+    "question": "UFP Timeless 豎向板裝到右側末列，三處量得餘寬不同，但旁牆不是要維持等寬縫的核定節點。依產品施工示範，裁末板前先做什麼？",
+    "options": [
+      "以最大剩寬作全長等寬，最後只靠填膠推入",
+      "對剩寬作多處量測，按實際界面形成裁切標記",
+      "以最小剩寬作全長等寬，不留其他查驗資料",
+      "將多點取平均等寬，視前面板列保持不變即可"
+    ],
+    "answer": 1,
+    "solution": "豎鋪的末列常須沿長向裁配，所以真正要量的是餘下槽位的橫向寬，而非再量一張標準板。手冊建議多點量測以掌握旁牆不正造成的變化，才有適合現場的裁線；只取平均、最小或最大而沒有對應位置，都可能一處碰撞另一處放出大縫。",
+    "explanation": "豎鋪的末列常須沿長向裁配，所以真正要量的是餘下槽位的橫向寬，而非再量一張標準板。手冊建議多點量測以掌握旁牆不正造成的變化，才有適合現場的裁線；只取平均、最小或最大而沒有對應位置，都可能一處碰撞另一處放出大縫。",
+    "optionExplanations": [
+      "取最大會在窄處發生干涉",
+      "正確：在每個關鍵位取得控制剩寬",
+      "取最小可能在寬處留下不必要缺口",
+      "平均不能呈現邊界偏斜方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠垂直 Shiplap 施工說明",
+        "url": "https://www.ufpedge.com/blog/how-to-install-vertical-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5290",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5290,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：端縫落在可固定位置",
+    "question": "UFP Timeless 橫鋪樣板的兩片端頭在相鄰龍骨正中間相碰。雖然直縫好看，依原廠做法如何調整？",
+    "options": [
+      "把兩端接點排在龍骨上並錯縫",
+      "將兩片沿水平方向疊成雙層，不必把端點移至龍骨",
+      "在跨空位置加深長邊縫影，使端縫不顯眼",
+      "不改分段，靠邊緣的黏著將兩端跨空連成一體"
+    ],
+    "answer": 0,
+    "solution": "供此款水平安裝的說明要求板端會到牆骨，如果現成長度碰不到就應調整分段。不應把前後排的錯開外觀與端縫在基層上的就位條件擇一，只要末端外觀平順也不能證明兩件有可依指定方式固定的位置。",
+    "explanation": "供此款水平安裝的說明要求板端會到牆骨，如果現成長度碰不到就應調整分段。不應把前後排的錯開外觀與端縫在基層上的就位條件擇一，只要末端外觀平順也不能證明兩件有可依指定方式固定的位置。",
+    "optionExplanations": [
+      "正確：同時滿足端縫基材定位與立面規劃",
+      "垂直疊高不是該板端接合",
+      "長邊凹槽不是端部可固定證據",
+      "黏著未被列作端部跨空的替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge Timeless Nickel Gap 原廠施工說明",
+        "url": "https://www.ufpedge.com/blog/how-to-install-timeless-nickel-gap-shiplap?hs_amp=true"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5291",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5291,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：牆角角度的讀數基準",
+    "question": "UFP 的無角線對口樣板，內夾角實測 114°，兩板等分、裁角讀值以直切為 0°。採原廠示例的換算，兩板各是多少？",
+    "options": [
+      "57°",
+      "33°",
+      "24°",
+      "45°"
+    ],
+    "answer": 1,
+    "solution": "內角一百一十四度先除二，接合線與板長基準的幾何半角為五十七度。題目所用的角度刻度從直切算起，必須用九十度減五十七度，得三十三度。把半角直接填進相反基準的量尺，會讓兩片在角位無法精準對接。",
+    "explanation": "內角一百一十四度先除二，接合線與板長基準的幾何半角為五十七度。題目所用的角度刻度從直切算起，必須用九十度減五十七度，得三十三度。把半角直接填進相反基準的量尺，會讓兩片在角位無法精準對接。",
+    "optionExplanations": [
+      "這是相對板長的幾何半角",
+      "正確：九十減內角的一半得三十三度",
+      "只取相對直角的差並未正確換算",
+      "只吻合實際九十度的牆角"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠木板牆角施工細節",
+        "url": "https://www.ufpedge.com/blog/shiplap-corners?hs_amp=true"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5292",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5292,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：外加角線的尺寸落點",
+    "question": "UFP 的兩面牆交界採原廠示例的兩側角線而非精切板對板。排板人員卻將飾面通長推到角的尖線才想加角線。哪個圖示修正合乎做法？",
+    "options": [
+      "從任何壁面扣掉整支角線兩寬，再照單側企口拼",
+      "讓兩面板端直接做無角線斜接，再將角線塞住",
+      "把角線當作最末板的延長，僅裝一側不核另一側",
+      "先界定角線的兩側占位，板端止於相應角線"
+    ],
+    "answer": 3,
+    "solution": "有角線的示例以角線在兩壁接交處形成完成邊界，兩側疊板的端部各靠相應的角線收住。這不是選無角線工法後由角線覆住斜接線。放樣要辨認每側角條實際佔用長度，不能按牆幾何尖角直接切板。",
+    "explanation": "有角線的示例以角線在兩壁接交處形成完成邊界，兩側疊板的端部各靠相應的角線收住。這不是選無角線工法後由角線覆住斜接線。放樣要辨認每側角條實際佔用長度，不能按牆幾何尖角直接切板。",
+    "optionExplanations": [
+      "一次把兩側寬都扣在同一面會算錯位置",
+      "混用了兩種不同收角方式",
+      "單側加條不能代表雙壁界面",
+      "正確：與原廠有角線工法的各側對接相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠木板牆角施工細節",
+        "url": "https://www.ufpedge.com/blog/shiplap-corners?hs_amp=true"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5293",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5293,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：填縫料與塗裝時間",
+    "question": "UFP 已核准補陰角端縫的底漆板從早上完成填縫，檢查知填縫仍濕，油漆班同時要開始面漆。照原廠說明先做何事？",
+    "options": [
+      "先把未乾的填縫料塗住，再擦除溢出部分",
+      "在料未乾時清掉多餘部分，等乾後再面塗",
+      "將牆角填料轉移到可視長槽，讓槽先吸乾",
+      "等全部硬化後才以漆膜蓋過凸起，無須擦除"
+    ],
+    "answer": 1,
+    "solution": "說明把清理多餘填縫料安排在其仍未乾時，避免乾固後干擾成品漆。面漆則應等填縫料乾後才開始，這是兩個相反的時間點，不能用一次同步作業取代；這裡只談已核准的陰角端縫，不推及預塗裝板全場再油漆。",
+    "explanation": "說明把清理多餘填縫料安排在其仍未乾時，避免乾固後干擾成品漆。面漆則應等填縫料乾後才開始，這是兩個相反的時間點，不能用一次同步作業取代；這裡只談已核准的陰角端縫，不推及預塗裝板全場再油漆。",
+    "optionExplanations": [
+      "反轉清理和塗裝的次序",
+      "正確：同時符合擦除時機與上漆前乾燥條件",
+      "可視長槽不是處理多餘材料的容器",
+      "漆膜不能修掉凸起的填料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠填縫說明",
+        "url": "https://www.ufpedge.com/blog/caulking-shiplap-seams"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5294",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5294,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：陰縫後刷痕檢查",
+    "question": "UFP 的底漆疊口板樣牆以滾筒塗了外露平面，檢查角度改變時縫底露出淺底漆。按原廠處理次序應補哪個工序？",
+    "options": [
+      "僅再沿平面滾一次，不需使塗層到達槽底",
+      "將縫影全部填平才上漆，避免凹面陰影",
+      "改用更深的系統面漆，讓反差在遠處不清楚",
+      "用刷具補凹槽，再核對板面"
+    ],
+    "answer": 3,
+    "solution": "塗裝指引說滾筒到不了這種窄縫內部，所以該處需有能接觸凹槽的塗布方式，之後再把外露面整平。重新滾同一平面或將槽填掉，都不符合原定樣板既有縫影、又要漆層連續的兩項要求。",
+    "explanation": "塗裝指引說滾筒到不了這種窄縫內部，所以該處需有能接觸凹槽的塗布方式，之後再把外露面整平。重新滾同一平面或將槽填掉，都不符合原定樣板既有縫影、又要漆層連續的兩項要求。",
+    "optionExplanations": [
+      "重複滾平面仍會漏掉同一槽底",
+      "填平會改變設計的縫影",
+      "顏色可以掩飾但不補實際缺塗",
+      "正確：直接補足滾筒接觸不到的凹面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge 原廠已有底漆的 Shiplap 塗裝說明",
+        "url": "https://www.ufpedge.com/blog/how-to-paint-primed-shiplap?hs_amp=true"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5295",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5295,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：原底漆不是完工層",
+    "question": "Woodtone 2024 說明中的 Shiplap 到料均勻白色，竣工表欲在「現場完成塗裝」簽免除，因板出廠已白。如何判斷？",
+    "options": [
+      "全面封上保護膜代替指定面漆，留到竣工後",
+      "只在裁口塗面漆即可，正面一律以底漆交屋",
+      "底漆均勻就可免面塗，若新案改色再補",
+      "白底漆不是完成面，仍需指定現場面塗"
+    ],
+    "answer": 3,
+    "solution": "該說明在開頭即提醒這不是已完成的產品，並在塗裝一節說出廠交付是底漆，須另做現場完成層。顏色均勻只反映目前底漆外觀，不等於設計指定的完成保護與視覺；竣工表應讓底塗和面塗各有獨立驗收證據。",
+    "explanation": "該說明在開頭即提醒這不是已完成的產品，並在塗裝一節說出廠交付是底漆，須另做現場完成層。顏色均勻只反映目前底漆外觀，不等於設計指定的完成保護與視覺；竣工表應讓底塗和面塗各有獨立驗收證據。",
+    "optionExplanations": [
+      "臨時保護不能替代完成面膜層",
+      "邊口處理不代表正面完成塗裝",
+      "把底漆誤當竣工保護層",
+      "正確：符合產品供料狀態和現場完成要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5296",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5296,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：雙向塗層與木材潮變",
+    "question": "Woodtone 現場塗裝樣板把可視面多塗、背側只留薄底，材料要不要以「正面越厚就能鎖住木材尺寸」放行？",
+    "options": [
+      "可以，只要正面乾得快，背層潮氣平衡不重要",
+      "不能，但改成背側完全不塗即可消除潮變",
+      "各面塗層遍次一致，仍應考慮木材變化",
+      "可以，可視面厚膜可將全部膨縮壓到靠牆側"
+    ],
+    "answer": 2,
+    "solution": "原廠建議各表面施以相同遍次來較均衡地調節材料得失水分，並明說天然木材量變須納入設計，不可能完全停止。厚塗一面不能證明反面與邊部的狀態平衡，驗收不應把外露顏色或局部厚膜誤當作尺寸穩定的承諾。",
+    "explanation": "原廠建議各表面施以相同遍次來較均衡地調節材料得失水分，並明說天然木材量變須納入設計，不可能完全停止。厚塗一面不能證明反面與邊部的狀態平衡，驗收不應把外露顏色或局部厚膜誤當作尺寸穩定的承諾。",
+    "optionExplanations": [
+      "乾燥快不能代替全截面潮變控制",
+      "背面不塗並非所列的平衡手法",
+      "正確：有助平衡表面潮變且不做零變形承諾",
+      "偏塗不會保證整件不變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5297",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5297,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：進場拒收的節點",
+    "question": "Woodtone 同批飾面板有一片表面傷痕及色澤不一致，安裝人員想先上牆再請供應商判定。按 2024 說明何時檢查比較合適？",
+    "options": [
+      "僅查包裝色號，材料表面狀態留到交屋確認",
+      "裝完後才確認，一旦在牆上更能要求原廠受理",
+      "先驗型號、傷痕與色差，疑件不裝",
+      "有缺陷先藏在上一排搭口下，完成就不需報告"
+    ],
+    "answer": 2,
+    "solution": "原廠提醒安裝本身被視為對材料的最終接受，並要在此之前看型號、表面和顏色一致性。疑件應在可以隔離及保留原狀的階段記錄，避免先耗掉工時及改變證據。把傷處藏入陰縫不會補足這道驗料，也不能使材料當作可接受。",
+    "explanation": "原廠提醒安裝本身被視為對材料的最終接受，並要在此之前看型號、表面和顏色一致性。疑件應在可以隔離及保留原狀的階段記錄，避免先耗掉工時及改變證據。把傷處藏入陰縫不會補足這道驗料，也不能使材料當作可接受。",
+    "optionExplanations": [
+      "外箱標籤不能查出板面缺陷",
+      "安裝後才發現將失去原廠列的先驗機會",
+      "正確：核對項目和驗料時點都符合文件",
+      "遮藏疑點不是品管放行"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5298",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5298,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：上牆覆蓋計算",
+    "question": "Woodtone 1×6 室內 Shiplap 的真實板寬 5-3/8 英吋，可見覆面節距 4-3/4 英吋。題設九個相同節距、不另計邊緣修整時，共覆蓋多少？",
+    "options": [
+      "42-3/4 英吋",
+      "47-1/2 英吋",
+      "54 英吋",
+      "48-3/8 英吋"
+    ],
+    "answer": 0,
+    "solution": "此類疊口板的真實總寬包含接合時會藏進下一件的部分，不能作為重複的可見覆面節距。應用產品表的四又四分之三乘九，得到四十二又四分之三英吋；外緣額外裁切量與角線占位不在本題理想節距的計算範圍。",
+    "explanation": "此類疊口板的真實總寬包含接合時會藏進下一件的部分，不能作為重複的可見覆面節距。應用產品表的四又四分之三乘九，得到四十二又四分之三英吋；外緣額外裁切量與角線占位不在本題理想節距的計算範圍。",
+    "optionExplanations": [
+      "正確：九乘可見節距得四十二又四分之三",
+      "相當於把節距乘了十次而非九次",
+      "採名義六英吋作節距而偏大",
+      "把全寬乘九而未扣被覆處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 1×6 Shiplap 原廠尺寸圖",
+        "url": "https://woodtone.com/wp-content/uploads/2020/09/1x6-Fineline-and-Shiplap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5299",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5299,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：名義同寬非同模數",
+    "question": "某房既有 UFP Timeless 1×8 Nickel Gap，補料卻送來 Woodtone 1×8 Shiplap。兩原廠標的可見節距分別是 6.44 和 6.50 英吋。假設連續替換 10 個節距並只比較節距，累積會差多少？",
+    "options": [
+      "沒有差，因兩者同樣是名義 1×8 英吋",
+      "減少 0.60 英吋，可直接判定企口形狀相同",
+      "增加 0.60 英吋，仍須另驗企口及界面相容",
+      "增加 0.06 英吋，十件累積只作一次差"
+    ],
+    "answer": 2,
+    "solution": "名義一乘八是品類標法，不是新舊疊板的可見節距或企口截面證明。代用品每節距增加零點零六，十個節距就累積零點六英吋；還未算兩套型材是否接得上、表面完成狀態或實際裁配，故不能單靠同名義尺寸放行補料。",
+    "explanation": "名義一乘八是品類標法，不是新舊疊板的可見節距或企口截面證明。代用品每節距增加零點零六，十個節距就累積零點六英吋；還未算兩套型材是否接得上、表面完成狀態或實際裁配，故不能單靠同名義尺寸放行補料。",
+    "optionExplanations": [
+      "兩原廠的實際節距資料就已不同",
+      "增減方向相反，而且未證明截面相容",
+      "正確：每節距增量乘十並保留其他驗查",
+      "只計單節距差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge Timeless 凹縫板產品規格",
+        "url": "https://www.ufpedge.com/products/timeless-nickel-gap-shiplap"
+      },
+      {
+        "title": "Woodtone 1×8 Shiplap 原廠尺寸圖",
+        "url": "https://woodtone.com/wp-content/uploads/2020/09/1x8-Fineline-and-Shiplap.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5300",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5300,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：凹槽背向辨認",
+    "question": "UFP Timeless 到場板一面平滑已完成塗面，另一面有整條細槽。有工人把有槽面朝外當裝飾。依產品文件，哪個判斷正確？",
+    "options": [
+      "槽面朝外後填平即可，出廠兩面皆同飾面",
+      "背槽在內，平滑精飾面向可視空間",
+      "兩面相同，按牆光線挑槽面朝向即可",
+      "背槽在外，平滑面只用來貼牆定位"
+    ],
+    "answer": 1,
+    "solution": "產品說明明確將光滑處理側作可見面，反面有用於減少杯狀變形的釋放槽。兩面不是在工地依視覺喜好任換的雙面飾材，背面有槽也不代表要和另一板的榫銜接；驗料及首排試做應先辨正反，不用塗料改造來掩飾翻面錯誤。",
+    "explanation": "產品說明明確將光滑處理側作可見面，反面有用於減少杯狀變形的釋放槽。兩面不是在工地依視覺喜好任換的雙面飾材，背面有槽也不代表要和另一板的榫銜接；驗料及首排試做應先辨正反，不用塗料改造來掩飾翻面錯誤。",
+    "optionExplanations": [
+      "填槽不能把反面變為原廠正面",
+      "正確：符合原廠正面和背槽的分工",
+      "兩面造型與功能不同",
+      "把兩面用途顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge Timeless 凹縫板產品規格",
+        "url": "https://www.ufpedge.com/products/timeless-nickel-gap-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5301",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5301,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：同系列板型代碼",
+    "question": "UFP Timeless 系列同有 V 槽與 Nickel Gap。設計已核可的是 1/8 英吋直凹縫，採購單卻只寫 Timeless 灰色。怎樣改單才可追溯？",
+    "options": [
+      "同一色試板厚度合即可，不必再核板邊造型",
+      "統一改勾 V 槽代碼，槽類都可算作同一凹縫",
+      "只保留灰色色號，因同系列都有相同巢形",
+      "標 Nickel Gap 版本、尺寸和色號"
+    ],
+    "answer": 3,
+    "solution": "製造商在這個系列列出具有不同外露接縫輪廓的多種型材，顏色並不限定剖面。訂貨應列可追溯的截面、規格及色號，拿到實物再看接邊與縫影，不以系列名稱或單一板厚證實截面，才能使牆面立面的線型符合核准樣板。",
+    "explanation": "製造商在這個系列列出具有不同外露接縫輪廓的多種型材，顏色並不限定剖面。訂貨應列可追溯的截面、規格及色號，拿到實物再看接邊與縫影，不以系列名稱或單一板厚證實截面，才能使牆面立面的線型符合核准樣板。",
+    "optionExplanations": [
+      "厚度未說明靠邊陰影形狀",
+      "V 槽與指定直凹縫不相同",
+      "灰色可配不同型材",
+      "正確：同時固定幾何版型與飾面資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "UFP-Edge Timeless 凹縫板產品規格",
+        "url": "https://www.ufpedge.com/products/timeless-nickel-gap-shiplap"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5302",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5302,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：儲藏通風條件",
+    "question": "Woodtone Shiplap 已照手冊搬到實際建築室內存放，卻整批平貼地面堆放，下面及周邊沒有空氣通路。是否符合說明？",
+    "options": [
+      "只要讓所有板的正面朝上就可抵掉離地需求",
+      "原包裝使用硬板箱時一律可直接貼地",
+      "室內位置符合，仍缺離地通風",
+      "室內已合即可，不必另驗空氣可否通過"
+    ],
+    "answer": 2,
+    "solution": "同一份說明要求在安裝建築內適應，也明說不能把板直接放在使空氣無法環繞的位置。即使室內溫度紀錄良好，仍要查架放條件與防塵防潮；箱體硬或板面方向不會自動產生底部可用的空氣通路。",
+    "explanation": "同一份說明要求在安裝建築內適應，也明說不能把板直接放在使空氣無法環繞的位置。即使室內溫度紀錄良好，仍要查架放條件與防塵防潮；箱體硬或板面方向不會自動產生底部可用的空氣通路。",
+    "optionExplanations": [
+      "正面朝向不會改變底部氣流空間",
+      "原廠不以硬箱豁免直接貼地",
+      "正確：室內位置和可循環的堆放同時核對",
+      "單看地點漏了堆置環境"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5303",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5303,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：截斷木端的保護層",
+    "question": "Woodtone 出廠帶底漆的長板要插進已核准的裝飾線裡，裁掉一截後裸木端幾乎看不見。哪個工序仍不能省？",
+    "options": [
+      "只刷與裝飾線正面同色的背板，截端保持裸木",
+      "藏進裝飾線後由飾條隔絕，截斷處不必處理",
+      "對現場截端按指南以相容底漆或面漆封護",
+      "向接縫打入可拆墊片，墊片可代替木端封護"
+    ],
+    "answer": 2,
+    "solution": "原廠對現場截斷端有另行封護的要求，因為裁斷把出廠表面邊界和木材截面改成了新的露面。被裝飾線遮住只表示人眼較難看到，不是截面已密封；接色、填墊及一般外觀良好均不能當成已完成木端的檢驗記錄。",
+    "explanation": "原廠對現場截斷端有另行封護的要求，因為裁斷把出廠表面邊界和木材截面改成了新的露面。被裝飾線遮住只表示人眼較難看到，不是截面已密封；接色、填墊及一般外觀良好均不能當成已完成木端的檢驗記錄。",
+    "optionExplanations": [
+      "把塗層用在非指定檢查位置",
+      "不可見不等於已做處理",
+      "正確：符合針對每個現場切端的功能要求",
+      "可拆墊片不是端面防護層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5304",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5304,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：天花握入深度雙規則",
+    "question": "Woodtone 2024 天花板樣圖，釘與螺絲兩種固定件在指定基材中的實際進入量皆是 30 mm。只按指南列的釘 38.1 mm、螺絲 25.4 mm 最低值，應如何記錄？",
+    "options": [
+      "釘不足 8.1 mm，螺絲有 4.6 mm 餘量",
+      "釘螺皆不足，30 都比 38.1 小",
+      "釘螺皆合格，30 都比 25.4 大",
+      "釘有 4.6 mm 餘量，螺絲不足 8.1 mm"
+    ],
+    "answer": 0,
+    "solution": "文件把天花板固定用的釘與螺絲分別列出進入支承件的最小值，不能把同一條限值套給兩種件。三十毫米相對釘的三十八點一少八點一，相對螺絲的二十五點四多四點六；這只是深度單項查驗，不等於核可全部固定方式。",
+    "explanation": "文件把天花板固定用的釘與螺絲分別列出進入支承件的最小值，不能把同一條限值套給兩種件。三十毫米相對釘的三十八點一少八點一，相對螺絲的二十五點四多四點六；這只是深度單項查驗，不等於核可全部固定方式。",
+    "optionExplanations": [
+      "正確：按兩類各自的手冊最低值計算",
+      "用釘件值錯審螺絲",
+      "用螺絲值錯審釘件",
+      "把兩種最低要求顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5305",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5305,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：明釘補點的相容順序",
+    "question": "Woodtone 樣板只有接點明釘的位置，最終塗覆後局部出現補土環圈。手冊對明釘工序列何種檢查順序？",
+    "options": [
+      "所有明釘只用同色抹蠟，不必核對底漆",
+      "先上面漆，再凹入頭部並留下補土未封",
+      "凹入、填修磨平，再補底漆與面塗",
+      "以厚面漆蓋凸釘，等乾後才磨頭平面"
+    ],
+    "answer": 2,
+    "solution": "原廠把面釘落入板面、填補並磨平列為準備，後面還要求底漆形成均勻接點再加最終塗層。若讓未封補土直接面向相鄰有底漆的木面，不能假定吸收和外觀一致；施工驗收應先看補點實際平整，再核對塗層次序。",
+    "explanation": "原廠把面釘落入板面、填補並磨平列為準備，後面還要求底漆形成均勻接點再加最終塗層。若讓未封補土直接面向相鄰有底漆的木面，不能假定吸收和外觀一致；施工驗收應先看補點實際平整，再核對塗層次序。",
+    "optionExplanations": [
+      "蠟處理不是本款手冊的接點封護",
+      "把完成層放在填補之前",
+      "正確：重現來源列的表面修整及後續塗層次序",
+      "凸頭與凸點沒有因厚漆消失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Woodtone 原廠 Shiplap 安裝指南 2024",
+        "url": "https://woodtone.com/wp-content/uploads/2019/05/Shiplap-Installation-Instruction-2024.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5306",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5306,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：末端背條的兩種間隔",
+    "question": "ARAUCO Light MDF 手冊列背條最大中心距 16 英吋，末端背條距板端最大 1 英吋。現地中心距 15 英吋，最後一支背條距板端 1-1/4 英吋。哪項紀錄正確？",
+    "options": [
+      "中心距符合，末端距離超 1/4 英吋",
+      "中心距不符，末端距離在指定範圍",
+      "兩者皆差 1/4 英吋，須一起等量修正",
+      "兩者皆可，少一英吋的中心距可補端距"
+    ],
+    "answer": 0,
+    "solution": "背條間隔和端部懸出的距離是兩條不同的數值線。中心距十五英吋小於十六，末端至板端卻是一又四分之一而多四分之一，不能拿前項尚有的餘量抵換後項。應分欄標記，不以全幅平均掩蓋特定端點的超差。",
+    "explanation": "背條間隔和端部懸出的距離是兩條不同的數值線。中心距十五英吋小於十六，末端至板端卻是一又四分之一而多四分之一，不能拿前項尚有的餘量抵換後項。應分欄標記，不以全幅平均掩蓋特定端點的超差。",
+    "optionExplanations": [
+      "正確：中心距合格且末端超四分之一",
+      "錯認未超過上限的中心距不合格",
+      "中心距本身未超上限",
+      "不同方向或部位不得以平均抵銷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5307",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5307,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "室內木質疊口牆頂板：天花版基層文件核對",
+    "question": "同一種 ARAUCO 凹縫板從直立牆面轉到水平吊頂。審圖員打開頂部節點卻只看到沿用的牆面基層註記；其 Light MDF 原廠圖說對頂面另外指出哪個背襯？",
+    "options": [
+      "頂面只須把顏色選淺，牆用基層可直接套用",
+      "頂面等同室內橫牆，可以免查另一個基層介面",
+      "頂面有角線收邊就可取代產品牌示的背板",
+      "另核本款頂面半英吋 OSB 背板"
+    ],
+    "answer": 3,
+    "solution": "這款的文件在同一頁分開描述橫牆可固定的位置與天花板的指定背板。兩者雖同屬室內飾面，維持在頂部的固定介面不應由牆面做法推定；驗收應回到指定產品的頂面經核准細節，確認背板和整體支承是兩個都需交代的項目。",
+    "explanation": "這款的文件在同一頁分開描述橫牆可固定的位置與天花板的指定背板。兩者雖同屬室內飾面，維持在頂部的固定介面不應由牆面做法推定；驗收應回到指定產品的頂面經核准細節，確認背板和整體支承是兩個都需交代的項目。",
+    "optionExplanations": [
+      "顏色不是頂面固定的底層條件",
+      "頂面另有材料介面，不能省略",
+      "角線遮邊不能提供背板的作用",
+      "正確：直接引用該款天花板的背板說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ARAUCO Light MDF Nickel Gap 安裝指南",
+        "url": "https://na.arauco.com/en/resources/download/LightMDF_SHIPLAP_INSTALLATION_v1#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4016",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4016,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜全頻讀值的限制",
+    "question": "兩款桌上型運算設備在相同工況均讀到 39 dBA，但試聽時其中一款音調特別清楚。聲學報告若要解釋這個差異，最適合補哪項？",
+    "options": [
+      "同一全頻數值的三次抄錄",
+      "窄頻音調與其鄰近遮蔽聲",
+      "讀值減去一個通用常數",
+      "全頻 A 加權讀值換算成瓦特"
+    ],
+    "answer": 1,
+    "solution": "全頻 A 加權結果把多個頻率的貢獻整合成一個值，相同讀值不能推出頻譜形狀相同。離散音調是否引人注意，和周圍頻帶的遮蔽聲有關；有了窄頻資料及可聽性判讀，才能說明為何相同全頻值仍出現聽感差異。",
+    "explanation": "全頻 A 加權結果把多個頻率的貢獻整合成一個值，相同讀值不能推出頻譜形狀相同。離散音調是否引人注意，和周圍頻帶的遮蔽聲有關；有了窄頻資料及可聽性判讀，才能說明為何相同全頻值仍出現聽感差異。",
+    "optionExplanations": [
+      "重抄同一數字沒有增加頻率資訊。",
+      "正確：窄頻資料能分辨孤立的頻譜峰與附近的遮蔽。",
+      "固定偏移不能從總值重建頻譜。",
+      "單一全頻讀值不能反推個別頻帶。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4017",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4017,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜TNR 的能量比",
+    "question": "一個明顯離散音調的均方聲壓為 8×10⁻⁵ Pa²，臨界頻帶內僅遮蔽噪音為 2×10⁻⁵ Pa²。依 TNR 的定義，結果約為多少？",
+    "options": [
+      "4.0 dB",
+      "9.0 dB",
+      "12.0 dB",
+      "6.0 dB"
+    ],
+    "answer": 3,
+    "solution": "兩量都是均方聲壓，比例等於八除以二，也就是四。對能量型比值取十倍常用對數，得到約六分貝；不可再用處理均方根聲壓比時的二十倍。這一步只算出了音調與噪音比，是否突出仍須看頻率門檻與可聽性。",
+    "explanation": "兩量都是均方聲壓，比例等於八除以二，也就是四。對能量型比值取十倍常用對數，得到約六分貝；不可再用處理均方根聲壓比時的二十倍。這一步只算出了音調與噪音比，是否突出仍須看頻率門檻與可聽性。",
+    "optionExplanations": [
+      "四是線性比值，不是分貝。",
+      "約九分貝對應的線性比值不是四。",
+      "約十二分貝來自誤用二十倍對數。",
+      "正確：十乘上四的常用對數約為六。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4018",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4018,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜遮蔽項不含主音",
+    "question": "實驗題把某臨界頻帶的整帶均方聲壓記為 11 單位，其中已分離的單一音調占 9 單位。題設頻帶寬度不需修正，也沒有其他音調。TNR 的分母應取多少？",
+    "options": [
+      "2 單位",
+      "20 單位",
+      "9 單位",
+      "11 單位"
+    ],
+    "answer": 0,
+    "solution": "分母是用來遮蔽音調的同帶噪音，而不是包含音調自己的整帶總量。在題定的線性能量尺度上，從十一扣除九便留下兩單位。因為本題已排除頻帶寬度換算與其他音調的處理，所得差值就是要用的遮蔽項。",
+    "explanation": "分母是用來遮蔽音調的同帶噪音，而不是包含音調自己的整帶總量。在題定的線性能量尺度上，從十一扣除九便留下兩單位。因為本題已排除頻帶寬度換算與其他音調的處理，所得差值就是要用的遮蔽項。",
+    "optionExplanations": [
+      "正確：整帶均方量扣除音調均方量。",
+      "相加會把已在整帶內的音調算兩次。",
+      "九是已分離的音調，不是遮蔽。",
+      "十一把主音再算進分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4019",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4019,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜固定音調改變遮蔽聲",
+    "question": "設備音調在兩種工況的均方聲壓保持不變；第二工況的同帶純噪音均方值是第一工況的兩倍。TNR 如何變化？",
+    "options": [
+      "維持原值",
+      "約減 3 dB",
+      "約減 6 dB",
+      "約增 3 dB"
+    ],
+    "answer": 1,
+    "solution": "本題保持分子的音調不動，分母加倍使比值變為原來的一半。十倍常用對數後是約減三分貝。周邊頻帶以外的總噪音或 A 加權值未提供，但它們也不是這個簡化音調與噪音比變化的必要資料。",
+    "explanation": "本題保持分子的音調不動，分母加倍使比值變為原來的一半。十倍常用對數後是約減三分貝。周邊頻帶以外的總噪音或 A 加權值未提供，但它們也不是這個簡化音調與噪音比變化的必要資料。",
+    "optionExplanations": [
+      "主音雖相同，遮蔽分母已改變。",
+      "正確：比值的一半對應約負三分貝。",
+      "負六分貝不是均方量折半的變化。",
+      "分母增加，不會使比值增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4020",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4020,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜PR 用鄰帶平均",
+    "question": "題設採 PR，在不需低頻截短修正的條件，中央、低側和高側臨界頻帶的均方聲壓依序為 24、2、6，單位相同。結果最接近？",
+    "options": [
+      "7.8 dB",
+      "10.8 dB",
+      "6.0 dB",
+      "4.8 dB"
+    ],
+    "answer": 0,
+    "solution": "先對兩邊相鄰帶的線性均方聲壓取平均，得到四。中央帶二十四除以四為六，再取十倍常用對數，可得約七點八分貝。中央帶是可包含離散音和帶內其他聲音的整帶量，不應把中央音調另從這個算法的分子扣掉。",
+    "explanation": "先對兩邊相鄰帶的線性均方聲壓取平均，得到四。中央帶二十四除以四為六，再取十倍常用對數，可得約七點八分貝。中央帶是可包含離散音和帶內其他聲音的整帶量，不應把中央音調另從這個算法的分子扣掉。",
+    "optionExplanations": [
+      "正確：中央帶與相鄰兩帶平均的比是六。",
+      "約十點八分貝是只取低側二作分母。",
+      "約六分貝是只取高側六作分母。",
+      "約四點八分貝是把兩側相加不取平均。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4021",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4021,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜兩個鄰帶分貝不能直接平均",
+    "question": "某 PR 教學資料的低、高鄰帶聲壓級為 40、50 dB，中央帶為 56 dB；不必做頻帶寬度修正。用相同參考值換回均方量取平均後，PR 約多少？",
+    "options": [
+      "6.0 dB",
+      "16.0 dB",
+      "11.0 dB",
+      "8.6 dB"
+    ],
+    "answer": 3,
+    "solution": "低帶與高帶對應的線性量與一萬及十萬成比例，其平均為五萬五千；換回聲壓級約四十七點四分貝。中央帶五十六減去這個等效參考值，得約八點六分貝。直接平均四十與五十是對數尺度上錯取平均。",
+    "explanation": "低帶與高帶對應的線性量與一萬及十萬成比例，其平均為五萬五千；換回聲壓級約四十七點四分貝。中央帶五十六減去這個等效參考值，得約八點六分貝。直接平均四十與五十是對數尺度上錯取平均。",
+    "optionExplanations": [
+      "只用高帶比較，忽略另一鄰帶。",
+      "只用低帶比較，也不是題定方法。",
+      "十一來自將四十與五十直接平均。",
+      "正確：用線性量平均後再回到分貝。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4022",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4022,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜兩算法用的參考不同",
+    "question": "同一批規格報告有一欄 TNR、另一欄 PR。學生想把其中一欄改名就當作另一欄使用。哪項說明才對？",
+    "options": [
+      "兩欄都有分貝，所以量測定義相同",
+      "PR 看主音與全頻背景的比例",
+      "TNR 採中央帶總量除鄰帶平均",
+      "TNR 看同帶遮蔽；PR 參照兩個相鄰帶"
+    ],
+    "answer": 3,
+    "solution": "兩種結果同樣可用分貝表示，但選取的比較對象不同。TNR 把離散音與同一臨界帶內的遮蔽聲相比；PR 用中央帶整帶對照它上下兩個鄰帶。報告必須保留方法名稱，否則讀者無法從單位辨認具體作法。",
+    "explanation": "兩種結果同樣可用分貝表示，但選取的比較對象不同。TNR 把離散音與同一臨界帶內的遮蔽聲相比；PR 用中央帶整帶對照它上下兩個鄰帶。報告必須保留方法名稱，否則讀者無法從單位辨認具體作法。",
+    "optionExplanations": [
+      "單位相同不代表分子和分母都相同。",
+      "PR 不是和跨越所有頻率的背景相比。",
+      "該描述接近 PR，不是 TNR。",
+      "正確：比較帶內遮蔽和比較鄰帶是不同操作。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4023",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4023,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜不同算法界線",
+    "question": "在 ECMA-418-1:2024 的設備測試例中，頻譜在 1,250 Hz 的某音調已確認可聽。按正確程序計出的 TNR 和 PR 同為 8.5 dB。就兩個方法各自的數值門檻，哪項正確？",
+    "options": [
+      "通過 TNR 門檻，未通過 PR 門檻",
+      "兩者都通過數值門檻",
+      "未通過 TNR 門檻，通過 PR 門檻",
+      "兩者都未達數值門檻"
+    ],
+    "answer": 0,
+    "solution": "在一千赫以上且仍屬標準相關頻率範圍時，該版音調噪音比方法使用八分貝界線，鄰頻突出比方法則使用九分貝界線。八點五分貝落在兩者之間，因此兩算法的數值判讀不同；可聽性已由題幹另行指定。",
+    "explanation": "在一千赫以上且仍屬標準相關頻率範圍時，該版音調噪音比方法使用八分貝界線，鄰頻突出比方法則使用九分貝界線。八點五分貝落在兩者之間，因此兩算法的數值判讀不同；可聽性已由題幹另行指定。",
+    "optionExplanations": [
+      "正確：八點五介於八與九之間。",
+      "八點五小於 PR 的九。",
+      "交換了兩個方法在指定頻段的界線。",
+      "八點五不小於 TNR 的八。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4024",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4024,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜低頻 TNR 門檻",
+    "question": "依 ECMA-418-1:2024 的 TNR 公式，在 500 Hz 的門檻為 8+8.33×log₁₀(1000/500)。若一個該頻率的可聽音調量得 9.8 dB，哪個數值判讀合適？",
+    "options": [
+      "門檻約 10.5 dB，已達",
+      "門檻約 10.5 dB，未達",
+      "門檻約 9.3 dB，已達",
+      "門檻固定 8.0 dB，已達"
+    ],
+    "answer": 1,
+    "solution": "五百赫低於一千赫，應使用題設的頻率修正式而非高頻常數。一千除五百為二，常用對數約零點三零一，乘八點三三後約二點五，加八得到十點五分貝。九點八分貝在該界線之下，即使可聽也沒有通過此一數字門檻。",
+    "explanation": "五百赫低於一千赫，應使用題設的頻率修正式而非高頻常數。一千除五百為二，常用對數約零點三零一，乘八點三三後約二點五，加八得到十點五分貝。九點八分貝在該界線之下，即使可聽也沒有通過此一數字門檻。",
+    "optionExplanations": [
+      "門檻算對但比較方向反了。",
+      "正確：代入低頻公式後，測得值仍較低。",
+      "代入五百赫不是約九點三。",
+      "八是另一頻段用的常數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4025",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4025,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜可聽性是獨立條件",
+    "question": "某資訊設備的量測點算出一個過了數值門檻的窄頻峰，同點依指定程序確認該峰清楚不可聽。依 ECMA-418-1 的報告原則，何者最合宜？",
+    "options": [
+      "把峰的數值改填零分貝",
+      "過了數值門檻就必列突出音調",
+      "保留計算值，不將該峰列為突出音調",
+      "把別的測點有聲結果移作本測點證明"
+    ],
+    "answer": 2,
+    "solution": "標準在數值界線之外另要求判斷這個音調是否聽得見。這兩環不可互代；記錄上可以保留已求出的比值及聽辨情形，但既然題設已可靠確認同一量測位置的峰值不可聽，就不應把它列為突出離散音調。",
+    "explanation": "標準在數值界線之外另要求判斷這個音調是否聽得見。這兩環不可互代；記錄上可以保留已求出的比值及聽辨情形，但既然題設已可靠確認同一量測位置的峰值不可聽，就不應把它列為突出離散音調。",
+    "optionExplanations": [
+      "不分類為突出不等於算得零。",
+      "忽略了標準另訂的可聽性要求。",
+      "正確：區分比值分析與是否可聽的判斷。",
+      "可聽性判讀須對應同一測試位置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4026",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4026,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜FFT 頻率間距",
+    "question": "以固定 4,096 Hz 取樣率分析同一段穩定設備聲，一次用 1,024 點，另一次用 4,096 點且都是真實樣本，不是補零。依 Δf=fs/N，兩次頻率格距各是多少？",
+    "options": [
+      "16 Hz 和 4 Hz",
+      "4 Hz 和 1 Hz",
+      "4 Hz 和 4 Hz",
+      "1 Hz 和 4 Hz"
+    ],
+    "answer": 1,
+    "solution": "格距由取樣率除以實際分析使用的點數。短段格距是四千零九十六除以一千零二十四，得四赫；長段除以四千零九十六，得一赫。較細格距有助描述窄峰，但實際可否分開仍須看窗函數、噪音及音調的相互距離。",
+    "explanation": "格距由取樣率除以實際分析使用的點數。短段格距是四千零九十六除以一千零二十四，得四赫；長段除以四千零九十六，得一赫。較細格距有助描述窄峰，但實際可否分開仍須看窗函數、噪音及音調的相互距離。",
+    "optionExplanations": [
+      "兩個結果都多乘了四。",
+      "正確：取樣率相同時，段長提高使格距由四變一。",
+      "未納入有效樣本數的差別。",
+      "把兩個段長對應的結果對調了。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4027",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4027,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜功率譜密度要積分",
+    "question": "計算設備的音調遮蔽量時，某段有效帶寬 30 Hz，題設功率譜密度可視為均勻 0.002 Pa²/Hz。這段對均方聲壓的貢獻是多少？",
+    "options": [
+      "0.060 Pa²",
+      "0.030 Pa²",
+      "0.600 Pa²",
+      "0.002 Pa²"
+    ],
+    "answer": 0,
+    "solution": "功率譜密度表示每赫的均方量，不是整個頻帶量。當它在題設三十赫範圍可視作常數，積分就等於每赫零點零零二乘三十，得到零點零六帕平方。不另乘頻率中心值，也不能把單位每赫的讀值直接拿作整帶結果。",
+    "explanation": "功率譜密度表示每赫的均方量，不是整個頻帶量。當它在題設三十赫範圍可視作常數，積分就等於每赫零點零零二乘三十，得到零點零六帕平方。不另乘頻率中心值，也不能把單位每赫的讀值直接拿作整帶結果。",
+    "optionExplanations": [
+      "正確：按頻寬積分後得零點零六。",
+      "用錯了指定頻寬或密度。",
+      "多出一個十倍因數。",
+      "仍然只是每赫的原值，沒有積分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4028",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4028,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜音調窗寬與旁峰",
+    "question": "分析人員把設備噪音中一個寬窄不明的隆起，整塊都塞到 TNR 的音調窗；其中還包含第二峰和噪音，該窗寬度已大於臨界帶寬 15%。依 ECMA-418-1 附錄 A，下一步較適宜？",
+    "options": [
+      "繼續把剩餘臨界帶噪音併作主音",
+      "直接宣告所有隆起能量都是主音",
+      "改用較高 A 加權總值作窄頻判定",
+      "警示 TNR 分離受限，並用 PR 交叉分析"
+    ],
+    "answer": 3,
+    "solution": "音調窗取得太寬時，另一個音調和背景噪音都可能計入本來要估的主音能量，使 TNR 對感知的說明失準。該附錄提醒此情況可搭配 PR，另由鄰近頻帶作比較。這不是把 PR 宣稱成每個場景都比較準，而是針對已觀察到的分離問題。",
+    "explanation": "音調窗取得太寬時，另一個音調和背景噪音都可能計入本來要估的主音能量，使 TNR 對感知的說明失準。該附錄提醒此情況可搭配 PR，另由鄰近頻帶作比較。這不是把 PR 宣稱成每個場景都比較準，而是針對已觀察到的分離問題。",
+    "optionExplanations": [
+      "會讓音調與遮蔽量的界線更不清楚。",
+      "將混合訊號誤指為單一離散音調。",
+      "全頻量無法辨認此窄頻峰。",
+      "正確：寬峰有混入其他成分的風險，應保留限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4029",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4029,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜相鄰帶被另一個離散音污染",
+    "question": "要用 PR 判別一個中央窄峰，頻譜同時顯示高鄰帶內另有強烈離散音。其他條件不動，它使高鄰帶能量上升。對中央窄峰的 PR 有什麼可能影響？",
+    "options": [
+      "不會影響，鄰帶只用來標註位置",
+      "PR 可能下降，應查鄰帶參考是否受污染",
+      "PR 必升，因任何音調都會加到分子",
+      "應直接刪去整個高側頻帶再報原方法"
+    ],
+    "answer": 1,
+    "solution": "PR 的分母由上下鄰帶的均方量共同形成；中央量未變時，高鄰帶能量增加會拉高分母，使中央峰的比值降低。讀到比值偏小仍須評估鄰帶是否受到其他音調影響，不能在沒有方法支持時把一個鄰帶整段刪掉。",
+    "explanation": "PR 的分母由上下鄰帶的均方量共同形成；中央量未變時，高鄰帶能量增加會拉高分母，使中央峰的比值降低。讀到比值偏小仍須評估鄰帶是否受到其他音調影響，不能在沒有方法支持時把一個鄰帶整段刪掉。",
+    "optionExplanations": [
+      "鄰帶能量直接參與運算。",
+      "正確：分母被抬高，結果往下而非往上。",
+      "高側能量屬於參考帶，不在中央分子。",
+      "自行刪帶會更改方法定義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4030",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4030,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜位置分別報告",
+    "question": "同一台設備在三個合格點位量到 TNR 4、10、7 dB，PR 則為 6、5、11 dB。依 ECMA-418-1 第 6 節，多點報告的最大值與位置該怎麼列？",
+    "options": [
+      "兩欄都取第二點 10 與 5",
+      "兩欄都取各自三點的平均不列位置",
+      "TNR 第二點 10，PR 第三點 11",
+      "TNR 第三點 7，PR 第三點 11"
+    ],
+    "answer": 2,
+    "solution": "兩種指標的最高值須分開找，再與取得該值的麥克風位置一起報告。第二點是音調噪音比十的所在，第三點才是鄰頻突出比十一的所在。不能只挑一處同時代表兩個指標，也不能用各點平均值遮去所在位置。",
+    "explanation": "兩種指標的最高值須分開找，再與取得該值的麥克風位置一起報告。第二點是音調噪音比十的所在，第三點才是鄰頻突出比十一的所在。不能只挑一處同時代表兩個指標，也不能用各點平均值遮去所在位置。",
+    "optionExplanations": [
+      "第二點的 PR 不是最大。",
+      "平均並遺失標準要記錄的對應位置。",
+      "正確：兩項各自取最大並保留所在點。",
+      "第三點的 TNR 並不是三點最大。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4031",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4031,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜諧波不能只看一個頻率",
+    "question": "設備頻譜有 300 Hz 和 600 Hz 的離散成分。初測只確認 300 Hz 可聽，有人主張可直接把 600 Hz 也列突出。何者合宜？",
+    "options": [
+      "兩峰讀值相加便能完成每個頻率的判定",
+      "只要兩頻率呈倍數關係就一併通過",
+      "按各成分須做的檢核判斷，不從基頻代推",
+      "把 600 Hz 一律當作非音調背景"
+    ],
+    "answer": 2,
+    "solution": "六百赫即使剛好是三百赫的二倍，也只是譜上的諧波關係，不替代各成分的聽辨及方法判讀。標準對機械設備常見的複合音有分量檢核原則，不能只憑較低一個頻率已可聽，就推定另一分量也達其個別的條件。",
+    "explanation": "六百赫即使剛好是三百赫的二倍，也只是譜上的諧波關係，不替代各成分的聽辨及方法判讀。標準對機械設備常見的複合音有分量檢核原則，不能只憑較低一個頻率已可聽，就推定另一分量也達其個別的條件。",
+    "optionExplanations": [
+      "不能以一個加總值完成個別分量判讀。",
+      "倍數描述頻率，不保證可聽或突出。",
+      "正確：各分量需按對應的方法及可聽性看待。",
+      "諧波不會僅因是倍頻就變成寬頻背景。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4032",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4032,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜適用頻率與外推",
+    "question": "一台設備在約 14 kHz 有分離清楚的頻譜峰，計算程式仍能輸出 PR。依 ECMA-418-1:2024，能否用該文件的通常門檻直接宣告門檻合格？",
+    "options": [
+      "相對值可描述，但不可直接外推突出門檻",
+      "把 14 kHz 改記為 1.4 kHz 就可判定",
+      "任何高於 1 kHz 的音調都用 9 dB 判定",
+      "只要原始頻譜沒有失真便可套門檻"
+    ],
+    "answer": 0,
+    "solution": "文件區分可取得的相對量和心理聲學判定界線有資料支持的頻率範圍。即使在十六千赫倍頻帶內仍能計算一個比值，題中的十四千赫超出該標準判據範圍，不能直接挪用常用門檻作標準結論。可保留讀值及其限制。",
+    "explanation": "文件區分可取得的相對量和心理聲學判定界線有資料支持的頻率範圍。即使在十六千赫倍頻帶內仍能計算一個比值，題中的十四千赫超出該標準判據範圍，不能直接挪用常用門檻作標準結論。可保留讀值及其限制。",
+    "optionExplanations": [
+      "正確：比值能算出，不代表有適用判定界線。",
+      "更改記錄頻率會失去量測真實性。",
+      "忽略了文件明列的上界。",
+      "儀器品質不能補足判據範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4033",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4033,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜低鄰帶寬度修正",
+    "question": "以 PR 檢查 160 Hz 音調，低鄰帶因落至 20 Hz 下界而只剩 80 Hz 有效頻寬。按題定低頻換算把低鄰帶的線性均方聲壓換到 100 Hz 完整頻帶；原低鄰帶值 4 單位。修正後應是多少？",
+    "options": [
+      "4 單位",
+      "3.2 單位",
+      "5 單位",
+      "6 單位"
+    ],
+    "answer": 2,
+    "solution": "本題低鄰帶只有八十赫有效寬度，標準的低頻修正把它按一百除以有效寬度的比值換到完整頻帶。四乘一點二五得到五單位，改後再與上鄰帶形成平均參考。此一處理是指定算法的一部分，而非任意調高中央音調。",
+    "explanation": "本題低鄰帶只有八十赫有效寬度，標準的低頻修正把它按一百除以有效寬度的比值換到完整頻帶。四乘一點二五得到五單位，改後再與上鄰帶形成平均參考。此一處理是指定算法的一部分，而非任意調高中央音調。",
+    "optionExplanations": [
+      "沒有作題設的截短頻帶修正。",
+      "用了反向的八十除一百。",
+      "正確：低帶均方量乘上一百除八十。",
+      "誤把頻寬差當成可直接加入的均方量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4034",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4034,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜設備聲與室內驗收界線",
+    "question": "機房資訊設備已有 ECMA-418-1 的產品突出音調報告。辦公室交付還要確認工位的室內聲環境是否達承諾標準。怎麼處理較適當？",
+    "options": [
+      "把 PR 值當成室內等效 A 加權聲級",
+      "產品沒有突出離散音就代表室內合格",
+      "只量機櫃旁即可代表每個工位",
+      "把產品資料作補充，另按室內條件驗收"
+    ],
+    "answer": 3,
+    "solution": "產品試驗在指定配置辨認設備聲中的突出離散音，不是在建築工位完成室內性能驗收。室內結果還受位置、其他設備、隔聲和房間條件影響；在約定工況與工位依室內指標檢查，才能說明承諾是否達成。",
+    "explanation": "產品試驗在指定配置辨認設備聲中的突出離散音，不是在建築工位完成室內性能驗收。室內結果還受位置、其他設備、隔聲和房間條件影響；在約定工況與工位依室內指標檢查，才能說明承諾是否達成。",
+    "optionExplanations": [
+      "PR 是頻帶比值，不能替代等效聲級。",
+      "室內聲環境不只由該一件產品的音調決定。",
+      "機櫃近點無法代表各使用者位置。",
+      "正確：依產品與室內兩種不同對象分開判定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4035",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4035,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備聲學量測｜報表要保留哪些欄位",
+    "question": "兩份設備聲測試表都寫「突出：是」，但想在驗收時追查是哪一段頻譜、哪一套算法與哪個點位引起。下列哪一種留檔方式可達此目的？",
+    "options": [
+      "只留報表 PDF 的列印日期和檔名",
+      "只保存最終勾選和儀器外觀照片",
+      "保留音調頻率、比值方法及對應測點",
+      "僅列總 dBA 與設備型號，不留各點位"
+    ],
+    "answer": 2,
+    "solution": "結論欄方便閱讀，卻不足以讓人重做或解釋頻譜分析。個別音調的頻率指出是哪條峰，比值和方法說明如何比較，測點把結果連回試驗配置。這幾項一起留存，才能釐清兩份報告的差異不只是量測條件不同。",
+    "explanation": "結論欄方便閱讀，卻不足以讓人重做或解釋頻譜分析。個別音調的頻率指出是哪條峰，比值和方法說明如何比較，測點把結果連回試驗配置。這幾項一起留存，才能釐清兩份報告的差異不只是量測條件不同。",
+    "optionExplanations": [
+      "日期有助管理檔案，不含分析依據。",
+      "外觀及勾選無法對應到特定音調。",
+      "正確：同時保留頻譜、算法和位置的對照鍵。",
+      "全頻讀值沒有需要的個別與位置證據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ECMA-418-1:2024 設備突出離散音調量測（第 3 版）",
+        "url": "https://ecma-international.org/wp-content/uploads/ECMA-418-1_3rd_edition_december_2024.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5198",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5198,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜建造費與總計畫費",
+    "question": "臺中市預算辦理一項新興公共工程，總計畫經費六千萬元，其中總工程建造經費四千八百萬元。無其他強制適用規定，單以本作業規定第2、4點，何者正確？",
+    "options": [
+      "建造費未達五千萬元，禁止參照這套作業規定",
+      "建造費未達門檻，各機關學校得參照規定辦理",
+      "總計畫經費超過五千萬元，必須依第2點辦理",
+      "只要涉及公共工程，就不必再檢查經費項目"
+    ],
+    "answer": 1,
+    "solution": "第2點採總工程建造經費作為五千萬元門檻，不是以土地、其他服務及工程合計的總計畫經費計算。四千八百萬元比門檻少二百萬元，未被第2點納為應辦，仍可依第4點由機關學校參照規定審議。",
+    "explanation": "第2點採總工程建造經費作為五千萬元門檻，不是以土地、其他服務及工程合計的總計畫經費計算。四千八百萬元比門檻少二百萬元，未被第2點納為應辦，仍可依第4點由機關學校參照規定審議。",
+    "optionExplanations": [
+      "第4點明許參照，不是禁止。",
+      "正確：選對經費口徑並保留第4點參照途徑。",
+      "以總計畫經費代替工程建造經費。",
+      "依法仍須確認新興計畫及經費條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5199",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5199,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜併同審議不等於免辦",
+    "question": "臺中某新興公共工程依法已達基本設計審議門檻，機關計畫把基本設計與期初審議排在同一場辦理。依第2點，何者正確？",
+    "options": [
+      "可併辦，但仍須完成基本設計審議的內容",
+      "排在同場即免確認基本設計的審議要求",
+      "基本設計一律必須另開一場，不能併辦",
+      "只可與工程驗收併辦，不可和期初審議併辦"
+    ],
+    "answer": 0,
+    "solution": "第2點第二項允許基本設計審議與初步設計、期初或其他類似設計階段審議併同辦理。它調整的是審議會議組織方式，沒有刪除依法應在基本設計階段完成的審議，也未將工程完工驗收列為類似階段。",
+    "explanation": "第2點第二項允許基本設計審議與初步設計、期初或其他類似設計階段審議併同辦理。它調整的是審議會議組織方式，沒有刪除依法應在基本設計階段完成的審議，也未將工程完工驗收列為類似階段。",
+    "optionExplanations": [
+      "正確：保留基本設計審議內容，可以同場。",
+      "併同不等於免辦。",
+      "第二項直接允許相近階段併辦。",
+      "驗收不是設計階段且期初在條文列舉中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5200",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5200,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜維修案的核准與契約審議",
+    "question": "臺中所屬機關辦理五千八百萬元例行性修繕養護案，想依案件性質改由機關按契約審議。第3點規定先決程序為何？",
+    "options": [
+      "例行維修一旦達門檻便完全不必審議",
+      "只由設計人同意，即可依其報價自行處理",
+      "簽經首長核准，按案件及契約審議",
+      "由外聘委員過半數同意，即可不經首長核准"
+    ],
+    "answer": 2,
+    "solution": "第3點允許達五千萬元的例行性維修養護、項目簡易或緊急災害搶修等工程，經各機關學校簽奉首長核准，依案件特性自行按契約規定辦理。它不是用維修名稱完全取消設計審議責任，也不以外聘委員投票代替首長的程序核准。",
+    "explanation": "第3點允許達五千萬元的例行性維修養護、項目簡易或緊急災害搶修等工程，經各機關學校簽奉首長核准，依案件特性自行按契約規定辦理。它不是用維修名稱完全取消設計審議責任，也不以外聘委員投票代替首長的程序核准。",
+    "optionExplanations": [
+      "條文留的是自行按契約辦理而非完全免除。",
+      "設計人不是可核准機關走特殊程序的主體。",
+      "正確：核准先行，契約審議仍須辦理。",
+      "外聘委員不代替機關首長核准。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5201",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5201,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜基本設計提案成熟度",
+    "question": "臺中某達門檻的基本設計案目前只有簡報封面和土地位置圖。依第5點第1款，機關於早期綜合規劃應補成何種資料組合？",
+    "options": [
+      "僅補施工後驗收報告及保固清冊",
+      "僅備工程進度月報，不須提供設計版圖說",
+      "只補投標廠商資格和得標價紀錄",
+      "基本設計圖說、建造概算及基本資料"
+    ],
+    "answer": 3,
+    "solution": "第5點第一款要求機關及早從事綜合規劃，提出必要的基本設計圖說、總工程建造經費概算和其他基本資料。這些資料用來對照設計方向、工程範圍與費用，不能拿施工後驗收或招標成果一類較晚的文件代替。",
+    "explanation": "第5點第一款要求機關及早從事綜合規劃，提出必要的基本設計圖說、總工程建造經費概算和其他基本資料。這些資料用來對照設計方向、工程範圍與費用，不能拿施工後驗收或招標成果一類較晚的文件代替。",
+    "optionExplanations": [
+      "驗收及保固屬工程後段。",
+      "空有進度不呈現設計及經費基礎。",
+      "得標紀錄不是基本設計提案資料。",
+      "正確：資料成套且符合基本設計階段。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5202",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5202,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜主席與獨立專家席次",
+    "question": "臺中公共工程基本設計案按第5點第二款召集審議。下列哪一組配置符合規定？",
+    "options": [
+      "由承辦人自行主持，外聘一名即達下限",
+      "由承作設計人主持，以其公司同仁二名任外聘委員",
+      "由現場委員互選主持人，任何顧問皆可不經名單列任",
+      "指派簡任以上主席，聘名單內至少兩名第三方專家"
+    ],
+    "answer": 3,
+    "solution": "第5點第二款要求簽請機關首長指派簡任層級以上主管當主席，另從工程會或市研考會的專家學者名單挑第三公正的專家學者二名以上作外聘委員。能全程主持和能提供獨立專業審查是兩種角色，不宜混成同一顧問團。",
+    "explanation": "第5點第二款要求簽請機關首長指派簡任層級以上主管當主席，另從工程會或市研考會的專家學者名單挑第三公正的專家學者二名以上作外聘委員。能全程主持和能提供獨立專業審查是兩種角色，不宜混成同一顧問團。",
+    "optionExplanations": [
+      "主席層級及外聘最低人數均不合。",
+      "承作廠商同仁並非題示的第三公正委員。",
+      "未依指定程序指派主席及遴選委員。",
+      "正確：主席層級、指派者、外聘來源與數量皆吻合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5203",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5203,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜現勘與會議紀錄的差別",
+    "question": "臺中基本設計會議認為不必現勘，專案經理打算因此也不編會議紀錄。依第5點第4、5款，何者正確？",
+    "options": [
+      "現勘一律須辦理，但會議紀錄只在發生爭議時編",
+      "現勘可省就可免會議紀錄；有現勘時也不留照片",
+      "會議照常留紀錄，現勘視需要並拍照",
+      "兩者均任意，主席未要求便一概不作"
+    ],
+    "answer": 2,
+    "solution": "第5點第四款對會議紀錄用應辦理，以供日後列管追蹤；第五款現勘得視實際需要辦理並拍照存證。題設不現勘可符合彈性安排，並不解除必須掌握會議曾如何裁示、修改及列管的書面紀錄責任。",
+    "explanation": "第5點第四款對會議紀錄用應辦理，以供日後列管追蹤；第五款現勘得視實際需要辦理並拍照存證。題設不現勘可符合彈性安排，並不解除必須掌握會議曾如何裁示、修改及列管的書面紀錄責任。",
+    "optionExplanations": [
+      "現勘不是每次必須，紀錄也非僅爭議時才做。",
+      "不現勘與不紀錄並無連動。",
+      "正確：應作紀錄與現勘的彈性分開。",
+      "把應有的會議紀錄降為任意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5204",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5204,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜核定補助範圍的相符性",
+    "question": "臺中一件有中央補助的基本設計案功能美觀，但新增範圍、提高預算且推後完工，均與核定計畫不同。依第6點，審議時應優先呈現何種檢核？",
+    "options": [
+      "逐項比對核定計畫的範圍、內容、期程及經費",
+      "僅比較相似工程造價，視同符合原核定範圍",
+      "只比對立面外觀，不檢查核定計畫財務與日期",
+      "將新增內容視作技術細節，無須核對補助計畫"
+    ],
+    "answer": 0,
+    "solution": "第6點第一款將是否符合中央核定補助計畫或市府核定先期計畫列為審議原則，列舉範圍、內容、期程及經費。設計理念或外觀品質都可另查，但不能抵銷未滿足核定計畫這一項，更不能用其他案的造價推定本案範圍吻合。",
+    "explanation": "第6點第一款將是否符合中央核定補助計畫或市府核定先期計畫列為審議原則，列舉範圍、內容、期程及經費。設計理念或外觀品質都可另查，但不能抵銷未滿足核定計畫這一項，更不能用其他案的造價推定本案範圍吻合。",
+    "optionExplanations": [
+      "正確：四個核定維度都要對照。",
+      "他案造價不是本案核定計畫。",
+      "外觀不取代範圍及費用重核。",
+      "新增內容改變審議基準，不是可省的技術項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5205",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5205,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜審議綜合裁示",
+    "question": "臺中基本設計審議時，外聘委員對預算及景觀發表不同意見。就第6點第9款，哪種安排最符合此規定？",
+    "options": [
+      "由第一位發言者直接定案",
+      "只按委員人數多寡，不須任何主席裁示",
+      "交由設計顧問自行選定並替代會議裁示",
+      "由主席依各委員意見綜合裁示"
+    ],
+    "answer": 3,
+    "solution": "第6點第九款要求主席依各委員的意見綜合裁示，使不同面向的審查回到基本設計審議目的。這不是把任一專家的個別意見直接視為整體結論，也不是讓當事設計顧問選擇採何結論後就不再留下正式會議安排。",
+    "explanation": "第6點第九款要求主席依各委員的意見綜合裁示，使不同面向的審查回到基本設計審議目的。這不是把任一專家的個別意見直接視為整體結論，也不是讓當事設計顧問選擇採何結論後就不再留下正式會議安排。",
+    "optionExplanations": [
+      "發言順序未被訂為定案程序。",
+      "意見多寡不能替代主席綜合裁示。",
+      "設計顧問不是這項裁示角色。",
+      "正確：主席須統整各委員意見。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5206",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5206,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜經費資料與年度風險",
+    "question": "臺中基本設計送審包含初估統包金額，卻未說明分配年度的物價波動風險及與類似案件造價對照。依第7點，這兩項最適合放在哪份參考資料？",
+    "options": [
+      "機電設備系統配置規劃",
+      "土地使用權利證明文件",
+      "建造成本經費預估資料",
+      "基本設計基地交通現況圖"
+    ],
+    "answer": 2,
+    "solution": "第7點第七款將計算、經費籌措、分配年度及物價風險、相似造價比較和重要資材價格放在建造經費資料。題目缺的是價格基礎與跨年度分配的可檢核證據，不是缺地權、機電功能或交通地理位置資料。",
+    "explanation": "第7點第七款將計算、經費籌措、分配年度及物價風險、相似造價比較和重要資材價格放在建造經費資料。題目缺的是價格基礎與跨年度分配的可檢核證據，不是缺地權、機電功能或交通地理位置資料。",
+    "optionExplanations": [
+      "設備配置不表達整案經費風險。",
+      "土地權證不是成本比較的主要資料。",
+      "正確：年度價格風險與可比造價屬經費文件。",
+      "基地交通圖不足以說明造價及年度安排。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5207",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5207,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜審查節點與施工里程碑",
+    "question": "臺中基本設計圖卷已畫出空間和設備配置，但主管想核對外審、取得使用執照與試運轉的預定時間是否互相銜接。依第7點，應向設計團隊索取哪項？",
+    "options": [
+      "土地使用權利證明",
+      "工程計畫時程",
+      "規劃理念說明書的材料比較",
+      "綠建築指標及達標設計方式"
+    ],
+    "answer": 1,
+    "solution": "第7點第八款的工程計畫時程涵蓋設計審查、建築執照、施工工期、使用執照、試運轉及代操作維護等時間。提前將各跨機關或跨階段節點放進時程，才能查先後與預留工期，配置圖或綠建築目標本身並不回答何時完成。",
+    "explanation": "第7點第八款的工程計畫時程涵蓋設計審查、建築執照、施工工期、使用執照、試運轉及代操作維護等時間。提前將各跨機關或跨階段節點放進時程，才能查先後與預留工期，配置圖或綠建築目標本身並不回答何時完成。",
+    "optionExplanations": [
+      "土地權利證明不能顯示流程相依。",
+      "正確：時程文件整合審查及查驗時間。",
+      "材料比較説明選用理由而非時點。",
+      "指標設計不是跨階段工作時間表。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5208",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5208,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程基本設計｜指標等級與設計方法",
+    "question": "臺中一件基本設計送審簡報寫「本案會重視綠建築及智慧建築」，但無目標等級或如何達標。依第7點第12款的建議資料，應如何補強？",
+    "options": [
+      "僅填預定工程金額，視等級和方案已經足夠",
+      "把設施維護手冊附上，便不用說明設計達標方法",
+      "說明預定達成的等級及為達標所採設計方式",
+      "只列性能認證宣傳頁，不需把等級和方案對應"
+    ],
+    "answer": 2,
+    "solution": "第7點第十二款建議送審不只提到會做綠建築、智慧建築，還應交代預定的等級及採行的設計方式，才有內容可實質核對。它是基本設計階段具體目標與證據的安排，不必在此時拿工程保固文件取代設計說明。",
+    "explanation": "第7點第十二款建議送審不只提到會做綠建築、智慧建築，還應交代預定的等級及採行的設計方式，才有內容可實質核對。它是基本設計階段具體目標與證據的安排，不必在此時拿工程保固文件取代設計說明。",
+    "optionExplanations": [
+      "工程金額不等於環境與智慧性能等級。",
+      "維護手冊不能證明基本設計預定方法。",
+      "正確：讓目標等級與達標設計對得起來。",
+      "宣傳頁未交代個案設計。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定；108年3月8日府授研品字第1080029883號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府各機關學校辦理公共工程基本設計審議作業規定第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003601"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5209",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5209,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜代辦需有列舉原因",
+    "question": "臺中所屬機關擬洽其他市府機關代辦公共工程，雖達金額門檻，但明知沒有共同設施、移轉、專業或分工需要，也未經市府特殊核定。只依第2點，何者正確？",
+    "options": [
+      "只須找較大機關做一般諮詢即視為可代辦",
+      "無所列原因，不能只以金額達標委託代辦",
+      "金額達標便當然符合委託條件",
+      "只要代辦機關願意接受，即能取代所列原因"
+    ],
+    "answer": 1,
+    "solution": "第2點以符合列舉原因作為洽請代辦的前提，和第3點代辦工程範圍是兩道分開的檢核。題設確定沒有各種法定必要原因或特殊核定，因而不能僅憑採購金額達標或兩機關私下有合作意願便跳過這項要求。",
+    "explanation": "第2點以符合列舉原因作為洽請代辦的前提，和第3點代辦工程範圍是兩道分開的檢核。題設確定沒有各種法定必要原因或特殊核定，因而不能僅憑採購金額達標或兩機關私下有合作意願便跳過這項要求。",
+    "optionExplanations": [
+      "一般技術諮詢不建立代辦的資格。",
+      "正確：委託必要原因與工程範圍門檻不同。",
+      "金額不是第2點所列的代辦原因。",
+      "合意不能替代法定原因。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5210",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5210,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜交通工程的範圍例外",
+    "question": "臺中某交通工程的採購金額二點四億元，沒有另行特殊核定。只就代辦要點第3點第1款，為何不能單靠金額套入？",
+    "options": [
+      "一般門檻是二億元，但只適用國宅工程",
+      "交通工程不適用該金額條款",
+      "要件只看預算所屬年度，工程性質不影響",
+      "該金額尚未達一般門檻三億元"
+    ],
+    "answer": 1,
+    "solution": "第3點第一款一般以工程採購達二億元為範圍門檻，但條文明列國宅及交通工程不屬該款代辦工程，本案例即使二點四億元也不能忽略工程類別排除。題目限制在第一款，沒有推論其他規定下可能存在的不同辦理方式。",
+    "explanation": "第3點第一款一般以工程採購達二億元為範圍門檻，但條文明列國宅及交通工程不屬該款代辦工程，本案例即使二點四億元也不能忽略工程類別排除。題目限制在第一款，沒有推論其他規定下可能存在的不同辦理方式。",
+    "optionExplanations": [
+      "國宅亦屬第一款排除種類。",
+      "正確：適用但書優先於一般金額門檻。",
+      "工程種類就是該款的特殊排除條件。",
+      "一般門檻為二億元而不是三億元。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5211",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5211,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜代辦何時結案",
+    "question": "臺中公共工程已完工但尚未驗收移交，洽辦與代辦機關對代辦期限終點有爭議。依第5點，哪一個終點正確？",
+    "options": [
+      "以工程完工當日為止，驗收前即已結束",
+      "以整個工程完成驗收及移交結案為止",
+      "以竣工資料交監造當日為止，不待驗收",
+      "以決標簽約為止，此後一律不屬代辦"
+    ],
+    "answer": 1,
+    "solution": "第5點並非把施工物理完成當成行政代辦結束，仍須經工程全部完工驗收及移交結案。因而工地報完工但檢驗、管理移交尚欠時，條文所列終點未到，不宜以施工完成、廠商資料初交或招標決標來替代。",
+    "explanation": "第5點並非把施工物理完成當成行政代辦結束，仍須經工程全部完工驗收及移交結案。因而工地報完工但檢驗、管理移交尚欠時，條文所列終點未到，不宜以施工完成、廠商資料初交或招標決標來替代。",
+    "optionExplanations": [
+      "完工未驗收與移交並未到期。",
+      "正確：驗收和移交結案均為代辦終點。",
+      "交初步竣工資料只是中間步驟。",
+      "決標遠早於驗收接管。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5212",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5212,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜共同工程代表機關",
+    "question": "臺中三所學校共同使用一項委託代辦的公共工程，預算已完成法定程序，各方同意代辦。依第6點第二項，如何簽代辦協議？",
+    "options": [
+      "由各校各自與代辦機關簽互不相干的協議",
+      "各校直接與承包廠商共同簽一份，取代與代辦機關約定",
+      "由代辦機關單方指定三校各自的施工順序即免簽協議",
+      "互推一校為代表整合工作，與代辦機關簽協議"
+    ],
+    "answer": 3,
+    "solution": "第6點第二項針對兩個以上機關或學校共同辦理或使用的工程，要求互推一機關或學校作為代表，負責整合並跟代辦機關簽協議。這有助在跨單位需求間形成單一對接點，不等於跳過正式書面協議直接與施工廠商約定。",
+    "explanation": "第6點第二項針對兩個以上機關或學校共同辦理或使用的工程，要求互推一機關或學校作為代表，負責整合並跟代辦機關簽協議。這有助在跨單位需求間形成單一對接點，不等於跳過正式書面協議直接與施工廠商約定。",
+    "optionExplanations": [
+      "欠缺互推單一代表整合。",
+      "施工廠商不是本協議的對應機關。",
+      "代辦一方的安排未替代書面協議。",
+      "正確：符合共同使用的代表及簽約相對人。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5213",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5213,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜代辦附件的興建資料",
+    "question": "臺中新建公共建築洽請代辦，已提出興建計畫及所有一般附件，但缺未來需求變動的因應措施和使用單位說明。依第7點第二項，何者正確？",
+    "options": [
+      "應作公共建築新建的額外附件補齊",
+      "只要有興建計畫，一概免所有新建專屬文件",
+      "不須附，認定需求確定後不可能再變動",
+      "可以未簽核的驗收文件代替兩項需求資料"
+    ],
+    "answer": 0,
+    "solution": "第7點先規範一般協議附件，對公共建築新建再列使用需求、土地和可建面積及未來需求變動因應等附加資料。題中前一層附件即使齊備，也不能因此省略新建特別條款所說的變動措施和使用單位資訊。",
+    "explanation": "第7點先規範一般協議附件，對公共建築新建再列使用需求、土地和可建面積及未來需求變動因應等附加資料。題中前一層附件即使齊備，也不能因此省略新建特別條款所說的變動措施和使用單位資訊。",
+    "optionExplanations": [
+      "正確：屬第二項額外要求，應隨協議補充。",
+      "通用興建計畫與新建附件應合併。",
+      "現階段需求不變不等於不需預想變動。",
+      "驗收文書不說明未來需求調整。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5214",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5214,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜對第三人契約的權責附件",
+    "question": "臺中代辦機關代理洽辦機關與第三人簽工程相關契約。依第8點，何種文件處理正確？",
+    "options": [
+      "附權責表、註明洽辦方並送副本",
+      "把契約正本送第三人後，機關間不再有進度通報義務",
+      "只要招標文件記載代辦機關名稱，契約即可不標洽辦機關",
+      "區分表只留在代辦機關，洽辦機關不得收契約副本"
+    ],
+    "answer": 0,
+    "solution": "第8點要求將代辦協議後附權責區分表帶進代辦機關與第三人簽訂的各項契約，標註洽辦機關，並於簽約後傳一份契約副本；履約期間還要定期提報進度。規定要讓機關間的權責與實際對外契約一致。",
+    "explanation": "第8點要求將代辦協議後附權責區分表帶進代辦機關與第三人簽訂的各項契約，標註洽辦機關，並於簽約後傳一份契約副本；履約期間還要定期提報進度。規定要讓機關間的權責與實際對外契約一致。",
+    "optionExplanations": [
+      "正確：包含表、身分註記及副本三項。",
+      "履約期間仍明列須定期通報。",
+      "漏註洽辦機關，並非以原招標文件代替。",
+      "不把附件納契約且缺應送副本。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5215",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5215,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜代辦工程管理費對分",
+    "question": "臺中一件代辦工程的工程管理費一百二十萬元，雙方沒有另約分配比例。依第9點第二款，兩機關原則如何分配？",
+    "options": [
+      "洽辦二十四萬元，代辦九十六萬元",
+      "洽辦一百零八萬元，代辦十二萬元",
+      "兩機關各六十萬元",
+      "洽辦十二萬元，代辦一百零八萬元"
+    ],
+    "answer": 3,
+    "solution": "第9點第二款在未另經協議約定時，工程管理費原則由洽辦機關分得百分之十，代辦機關分得百分之九十。一百二十乘零點一為十二，乘零點九為一百零八，金額單位為萬元；百分比不能因洽辦為預算編列機關而顛倒。",
+    "explanation": "第9點第二款在未另經協議約定時，工程管理費原則由洽辦機關分得百分之十，代辦機關分得百分之九十。一百二十乘零點一為十二，乘零點九為一百零八，金額單位為萬元；百分比不能因洽辦為預算編列機關而顛倒。",
+    "optionExplanations": [
+      "誤用二成及八成的分配。",
+      "洽、代辦兩方的百分比分配互換。",
+      "條文原則不是平均。",
+      "正確：分別依百分之十及百分之九十計出。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5216",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5216,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜土地取得及預算編列",
+    "question": "臺中某公共建築已正式代辦，洽辦機關擬同時把用地取得和工程預算編列都轉給代辦機關。就第9點第1款的分工，何者正確？",
+    "options": [
+      "用地取得與工程預算編列仍由洽辦機關辦理",
+      "用地取得由洽辦機關，預算則由承包廠商辦理",
+      "兩項應改由監造廠商處理，兩機關均不負責",
+      "兩項皆因工程代辦而一律移交代辦機關"
+    ],
+    "answer": 0,
+    "solution": "第9點第一款將工程的用地取得與工程預算編列留由洽辦機關負責。代辦機關辦工程不表示成為土地取得或預算編列主體，仍需要洽辦機關配合供地和以法定程序安排預備費、服務費及相關必要支出。",
+    "explanation": "第9點第一款將工程的用地取得與工程預算編列留由洽辦機關負責。代辦機關辦工程不表示成為土地取得或預算編列主體，仍需要洽辦機關配合供地和以法定程序安排預備費、服務費及相關必要支出。",
+    "optionExplanations": [
+      "正確：指出法律明定的兩項洽辦責任。",
+      "承包廠商不是法定預算編列者。",
+      "監造服務不改變機關的權責。",
+      "未因工程代辦全部移轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5217",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5217,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜變更超預算的權責",
+    "question": "臺中代辦工程因確有變更設計需要，評估費用超出法定預算。第9點第五款規定誰應籌措財源並簽核？",
+    "options": [
+      "代辦機關",
+      "承攬工程廠商",
+      "監造技術廠商",
+      "洽辦機關"
+    ],
+    "answer": 3,
+    "solution": "第9點第五款原則要求代辦機關在法定預算範圍內完成工程，若因變更設計需要而使費用超出預算，規定由洽辦機關籌措財源與簽核。這和代辦機關所負責的設計檢討、履約及會議工作不同，不應把簽核責任交給第三方。",
+    "explanation": "第9點第五款原則要求代辦機關在法定預算範圍內完成工程，若因變更設計需要而使費用超出預算，規定由洽辦機關籌措財源與簽核。這和代辦機關所負責的設計檢討、履約及會議工作不同，不應把簽核責任交給第三方。",
+    "optionExplanations": [
+      "執行工程不等於籌措超出預算的財源。",
+      "廠商不是機關財源及核定主體。",
+      "監造沒有機關籌資權。",
+      "正確：是超出法定預算時所列籌資和簽核機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5218",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5218,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜基本設計備查才細設",
+    "question": "臺中全程代辦的公共工程，規劃已確認，基本設計圖說剛提出但仍未完成備查。依代辦要點第11點第2款，哪項接續程序適當？",
+    "options": [
+      "只要基本設計已出圖，就與完成備查有同樣效果",
+      "先辦妥基本設計審議及備查，再據以辦理細部設計",
+      "先由洽辦機關與廠商議價，即可跳過基本設計審議",
+      "先完成細部設計再用細設成果取代基本設計備查"
+    ],
+    "answer": 1,
+    "solution": "第11點第二款分列規劃確認、提基本設計資料辦審議、基本設計內容備查、據以細部設計。題設圖說雖已提出，並不等同備查完成，不能先以細設結果回頭替代基本設計的階段紀錄與核對。",
+    "explanation": "第11點第二款分列規劃確認、提基本設計資料辦審議、基本設計內容備查、據以細部設計。題設圖說雖已提出，並不等同備查完成，不能先以細設結果回頭替代基本設計的階段紀錄與核對。",
+    "optionExplanations": [
+      "出圖僅資料備妥，不等於備查。",
+      "正確：順序符合本款明列流程。",
+      "此款沒有以議價跳過審議的途徑。",
+      "細部設計不得代替前期備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5219",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5219,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜已自聘設計之細設會議",
+    "question": "臺中洽辦機關在交由代辦機關辦理施工之前，已自行簽了規劃、設計和監造契約。細部設計完成，依第13點第2款，細設審議由誰召開及參加？",
+    "options": [
+      "洽辦機關召開，代辦機關會同參加",
+      "代辦機關召開，洽辦機關不參與",
+      "由都發局一律主持，洽辦機關不能召集",
+      "承攬廠商召開，兩機關只收紀錄"
+    ],
+    "answer": 0,
+    "solution": "第13點處理自行先簽技術服務契約、再委託代辦施工的情形，細部設計會議由洽辦機關召開，代辦機關會同。與全程由代辦機關處理設計不同，不能只看工程已委託代辦就一律由代辦機關主持或取消對方出席。",
+    "explanation": "第13點處理自行先簽技術服務契約、再委託代辦施工的情形，細部設計會議由洽辦機關召開，代辦機關會同。與全程由代辦機關處理設計不同，不能只看工程已委託代辦就一律由代辦機關主持或取消對方出席。",
+    "optionExplanations": [
+      "正確：符合事先已自聘規設監的情境。",
+      "把全程代辦和僅後續代辦的角色混同。",
+      "無一律排除洽辦機關的明文。",
+      "施工廠商不是本款的召集機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5220",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5220,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜基本設計通過後的土地文件",
+    "question": "臺中某委託代辦公共建築新建案，基本設計審議通過的紀錄已正式確認。依第14點第一款，申辦建造執照所需土地權利及鑑界文件怎樣交接？",
+    "options": [
+      "代辦廠商直接向所有土地權人索件，無機關間函件",
+      "洽辦機關於竣工後十日內才附在移交紀錄",
+      "洽辦機關在紀錄確認後十日內函送代辦機關",
+      "代辦機關在紀錄確認後十日內自行函送洽辦機關"
+    ],
+    "answer": 2,
+    "solution": "第14點第一款以審議通過的紀錄確認作為起算，洽辦機關須在十日內把土地使用權、鑑界、地上障礙權利等申請文件函送代辦機關。它不是竣工後接管文件的程序，也不能倒置提供土地行政證明的機關角色。",
+    "explanation": "第14點第一款以審議通過的紀錄確認作為起算，洽辦機關須在十日內把土地使用權、鑑界、地上障礙權利等申請文件函送代辦機關。它不是竣工後接管文件的程序，也不能倒置提供土地行政證明的機關角色。",
+    "optionExplanations": [
+      "漏掉洽辦函交代辦的程序。",
+      "建照前需文件，不能等完工後才交。",
+      "正確：起算、期間、承辦及收件機關都正確。",
+      "把文件流向倒轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5221",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5221,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜起造人用印時限",
+    "question": "臺中公共建築新建代辦案，代辦機關已將需起造人用印的建管表件送達洽辦機關。依第14點第二款，下一步何者正確？",
+    "options": [
+      "雙方改由承造廠商用印，簽好後十日內送市府",
+      "代辦機關當起造人，簽章後五日內交洽辦自行送件",
+      "洽辦方用印，送達五日內交還",
+      "洽辦機關可免用印，只需向代辦口頭確認案號"
+    ],
+    "answer": 2,
+    "solution": "第14點第二款把申請相關的執照和其他手續由代辦機關處理，卻保留洽辦機關起造人身分及用印責任。表件送達後五日內必須用印交還代辦續辦，把行政承辦人當成起造人，或把起算改成其他日期均不合。",
+    "explanation": "第14點第二款把申請相關的執照和其他手續由代辦機關處理，卻保留洽辦機關起造人身分及用印責任。表件送達後五日內必須用印交還代辦續辦，把行政承辦人當成起造人，或把起算改成其他日期均不合。",
+    "optionExplanations": [
+      "承造廠商不能任意替換法定用印角色。",
+      "代辦機關承辦程序不等於起造人。",
+      "正確：起造人及時間與送回流程均符合。",
+      "口頭確認不能替代申請表用印。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5222",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5222,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜地號合併截止點",
+    "question": "臺中受委託代辦公共建築分跨數筆使用基地，尚未完成地號合併。依第14點第四款，由哪一方在何時辦妥？",
+    "options": [
+      "設計顧問於設備測試完成後自行辦妥",
+      "洽辦機關在工程竣工前辦妥",
+      "承造廠商在驗收後一個月辦妥",
+      "代辦機關在保固屆滿後辦妥"
+    ],
+    "answer": 1,
+    "solution": "第14點第四款明定洽辦機關須在工程竣工前辦妥使用基地之地號合併。這是土地程序在工程管理中的時點，不因機關委託代辦施工就改由承造廠商或設計人處理，也不宜延至事後驗收或保固屆滿。",
+    "explanation": "第14點第四款明定洽辦機關須在工程竣工前辦妥使用基地之地號合併。這是土地程序在工程管理中的時點，不因機關委託代辦施工就改由承造廠商或設計人處理，也不宜延至事後驗收或保固屆滿。",
+    "optionExplanations": [
+      "設備測試不是土地地號合併的期限基準。",
+      "正確：洽辦機關為主體，以竣工前為限。",
+      "承造廠商無此代辦要點指定責任。",
+      "機關分工及截止時點均錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5223",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5223,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜需求變更的可行性及簽准",
+    "question": "臺中代辦施工中，洽辦機關要求改變使用需求。依第15點第三款第一目，何種處理符合規定？",
+    "options": [
+      "承造廠商先按口頭需求變更，代辦於完工後補會議紀錄",
+      "代辦先逕行改需求，再要求洽辦追認",
+      "洽辦彙整；代辦檢討；可行案由洽辦簽准函送",
+      "洽辦提供新需求就視為已核准，無須評估實地狀況"
+    ],
+    "answer": 2,
+    "solution": "第15點第三款第一目對需求或興建計畫變更，先由洽辦彙整，再洽代辦依現場施作情形評估並作紀錄。只有變更可行，由洽辦依程序簽請核准後函代辦配合，不能把要求變更或技術可行任一事項單獨當成施工許可。",
+    "explanation": "第15點第三款第一目對需求或興建計畫變更，先由洽辦彙整，再洽代辦依現場施作情形評估並作紀錄。只有變更可行，由洽辦依程序簽請核准後函代辦配合，不能把要求變更或技術可行任一事項單獨當成施工許可。",
+    "optionExplanations": [
+      "口頭要求不能先施工、事後補文件。",
+      "需求權責與核准程序不可事後追認代替。",
+      "正確：提出需求、評估記錄和核准三步都有。",
+      "仍要考察既有施工狀態與可行性。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第15點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5224",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5224,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜局部先使用的查驗與接管",
+    "question": "臺中代辦新建工程仍未正式全部驗收，但已有一部分必須提前交付使用。依第15點第六款，怎樣處理較符合？",
+    "options": [
+      "將工程全部視為驗收通過，其他未完工作只能算保固",
+      "只讓代辦機關搬入管理，不作任何驗收或查驗",
+      "先讓民眾使用，等全工程完成後統一補記所有驗收",
+      "先驗收或分段查驗，交權責機關維護"
+    ],
+    "answer": 3,
+    "solution": "第15點第六款對局部先行使用，要求就這部分先依規定驗收，或分段查驗供驗收使用；可對該部分付款和起算保固，並由洽辦或設施權管機關接管維護。它沒有使其餘尚未完成的工程也視同整體驗收合格。",
+    "explanation": "第15點第六款對局部先行使用，要求就這部分先依規定驗收，或分段查驗供驗收使用；可對該部分付款和起算保固，並由洽辦或設施權管機關接管維護。它沒有使其餘尚未完成的工程也視同整體驗收合格。",
+    "optionExplanations": [
+      "先使用的效果限於該部分。",
+      "由誰進場不能取代驗收程序。",
+      "使用須有前置的部分驗收或查驗。",
+      "正確：有局部程序與對應接管維護權責。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第15點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5225",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5225,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程代辦權責｜保固瑕疵的通知分工",
+    "question": "臺中代辦工程正式驗收接管後，保固期限內發現已確認屬契約保固範圍的瑕疵。依第15點第11款，誰先通知廠商並副知誰？",
+    "options": [
+      "接管單位或洽辦機關通知廠商，並副知代辦機關",
+      "只有監造者得通知，無須副知代辦機關",
+      "洽辦機關自行付費修理，廠商直到保固屆滿才須知悉",
+      "代辦機關直接通知廠商，洽辦機關與接管單位均不必知悉"
+    ],
+    "answer": 0,
+    "solution": "第15點第十一款明定正式接管後遇到契約涵蓋瑕疵，由接管單位或洽辦機關主動通知廠商依約檢修並副知代辦機關。題目已排除使用或保養不當造成的非保固損害，所以不應套用由洽辦自行處理的另一個分支。",
+    "explanation": "第15點第十一款明定正式接管後遇到契約涵蓋瑕疵，由接管單位或洽辦機關主動通知廠商依約檢修並副知代辦機關。題目已排除使用或保養不當造成的非保固損害，所以不應套用由洽辦自行處理的另一個分支。",
+    "optionExplanations": [
+      "正確：聯繫廠商者及副知對象均正確。",
+      "監造並非本款唯一通知者，代辦要副知。",
+      "屬保固瑕疵不應先按自費修繕分支辦。",
+      "把接管後的主動聯繫責任放回代辦機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點；105年11月15日府授建築字第1050246140號函發布。官方現行沿革未另列生效日，本題不考日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府所屬各機關學校洽請代辦工程採購作業要點第15點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002995"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4451",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4451,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "玻璃冷彎曲面試驗將四角高程不在同一平面稱為角點翹曲。若所有四角同時上移相同高度，原先的高程非共面量會如何？",
+    "options": [
+      "非共面量會一律改變正負號",
+      "原非共面量會與共同上移量相加",
+      "角點非共面量不變",
+      "四角會因共同上移而必共面"
+    ],
+    "answer": 2,
+    "solution": "四角同步上移相同高度屬於共同平移，它不會改變各角之間的相對高程差，所以不會使原本非共面的一組點突然共面。判讀翹曲應先排除坐標系的整體移動，以保留真正的相對變形。",
+    "explanation": "四角同步上移相同高度屬於共同平移，它不會改變各角之間的相對高程差，所以不會使原本非共面的一組點突然共面。判讀翹曲應先排除坐標系的整體移動，以保留真正的相對變形。",
+    "optionExplanations": [
+      "未調換參考方向",
+      "共同高程可消去",
+      "正確：平移不改變相對平面條件",
+      "平移保留原非共面性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4452",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4452,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "矩形玻璃的四角依位置給有向高程：左下零、右下四、左上三、右上十毫米。以另外三角定義的平面，右上角離該平面的豎向剩餘量為何？",
+    "options": [
+      "正三毫米",
+      "負三毫米",
+      "正四毫米",
+      "正七毫米"
+    ],
+    "answer": 0,
+    "solution": "由左下到右下與到左上，兩邊高程增加量分別為四、三毫米。若四角都在同一平面，右上應為這兩個增量相加，即七毫米；量得十毫米，故實際比參考平面高三毫米。",
+    "explanation": "由左下到右下與到左上，兩邊高程增加量分別為四、三毫米。若四角都在同一平面，右上應為這兩個增量相加，即七毫米；量得十毫米，故實際比參考平面高三毫米。",
+    "optionExplanations": [
+      "正確：十減七得到正三",
+      "實測高於參考面，非低於",
+      "四是其中一方向的增量",
+      "七是參考平面的預測高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4453",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4453,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "玻璃試件角點高程以左下、右下、左上、右上依序記錄。資料處理時一組將左右欄次對調，但是仍使用原先角點帶號差公式。所得非共面量應如何理解？",
+    "options": [
+      "數值若相同即可省略角點標記",
+      "大小不變，帶號方向相反",
+      "不只符號一定改，大小也必加倍",
+      "左右對調後任一非共面量必歸零"
+    ],
+    "answer": 1,
+    "solution": "矩形角點的帶號高程差對空間標號有依賴。把左右兩側全體交換，就會互換原來的兩條對角線，使差值換符號而量值不變。報告因此須保留方向及角點標記，才能對應到實體。",
+    "explanation": "矩形角點的帶號高程差對空間標號有依賴。把左右兩側全體交換，就會互換原來的兩條對角線，使差值換符號而量值不變。報告因此須保留方向及角點標記，才能對應到實體。",
+    "optionExplanations": [
+      "丟掉標號會失去方向定義",
+      "正確：對角高程差互換",
+      "直接交換差項不會增加倍數",
+      "對調坐標不會使點變共面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4454",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4454,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "一份玻璃冷彎報告的全域基準面向東每公尺抬高兩毫米，另一份用水平基準。取同一矩形四角高程計算交錯差值時，會受這個基準傾斜影響嗎？",
+    "options": [
+      "基準有傾角就不能再用矩形角點",
+      "平面傾斜項會抵消",
+      "交錯差必加上最東兩角的全部抬高",
+      "交錯差會自動等於原先平面傾角"
+    ],
+    "answer": 1,
+    "solution": "矩形每一列及每一行在交錯高程差中各含一個正項與一個負項。線性傾斜只增加可按水平位置相加的平面項，於交錯相減時會消去；因此鉛直高程基準可變，而翹曲量不一定跟著改變。",
+    "explanation": "矩形每一列及每一行在交錯高程差中各含一個正項與一個負項。線性傾斜只增加可按水平位置相加的平面項，於交錯相減時會消去；因此鉛直高程基準可變，而翹曲量不一定跟著改變。",
+    "optionExplanations": [
+      "只須釐清基準的平面定義",
+      "正確：平面各軸項均會抵消",
+      "東側兩角有相反號",
+      "翹曲與基準傾角是不同量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4455",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4455,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "兩片玻璃板的四角非共面量相同，一片中部接近雙曲拋物面，另一片中部局部曲率較大。能否據角點量宣稱整片的曲率相同？",
+    "options": [
+      "不能，角點限制不足以定出內部連續形狀",
+      "不能，因此兩片的角點資料必錯誤",
+      "可以，只要玻璃整片沒有自重",
+      "可以，四個角必唯一決定任何玻璃的中間曲面"
+    ],
+    "answer": 0,
+    "solution": "角點高程提供邊界少數位置的幾何資訊，不是內部曲面的完整量測。即使各角翹曲指標一致，面內不同位置仍可能有不同曲率；需要中間測點、沿邊輪廓或經驗證的曲面近似才能比較。",
+    "explanation": "角點高程提供邊界少數位置的幾何資訊，不是內部曲面的完整量測。即使各角翹曲指標一致，面內不同位置仍可能有不同曲率；需要中間測點、沿邊輪廓或經驗證的曲面近似才能比較。",
+    "optionExplanations": [
+      "正確：點位稀疏不足以識別面內曲率",
+      "內部不同可以和角點一致並存",
+      "自重缺失不會增加觀測資訊",
+      "除有指定形狀模型外不唯一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4456",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4456,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "教學曲面模型以雙曲拋物面 (z=kxy) 表示，沿 (x) 邊長二公尺、沿 (y) 邊長三公尺。保留相同角點交錯高程差，若只把 (x) 邊長增為三公尺，係數 (k) 為原來幾倍？",
+    "options": [
+      "三分之二",
+      "三分之一",
+      "保持不變",
+      "二分之三"
+    ],
+    "answer": 0,
+    "solution": "對指定的雙線性曲面，四角交錯高程差等於係數乘兩方向邊長的乘積。要維持同一高程差，當另一邊固定時，係數要與被改變的邊長成反比。這是理想曲面參數，不是一般玻璃的材料曲率定值。",
+    "explanation": "對指定的雙線性曲面，四角交錯高程差等於係數乘兩方向邊長的乘積。要維持同一高程差，當另一邊固定時，係數要與被改變的邊長成反比。這是理想曲面參數，不是一般玻璃的材料曲率定值。",
+    "optionExplanations": [
+      "正確：原邊長二除新邊長三",
+      "比例不是除以新長度的數字本身",
+      "同一高程差不等於同一係數",
+      "將比例取反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4457",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4457,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "以同一雙曲玻璃的兩條邊線擬合初始曲面時，一份紀錄將同一左下角在兩條邊線中分別抄成高程零及三毫米。若兩筆皆聲稱是同一基準、同一時刻，應如何處理？",
+    "options": [
+      "把兩筆各自當成同一玻璃的兩個板厚值",
+      "隨機挑任一筆，因角點對曲面沒有影響",
+      "將兩筆都視為對應不同空間位置，不必改動",
+      "核對同一角點的兩筆原始量測"
+    ],
+    "answer": 3,
+    "solution": "兩條邊線在同一角點交會，若共用固定位置、時刻及高度基準，理應描述同一空間點。資料在此互相衝突，需查點位或轉錄是否出錯，不能強行把兩組數字當作一個可共同擬合的邊界。",
+    "explanation": "兩條邊線在同一角點交會，若共用固定位置、時刻及高度基準，理應描述同一空間點。資料在此互相衝突，需查點位或轉錄是否出錯，不能強行把兩組數字當作一個可共同擬合的邊界。",
+    "optionExplanations": [
+      "高程差不等於厚度量測",
+      "角點正是兩條邊界共有的定位資訊",
+      "題目明確指出是同一實體位置",
+      "正確：共享角點的約束可作資料一致性檢核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4458",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4458,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜角點非共面與曲面指標",
+    "question": "試驗截取一條雙曲拋物面玻璃的斜向剖面，曲率呈向上一方向；另一條斜剖面呈向下。這可否和「局部是鞍形」同時成立？",
+    "options": [
+      "可以，鞍形面可在不同方向呈相反彎曲",
+      "不可以，任一曲面在同一小區只可向一方向彎",
+      "不可以，兩剖面必採用了同一條截線",
+      "可以，因看見任何彎曲即證明全片是球面"
+    ],
+    "answer": 0,
+    "solution": "鞍形曲面的局部彎曲具有方向性，不同方向的法曲率可以呈相反符號。兩條剖面取向不同，看到一條上凹另一條下凹符合這項幾何性質；但單靠局部兩線還不能完整辨識整張面。",
+    "explanation": "鞍形曲面的局部彎曲具有方向性，不同方向的法曲率可以呈相反符號。兩條剖面取向不同，看到一條上凹另一條下凹符合這項幾何性質；但單靠局部兩線還不能完整辨識整張面。",
+    "optionExplanations": [
+      "正確：相反號的局部彎曲符合鞍形",
+      "限定一邊彎曲是錯誤假設",
+      "兩個斜向可以是不同截線",
+      "球面內各方曲率同號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4459",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4459,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "同一冷彎玻璃先由原平面載入到曲面，然後再施作額外的面外試驗荷載。光學位移以已冷彎形狀為零點。該讀值不包括哪一項？",
+    "options": [
+      "由平板冷彎成形的初始位移",
+      "額外荷載造成的相對位移",
+      "扣除初始形狀後的量測變化",
+      "額外荷載下採用的新零點"
+    ],
+    "answer": 0,
+    "solution": "量測起點若設在冷彎完成後，此後顯示的是相對該曲面形狀的位移變化。原平板到指定冷彎狀態所經的位移不會重新出現在這個增量讀值，也不能因此解讀為初始應力不存在。",
+    "explanation": "量測起點若設在冷彎完成後，此後顯示的是相對該曲面形狀的位移變化。原平板到指定冷彎狀態所經的位移不會重新出現在這個增量讀值，也不能因此解讀為初始應力不存在。",
+    "optionExplanations": [
+      "正確：初始歷程被新的位移參考扣除",
+      "這是新零點後正要量的量",
+      "這正是儀器所報的增量",
+      "新零點是量測定義而非被漏算的位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4460",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4460,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "玻璃曲面有兩種實現方式：一片在平板狀態由夾持設備彈性變形，另一片製成與前者相同的初始曲面而不需此變形步。對它們附加相同面外力前，最值得記錄何者？",
+    "options": [
+      "兩者曲面相同，所以可略去前史",
+      "只需記玻璃表面法線，無須描述邊界",
+      "兩者同一色澤即代表同一初始應力",
+      "兩者形成曲面的歷程及初始受力狀態"
+    ],
+    "answer": 3,
+    "solution": "幾何外形相同不表示初始內力相同。彈性冷彎需靠外部拘束維持，可能使玻璃已有應變；另一塊採不同成形歷程不能先當作同樣的受力初態。兩者應用一致資料定義後再比較。",
+    "explanation": "幾何外形相同不表示初始內力相同。彈性冷彎需靠外部拘束維持，可能使玻璃已有應變；另一塊採不同成形歷程不能先當作同樣的受力初態。兩者應用一致資料定義後再比較。",
+    "optionExplanations": [
+      "只比外形不足以辨識內部狀態",
+      "法線描述形狀，不能替代邊界",
+      "色澤未量應力",
+      "正確：前史可能決定初始應變及拘束反力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4461",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4461,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "玻璃某處應變計先在平板歸零，冷彎後讀正二百微應變，再施加一級面外荷載後總讀值正三百五十。若另一應變計在冷彎完成後基準化，理想同點同向讀值為何？",
+    "options": [
+      "負一百五十微應變",
+      "正三百五十微應變",
+      "正二百微應變",
+      "正一百五十微應變"
+    ],
+    "answer": 3,
+    "solution": "兩種讀法只差零點。以冷彎之後作基準，後加荷載的應變增量為相對原平板的最後總值減去冷彎已有的讀值。扣除這段初始應變並不代表玻璃在實際承受的總應變隨之消失。",
+    "explanation": "兩種讀法只差零點。以冷彎之後作基準，後加荷載的應變增量為相對原平板的最後總值減去冷彎已有的讀值。扣除這段初始應變並不代表玻璃在實際承受的總應變隨之消失。",
+    "optionExplanations": [
+      "後加荷載讓此分量增加非減少",
+      "這是自平板起算的總量",
+      "這僅是冷彎先造成的讀值",
+      "正確：三百五十減兩百為正一百五十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4462",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4462,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "冷彎玻璃經原型支架約束形成指定曲面。研究者只停用主荷載作動器，側邊保持拘束。問試件相對冷彎前是否必然回到原平面？",
+    "options": [
+      "是，只要主作動器停止便無任何外部作用",
+      "是，因玻璃原為平板便可不看邊界",
+      "否，仍要看側邊拘束是否維持初始曲面",
+      "否，故任何冷彎玻璃都必永久無法回復"
+    ],
+    "answer": 2,
+    "solution": "停用一個載入裝置不代表已解除整套邊界。若其他夾持仍限制端點，玻璃可以保有受限曲面及相應內力；是否能回到平板必須另外交代卸載及拘束狀態，不可只看單一控制項。",
+    "explanation": "停用一個載入裝置不代表已解除整套邊界。若其他夾持仍限制端點，玻璃可以保有受限曲面及相應內力；是否能回到平板必須另外交代卸載及拘束狀態，不可只看單一控制項。",
+    "optionExplanations": [
+      "其他裝置仍可能有反力",
+      "原平板不決定受拘束變形",
+      "正確：未必解除整體變形約束",
+      "不代表一定發生不可逆變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4463",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4463,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "冷彎後的玻璃呈鞍形。以後加荷載試驗比較兩片幾何相同但邊框剛度不同的試件。何者可作可比性紀錄？",
+    "options": [
+      "初始形狀與邊框拘束紀錄",
+      "兩片厚度一致即可省略對支座的位移觀測",
+      "只因較剛邊框就可以省略其荷載反力記錄",
+      "只記兩片外觀相同即可保證所有邊界相同"
+    ],
+    "answer": 0,
+    "solution": "玻璃起始曲面相同主要控制幾何，施力後的反應還取決於邊框能否轉動、平移或提供何種反力。若邊框剛度不同，須明列相關資料，以免把框的變形影響誤歸到玻璃材料。",
+    "explanation": "玻璃起始曲面相同主要控制幾何，施力後的反應還取決於邊框能否轉動、平移或提供何種反力。若邊框剛度不同，須明列相關資料，以免把框的變形影響誤歸到玻璃材料。",
+    "optionExplanations": [
+      "正確：分開初始幾何與變形邊界",
+      "厚度無法替代支座量測",
+      "剛度差仍需用資料說明",
+      "同形不保證同邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4464",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4464,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "一片冷彎雙層玻璃初次載入由平面扭曲至目標形狀。完成後一刻和保持二十四小時後角點高程相同，但支架反力下降。最嚴謹的陳述是什麼？",
+    "options": [
+      "反力下降證明玻璃所有方向皆已回復平面",
+      "角點相同可精確證明材料各處應力均相同",
+      "高程相同必代表所有反力都完全不變",
+      "角點不變，反力變化機制待查"
+    ],
+    "answer": 3,
+    "solution": "位移受到拘束時，保持同一幾何仍可觀察到反力隨時間改變。讀值可能與層間、接合或裝置的反應有關，不能只憑角點形狀及合力直接推定內部每個位置的應力歷程。",
+    "explanation": "位移受到拘束時，保持同一幾何仍可觀察到反力隨時間改變。讀值可能與層間、接合或裝置的反應有關，不能只憑角點形狀及合力直接推定內部每個位置的應力歷程。",
+    "optionExplanations": [
+      "角點仍不共面所以不是平板回復",
+      "幾何讀值不能給全場應力",
+      "同位移不必等反力",
+      "正確：區分已量的反力與其物理原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4465",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4465,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "玻璃與邊框共同載入時，中部位移相對試驗室量到下移。研究者希望辨識玻璃相對邊框局部的變形，優先要保留什麼？",
+    "options": [
+      "邊框出廠日期及外露顏色",
+      "玻璃與邊框的同步坐標",
+      "只保留玻璃與框的總質量",
+      "玻璃全域位移的單一最高數值"
+    ],
+    "answer": 1,
+    "solution": "玻璃對實驗室的位移可能包含邊框一起移動。若問題關心玻璃相對邊框的位置，需要在同一時刻和同一坐標下觀測兩個構件；只有玻璃的單一極值不足以消去邊框的參考移動。",
+    "explanation": "玻璃對實驗室的位移可能包含邊框一起移動。若問題關心玻璃相對邊框的位置，需要在同一時刻和同一坐標下觀測兩個構件；只有玻璃的單一極值不足以消去邊框的參考移動。",
+    "optionExplanations": [
+      "不提供受載坐標",
+      "正確：相對量由兩組匹配觀測取得",
+      "質量不等於即時位移",
+      "缺少邊框位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4466",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4466,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜成形歷史與拘束反應",
+    "question": "冷彎玻璃原型入框後，研究以四角反力總和和某一角的反力變化比較。如果總和明確不變但該角反力變大，何者可以推知？",
+    "options": [
+      "該角的讀值必須刪除才能維持平衡",
+      "其餘各角反力的合計仍完全不變",
+      "其餘角的反力合計減少",
+      "其餘各角必分別減少等量"
+    ],
+    "answer": 2,
+    "solution": "總反力可由各角同方向分量相加。總和不變時，一角增加必伴隨其餘角的合計減少；但合計只提供一個關係，無法確定其他各角如何重新分配，仍須保留各角讀值。",
+    "explanation": "總反力可由各角同方向分量相加。總和不變時，一角增加必伴隨其餘角的合計減少；但合計只提供一個關係，無法確定其他各角如何重新分配，仍須保留各角讀值。",
+    "optionExplanations": [
+      "讀值可能是實際重分配",
+      "與總和不變及一角增加不相容",
+      "正確：合計守恆不給細部均分",
+      "沒有等量分配的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4467",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4467,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "冷彎雙層玻璃的原型靜力測得曲面形狀，也分開做邊緣封接耐久觀察。若靜力變形符合模型，可以立即宣稱哪一項？",
+    "options": [
+      "靜力位移吻合足以證明長期氣密性",
+      "僅驗證該荷載下的變形",
+      "玻璃面形吻合保證封接材料絕不老化",
+      "初始形狀相近就能替代所有服役性能試驗"
+    ],
+    "answer": 1,
+    "solution": "靜力曲線代表特定邊界與載荷下的即時機械反應。封接耐久可能受時間、溫度及變形歷程影響，需依其顯示性能的試驗補充；不能因一項機械量符合，就將其他未量項目視為通過。",
+    "explanation": "靜力曲線代表特定邊界與載荷下的即時機械反應。封接耐久可能受時間、溫度及變形歷程影響，需依其顯示性能的試驗補充；不能因一項機械量符合，就將其他未量項目視為通過。",
+    "optionExplanations": [
+      "沒有氣密時間資料",
+      "正確：依實際檢查的輸出限制結論",
+      "幾何吻合不反映老化",
+      "服役性能的各項定義不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4468",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4468,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "試驗者只觀察冷彎單元正反兩面外觀，未量面間距或封接。想主張板面彼此完全平行，最適當的下一步是什麼？",
+    "options": [
+      "以面板外觀清澈認定全包絡間距一致",
+      "把兩片的單件名義厚度直接相加",
+      "只確認玻璃在圖中使用相同線條顏色",
+      "按共同坐標量兩面間距"
+    ],
+    "answer": 3,
+    "solution": "兩面乍看相似不能保證其相對取向或間隙處處相同。若要檢查平行或等距，須量同時刻對應位置的局部間距與面法線，這些量不能由單件板厚或外觀清澈直接推出。",
+    "explanation": "兩面乍看相似不能保證其相對取向或間隙處處相同。若要檢查平行或等距，須量同時刻對應位置的局部間距與面法線，這些量不能由單件板厚或外觀清澈直接推出。",
+    "optionExplanations": [
+      "清澈不表示間距均勻",
+      "兩片厚度不能給中間間距",
+      "線色不是位置",
+      "正確：能直接檢查兩面的相對幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4469",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4469,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "某個假想冷彎雙玻璃單元以同一表面法線定義間距。兩面從同一經校正的參考點測得法向位移分別正三與正五毫米；第二面原本就在第一面法線正側。面間距改變多少？",
+    "options": [
+      "減小兩毫米",
+      "維持不變",
+      "增大兩毫米",
+      "增大八毫米"
+    ],
+    "answer": 2,
+    "solution": "間距改變應由兩個對應表面沿相同法線的位移做差。第二面在初始時位於正側，且此處朝正向又多移動兩毫米，所以距離增加；共同移動不應以兩個位移相加的方式計入。",
+    "explanation": "間距改變應由兩個對應表面沿相同法線的位移做差。第二面在初始時位於正側，且此處朝正向又多移動兩毫米，所以距離增加；共同移動不應以兩個位移相加的方式計入。",
+    "optionExplanations": [
+      "前後面次序相反才會有負號",
+      "兩面雖同向但位移大小不同",
+      "正確：正五減正三為正增量",
+      "同向位移求相對距離須相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4470",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4470,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "冷彎雙層玻璃的邊緣間隔架較剛。試驗在扭曲後量到中央面間距改變，但邊緣仍接近原間距。何種模型解讀較妥？",
+    "options": [
+      "只要邊緣約束剛，兩片玻璃中部必等距",
+      "中央有間距變化表示邊框全部失效",
+      "邊緣受拘束，中部仍可變形",
+      "中央與邊緣的相對位移都應直接寫成零"
+    ],
+    "answer": 2,
+    "solution": "較剛的間隔架主要在其接合邊線上維持玻璃相對位置，未直接限制整個板面每一點。兩片玻璃中間各自彎曲可以改變局部間距，所以宜將邊線約束與中部變形作不同觀測。",
+    "explanation": "較剛的間隔架主要在其接合邊線上維持玻璃相對位置，未直接限制整個板面每一點。兩片玻璃中間各自彎曲可以改變局部間距，所以宜將邊線約束與中部變形作不同觀測。",
+    "optionExplanations": [
+      "邊緣距離不決定完整面內間距",
+      "間距差可因面中彎曲，不必然為失效",
+      "正確：區分局部邊界與面域內反應",
+      "與中部已量到變化矛盾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4471",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4471,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "同款雙層玻璃依名義範本扭到相同角點值後，兩次輪廓掃描選用不同擬合曲面。若要比較玻璃中部偏離名義雙曲面的程度，首要核對何者？",
+    "options": [
+      "擬合密度不同只影響圖的顏色",
+      "統一參考系與曲面，留存點雲",
+      "把各自曲面改成等高顏色即可消除擬合影響",
+      "每張圖只列各自擬合後的最大殘差就足夠"
+    ],
+    "answer": 1,
+    "solution": "殘差永遠是測量點相對某個指定參考曲面的差。若兩組各以不同曲面作基準，殘差大小會混入參考差異；須先對齊坐標和名義曲面，才能用相同意義的殘差比較中部偏離。",
+    "explanation": "殘差永遠是測量點相對某個指定參考曲面的差。若兩組各以不同曲面作基準，殘差大小會混入參考差異；須先對齊坐標和名義曲面，才能用相同意義的殘差比較中部偏離。",
+    "optionExplanations": [
+      "擬合方法可以影響差值",
+      "正確：使偏離的物理定義可比",
+      "顏色不改變比較基準",
+      "不同參考會使最大殘差不可直接等同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4472",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4472,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "一個玻璃封接耐久試驗在冷彎前後都拍玻璃邊緣照片，沒有測中部位移或應變。若要用照片說明中部應力狀態，應如何評價？",
+    "options": [
+      "可以，邊緣外觀即對應任一點的應力值",
+      "可以，透明板的每一處都有同樣應力",
+      "不足，因此中部一定沒有任何應力",
+      "不足，邊緣影像未量中部變形與應力"
+    ],
+    "answer": 3,
+    "solution": "邊緣照片可以提供邊緣外觀資訊，並未直接量到玻璃中部的應變或內力。若要描述中部應力，須使用可對應到中部的位置量測或受驗證的結構模型，也不能從欠缺觀測推出應力為零。",
+    "explanation": "邊緣照片可以提供邊緣外觀資訊，並未直接量到玻璃中部的應變或內力。若要描述中部應力，須使用可對應到中部的位置量測或受驗證的結構模型，也不能從欠缺觀測推出應力為零。",
+    "optionExplanations": [
+      "外觀並非中部力學觀測",
+      "透明不是均勻應力的證據",
+      "資料不足不證零應力",
+      "正確：把觀察限制在實際對象"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4473",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4473,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "兩片冷彎玻璃面在某一對應點的局部法向不平行。若要比較兩次裝置狀態的氣室間距，測量方向宜怎麼定義？",
+    "options": [
+      "兩次任取各自較強的光照方向即可",
+      "固定參考點及量測方向",
+      "沿各面自身法線任意取值後直接相減",
+      "在兩次測量中分別取最遠兩點的空間距離"
+    ],
+    "answer": 1,
+    "solution": "兩個曲面的局部法線不必一致，從不同起點沿不同方向量距離，可能找到不相同的對應點。應固定同一可重現的量測方向及配對方法，再做時點間比較，讓差值只反映定義下的間距變化。",
+    "explanation": "兩個曲面的局部法線不必一致，從不同起點沿不同方向量距離，可能找到不相同的對應點。應固定同一可重現的量測方向及配對方法，再做時點間比較，讓差值只反映定義下的間距變化。",
+    "optionExplanations": [
+      "光照不是量測幾何基準",
+      "正確：距離比較需要共同方向與配對",
+      "各自法線可交到不同位置",
+      "最遠點距離不是同處法向間距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4474",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4474,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "冷彎玻璃雙曲拋物面｜雙層玻璃邊緣及間距量測",
+    "question": "試件甲只量成形後四角幾何，乙另量成形過程的反力與一個中部剖面。如果兩試件角點一致，何者是正確的報告語句？",
+    "options": [
+      "可以用乙的全部資料直接填入甲的未測欄",
+      "角點相同保證兩件成形所需的力完全一致",
+      "角點相同，不足以等同全程驗證",
+      "角點相同證明兩件中部剖面已同樣實測"
+    ],
+    "answer": 2,
+    "solution": "甲和乙的量測範圍不同，能共同直接比較的是角點高程。反力歷程和中部曲線是另一組資訊；甲沒有相關量測，不能以相同角點高程證明兩者亦相同，也不能將乙資料直接當作甲數據。",
+    "explanation": "甲和乙的量測範圍不同，能共同直接比較的是角點高程。反力歷程和中部曲線是另一組資訊；甲沒有相關量測，不能以相同角點高程證明兩者亦相同，也不能將乙資料直接當作甲數據。",
+    "optionExplanations": [
+      "不同試件的資料不能彼此替補",
+      "幾何單點條件不定反力",
+      "正確：詳列已可比與尚未量測項",
+      "甲並未量中部剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "van Driel 等：剛性邊部間隔架雙層玻璃冷彎原始試驗，TU Delft 典藏",
+        "url": "https://repository.tudelft.nl/record/uuid%3A3b7a2586-7d08-4691-88a2-ba0622282a35"
+      },
+      {
+        "title": "Lin 等：冷彎中空玻璃的封接耐久原始試驗",
+        "url": "https://www.mdpi.com/2075-5309/16/2/406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
