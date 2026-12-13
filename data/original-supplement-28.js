@@ -3699,5 +3699,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 18441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5168",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5168,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：使用基準",
+    "question": "大廳中心木鑲嵌按照房間中心放樣，接近一側有地板出風口，櫃位也已稍移。要放行裁切前，哪一個交付項目最有用？",
+    "options": [
+      "核對開口與家具後，由客戶簽認放樣圖",
+      "先封好地板出風口，確保房間圖案對稱",
+      "利用原施工平面找中點，無須現場核對",
+      "只向業主確認拼花木色，不另標定位"
+    ],
+    "answer": 0,
+    "solution": "預製鑲嵌需要在固定前確認它與空間實際使用的關係。手冊把牆、開口、通風口與家具列作定位參考，並要求客戶簽認。放樣若只滿足幾何中心而沒有對現場障礙與視線進行核對，最後重做的可能是整個拼花開口。",
+    "explanation": "預製鑲嵌需要在固定前確認它與空間實際使用的關係。手冊把牆、開口、通風口與家具列作定位參考，並要求客戶簽認。放樣若只滿足幾何中心而沒有對現場障礙與視線進行核對，最後重做的可能是整個拼花開口。",
+    "optionExplanations": [
+      "正確：現場位置與關係可在開孔前覆核",
+      "不能擅改出風口來配圖案",
+      "設計中心未吸收現場變動",
+      "木色簽認不是位置簽認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5169",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5169,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：原廠面保留",
+    "question": "在既有預塗裝木地板加一枚 Czar 圖案，成品地板不得整面重磨。下單要核對的組合是哪一個？",
+    "options": [
+      "購薄一級的預塗裝件，以面層砂磨調平",
+      "配同厚預塗裝鑲件並保護面層",
+      "購厚一級的未塗裝件，靠補土蓋過高差",
+      "配同厚的未塗裝鑲嵌件，共同整面研磨"
+    ],
+    "answer": 1,
+    "solution": "原廠手冊把現場共同砂磨的未塗裝組合，與完成面必須保持的預塗裝組合作區分。既有面層不可重磨時，應訂已塗裝且與周邊同厚的鑲嵌件；不能把未塗裝方案才可用的整面修磨當成最終尺寸調整的後路。",
+    "explanation": "原廠手冊把現場共同砂磨的未塗裝組合，與完成面必須保持的預塗裝組合作區分。既有面層不可重磨時，應訂已塗裝且與周邊同厚的鑲嵌件；不能把未塗裝方案才可用的整面修磨當成最終尺寸調整的後路。",
+    "optionExplanations": [
+      "砂磨既有面層不是厚度補償方法",
+      "正確：符合保留既有漆面與配厚兩個前提",
+      "補土不能無條件消除整件高差",
+      "需重磨既有漆面所以不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Czar Floors：木地板中心鑲嵌施工",
+        "url": "https://www.czarfloors.com/medallion_install.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5170",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5170,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：組成厚度",
+    "question": "Czar 厚度標稱 3/4 英吋的指定木鑲嵌，圖說標面層木 5/16 英吋。若個別部件按型錄標稱疊合，不另加裝飾墊，其膠合板背襯名義厚度為？",
+    "options": [
+      "9/16 英吋",
+      "5/16 英吋",
+      "7/16 英吋",
+      "3/16 英吋"
+    ],
+    "answer": 2,
+    "solution": "題目核對的是這一指定複合木件的組成厚度，不是一般地板的研磨允許值。總厚四分之三等於十六分之十二，其中十六分之五分配給頂層木，剩下十六分之七對應原廠的膠合板背襯；不能把整件厚寫成實木面層。",
+    "explanation": "題目核對的是這一指定複合木件的組成厚度，不是一般地板的研磨允許值。總厚四分之三等於十六分之十二，其中十六分之五分配給頂層木，剩下十六分之七對應原廠的膠合板背襯；不能把整件厚寫成實木面層。",
+    "optionExplanations": [
+      "兩層相加會超出標稱厚度",
+      "把面層厚重複填成背襯厚",
+      "正確：十六分之十二減五等於七",
+      "背襯若取此值則合計過薄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Czar Floors：木地板中心鑲嵌施工",
+        "url": "https://www.czarfloors.com/medallion_install.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5171",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5171,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：模板基準防遺失",
+    "question": "新作鑲嵌開口周圍地板已鋪，較早畫在底板的中心十字現在局部會被遮蔽。施工樣板應怎樣控制重新定位？",
+    "options": [
+      "量已鋪小塊的平均寬度直接替換中心線",
+      "以最近兩片拼花木板的交角作新中心",
+      "保留模板定位的重建基準",
+      "靠模板外緣與最近牆腳齊平，不回原基準"
+    ],
+    "answer": 2,
+    "solution": "中心線把已簽認的鑲嵌位置與施工模板連成同一座標系。地板鋪到周圍後仍須把模板對回原來畫定的中心線，因此應先保留可復原的端點或標記，不能讓新鋪板縫、牆面的不方正或模板外框任意取代最初位置。",
+    "explanation": "中心線把已簽認的鑲嵌位置與施工模板連成同一座標系。地板鋪到周圍後仍須把模板對回原來畫定的中心線，因此應先保留可復原的端點或標記，不能讓新鋪板縫、牆面的不方正或模板外框任意取代最初位置。",
+    "optionExplanations": [
+      "平均板寬不提供絕對定位",
+      "拼花板交點不是核可中心",
+      "正確：模板與已放樣位置仍同基準",
+      "靠牆重新排不能保證回到舊位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Czar Floors：木地板中心鑲嵌施工",
+        "url": "https://www.czarfloors.com/medallion_install.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5172",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5172,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：預查金屬衝突",
+    "question": "既有木地板正準備加裝鑲嵌件，原平面沒畫釘子，但木板可能曾局部補釘。開工前什麼記錄要補？",
+    "options": [
+      "量地板木含水率，拿讀值推估釘子位置",
+      "以通用木板釘距畫格，跳過現地探查",
+      "先靠拼花板厚推定舊釘不會碰開口",
+      "沿開口輪廓定位既有金屬固定件並標記"
+    ],
+    "answer": 3,
+    "solution": "工法不是只核對新件的外形，也要在既有鋪面上確認任何藏在輪廓路徑附近的金屬件。曾經補釘的地板尤其不能靠標準釘距推定；依原廠要求先探測再標記，可以把衝突留在施工決策階段處理而不是事後發現。",
+    "explanation": "工法不是只核對新件的外形，也要在既有鋪面上確認任何藏在輪廓路徑附近的金屬件。曾經補釘的地板尤其不能靠標準釘距推定；依原廠要求先探測再標記，可以把衝突留在施工決策階段處理而不是事後發現。",
+    "optionExplanations": [
+      "含水值不是金屬定位資料",
+      "通用釘距無法反映局部補釘",
+      "木件厚與原固定件位置無直接對應",
+      "正確：實際搜尋與手冊所列的事前查驗相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5173",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5173,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：浮鋪保留墊層",
+    "question": "檢查浮鋪木地板中鑲嵌的試作開口，工班要清除露出的泡棉以露出底板，理由是與一般黏貼地板相同。Oshkosh Guide 6 怎麼區分？",
+    "options": [
+      "清除開口的泡棉，將整面鑲嵌固到底板",
+      "保留浮鋪墊層，開口只移除上面的地板材",
+      "換更硬的墊層，讓鑲嵌獨自靠底板承接",
+      "只留中央泡棉，環周全部切除建立硬座"
+    ],
+    "answer": 1,
+    "solution": "浮鋪指引明說開口處不要割穿泡棉、軟木或浮鋪墊。這個細節讓鑲嵌與周圍浮鋪面維持來源預期的構造，而不是把一般非浮鋪的底板黏貼方法直接搬過來；驗收應把墊層連續性當成獨立項目。",
+    "explanation": "浮鋪指引明說開口處不要割穿泡棉、軟木或浮鋪墊。這個細節讓鑲嵌與周圍浮鋪面維持來源預期的構造，而不是把一般非浮鋪的底板黏貼方法直接搬過來；驗收應把墊層連續性當成獨立項目。",
+    "optionExplanations": [
+      "改成固定底板的不同構造",
+      "正確：符合此浮鋪工法保留底墊的要求",
+      "任意換墊會改變原廠核對介面",
+      "局部保留並不符合不割穿"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 6：浮鋪地板的預塗裝木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-6-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5174",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5174,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：浮鋪橋片接合",
+    "question": "Oshkosh Guide 6 的浮鋪式樣板用了薄橋片，照片只看到短片完全躲在周圍地板下，開口內沒有伸出的部分。應如何判定？",
+    "options": [
+      "不合格，片要跨縫，一半在下、一半伸入開口",
+      "合格，因多片置在周圍已有端面定位效果",
+      "合格，鑲嵌只需貼到周邊地板的垂直切口",
+      "不合格，片應全部置於開口內、不碰周邊"
+    ],
+    "answer": 0,
+    "solution": "這些薄片要同時接合既有浮鋪板與新鑲嵌，不是純粹塞進老地板下方的墊片。依該細節，先把一半固定在周圍板底，另半留在開口，讓新件落在伸出側連成界面。若完全藏起，鑲嵌端就沒有接觸位置。",
+    "explanation": "這些薄片要同時接合既有浮鋪板與新鑲嵌，不是純粹塞進老地板下方的墊片。依該細節，先把一半固定在周圍板底，另半留在開口，讓新件落在伸出側連成界面。若完全藏起，鑲嵌端就沒有接觸位置。",
+    "optionExplanations": [
+      "正確：兩個部件都能接到同一小片",
+      "片數再多也不能補回缺少的跨縫",
+      "只貼垂直切口不是此導則的接法",
+      "全部放開口無法接到周邊底面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 6：浮鋪地板的預塗裝木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-6-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5175",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5175,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：浮鋪接點鼓起",
+    "question": "一處照 Guide 6 使用薄橋片，試放時四周接線突然較高，而中央與地板同高。改用的硬墊不能讓薄片下陷，先查什麼？",
+    "options": [
+      "是否改用硬物把木鑲嵌中央壓得更低",
+      "是否將拼花改成比周圍厚以補齊視線",
+      "是否加厚橋片，以同時墊起四周地板",
+      "查墊層是否容得下橋接片"
+    ],
+    "answer": 3,
+    "solution": "原廠指出橋片如果不能略沉入下方軟墊，接縫會突成小脊。中央平並不能證明接縫處的複合厚度有容身空間；應先查替換墊層是否破壞原細節的尺寸功能，而非再靠加厚或在中央施力去遮掩局部高差。",
+    "explanation": "原廠指出橋片如果不能略沉入下方軟墊，接縫會突成小脊。中央平並不能證明接縫處的複合厚度有容身空間；應先查替換墊層是否破壞原細節的尺寸功能，而非再靠加厚或在中央施力去遮掩局部高差。",
+    "optionExplanations": [
+      "向下壓中央處理不到邊界",
+      "提高鑲嵌會製造更大高差",
+      "加厚橋片會加劇占位",
+      "正確：直接核對造成接縫抬高的容厚關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 6：浮鋪地板的預塗裝木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-6-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5176",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5176,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：樣模拆卸界面",
+    "question": "預塗裝地板上的膠合板模板以原廠膠片固定，班組準備直接往上翻起整塊模板。Guide 1 所列的卸除方向是哪一種？",
+    "options": [
+      "先把模板向內旋轉，讓膠片剪成兩段",
+      "先向上掀起模板，再將膠片從漆面刮掉",
+      "平行抽膠片後移開模板",
+      "先把膠片垂直拉向頂面，再沿模板刮除"
+    ],
+    "answer": 2,
+    "solution": "預塗裝的木面要保留完成面，模板卸除不只涉及模板是否拿得起來。此原廠導則明指把膠片從模板拉開時保持與地板平行，然後才移模板並清除開口內的碎屑。向上硬掀、剪斷或刮擦都不是這個膠片設計指定的退除路徑。",
+    "explanation": "預塗裝的木面要保留完成面，模板卸除不只涉及模板是否拿得起來。此原廠導則明指把膠片從模板拉開時保持與地板平行，然後才移模板並清除開口內的碎屑。向上硬掀、剪斷或刮擦都不是這個膠片設計指定的退除路徑。",
+    "optionExplanations": [
+      "剪斷膠片沒有依指定方向取離",
+      "硬掀與刮漆面不是指引作法",
+      "正確：遵循原廠所列退除方向及次序",
+      "垂直拉的方向和來源相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5177",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5177,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：試放可取性",
+    "question": "預塗裝木鑲嵌件與開口近乎密合。乾試時若尚無拉片，哪個做法符合 Guide 1 且不把乾試變成正式固定？",
+    "options": [
+      "在背面暫貼兩條伸出的提拉帶，取出後拆帶",
+      "以兩支臨時釘穿過面漆，固定後用木填料補",
+      "於預塗裝正面黏上永久掛片，封縫後仍留",
+      "把兩段膠帶留在底面併入黏結層，試後不取"
+    ],
+    "answer": 0,
+    "solution": "乾試是確認放得進去、可取回、且高度對得上的可逆工序。導則在鑲件背面貼比鑲件長的膠帶作提拉柄，試合確認後把膠帶取除，再依正式做法黏設。不是用固定件或永久膠帶把預塗裝面與黏結界面先行改造。",
+    "explanation": "乾試是確認放得進去、可取回、且高度對得上的可逆工序。導則在鑲件背面貼比鑲件長的膠帶作提拉柄，試合確認後把膠帶取除，再依正式做法黏設。不是用固定件或永久膠帶把預塗裝面與黏結界面先行改造。",
+    "optionExplanations": [
+      "正確：是為保持試放可逆的臨時把手",
+      "穿漆釘孔不是可逆試放",
+      "永久掛片與保持漆面不符",
+      "留下膠帶會改變正式黏結界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5178",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5178,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：固定地板乾試高差",
+    "question": "Oshkosh Guide 1 的非浮鋪預塗裝木地板試樣，鑲件乾擺低於周圍 3/32 英吋。依指定工法尚未上膠，此高差判斷如何？",
+    "options": [
+      "比容許最小低差再少了 1/32 英吋",
+      "高度不足，乾試應一律完全齊平",
+      "在乾試範圍，正式按細節作",
+      "比容許最大低差再多出 1/32 英吋"
+    ],
+    "answer": 2,
+    "solution": "手冊給此非浮鋪工法在未正式放入黏結層的乾試值約十六分之一至八分之一英吋偏低。換成同一分母為三十二分之二至四，實測三十二分之三落在區間內，並不等於完工可以低；兩個階段應各自針對其構造檢查。",
+    "explanation": "手冊給此非浮鋪工法在未正式放入黏結層的乾試值約十六分之一至八分之一英吋偏低。換成同一分母為三十二分之二至四，實測三十二分之三落在區間內，並不等於完工可以低；兩個階段應各自針對其構造檢查。",
+    "optionExplanations": [
+      "實測低差也不小於下限",
+      "把浮鋪及正式完成面判準混用",
+      "正確：試放偏低量介於兩個端值",
+      "實測低差不超過上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5179",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5179,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：延後裝入的尺寸風險",
+    "question": "上週已完成開口，本週才要裝拼花。班組提出仍沿用上週的試合結論，不再查看開口。Guide 1 最直接提醒什麼？",
+    "options": [
+      "只要跨日就得將鑲件外徑統一削去固定餘量",
+      "預製件會隨時間自行校正，開口尺寸沒有複驗必要",
+      "只需重查漆面色差，周圍開口的大小保持不變",
+      "周圍木地板在等待期間可能向內擴，應重查開口密合"
+    ],
+    "answer": 3,
+    "solution": "指引要求開口加工後盡快裝入，原因在於周遭鋪面可能在等待中向開口方向膨脹。題中已有間隔，不宜把上次可配合視為本次必然相同。適當的準備是重新確認尺寸與可取出的試合，而非未量就一律削小成品。",
+    "explanation": "指引要求開口加工後盡快裝入，原因在於周遭鋪面可能在等待中向開口方向膨脹。題中已有間隔，不宜把上次可配合視為本次必然相同。適當的準備是重新確認尺寸與可取出的試合，而非未量就一律削小成品。",
+    "optionExplanations": [
+      "無依據的統一削除可能形成縫隙",
+      "錯把試合狀態當成不變",
+      "色差複核不能證明開口尺寸",
+      "正確：直接處理等待造成開口變化的風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5180",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5180,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：共用毛坯修面",
+    "question": "Czar 鑲嵌件與周圍地板均未塗裝，乾試近齊。為兼顧轉接平順與同一視覺，手冊所稱的未塗裝優點是什麼？",
+    "options": [
+      "先完成周圍原廠面，對接處靠表面亮度遮住高差",
+      "將鑲件和周圍地板作同一現場修面及塗裝工序",
+      "在鑲件出廠前磨到極薄，安裝後不和周邊連續處理",
+      "周邊止於貼膠帶，鑲件獨立拋光後再跨縫封膠"
+    ],
+    "answer": 1,
+    "solution": "兩者都未塗裝時，鑲件與周邊可在裝入後互相配合，共同現場研整再完成表面。這是原廠偏好的未塗裝情況，能使交界更連續；不能把它套在要保留原廠面層的浮鋪或既有預塗裝地板，也不靠視覺偽裝高差。",
+    "explanation": "兩者都未塗裝時，鑲件與周邊可在裝入後互相配合，共同現場研整再完成表面。這是原廠偏好的未塗裝情況，能使交界更連續；不能把它套在要保留原廠面層的浮鋪或既有預塗裝地板，也不靠視覺偽裝高差。",
+    "optionExplanations": [
+      "亮度不足以處理高差",
+      "正確：可在同一工序處理接縫與整體面層",
+      "預磨到薄會失去厚度控制",
+      "分開拋光沒有取到共修的優點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Czar Floors：木地板中心鑲嵌施工",
+        "url": "https://www.czarfloors.com/medallion_install.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5181",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5181,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：圖案方向確認",
+    "question": "圓形鑲嵌件在兩個轉角都可完全插入，但圖案有一枚指南星需對著主要入口。哪個檢驗能防止幾何合格而方向錯誤？",
+    "options": [
+      "試放與落位時核對星尖對入口的定向記號",
+      "以表面顏色深的部分一律朝施工者",
+      "用稱重的方法找出鑲嵌件的正面方向",
+      "以圓外緣接縫等寬為唯一通過條件"
+    ],
+    "answer": 0,
+    "solution": "圓形外緣沒有角點可自然鎖定朝向，旋轉之後仍能落進相同的孔。原廠提醒置入時要仔細對正圖案重點，故應把入口視軸或事前約定的方向記號另列查驗；圓周配合只能證明形狀，不能替代圖案方向確認。",
+    "explanation": "圓形外緣沒有角點可自然鎖定朝向，旋轉之後仍能落進相同的孔。原廠提醒置入時要仔細對正圖案重點，故應把入口視軸或事前約定的方向記號另列查驗；圓周配合只能證明形狀，不能替代圖案方向確認。",
+    "optionExplanations": [
+      "正確：直接測試指定圖案與入口的關係",
+      "即興選顏色深處不是核定方向",
+      "重量不提供設計方位",
+      "等寬檢查不會分辨旋轉角度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Czar Floors：木地板中心鑲嵌施工",
+        "url": "https://www.czarfloors.com/medallion_install.asp"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5182",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5182,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：轉角圖案連續",
+    "question": "指定 Oshkosh 的連續型木鑲邊轉角，不允許角塊那裡看出週期中斷。長邊既定長度不能剛好容納整週期。原廠手冊要把哪種調整放在哪裡？",
+    "options": [
+      "把兩端轉角同時截短，不再核對與直線的圖案相位",
+      "在靠牆外裙板切缺，讓內環圖案從中途改方向",
+      "把木地板主區整體移向一面牆，取消一角的角塊",
+      "中段用調整塊，保留角端"
+    ],
+    "answer": 3,
+    "solution": "連續式角塊與普通角塊的要求不同，它要讓直線花樣在轉角前後可接成同一圖案。文件把吸收非整週期的調整安排在直段中部，可用對應的楔形調整塊，而非任意截掉靠角花樣；角塊端仍應迎合完整的重複段末端。",
+    "explanation": "連續式角塊與普通角塊的要求不同，它要讓直線花樣在轉角前後可接成同一圖案。文件把吸收非整週期的調整安排在直段中部，可用對應的楔形調整塊，而非任意截掉靠角花樣；角塊端仍應迎合完整的重複段末端。",
+    "optionExplanations": [
+      "在角處亂裁否定連續收角",
+      "外裙板切缺無法修正鑲邊圖案",
+      "取消一角不符已選的連續系統",
+      "正確：調整位置與原廠連續角的說明相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5183",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5183,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：有左右手性的邊條",
+    "question": "相同長度和木色的兩側木鑲邊，預排發現某箭形連續圖案一側正好接順角塊，另一側反向。Guide 2 為何提醒查左右件？",
+    "options": [
+      "所有左右件只差加工日期，不影響圖案",
+      "應把房間主軸轉半圈以消除左右圖案差",
+      "相同長度同色即等同，翻面便可一律替換",
+      "核對左右版本的轉角流向"
+    ],
+    "answer": 3,
+    "solution": "木鑲邊的長度、厚度和木色都相同時，圖案本身仍可能具有方向性。製造商提醒某些樣式需要成對而不同手性的段件，才能讓圖案在各角行進連續；先做乾排核對左右與方向，較能查出單看包裝尺寸時看不到的差異。",
+    "explanation": "木鑲邊的長度、厚度和木色都相同時，圖案本身仍可能具有方向性。製造商提醒某些樣式需要成對而不同手性的段件，才能讓圖案在各角行進連續；先做乾排核對左右與方向，較能查出單看包裝尺寸時看不到的差異。",
+    "optionExplanations": [
+      "生產日期不決定左右圖案",
+      "轉主軸沒有補入缺少的相反手段件",
+      "翻面未必為可見面及邊形允許",
+      "正確：手性會改變圖案接入方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5184",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5184,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：乾排不是精尺",
+    "question": "試放木鑲邊段件可大致對上各角，工頭因此想把各段試放後的外緣直接當成唯一精確基準，不再拉尺。Guide 2 如何評估？",
+    "options": [
+      "乾排只適合量長度，不能看相鄰圖案能否連接",
+      "乾排核圖樣，實量複核尺寸",
+      "取消樣件試放，直接以每盒標示長度決定完工線",
+      "乾排已成立，所有直段與角件均能免重新量測"
+    ],
+    "answer": 1,
+    "solution": "乾排用來看圖案、角件和四周布局能不能組起來，手冊卻特別說不能把乾排當作精確尺寸量測。正確做法是保留這道外觀及工序檢查，再以放樣工作線實量，施工不同階段都複核尺寸，而不是任選其中一項。",
+    "explanation": "乾排用來看圖案、角件和四周布局能不能組起來，手冊卻特別說不能把乾排當作精確尺寸量測。正確做法是保留這道外觀及工序檢查，再以放樣工作線實量，施工不同階段都複核尺寸，而不是任選其中一項。",
+    "optionExplanations": [
+      "顛倒乾排最有用的圖案功能",
+      "正確：圖案試排與精確尺寸分別確認",
+      "包裝尺寸不能取代實際段件與現場核對",
+      "在沒有複核下把乾排當精尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5185",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5185,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：主區與邊帶界線",
+    "question": "放樣員已畫完中央木鋪面外輪廓，往外平移一個鑲邊寬後的封閉線，依 Guide 2 應標作哪一種工序邊界？",
+    "options": [
+      "外裙板外側與牆面伸縮間距的內緣線",
+      "木鑲邊外側與外裙板開始的共用線",
+      "外裙板內側與中央鋪面外側的共用線",
+      "中央鋪面外側與木鑲邊起始的共用線"
+    ],
+    "answer": 1,
+    "solution": "已畫的第一條輪廓同時是主區的外緣與鑲邊的內緣。往外增加一個鑲邊寬，得到的才是鑲邊外側和外裙板的起始位置，牆邊留縫還在更外面。工地把三道範圍標清楚，才不會讓外圈施工班組用錯尺寸或占掉邊帶。",
+    "explanation": "已畫的第一條輪廓同時是主區的外緣與鑲邊的內緣。往外增加一個鑲邊寬，得到的才是鑲邊外側和外裙板的起始位置，牆邊留縫還在更外面。工地把三道範圍標清楚，才不會讓外圈施工班組用錯尺寸或占掉邊帶。",
+    "optionExplanations": [
+      "牆邊間距尚不在此界面",
+      "正確：是向外平移一個鑲邊寬後的共同界面",
+      "兩者之間有完整鑲邊寬度",
+      "描述的其實是原輪廓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5186",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5186,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：調整帶雙向尺寸",
+    "question": "某中央主區為 2700×4200 mm，依 Guide 2 加同寬相框式調整木條補鑲邊圖案。四側各放 65 mm、只問補完主區尺寸且暫不計鑲邊。哪一組正確？",
+    "options": [
+      "2830×4330 mm",
+      "2960×4460 mm",
+      "2830×4265 mm",
+      "2765×4265 mm"
+    ],
+    "answer": 0,
+    "solution": "相框式補條沿主區四側等寬增加，不能只在圖上把橫豎兩個標註各加一次。每個方向都跨兩條彼此相對的木條，所以兩個方向各加一百三十毫米。這只計主區加框後外緣，下一圈獨立的鑲邊厚度或寬度都還沒有包含。",
+    "explanation": "相框式補條沿主區四側等寬增加，不能只在圖上把橫豎兩個標註各加一次。每個方向都跨兩條彼此相對的木條，所以兩個方向各加一百三十毫米。這只計主區加框後外緣，下一圈獨立的鑲邊厚度或寬度都還沒有包含。",
+    "optionExplanations": [
+      "正確：兩方向都加上兩側各六十五毫米",
+      "把四側全部同時加給每一個方向",
+      "短邊有兩側但長邊只加一次",
+      "只加一次單側寬度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5187",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5187,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：木條與邊帶裁寬上限",
+    "question": "Oshkosh Guide 2 的指定樣板只允許修改木條與鑲邊寬度，不改段件長度。擬縮外側地板條 3/16 英吋，並將鑲邊兩側各縮 3/32 英吋。哪一項正確？",
+    "options": [
+      "地板條超限，鑲邊兩側縮量可行",
+      "兩者可行，個別縮量皆少於 1/4",
+      "地板條可行，鑲邊超出每側限度",
+      "兩者超限，所有材料均限每側 1/16"
+    ],
+    "answer": 2,
+    "solution": "來源給外側地板條可縮的寬度與鑲邊的裁寬條件不同。地板條的三個十六分之一在四個十六分之一內，鑲邊每側三個三十二分之一卻多於兩個三十二分之一；總縮量也是三個十六分之一，超過邊帶八分之一上限。",
+    "explanation": "來源給外側地板條可縮的寬度與鑲邊的裁寬條件不同。地板條的三個十六分之一在四個十六分之一內，鑲邊每側三個三十二分之一卻多於兩個三十二分之一；總縮量也是三個十六分之一，超過邊帶八分之一上限。",
+    "optionExplanations": [
+      "把兩種材料的限制判斷對調",
+      "四分之一只可比外側地板條",
+      "正確：分別比較兩種件的限制而不是套一值",
+      "外側地板條不遵守鑲邊每側限值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5188",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5188,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：有凹槽與止口實物",
+    "question": "固定鋪設的木鑲邊到場，包裝名義厚 3/4 英吋，但訂製的金屬飾條實際低於整件厚度。工班主張有標稱厚度便應一定附接榫。Guide 2 的到料檢查重點是？",
+    "options": [
+      "屬例外，核對實物邊形",
+      "只看標稱總厚即判定必定有榫槽與插榫",
+      "補買同木色插榫即可，不必量原件的槽",
+      "把低於總厚的飾條先拆掉再看是否合格"
+    ],
+    "answer": 0,
+    "solution": "標準足厚木鑲邊可有預開槽與附插榫，導則同時指出含金屬或較薄特色飾條的特定構造可能不供此項。名義厚僅說明整體尺寸，不等於每條邊一定留了足夠木件截面加工；到料時應對照細目和實物，避免套用錯誤的節點。",
+    "explanation": "標準足厚木鑲邊可有預開槽與附插榫，導則同時指出含金屬或較薄特色飾條的特定構造可能不供此項。名義厚僅說明整體尺寸，不等於每條邊一定留了足夠木件截面加工；到料時應對照細目和實物，避免套用錯誤的節點。",
+    "optionExplanations": [
+      "正確：依同一份文件的配件例外檢查",
+      "忽略標準表後的例外",
+      "未確認是否有槽就不能只買榫",
+      "拆飾條改變訂製構造非查驗方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5189",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5189,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：鑲邊內外機械接合",
+    "question": "Guide 2 的 19 mm 釘鋪木鑲邊，靠中央主區四側皆有舌槽連接，但外側與木裙板只靠平面較緊。查驗紀錄應怎麼寫？",
+    "options": [
+      "外側改以踢腳板從牆面向內壓住即可",
+      "內四邊已接，即可沿外側留浮置界面",
+      "外側尚須有插榫，把鑲邊與外裙板連起來",
+      "外側平靠已達導則，內側還應取消插榫"
+    ],
+    "answer": 2,
+    "solution": "製造商把中央地板到鑲邊、及鑲邊再到外裙板視作兩道不同的接點。內側可利用原地板舌或補插舌，外側仍應按該釘鋪明列的插榫連接核查，不能因平面配置近乎無縫就當成有有效機械咬合。",
+    "explanation": "製造商把中央地板到鑲邊、及鑲邊再到外裙板視作兩道不同的接點。內側可利用原地板舌或補插舌，外側仍應按該釘鋪明列的插榫連接核查，不能因平面配置近乎無縫就當成有有效機械咬合。",
+    "optionExplanations": [
+      "牆面踢腳不是地板的插榫連接",
+      "內側接合未替代外側接合",
+      "正確：外側接點也有其指定插榫",
+      "把內外兩處的要求倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5190",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5190,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：段件固定先後",
+    "question": "四角均有預製角塊的 Oshkosh 鑲邊要正式安裝。工班只能先固定幾件以提供其餘件的配合基準，應選哪批？",
+    "options": [
+      "固定最長直段全長，再從一角向兩邊累加",
+      "依出貨箱序固定，等全場固定後切角補片",
+      "先固定四邊的正中央，之後決定角塊位置",
+      "各角的角件與第一段，之後填直段間隙"
+    ],
+    "answer": 3,
+    "solution": "這份導則讓各角相鄰的角件與首段先就位，確立圖案在哪些位置必須接入角塊；各角安置完成，才用不含角的直段填剩餘尺寸。如此可以控制局部調整的位置，比未先定位四角便從中部或箱號任意向外累加更符合其工序。",
+    "explanation": "這份導則讓各角相鄰的角件與首段先就位，確立圖案在哪些位置必須接入角塊；各角安置完成，才用不含角的直段填剩餘尺寸。如此可以控制局部調整的位置，比未先定位四角便從中部或箱號任意向外累加更符合其工序。",
+    "optionExplanations": [
+      "一段先鋪滿會減少跨角調整空間",
+      "出貨順序不是布局順序",
+      "中部先固定不能藉四角控制接合",
+      "正確：先保留所有角端基準再以直段配合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5191",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5191,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：外裙板牆邊覆蓋",
+    "question": "四周外裙板已選斜接相框式，為使踢腳板能蓋住構造，施工者要求把最後一條頂緊到牆面。Guide 2 的判斷是？",
+    "options": [
+      "照留周邊隙，踢腳遮收",
+      "周邊示範曾用直條，斜接時只需一面留空",
+      "讓踢腳壓緊外裙板，比牆邊預留更好",
+      "相框斜接已吸收尺寸變化，牆可貼緊"
+    ],
+    "answer": 0,
+    "solution": "外裙板可以採不同圖案排列，但鋪至牆邊仍要保留所指定的伸縮餘量。踢腳條的遮收能力與地板是否抵死牆面是兩件事，適當做法是先驗證空隙連續性，不能因看不見或因改了角接造型便把周邊縫省去。",
+    "explanation": "外裙板可以採不同圖案排列，但鋪至牆邊仍要保留所指定的伸縮餘量。踢腳條的遮收能力與地板是否抵死牆面是兩件事，適當做法是先驗證空隙連續性，不能因看不見或因改了角接造型便把周邊縫省去。",
+    "optionExplanations": [
+      "正確：斜接並未取消牆周留空",
+      "手冊不因造型僅留單面",
+      "把踢腳視為對地板的約束有誤",
+      "斜接角不替代材料伸縮間隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 2：四分之三英吋木地板鑲邊",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2016/02/Guide-2-Border.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5192",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5192,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：完整邊帶系統合計",
+    "question": "Inlay Product World 的邊帶系統由牆面往內，含 15 mm 周邊隙、90 mm 主要鑲邊、兩側各 7 mm 細飾條及合計 40 mm 木框板。中央主區從牆量起的界線距離是多少？",
+    "options": [
+      "152 mm",
+      "159 mm",
+      "144 mm",
+      "145 mm"
+    ],
+    "answer": 1,
+    "solution": "原廠定義的完整邊帶系統不限於可見的主要鑲邊，也包含伸縮空間和它兩側的細飾條及外圍框板。由牆向中央主區的放樣線需把各段合計：十五加九十加兩次七再加四十，等於一百五十九毫米，不能只丈量成品木條。",
+    "explanation": "原廠定義的完整邊帶系統不限於可見的主要鑲邊，也包含伸縮空間和它兩側的細飾條及外圍框板。由牆向中央主區的放樣線需把各段合計：十五加九十加兩次七再加四十，等於一百五十九毫米，不能只丈量成品木條。",
+    "optionExplanations": [
+      "只計一側細飾條",
+      "正確：依邊帶系統定義列足所有尺寸",
+      "少計周邊的伸縮空間",
+      "把兩側細飾條都漏掉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inlay Product World：地板鑲邊與中心圖案手冊",
+        "url": "https://www.inlays.com/v/vspfiles/assets/images/downloads/instructionalmanual_ipw.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5193",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5193,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：主地板粗裁餘料",
+    "question": "按 Inlay Product World 新作「先鋪主區」拼花例，技師看到板材尚跨越最終邊帶線，尚非完成邊緣。哪個檢查可分清粗裁與最後接邊？",
+    "options": [
+      "粗裁退到終線內，以後用更寬的鑲邊補回",
+      "落在終線外的餘料作永久飾條，毋須修邊",
+      "粗裁就切齊終線，越線那一段要整面滿黏",
+      "粗裁留餘，黏著止於界線"
+    ],
+    "answer": 3,
+    "solution": "先鋪主區時，這份手冊的拼花例以最終邊界作黏著控制線，板料本身先粗裁伸過該線，留下供精切使用的餘料。板料的暫時位置與完成界線不同，黏到過線會讓原本該修除的材料也被固定，不能把它當成受驗的正式飾條。",
+    "explanation": "先鋪主區時，這份手冊的拼花例以最終邊界作黏著控制線，板料本身先粗裁伸過該線，留下供精切使用的餘料。板料的暫時位置與完成界線不同，黏到過線會讓原本該修除的材料也被固定，不能把它當成受驗的正式飾條。",
+    "optionExplanations": [
+      "退線缺料不再有終切餘量",
+      "臨時多出量不屬永久設計",
+      "超線黏著妨礙其預定待修空間",
+      "正確：兩條線的別離就是分段工序目的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Inlay Product World：地板鑲邊與中心圖案手冊",
+        "url": "https://www.inlays.com/v/vspfiles/assets/images/downloads/instructionalmanual_ipw.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5194",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5194,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：儲放至施作時間",
+    "question": "Oshkosh Guide 1 預塗裝木鑲嵌在合規溫濕條件開始適應，開箱平放時刻為週一上午九點；直到何時才達手冊的最低一週？",
+    "options": [
+      "下週一上午八點",
+      "下週一上午九點",
+      "本週日上午九點",
+      "本週日下午九點"
+    ],
+    "answer": 1,
+    "solution": "起算時點已限定為材料置於適當室內條件並開箱展置的時刻。文件最低一週代表持續七日而不是數到日曆的第七個日期；週日兩個時間仍不足，下週一上午八點也少一小時。到下週同一時刻才滿一週，其他地區要求仍應依對應指引核對。",
+    "explanation": "起算時點已限定為材料置於適當室內條件並開箱展置的時刻。文件最低一週代表持續七日而不是數到日曆的第七個日期；週日兩個時間仍不足，下週一上午八點也少一小時。到下週同一時刻才滿一週，其他地區要求仍應依對應指引核對。",
+    "optionExplanations": [
+      "相同日期但仍差了一小時",
+      "正確：同星期同時刻正好七日",
+      "該週日比最低時間早一天",
+      "週日晚仍比最低時間早十二小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 1：預塗裝木地板的木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-1-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5195",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5195,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "木地板裝飾鑲嵌：圖案轉角微隙修整",
+    "question": "Guide 6 的浮鋪預塗裝拼花完成後只有小縫，位置及平整度均已另檢合格。依文件宜查何種外觀修整做法？",
+    "options": [
+      "往周邊整圈打入同寬金屬片，把縫擠至不再可見",
+      "在所有木縫填硬水泥漿，再整面磨掉多餘漿體",
+      "依產品用配色軟填料或筆",
+      "改用不透色塗料，塗滿鑲件與相鄰預塗裝板"
+    ],
+    "answer": 2,
+    "solution": "此浮鋪工法對完工後的細小裂縫有顏色配合的局部修整選項，並要求遵循該修補品的說明。它只適用於題設已另行通過位置和平整檢查的微隙，不是去消除拱起或較大配合錯誤；也不能挪用硬地材的灌縫與全面研磨方式。",
+    "explanation": "此浮鋪工法對完工後的細小裂縫有顏色配合的局部修整選項，並要求遵循該修補品的說明。它只適用於題設已另行通過位置和平整檢查的微隙，不是去消除拱起或較大配合錯誤；也不能挪用硬地材的灌縫與全面研磨方式。",
+    "optionExplanations": [
+      "擠入金屬會改變小縫與浮鋪界面",
+      "硬漿和磨除不屬預塗裝木細縫做法",
+      "正確：處理範圍及材料與來源相符",
+      "全面改漆破壞已完成表面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Oshkosh Designs Guide 6：浮鋪地板的預塗裝木鑲嵌",
+        "url": "https://oshkoshdesigns.com/wp-content/uploads/2022/03/Guide-6-Single-Pages-Rev.-2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3936",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3936,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜方向基底的意義",
+    "question": "同一複合窗的光學檔標成完整 Klems 145×145。有人把它讀作「145 扇窗各自有 145 項測值」，實際上這兩個維度表示什麼？",
+    "options": [
+      "同一方向下 145 組材料與 145 個波長",
+      "窗面入射與出射方向各有 145 個分區",
+      "日照方向有 145 區，室內有 145 個量測點",
+      "立面上 145 個位置與 145 個時段"
+    ],
+    "answer": 1,
+    "solution": "完整基底把窗面兩側涉及的入射和出射半球各離散成方向區塊，矩陣係數連結一個入射方向區與一個出射方向區。空間採樣點由室內傳遞矩陣處理，氣象時序則另由天空資料供給，均不應拿來解讀光學矩陣的兩個維度。",
+    "explanation": "完整基底把窗面兩側涉及的入射和出射半球各離散成方向區塊，矩陣係數連結一個入射方向區與一個出射方向區。空間採樣點由室內傳遞矩陣處理，氣象時序則另由天空資料供給，均不應拿來解讀光學矩陣的兩個維度。",
+    "optionExplanations": [
+      "角度基底不是材料或波長索引。",
+      "正確：兩軸表示窗面兩組方向基底。",
+      "室內測點不在該光學矩陣的軸上。",
+      "方向離散不代表立面格點或時間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3937",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3937,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜投影立體角加權",
+    "question": "簡化的透射分布只保留兩個出射區。假設平均 BTDF 分別為 0.80 與 0.20 sr⁻¹，投影立體角依序為 0.10、0.40 sr，該入射方向的半球透射比為多少？",
+    "options": [
+      "0.50",
+      "0.16",
+      "0.25",
+      "0.08"
+    ],
+    "answer": 1,
+    "solution": "對固定入射方向，將每個出射方向區的分布係數乘以該區已完成餘弦積分的投影立體角，再把通量貢獻相加。此處兩區各貢獻零點零八，合計零點一六；結果無單位，不再另乘一次法線夾角的餘弦。",
+    "explanation": "對固定入射方向，將每個出射方向區的分布係數乘以該區已完成餘弦積分的投影立體角，再把通量貢獻相加。此處兩區各貢獻零點零八，合計零點一六；結果無單位，不再另乘一次法線夾角的餘弦。",
+    "optionExplanations": [
+      "這是兩個分布係數的平均，未積分。",
+      "正確：加總兩區通量分率得到零點一六。",
+      "零點二五不能由兩區各零點零八的加總得到。",
+      "只算到其中一個出射區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3938",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3938,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜等立體角不等通量",
+    "question": "兩個窄出射區的立體角一樣，平均 BTDF 也一樣；一個靠近窗面法線，另一個貼近切向。依窗面通量計算，何者較大？",
+    "options": [
+      "只能由入射方位角判定",
+      "貼近切向的區塊貢獻較大",
+      "窗面法線附近的區塊貢獻較大",
+      "皆相同，因立體角已相等"
+    ],
+    "answer": 2,
+    "solution": "穿過窗面所計入的通量要使用投影立體角，不只是原來的立體角。當分布係數及立體角相同，靠近法線的出射方向餘弦較大，投影權重也較大；應比較各出射區自己的平均投影因子。",
+    "explanation": "穿過窗面所計入的通量要使用投影立體角，不只是原來的立體角。當分布係數及立體角相同，靠近法線的出射方向餘弦較大，投影權重也較大；應比較各出射區自己的平均投影因子。",
+    "optionExplanations": [
+      "題目已固定分布值，須比較出射權重。",
+      "接近切向時投影權重反而減小。",
+      "正確：較小的出射極角具有較大餘弦權重。",
+      "等立體角仍不等於等投影立體角。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3939",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3939,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜換天空向量",
+    "question": "窗組狀態、室內外幾何和計算點均保持不變，改算次日同時刻的另一種天空亮度分布，三相法的首要更新量為何？",
+    "options": [
+      "天空方向亮度向量 s",
+      "外部到窗面矩陣 D",
+      "室內視向傳遞矩陣 V",
+      "窗體方向傳遞矩陣 T"
+    ],
+    "answer": 0,
+    "solution": "三相法利用已建立的窗面與室內外傳遞關係，把不同時刻的天空亮度帶入運算。題目只更換天空分布，所以應把新的各方向亮度填入天空向量；矩陣代表固定幾何或窗體狀態，不必因亮度變化而重建立。",
+    "explanation": "三相法利用已建立的窗面與室內外傳遞關係，把不同時刻的天空亮度帶入運算。題目只更換天空分布，所以應把新的各方向亮度填入天空向量；矩陣代表固定幾何或窗體狀態，不必因亮度變化而重建立。",
+    "optionExplanations": [
+      "正確：s 的分量就是各天空區塊亮度。",
+      "外部幾何未改，該傳遞關係可保留。",
+      "測點和室內條件未改，不因天氣重建。",
+      "窗體狀態未改，無須改建光學矩陣。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3940",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3940,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜替換窗組狀態",
+    "question": "同一扇可調百葉窗，模型將百葉完全表示成有效窗面光學資料，且窗面開口及兩側模型不變。比較兩種葉片角度時如何更新三相模型？",
+    "options": [
+      "改用該角度的 T，沿用原有 D 和 V",
+      "改動 D，保持兩種角度共用一個 T",
+      "改動 V，不另備角度專屬的 T",
+      "刪除 s，將新角度當成固定天空"
+    ],
+    "answer": 0,
+    "solution": "在這個模型裡，葉片角度的資料屬有效窗面光學傳遞，而不是改動室內或窗外的幾何。應將另一角度的窗面光學矩陣代入原本的矩陣鏈，以同一照度網格和天空條件比較兩個狀態。",
+    "explanation": "在這個模型裡，葉片角度的資料屬有效窗面光學傳遞，而不是改動室內或窗外的幾何。應將另一角度的窗面光學矩陣代入原本的矩陣鏈，以同一照度網格和天空條件比較兩個狀態。",
+    "optionExplanations": [
+      "正確：窗組狀態改變反映在對應的光學矩陣。",
+      "外部幾何在題設中固定，不能靠它代替光學變化。",
+      "室內傳遞表不是葉片角度的光學資料。",
+      "葉片角度與天空亮度是兩種不同輸入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3941",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3941,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜新增室外障礙",
+    "question": "原模型外的鄰棟立面改成有遮擋且會反光的實體，室內與窗組不變。只看三相法傳遞路徑，哪一塊應反映新增的鄰棟？",
+    "options": [
+      "窗體材料光學性質的 T",
+      "把天空各方向都削成同一比例的 s",
+      "窗面出射方向到測點的 V",
+      "天空區塊到窗面入射方向的 D"
+    ],
+    "answer": 3,
+    "solution": "室外鄰棟會阻斷部分來自天空的路徑，也可能反射光線到窗面，應記入室外光路落到窗面入射區的傳遞矩陣。窗體本身沒有變更，室內接收面的關係也沒有變，兩者不能代替外部遮擋與反射。",
+    "explanation": "室外鄰棟會阻斷部分來自天空的路徑，也可能反射光線到窗面，應記入室外光路落到窗面入射區的傳遞矩陣。窗體本身沒有變更，室內接收面的關係也沒有變，兩者不能代替外部遮擋與反射。",
+    "optionExplanations": [
+      "T 記的是窗體光學分配，鄰棟不是窗體。",
+      "整個天空向量均減無法描述方向性的地物作用。",
+      "V 記的是出窗之後通到室內的位置或視向。",
+      "正確：外部遮擋和反射屬於入窗前的傳遞。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3942",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3942,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜轉移室內測點",
+    "question": "團隊把同一間辦公室的照度測點從窗旁桌面移到深處桌面，外部環境、窗面與窗組狀態都不變。應先更新哪一段計算？",
+    "options": [
+      "窗面出射方向至測點的傳遞行",
+      "各入射與出射方向的窗組係數",
+      "天空區塊至窗面外側的入射傳遞",
+      "天空亮度各方向的輸入分量"
+    ],
+    "answer": 0,
+    "solution": "測點換位置後，窗面同一束出射光經室內反射或直接抵達測點的權重會不同，因此要更新室內觀測矩陣中相應的那一行。窗外天空、遮擋與窗材系統既無變化，其原有資料可以保留。",
+    "explanation": "測點換位置後，窗面同一束出射光經室內反射或直接抵達測點的權重會不同，因此要更新室內觀測矩陣中相應的那一行。窗外天空、遮擋與窗材系統既無變化，其原有資料可以保留。",
+    "optionExplanations": [
+      "正確：測點座標決定窗到該點的室內傳遞關係。",
+      "窗組係數屬同一扇窗的光學輸入。",
+      "外側與天空之間的路徑仍不變。",
+      "移測點不改變室外天空。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3943",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3943,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜窗組介面尺寸",
+    "question": "某模型有 60 個天空分區、40 個窗入射方向區、32 個窗出射方向區與 12 個室內測點。採柱向量，矩陣鏈為 i＝VTDs。T 的列數×欄數為何？",
+    "options": [
+      "60×40",
+      "32×40",
+      "12×32",
+      "40×32"
+    ],
+    "answer": 1,
+    "solution": "天空柱向量先經外部傳遞變成四十分量的窗入射向量，窗組矩陣要接收這四十個分量，並輸出三十二個出射分量。因此窗組矩陣是三十二列、四十欄，接下來再交由室內傳遞矩陣。",
+    "explanation": "天空柱向量先經外部傳遞變成四十分量的窗入射向量，窗組矩陣要接收這四十個分量，並輸出三十二個出射分量。因此窗組矩陣是三十二列、四十欄，接下來再交由室內傳遞矩陣。",
+    "optionExplanations": [
+      "這不是窗面入射至出射的介面尺寸。",
+      "正確：輸出方向數是列數，輸入方向數是欄數。",
+      "這個尺寸屬於室內視向矩陣。",
+      "把輸入與輸出角色顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3944",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3944,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜小型方向鏈運算",
+    "question": "簡化模型中，Ds 在兩個入射分箱的值為 60、20。T 的第一列是 (0.5, 0.1)，第二列是 (0.2, 0.3)；室內測點 V＝(0.25, 0.50)。模型量綱已對齊，求 i。",
+    "options": [
+      "21",
+      "25",
+      "15",
+      "17"
+    ],
+    "answer": 3,
+    "solution": "先由窗組第一列算出第一方向為三十二，再由第二列算出第二方向為十八。接著依測點權重分別乘四分之一、二分之一，所得八與九相加得十七。不可先把兩個出射分量合計再乘單一權重。",
+    "explanation": "先由窗組第一列算出第一方向為三十二，再由第二列算出第二方向為十八。接著依測點權重分別乘四分之一、二分之一，所得八與九相加得十七。不可先把兩個出射分量合計再乘單一權重。",
+    "optionExplanations": [
+      "正確的二分之一要乘第二分量十八，不能任意調高。",
+      "先合計再乘二分之一會得到二十五，漏掉權重差。",
+      "兩分量各加權後是八與九，不是十五。",
+      "正確：兩方向各自加權後為八與九。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3945",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3945,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜多窗組合成",
+    "question": "同一測點、同一時刻採線性三相計算。兩個互不重複的窗組模型各自得到 135 lx 和 85 lx。若沒有其他採光來源，該測點總照度為多少？",
+    "options": [
+      "50 lx",
+      "110 lx",
+      "220 lx",
+      "135 lx"
+    ],
+    "answer": 2,
+    "solution": "在題目所設的線性光傳遞條件，同一測點可以把各窗組的照度貢獻相加，不是取平均。兩個向量分量指向同一測點和同一時間，也沒有重複計算同一光源，因此總值是兩組各自結果的和。",
+    "explanation": "在題目所設的線性光傳遞條件，同一測點可以把各窗組的照度貢獻相加，不是取平均。兩個向量分量指向同一測點和同一時間，也沒有重複計算同一光源，因此總值是兩組各自結果的和。",
+    "optionExplanations": [
+      "相減無法代表彼此獨立的正照度貢獻。",
+      "平均值不代表接收的合計光通量。",
+      "正確：一百三十五加八十五為二百二十。",
+      "只採較大值會漏掉另一窗組。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3946",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3946,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜固定窗的時序預算",
+    "question": "固定式窗組全年不更動，天空向量每小時更新，且室內外幾何不變。希望降低逐時計算成本，哪種預先整理方式正確？",
+    "options": [
+      "把所有天空向量平均，只算一次 s",
+      "先計算 VTD，再逐時乘各自的 s",
+      "把 T 刪去，以 VD 逐時乘 s",
+      "先求全部測點平均，再把同值帶回每點"
+    ],
+    "answer": 1,
+    "solution": "窗組、室內傳遞與外部傳遞矩陣皆固定時，可依結合律先把三者相乘，形成從天空向量到室內結果的固定係數矩陣。每個小時只要送入該時間的天空向量，省下矩陣重乘並保留逐時與逐點差異。",
+    "explanation": "窗組、室內傳遞與外部傳遞矩陣皆固定時，可依結合律先把三者相乘，形成從天空向量到室內結果的固定係數矩陣。每個小時只要送入該時間的天空向量，省下矩陣重乘並保留逐時與逐點差異。",
+    "optionExplanations": [
+      "全年平均會抹去逐時差異。",
+      "正確：保留原始傳遞順序，只提早做固定部分。",
+      "刪除矩陣便沒有窗組自己的光學傳遞。",
+      "測點平均不能還原個別空間響應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3947",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3947,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜狹窄直射峰限制",
+    "question": "同一副百葉的兩個模型得到相近的半球透射量，但低角解析度模型把午後地面光斑畫得寬而淡。哪項解讀最符合現象？",
+    "options": [
+      "表示低角解析度模型必定少算全部透射通量",
+      "差異只能來自室內表面反射率填錯",
+      "總量吻合足以證明光斑位置與形狀正確",
+      "窄直射峰被角分區平均，總量仍可接近"
+    ],
+    "answer": 3,
+    "solution": "半球積分關心總通量，地面光斑則關心狹窄方向上的亮度集中。粗角度基底會把峰值分配到較大的角區，統計總量仍可能接近，卻不能以此確認光斑方向、面積或局部視覺表現同樣合理。",
+    "explanation": "半球積分關心總通量，地面光斑則關心狹窄方向上的亮度集中。粗角度基底會把峰值分配到較大的角區，統計總量仍可能接近，卻不能以此確認光斑方向、面積或局部視覺表現同樣合理。",
+    "optionExplanations": [
+      "光斑變寬不代表半球通量必然減少。",
+      "粗角分區這個條件已足以解釋現象。",
+      "相同積分值可以有不同分布。",
+      "正確：總通量與方向峰值精度是不同驗證對象。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3948",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3948,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜基底不合的守恆轉映",
+    "question": "把一份 BSDF 的出射分箱換成不同方向邊界的目標分箱；某源分箱恰跨過兩個目標區。若採分箱內均勻的近似，如何避免無故增加通量？",
+    "options": [
+      "兩個目標區各抄入源分箱的整筆通量",
+      "按投影立體角交疊比例分配，再檢查合計",
+      "按兩目標區面積各自的倒數分配",
+      "只複製係數序號相同的資料，不檢查角界"
+    ],
+    "answer": 1,
+    "solution": "先確認已知量是源區積分後的通量，並計算它與兩個新區的交疊投影立體角；在區內分布均勻假設下，可照交疊占源區的比例分流。重分箱後仍要比對全部通量，同時承認遺失的角落細節不能還原。",
+    "explanation": "先確認已知量是源區積分後的通量，並計算它與兩個新區的交疊投影立體角；在區內分布均勻假設下，可照交疊占源區的比例分流。重分箱後仍要比對全部通量，同時承認遺失的角落細節不能還原。",
+    "optionExplanations": [
+      "完整複製到兩區會把原本通量重複加算。",
+      "正確：交疊權重維持通量總和，且不假裝恢復細節。",
+      "倒數面積不是實際角區交疊權重。",
+      "序號一致未必具有相同方向邊界。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3949",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3949,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜出射基底座標辨識",
+    "question": "單方向測試已指定應朝窗面局部右上方出射，模擬卻顯示左上方；角分區總量仍吻合。此時優先比對什麼？",
+    "options": [
+      "天空向量是否缺少中午時刻",
+      "是否改用所有方向均一的透射值",
+      "資料的局部面向、方位角零點與方向慣例",
+      "刷白牆面後的室內平均反射率設定"
+    ],
+    "answer": 2,
+    "solution": "用已知入射和出射方向的測試可以隔離座標慣例問題。當總量接近但光往相反的側向分區，先查窗面法線、局部軸、方位角零點及角度方向是否一致，不能先以室內平均照度或其他氣象時刻掩蓋方向錯置。",
+    "explanation": "用已知入射和出射方向的測試可以隔離座標慣例問題。當總量接近但光往相反的側向分區，先查窗面法線、局部軸、方位角零點及角度方向是否一致，不能先以室內平均照度或其他氣象時刻掩蓋方向錯置。",
+    "optionExplanations": [
+      "單方向驗證並未依賴該日中午天空。",
+      "用均勻值會移除想驗證的方向差異。",
+      "正確：相反側向分區最需要核對方向座標約定。",
+      "室內反射不能解釋在窗面介面左右對置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3950",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3950,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜直射與散射雙算",
+    "question": "教室要驗證未轉向、直接穿過百葉的日光光斑。模型已用詳細幾何單獨處理同一束未轉向的直射光，再加上一份包含該直射部分的 BSDF 輸出。應怎麼修正？",
+    "options": [
+      "刪掉 BSDF 裡所有經百葉改向的光",
+      "保留兩次並把光束列為兩個實際光源",
+      "對整張結果圖統一除二以消除重複",
+      "BSDF 支路扣掉該直穿成分，再合成兩支路"
+    ],
+    "answer": 3,
+    "solution": "詳細幾何已計入未轉向直接穿過開口的同一束光，合併另一條散射路徑時必須只扣除重疊的直穿部分。被窗組轉向或擴散的光並未由這項幾何直穿計入，應保留，否則兩個計算支路加總會偏誤。",
+    "explanation": "詳細幾何已計入未轉向直接穿過開口的同一束光，合併另一條散射路徑時必須只扣除重疊的直穿部分。被窗組轉向或擴散的光並未由這項幾何直穿計入，應保留，否則兩個計算支路加總會偏誤。",
+    "optionExplanations": [
+      "改向光並非題中已另計的直穿成分。",
+      "同一道光的兩種計算法不是兩個來源。",
+      "直射分量不必然占全部的一半。",
+      "正確：各物理路徑只應計入一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3951",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3951,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜光學資料與熱增益",
+    "question": "採光顧問給了一份只有可見波段的透射 BSDF，機電組想直接用它報告窗組完整太陽熱增益。缺少的關鍵資訊是什麼？",
+    "options": [
+      "更密集的室內桌面照度測點而已",
+      "窗外天空圖新增六個方位區而已",
+      "窗面可見光資料的方位角命名而已",
+      "太陽波段的透射及吸收後向內傳熱資訊"
+    ],
+    "answer": 3,
+    "solution": "日光模型使用可見光訊號來估計亮度與照度；太陽熱增益不能以該資料取代，還需與太陽能量相關的透射，以及窗層吸收能量後進入室內的比例。增加照度感測點或微調方向基底都無法補足不同的物理量。",
+    "explanation": "日光模型使用可見光訊號來估計亮度與照度；太陽熱增益不能以該資料取代，還需與太陽能量相關的透射，以及窗層吸收能量後進入室內的比例。增加照度感測點或微調方向基底都無法補足不同的物理量。",
+    "optionExplanations": [
+      "增加測點只提升室內可見光結果的空間採樣。",
+      "更多方位角資訊不能補足波段與熱傳缺項。",
+      "更名不會添加缺少的物理測值。",
+      "正確：太陽熱增益包含直接透過及吸收後向內的成分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Klems 等，複合窗太陽熱增益之方向矩陣層算法，LBL-36995 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc665154/m2/1/high_res_d/179240.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3952",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3952,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜中央樣區與邊框",
+    "question": "依據中央代表樣品取得一個遮陽窗組的 BSDF。現場提出用它比較兩種厚窗框在窗邊的具體陰影，應先如何處理？",
+    "options": [
+      "只換較細的天空分區，不建窗框",
+      "直接將中央資料複製到具不同遮蔽的邊界",
+      "把窗框幾何及遮擋加入模型，分開檢查中央光學資料範圍",
+      "把中央透射系數加倍以表示邊框效果"
+    ],
+    "answer": 2,
+    "solution": "中央樣品描述的是具代表性的光學區域，不自動包含窗框、導軌與邊緣的局部遮擋。若比較近窗邊的具體陰影，應在模型裡加上有關幾何，並驗證樣品資料與新模型介面的使用範圍。",
+    "explanation": "中央樣品描述的是具代表性的光學區域，不自動包含窗框、導軌與邊緣的局部遮擋。若比較近窗邊的具體陰影，應在模型裡加上有關幾何，並驗證樣品資料與新模型介面的使用範圍。",
+    "optionExplanations": [
+      "細分天空不會憑空加入窗框。",
+      "中央區與有遮擋的邊界不具同一條件。",
+      "正確：將樣品性質與未量入的幾何邊界分開處理。",
+      "加倍無法表達窗框實際外形和陰影。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 61，採光元件 BSDF 資料生成，作者 Grobe 公開原始報告",
+        "url": "https://www.larsgrobe.de/sites/larsgrobe.de/files/Grobe_BSDFGeneration_IEA_SHC_T61-2021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3953",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3953,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜入射傳遞與透射相乘界線",
+    "question": "已知某玻璃夾層百葉各層具有反射，建模者把各層的單一透射比直接相乘，當成整體系統的方向傳遞。為什麼不夠？",
+    "options": [
+      "層間反射可再入下一層，須保留各方向傳遞",
+      "只要任一層會反射，組合透射必為零",
+      "有反射就必須把三個透射比改成相加",
+      "只要玻璃層數固定，拆成三次相乘即可"
+    ],
+    "answer": 0,
+    "solution": "有方向性的窗材會改變光線行進方向，不同層之間還可能相互反射，重新進入其他層。直接相乘各層的單一透射比忽略這些路徑及入射分布，不能等同於整個複合窗的光學傳遞；應使用適用的方向矩陣方法或整組量測。",
+    "explanation": "有方向性的窗材會改變光線行進方向，不同層之間還可能相互反射，重新進入其他層。直接相乘各層的單一透射比忽略這些路徑及入射分布，不能等同於整個複合窗的光學傳遞；應使用適用的方向矩陣方法或整組量測。",
+    "optionExplanations": [
+      "正確：應保留方向傳遞與多次反射的影響。",
+      "反射與透射可同時存在。",
+      "相加既不代表層間路徑，也可能不守恆。",
+      "乘幾次不會補回已被單一比值略去的資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Klems 等，複合窗太陽熱增益之方向矩陣層算法，LBL-36995 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc665154/m2/1/high_res_d/179240.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3954",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3954,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜資料品質的方向性指標",
+    "question": "兩組等總透射量的日光窗資料，目標是驗證重新導向後是否真的提高室內後排桌面的照度，而非改善全室平均。最有鑑別力的比對是什麼？",
+    "options": [
+      "比對兩份資料的檔案大小與格式版本",
+      "把全室測點全部平均後只比較一個總量",
+      "同一入射條件下逐點照度與量測位置，特別比較後排",
+      "單比兩組以正入射取得的整體透射比"
+    ],
+    "answer": 2,
+    "solution": "要驗證後排採光效益，應鎖定相同入射條件，核對室內測點的位置、高度與相對窗面方向，並將模型的逐點結果和現場資料對照。室內平均或窗面的半球總透射只能當整體檢查，兩者不能說明光真正到達哪裡。",
+    "explanation": "要驗證後排採光效益，應鎖定相同入射條件，核對室內測點的位置、高度與相對窗面方向，並將模型的逐點結果和現場資料對照。室內平均或窗面的半球總透射只能當整體檢查，兩者不能說明光真正到達哪裡。",
+    "optionExplanations": [
+      "檔案性質不是現場採光證據。",
+      "全室平均可能掩蓋前後區域光量重新分配。",
+      "正確：逐點比對能檢驗題目指定的位置效益。",
+      "總透射比不包含室內照度分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA SHC Task 61，採光元件 BSDF 資料生成，作者 Grobe 公開原始報告",
+        "url": "https://www.larsgrobe.de/sites/larsgrobe.de/files/Grobe_BSDFGeneration_IEA_SHC_T61-2021.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3955",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3955,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "複合窗 BSDF 採光矩陣｜方向轉映的分束算例",
+    "question": "一個源方向分箱有 48 lm，與三個目標分箱的投影立體角交疊占源分箱 25%、12.5%、62.5%。依分箱內均勻近似，目標中占比最大的分箱分得多少？",
+    "options": [
+      "30 lm",
+      "24 lm",
+      "18 lm",
+      "36 lm"
+    ],
+    "answer": 0,
+    "solution": "若分箱內依投影立體角均勻分布，最大目標區領得的光通量就是四十八流明乘以零點六二五，得到三十流明。另外兩區分別接收十二流明與六流明，三者總量可反算為四十八流明，以檢核分配過程沒有憑空改變通量。",
+    "explanation": "若分箱內依投影立體角均勻分布，最大目標區領得的光通量就是四十八流明乘以零點六二五，得到三十流明。另外兩區分別接收十二流明與六流明，三者總量可反算為四十八流明，以檢核分配過程沒有憑空改變通量。",
+    "optionExplanations": [
+      "正確：八分之五乘四十八為三十。",
+      "此值等於把最大分箱誤估成僅占一半。",
+      "此值只等於兩個較小分箱的合計。",
+      "此值把最大占比誤用為四分之三。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Ward 等，複合窗 BSDF 與 Radiance 採光矩陣，LBNL-4414E 原始報告",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc833429/m2/1/high_res_d/1012245.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5086",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5086,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜合法雜項工作物",
+    "question": "臺中開闢公共設施，原領執照的合法雜項工作物部分遭拆，所有人擬在賸餘基地依期限改建。只問第3條所稱範圍，何者最精確？",
+    "options": [
+      "定義只收通常建築物，不包括雜項工作物",
+      "合法雜項工作物也可能落入就地整建定義",
+      "只須原位置附近改建，即可改用其他基地",
+      "原設施須全部拆除後才可按此定義認列"
+    ],
+    "answer": 1,
+    "solution": "第3條將合法建築物及雜項工作物均放進定義，重點是因公共設施開闢而拆除，且於賸餘建築基地內按期限改建或增建。題目並非認定本件就能取得執照，只是辨識所涉雜項工作物不因其法律分類被排除。",
+    "explanation": "第3條將合法建築物及雜項工作物均放進定義，重點是因公共設施開闢而拆除，且於賸餘建築基地內按期限改建或增建。題目並非認定本件就能取得執照，只是辨識所涉雜項工作物不因其法律分類被排除。",
+    "optionExplanations": [
+      "忽略雜項工作物已列在定義中。",
+      "正確：合法雜項工作物是條文列舉對象。",
+      "基地必須是賸餘建築基地。",
+      "本規定處理賸餘情形，不要求全部拆除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5087",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5087,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜臨線長度與基地寬度",
+    "question": "臺中某賸餘基地內部最寬三點二公尺，但圖上與建築線接觸的長度只有一點九公尺。只核對第4條第1款寬度要件，何者成立？",
+    "options": [
+      "符合，基地內部最大寬度達二公尺",
+      "符合，基地內部寬度可補足臨線長不足",
+      "不符合，須從建築線起算達二點五公尺寬",
+      "不符合，臨接建築線長度須至少二公尺"
+    ],
+    "answer": 3,
+    "solution": "第4條第一款第一目所稱基地寬度，以臨接建築線的長度衡量。圖上雖有較寬的內部區段，不能替代這條接觸邊的紀錄；一點九公尺小於二公尺，欠零點一公尺，所以這一項尚未達門檻。",
+    "explanation": "第4條第一款第一目所稱基地寬度，以臨接建築線的長度衡量。圖上雖有較寬的內部區段，不能替代這條接觸邊的紀錄；一點九公尺小於二公尺，欠零點一公尺，所以這一項尚未達門檻。",
+    "optionExplanations": [
+      "以內部最大寬度代替臨線長。",
+      "兩個測量結果不能相加補足。",
+      "把深度的二點五公尺誤用於寬度。",
+      "正確：正確比較建築線接觸長度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5088",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5088,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜留設騎樓的淨深",
+    "question": "臺中整建圖從建築線起算深四公尺，都市計畫要求留騎樓深二點五公尺。整體深度已符合一般區間，僅核對第4條規定扣除騎樓後的最小深度，何者正確？",
+    "options": [
+      "淨深一點五公尺，達最低要求",
+      "淨深二點五公尺，達最低要求",
+      "淨深一點五公尺，因未達二點五公尺而不合",
+      "淨深四公尺，不必扣除仍可判斷"
+    ],
+    "answer": 0,
+    "solution": "第4條第一款第二目先規定從建築線量取的深度，另就應留騎樓或前院者，扣除其深度後最小為一點五公尺。題中的四減二點五等於一點五，恰等於門檻，因此本項合格，但不因此略去其他基地要求。",
+    "explanation": "第4條第一款第二目先規定從建築線量取的深度，另就應留騎樓或前院者，扣除其深度後最小為一點五公尺。題中的四減二點五等於一點五，恰等於門檻，因此本項合格，但不因此略去其他基地要求。",
+    "optionExplanations": [
+      "正確：淨深計算及含等號門檻均正確。",
+      "把應扣的騎樓深度作為淨深。",
+      "二點五是未扣除的原最小深度，不是本問門檻。",
+      "忽略留設時應另查扣除後深度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5089",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5089,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜層數與實際高度",
+    "question": "臺中合法建物賸餘整建方案畫五層、總高度十三公尺。先不考量其他規則或屋頂，依第4條第2款哪項正確？",
+    "options": [
+      "五層未超過上限，但十三公尺已超過高度上限",
+      "高度未逾十四公尺，但樓層已逾上限",
+      "十四公尺以下便可不計樓層，故達標",
+      "兩項皆已超過法規允許值"
+    ],
+    "answer": 1,
+    "solution": "第4條第二款同時限制四層樓及十四公尺尺度。示意圖的十三公尺低於高度上限，不能抵銷五層超過四層的問題。此題把平面層數和剖面高度分開查核，不把條文列出兩種衡量單位讀成可自行挑一種通過。",
+    "explanation": "第4條第二款同時限制四層樓及十四公尺尺度。示意圖的十三公尺低於高度上限，不能抵銷五層超過四層的問題。此題把平面層數和剖面高度分開查核，不把條文列出兩種衡量單位讀成可自行挑一種通過。",
+    "optionExplanations": [
+      "兩項數值比較均相反。",
+      "正確：高度合格但層數不合格。",
+      "忽略獨立存在的樓層數限制。",
+      "十三公尺未超過十四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5090",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5090,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜斜屋頂坡度上下限",
+    "question": "臺中就地整建剖面斜屋頂升高零點八公尺，水平投影二點四公尺。僅計算第4條所列坡度範圍，何者正確？",
+    "options": [
+      "一比三，在一比四至一比二之間",
+      "一比二，在範圍的上限",
+      "一比四，在範圍的下限",
+      "一比三，比允許上限更陡"
+    ],
+    "answer": 0,
+    "solution": "坡度用屋面垂直升高除以水平投影，零點八除二點四等於三分之一。第4條第二款要求不得大於二分之一及不得小於四分之一，三分之一介於其中，並且不是兩個端點之一，故坡度這項符合。",
+    "explanation": "坡度用屋面垂直升高除以水平投影，零點八除二點四等於三分之一。第4條第二款要求不得大於二分之一及不得小於四分之一，三分之一介於其中，並且不是兩個端點之一，故坡度這項符合。",
+    "optionExplanations": [
+      "正確：坡度和上下限比較正確。",
+      "把圖示比例誤算成一比二。",
+      "把圖示比例誤算為一比四。",
+      "三分之一小於二分之一，並未更陡。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5091",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5091,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜騎樓面積扣除",
+    "question": "臺中整建擬合併原有空地，拆除前原建物總樓地板面積三百二十平方公尺。設計總樓地板面積三百四十平方公尺，內含騎樓二十五平方公尺。第4條第三款第一目這項檢核如何？",
+    "options": [
+      "扣後三百一十五平方公尺，但上限固定二百六十",
+      "扣後三百一十五平方公尺，不超過原面積",
+      "先從原建築面積扣除本案騎樓，故上限二百九十五",
+      "整建總面積三百四十平方公尺必然違反原面積限制"
+    ],
+    "answer": 1,
+    "solution": "第4條第三款第一目在合併原有空地時，比較的是整建總樓地板面積扣除騎樓之後的值，與拆除前原有建築物總樓地板面積。三百四十減二十五是三百一十五，低於三百二十；本題也未落入原面積未達二百六十的其他規定。",
+    "explanation": "第4條第三款第一目在合併原有空地時，比較的是整建總樓地板面積扣除騎樓之後的值，與拆除前原有建築物總樓地板面積。三百四十減二十五是三百一十五，低於三百二十；本題也未落入原面積未達二百六十的其他規定。",
+    "optionExplanations": [
+      "原面積未達二百六十的另項規則不適用。",
+      "正確：整建扣騎樓後的比較方法正確。",
+      "把騎樓面積從錯誤的比較項扣除。",
+      "未辦理該款要求的騎樓扣除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5092",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5092,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜較小原面積特則",
+    "question": "臺中原合法建物拆除前樓地板面積二百三十平方公尺。假設其他規定另符合，只問第4條第三款第二目的整建面積基準，何者正確？",
+    "options": [
+      "整建得以二百六十平方公尺為準",
+      "以二百三十平方公尺另加二百六十",
+      "以賸餘基地面積的二百六十百分比為準",
+      "仍固定以二百三十平方公尺為唯一基準"
+    ],
+    "answer": 0,
+    "solution": "第4條第三款第二目針對拆除前原建築物總樓地板面積未達二百六十平方公尺，允許整建時以二百六十平方公尺為準。題中二百三十確低於門檻，這是替代整建面積基準的選項，不是自動給予額外的二百六十平方公尺。",
+    "explanation": "第4條第三款第二目針對拆除前原建築物總樓地板面積未達二百六十平方公尺，允許整建時以二百六十平方公尺為準。題中二百三十確低於門檻，這是替代整建面積基準的選項，不是自動給予額外的二百六十平方公尺。",
+    "optionExplanations": [
+      "正確：原面積低於特則門檻，可採替代基準。",
+      "把替代基準讀成可加給面積。",
+      "條文是面積量，不是容積百分比。",
+      "只用一般原面積比較而漏掉特則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5093",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5093,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜連棟簷高一致",
+    "question": "臺中整建物最高簷高九點四公尺，毗連建物最高簷高九點六五公尺。只就第4條第6款，哪項正確？",
+    "options": [
+      "最高簷高不作比較，只比較兩屋頂的總高",
+      "相差二十五公分，應由市府強制統一外觀",
+      "相差二十五公分，可申請統一高度及正面裝修",
+      "約相差四十公分，已超過可申請範圍"
+    ],
+    "answer": 2,
+    "solution": "第4條第六款比較相毗連建築物的最高簷高，相差在三十公分以內有得申請的規定。九點六五減九點四為零點二五公尺，也就是二十五公分，在限值內；法規說得申請，並非規定必須統一裝修。",
+    "explanation": "第4條第六款比較相毗連建築物的最高簷高，相差在三十公分以內有得申請的規定。九點六五減九點四為零點二五公尺，也就是二十五公分，在限值內；法規說得申請，並非規定必須統一裝修。",
+    "optionExplanations": [
+      "法規特指最高簷高，不是泛指屋頂總高。",
+      "「得申請」不是強制義務。",
+      "正確：比較基準、差值及申請效果均相符。",
+      "實際差值是二十五而非四十公分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5094",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5094,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜原用途與併案變更",
+    "question": "臺中一件就地整建案將原用途改成其他類組。建築師認為「整建用途原則相同」代表永遠不得併案變更。依第4條第4款，哪一項較精確？",
+    "options": [
+      "原則沿用原用途，仍得依使用類組及變更使用辦法併案檢討",
+      "整建案一律只可轉住宅，同時免申請使用許可",
+      "原則沿用原用途，整建完成前一律不得提出變更",
+      "用途可隨設計調整，新類組不用另做法規檢討"
+    ],
+    "answer": 0,
+    "solution": "第4條要求就地整建用途與原用途相同作為基本條件，但同款也容許依建築物使用類組及變更使用辦法，併案檢討辦理變更使用。重點是納入正式的類組檢討程序，而非默許在整建圖上直接換用途，也不是絕對禁止併案。",
+    "explanation": "第4條要求就地整建用途與原用途相同作為基本條件，但同款也容許依建築物使用類組及變更使用辦法，併案檢討辦理變更使用。重點是納入正式的類組檢討程序，而非默許在整建圖上直接換用途，也不是絕對禁止併案。",
+    "optionExplanations": [
+      "正確：同時表達原則及法定併案途徑。",
+      "條文沒有住宅專用或一概免許可的內容。",
+      "一律禁止是忽略同款的併案語句。",
+      "併案仍須符合使用變更規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5095",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5095,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜舊比率與面積限制",
+    "question": "臺中一個賸餘建築基地就地整建，方案的建蔽率高於舊建物，但符合本辦法第三款的總樓地板面積限制。僅依第4條第5款，何者正確？",
+    "options": [
+      "本款允許超過舊建蔽率，且一概免其他都市計畫退縮規定",
+      "舊建蔽率與容積率非本款上限，但總樓地板面積限制仍在",
+      "舊建蔽率仍為本款絕對上限，面積符合也不例外",
+      "超過舊建蔽率後總樓地板面積限制即不適用"
+    ],
+    "answer": 1,
+    "solution": "第4條第五款讓賸餘建物整建在基地縮減的情況下，不被拆除前原建物的建蔽率及容積率所直接綁住，但仍受第三款總樓地板面積限制。這不是解除其他法規的方式，基地另有法定退縮時仍須按要求辦理。",
+    "explanation": "第4條第五款讓賸餘建物整建在基地縮減的情況下，不被拆除前原建物的建蔽率及容積率所直接綁住，但仍受第三款總樓地板面積限制。這不是解除其他法規的方式，基地另有法定退縮時仍須按要求辦理。",
+    "optionExplanations": [
+      "須另依相關規定，沒有普遍退縮免除。",
+      "正確：區分舊比率與本案量體面積限制。",
+      "舊建蔽率不是本款的絕對上限。",
+      "條文反而明文保留總樓地板面積限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5096",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5096,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜外觀修復或改增建",
+    "question": "臺中合法建物在開闢公共設施後留下切面，所有人僅沿切面、按既有賸餘部分高度修復外觀，不改建或增建。就第5條，何者正確？",
+    "options": [
+      "需同時把毗鄰建物外觀修成同式才可免",
+      "只要切面外露，即一律要申請就地整建",
+      "應以拆除前原高修復後才能免申請",
+      "這種外觀修復得免申請就地整建"
+    ],
+    "answer": 3,
+    "solution": "第5條針對賸餘建物的外觀修復，允許所有權人沿拆除切面按賸餘建物高度修復而免申請就地整建。題目已確定只修外觀，不是本辦法所指的改建或增建，不宜將特定修復例外擴張至日後增蓋空間。",
+    "explanation": "第5條針對賸餘建物的外觀修復，允許所有權人沿拆除切面按賸餘建物高度修復而免申請就地整建。題目已確定只修外觀，不是本辦法所指的改建或增建，不宜將特定修復例外擴張至日後增蓋空間。",
+    "optionExplanations": [
+      "毗連建物統一整修是不同規定。",
+      "忽略本條明定免申請的修復。",
+      "正確比較基準是賸餘高度而非歷史最高量體。",
+      "正確：切面、賸餘高度及工作性質均符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5097",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5097,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜基地正面退縮保留",
+    "question": "臺中就地整建基地正面鄰建築線，都市計畫規定應留無遮簷人行道，設計人因基地縮減擬省略。依第6條應如何做？",
+    "options": [
+      "可把人行道移到基地背面即視為合格",
+      "若面積符合整建上限，即可不用遵守正面退縮",
+      "仍按都市計畫所定規定留設",
+      "只有新建基地需要留設，整建可一律免"
+    ],
+    "answer": 2,
+    "solution": "第6條明確保留依都市計畫規定應設之騎樓、無遮簷人行道、開放空間及前院等正面退縮。就地整建處理合法建築剩餘空間的調整，沒有讓基地免除原本適用的規定，因此不能以總樓地板面積達標代替人行空間檢核。",
+    "explanation": "第6條明確保留依都市計畫規定應設之騎樓、無遮簷人行道、開放空間及前院等正面退縮。就地整建處理合法建築剩餘空間的調整，沒有讓基地免除原本適用的規定，因此不能以總樓地板面積達標代替人行空間檢核。",
+    "optionExplanations": [
+      "不得任意以背面配置替代正面要求。",
+      "面積上限與退縮是獨立檢核。",
+      "正確：適用的都市計畫仍須遵守。",
+      "第6條本來就是就地整建基地的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5098",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5098,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜保留地上的證明與高度",
+    "question": "臺中賸餘建物位於公共設施保留地，所有權人仍希望走就地整建途徑。就第7條第一項，哪組條件必須一併注意？",
+    "options": [
+      "附土地所有權資料即可，且一律可使用十四公尺上限",
+      "附日後逐年繳使用費承諾，且可提高到鄰棟高度",
+      "附公共設施開闢時無償自行拆除切結，且整建高度不超原高度",
+      "只需鄰棟書面同意，整建高度一律依四層樓上限"
+    ],
+    "answer": 2,
+    "solution": "第7條對位在公共設施保留地的賸餘建物另訂整建門檻，須附日後公共設施開闢時無償自行拆除切結，並以原高度為限。這不是把一般案件十四公尺直接給到每件保留地案件，也不能以僅證明權屬或鄰居同意代替切結。",
+    "explanation": "第7條對位在公共設施保留地的賸餘建物另訂整建門檻，須附日後公共設施開闢時無償自行拆除切結，並以原高度為限。這不是把一般案件十四公尺直接給到每件保留地案件，也不能以僅證明權屬或鄰居同意代替切結。",
+    "optionExplanations": [
+      "缺少切結且套錯專用高度判準。",
+      "繳費承諾不是法律要求的切結。",
+      "正確：同時符合保留地切結及原高度限制。",
+      "鄰棟同意不能改變保留地的特殊要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5099",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5099,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜保留地結構法規轉介",
+    "question": "臺中一件賸餘建築位於公共設施保留地，專案圖說要列明結構方面引用的特別法規。依第7條第二項，應引用哪項？",
+    "options": [
+      "都市計畫容積移轉實施辦法",
+      "臺中市公寓大廈管理維護使用空間設置辦法",
+      "都市計畫公共設施保留地臨時建築使用辦法",
+      "臺中市道路命名及門牌編釘自治條例"
+    ],
+    "answer": 2,
+    "solution": "第7條第二項直接轉介都市計畫公共設施保留地臨時建築使用辦法來處理這類整建建物的結構。它與同條的切結或高度限制並行，並非說只要在保留地就應先辦容積移轉。本題辨認法規依據，不涉及施工做法。",
+    "explanation": "第7條第二項直接轉介都市計畫公共設施保留地臨時建築使用辦法來處理這類整建建物的結構。它與同條的切結或高度限制並行，並非說只要在保留地就應先辦容積移轉。本題辨認法規依據，不涉及施工做法。",
+    "optionExplanations": [
+      "容積移轉不是該款的結構法規。",
+      "公寓空間管理無法供此處引用。",
+      "正確：是該項直接指向的全國法規。",
+      "門牌編釘與結構規定無關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5100",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5100,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜整建不是只辦圖面",
+    "question": "臺中一件改增建屬就地整建，承辦擬整理依法應辦事項目錄。依第9條第一項，哪一組涵蓋它明列的四個環節？",
+    "options": [
+      "建造執照、交通審議、房屋稅、營業登記",
+      "拆除補償、戶籍遷出、開工申報、納稅登記",
+      "門牌編釘、施工勘驗、建物登記、區權會表決",
+      "建造執照、開工申報、施工勘驗、使用執照"
+    ],
+    "answer": 3,
+    "solution": "第9條將就地整建案件納入建築法及地方自治條例的基本建築行政程序，列出從建造執照、申報開工、施工勘驗到使用執照。題目只是核對這一項列舉的環節，不是說其他涉及權利或稅籍的事項永遠不需處理。",
+    "explanation": "第9條將就地整建案件納入建築法及地方自治條例的基本建築行政程序，列出從建造執照、申報開工、施工勘驗到使用執照。題目只是核對這一項列舉的環節，不是說其他涉及權利或稅籍的事項永遠不需處理。",
+    "optionExplanations": [
+      "新增三種未列事項並漏掉施工與使用程序。",
+      "混入補償、戶籍與納稅，且缺執照勘驗。",
+      "僅有施工勘驗吻合，其他不在所列項目。",
+      "正確：四個列舉項目皆正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5101",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5101,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜受理與補正期間",
+    "question": "臺中賸餘建物就地整建建造執照案文件缺漏。依第9條第二項，哪一項正確區分准駁日數與申請人補正期間？",
+    "options": [
+      "一般收件十四日內准駁，缺件須在同日補正",
+      "一般收件三個月內准駁，缺件十四日內補正",
+      "一般收件二年內准駁，缺件三個月內補正",
+      "一般收件十四日內准駁，缺件通知三個月內補正"
+    ],
+    "answer": 3,
+    "solution": "第9條第二項先定都發局自收到申請書日起十四日內准駁，再就文件不完備者，設定通知申請人於三個月內補正；屆期未補或仍不齊才駁回。兩段期間分屬行政審查和申請人補件義務，不能自動套在同一端。",
+    "explanation": "第9條第二項先定都發局自收到申請書日起十四日內准駁，再就文件不完備者，設定通知申請人於三個月內補正；屆期未補或仍不齊才駁回。兩段期間分屬行政審查和申請人補件義務，不能自動套在同一端。",
+    "optionExplanations": [
+      "補正期不是以同日為限。",
+      "把兩種期間的功能對調。",
+      "二年另有案件申請期限意義，不是准駁日數。",
+      "正確：兩種期間各自對應正確的角色及程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5102",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5102,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜工程未完的提早申請",
+    "question": "臺中公共工程已開工、尚未完工，但主辦機關已能確定道路高程。所有權人要申請賸餘建築就地整建。依第10條，哪項正確？",
+    "options": [
+      "須在公共工程開工前先行申請，逾時不受理",
+      "可在公共工程已開工後提出，不必一律等竣工",
+      "只要預告了預定完工日，就可在開工前先送件",
+      "仍須等公共工程完工證明發出後方得送件"
+    ],
+    "answer": 1,
+    "solution": "第10條明列公共工程未完工但道路高程可確定時，得於工程開工後提出整建建造執照申請。題目同時滿足已開工及高程確定兩個條件，可以用提早申請規定；僅有預定完工日期並不能取代高程確認。",
+    "explanation": "第10條明列公共工程未完工但道路高程可確定時，得於工程開工後提出整建建造執照申請。題目同時滿足已開工及高程確定兩個條件，可以用提早申請規定；僅有預定完工日期並不能取代高程確認。",
+    "optionExplanations": [
+      "提早途徑也要等到開工後，不是以前。",
+      "正確：符合先開工且能確定高程的提早途徑。",
+      "預定完工不是高程確定且不使開工前可申請。",
+      "忽略本條不必等完工的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5103",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5103,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜逾期與公共安全處理",
+    "question": "臺中某賸餘合法建物就地整建建照申請已逾期，現況又確有傾頹、朽壞而危及公共安全。依第11條，何者正確？",
+    "options": [
+      "改依建築法相關規定處理，非以逾期整建許可替代",
+      "逾期即完全不處理，危險狀態留待私人自行解決",
+      "無論危險程度，僅可要求更新門牌而不能依建築法處置",
+      "一律恢復申請期間，應核發就地整建建照"
+    ],
+    "answer": 0,
+    "solution": "第11條針對逾期未申請且有傾頹或朽壞致危害公共安全的賸餘建物，指示依建築法相關規定處理。這使急迫公共安全義務與一般就地整建申請期限分離，不會因為原整建期限錯過而把危險建物排除於建築管理外。",
+    "explanation": "第11條針對逾期未申請且有傾頹或朽壞致危害公共安全的賸餘建物，指示依建築法相關規定處理。這使急迫公共安全義務與一般就地整建申請期限分離，不會因為原整建期限錯過而把危險建物排除於建築管理外。",
+    "optionExplanations": [
+      "正確：逾期和危害均存在，觸發建築法處理。",
+      "不能因申請權限逾期就忽略危害。",
+      "門牌更新並非本條安全處置。",
+      "條文沒有自動恢復整建申請期間。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法；115年1月23日府授法規字第11500252622號令修正第1條；依第12條和地方制度法第32條，115年1月25日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市興辦公共設施拆除合法建築物賸餘部分就地整建辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001335"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5104",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5104,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜公共工程完工後申請期限",
+    "question": "臺中合法建物因公共設施拆除而有賸餘。題設公共工程完工後已經二年又二個月，才首次向都發局提出改增建就地整建建照申請，無其他例外。依第64條如何處理？",
+    "options": [
+      "仍可受理，從所有權人收到設計圖才開始算",
+      "仍可受理，自都發局收到文件起再給二年準備",
+      "仍可受理，從建物外觀修復完工重新起算",
+      "已逾公共工程完工後二年，不予受理"
+    ],
+    "answer": 3,
+    "solution": "第64條把申請期間連結到主辦公共工程實際完工，規定完工後二年內向都發局提出整建建造執照申請，逾期不予受理。題目已過二年二個月，不會因所有權人較晚拿到圖說、辦理外觀整修或機關收件而重新起算。",
+    "explanation": "第64條把申請期間連結到主辦公共工程實際完工，規定完工後二年內向都發局提出整建建造執照申請，逾期不予受理。題目已過二年二個月，不會因所有權人較晚拿到圖說、辦理外觀整修或機關收件而重新起算。",
+    "optionExplanations": [
+      "收到設計圖並非條文所定起點。",
+      "收件是提申請，不是申請期限起算。",
+      "外觀維護不是起算事實。",
+      "正確：二十六個月已超過二十四個月。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市建築管理自治條例；112年3月31日版本，依地方制度法第32條於112年4月2日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市建築管理自治條例第64條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?Range=71%7C&id=GL002282"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5105",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5105,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜保留地建蔽率",
+    "question": "臺中一件依法得提出臨時建築使用的公共設施保留地，作為計算基礎的基地面積六百平方公尺。只依地方使用標準第4條，允許的建築面積上限是多少？",
+    "options": [
+      "一百八十平方公尺",
+      "二百平方公尺",
+      "一百二十平方公尺",
+      "三百平方公尺"
+    ],
+    "answer": 0,
+    "solution": "第4條以百分之三十限制公共設施保留地臨時建築使用的建蔽率。在題示六百平方公尺的計算基地，乘零點三為一百八十平方公尺。這一問不處理第5條個別使用另訂的建築面積上限，也非請求核准。",
+    "explanation": "第4條以百分之三十限制公共設施保留地臨時建築使用的建蔽率。在題示六百平方公尺的計算基地，乘零點三為一百八十平方公尺。這一問不處理第5條個別使用另訂的建築面積上限，也非請求核准。",
+    "optionExplanations": [
+      "正確：六百平方公尺乘百分之三十。",
+      "套用另一條自用住宅的絕對面積限制。",
+      "誤以百分之二十作為建蔽率上限。",
+      "把上限錯用為基地的二分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5106",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5106,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜駕訓場面積雙上限",
+    "question": "臺中保留地臨時使用以簡易汽車駕駛訓練場申請，基地二千平方公尺，擬設建築面積五百五十平方公尺。只查地方標準第4、5條，結論如何？",
+    "options": [
+      "建蔽率已超限，但建築面積未超用途上限",
+      "建蔽率未超過上限，但建築面積超過個別用途上限",
+      "兩項皆合格，建築面積只須低於六百平方公尺",
+      "兩項都超限，建蔽率上限為百分之二十五"
+    ],
+    "answer": 1,
+    "solution": "五百五十除以二千得百分之二十七點五，不超過第4條百分之三十。但第5條第二款對簡易汽車駕駛訓練場另訂最大建築面積五百平方公尺，方案超出五十平方公尺，不能只因建蔽率通過就認定面積全數合格。",
+    "explanation": "五百五十除以二千得百分之二十七點五，不超過第4條百分之三十。但第5條第二款對簡易汽車駕駛訓練場另訂最大建築面積五百平方公尺，方案超出五十平方公尺，不能只因建蔽率通過就認定面積全數合格。",
+    "optionExplanations": [
+      "比率合格，絕對面積不合格，恰與此相反。",
+      "正確：同時對照一般比率與用途絕對面積。",
+      "六百是建蔽率換算的量，不是個別用途上限。",
+      "條文比率為百分之三十，未超限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5107",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5107,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜鄰近多種分區的認定",
+    "question": "臺中保留地臨時使用案鄰近兩種土地使用分區，申請人想直接取接觸邊界較長的那一類。依地方標準第6條，應採何方式？",
+    "options": [
+      "用兩種分區容許項目完全聯集，不必認定類別",
+      "以接觸邊界長度較長的分區自動選定",
+      "都發局依基地實際發展及對環境影響最小情形認定",
+      "由申請人自行選擇可設項目較多的分區"
+    ],
+    "answer": 2,
+    "solution": "第6條處理鄰近兩種以上分區的情況，由都發局基於申請基地區位的實際發展狀況及環境影響最小者來認定鄰近分區。接觸長度或申請人有利程度不在條文明定標準內，也不能把兩區可用項目任意相加。",
+    "explanation": "第6條處理鄰近兩種以上分區的情況，由都發局基於申請基地區位的實際發展狀況及環境影響最小者來認定鄰近分區。接觸長度或申請人有利程度不在條文明定標準內，也不能把兩區可用項目任意相加。",
+    "optionExplanations": [
+      "失去依實際狀況認定分區的程序。",
+      "接觸長度不是自動判定規則。",
+      "正確：認定機關及考慮因素均正確。",
+      "不是由申請人單方做有利選擇。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5108",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5108,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜表外分區的準用",
+    "question": "臺中公共設施保留地周邊鄰近的分區不在臨時建築使用標準附表之內。依第7條，應如何對照使用細目？",
+    "options": [
+      "任何表外分區都等同商業區，直接依商業項目辦理",
+      "都發局依發展及較小環境影響，準用附表分區類別認定",
+      "依申請人的本業分類，免查周邊實際發展",
+      "附表未列即無條件禁止所有臨時使用，不走認定"
+    ],
+    "answer": 1,
+    "solution": "第7條專門對應鄰近土地屬附表以外的其他分區，不是因此自動否准、也不當然變成商業區。都發局以基地區位實際發展狀況及環境影響最小者為據，準用附表土地使用分區類別作認定，仍需進行判斷。",
+    "explanation": "第7條專門對應鄰近土地屬附表以外的其他分區，不是因此自動否准、也不當然變成商業區。都發局以基地區位實際發展狀況及環境影響最小者為據，準用附表土地使用分區類別作認定，仍需進行判斷。",
+    "optionExplanations": [
+      "條文未設一概準用商業區的規定。",
+      "正確：指出法定準用模式及兩項考量。",
+      "申請人的本業不能替代法定場址考量。",
+      "表外情形有認定程序，非全面禁止。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5109",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5109,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜場內停車以建築面積為準",
+    "question": "臺中保留地申請臨時運動設施，申請基地九百平方公尺，建築面積二百四十平方公尺。依第8條第一項，附設停車空間面積至少多少？",
+    "options": [
+      "四百五十平方公尺",
+      "二百七十平方公尺",
+      "一百二十平方公尺",
+      "二百四十平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第8條把小型游泳池、運動設施及社區遊憩建築列為應附設停車空間的臨時使用。下限以建築面積的二分之一計算，不是以申請基地總面積或土地建蔽率來算，所以二百四十除以二等於一百二十平方公尺。",
+    "explanation": "第8條把小型游泳池、運動設施及社區遊憩建築列為應附設停車空間的臨時使用。下限以建築面積的二分之一計算，不是以申請基地總面積或土地建蔽率來算，所以二百四十除以二等於一百二十平方公尺。",
+    "optionExplanations": [
+      "以基地九百平方公尺誤作分母。",
+      "混入基地面積百分之三十的建蔽率。",
+      "正確：以二百四十的二分之一正確計算。",
+      "等於全建築面積而非最低二分之一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5110",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5110,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜停車與建築以外的綠美化",
+    "question": "臺中保留地臨時托兒所題設已符合建築及停車要求，建築和停車區之外尚有基地餘地。依第8條第二項，圖面應如何處理？",
+    "options": [
+      "只有停車區須綠美化，剩餘基地用途任意",
+      "人員進出頻率較低時可以一律不辦綠美化",
+      "基地尚有餘地即應全部改作停車區才可申請",
+      "建築及停車以外的申請基地應綠美化"
+    ],
+    "answer": 3,
+    "solution": "第8條第一項規定某些臨時建築用途設置停車空間，下一項則另規定建築空間與停車空間之外的申請基地要綠美化。不得把達到停車最低面積當作完成全案場地規劃，或因使用者出入頻率較低便免除這項要求。",
+    "explanation": "第8條第一項規定某些臨時建築用途設置停車空間，下一項則另規定建築空間與停車空間之外的申請基地要綠美化。不得把達到停車最低面積當作完成全案場地規劃，或因使用者出入頻率較低便免除這項要求。",
+    "optionExplanations": [
+      "第二項處理的是停車區以外，不只停車區。",
+      "條文未依出入頻率設定免除。",
+      "餘地應綠美化，不是全部轉成停車。",
+      "正確：正確劃出兩類空間以外的基地處理。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5111",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5111,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜附設飲食面積上限",
+    "question": "臺中保留地的一處可申請臨時使用的小型游泳池，擬附設一百零五平方公尺的飲食販賣場所。只看第9條，如何判斷？",
+    "options": [
+      "用途可附設，因附屬性質所以不限制面積",
+      "用途可附設，應以二百平方公尺為上限",
+      "用途可附設，但面積超過上限五平方公尺",
+      "不得附設任何飲食場所，面積縮小也不可"
+    ],
+    "answer": 2,
+    "solution": "第9條允許小型游泳池、運動設施及其他供社區遊憩使用的建築附設飲食販賣場所，但面積以一百平方公尺為限。一百零五比上限多五，故不是用途本身禁止，而是附屬場所面積須調整才能符合這項條件。",
+    "explanation": "第9條允許小型游泳池、運動設施及其他供社區遊憩使用的建築附設飲食販賣場所，但面積以一百平方公尺為限。一百零五比上限多五，故不是用途本身禁止，而是附屬場所面積須調整才能符合這項條件。",
+    "optionExplanations": [
+      "是否附屬不會使明列上限消失。",
+      "二百平方公尺不是這項附設面積的限度。",
+      "正確：先認列可附設用途，再比對正確面積。",
+      "條文明列小型游泳池可附設。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5112",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5112,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜土方、深度與地下室並查",
+    "question": "臺中保留地臨時建築申請，圖上開挖深度一點三公尺、基地內土方維持平衡，但標註另有地下室。只依第10條，何者正確？",
+    "options": [
+      "深度與土方符合題示規定，地下室仍不得建造",
+      "既然開挖未超過一點五公尺，便可建地下室",
+      "地下室可以建造，但須把挖深改至一點五公尺以上",
+      "只要不外運土方，地下室和開挖均不受限制"
+    ],
+    "answer": 0,
+    "solution": "第10條同時規定基地內土方應維持平衡、開挖深度不得超過一點五公尺，及不得建造地下室。本案前兩項已符合題設，但不能因此消除第三項獨立限制，也不能把一點五公尺的最大開挖誤認為地下室的最低深度。",
+    "explanation": "第10條同時規定基地內土方應維持平衡、開挖深度不得超過一點五公尺，及不得建造地下室。本案前兩項已符合題設，但不能因此消除第三項獨立限制，也不能把一點五公尺的最大開挖誤認為地下室的最低深度。",
+    "optionExplanations": [
+      "正確：三個要求需並立，第三項未滿足。",
+      "合符深度上限不代表可作地下室。",
+      "地下室原則禁止，且開挖深度說反。",
+      "土方平衡不是任何例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5113",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5113,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "公共設施與既有建物｜目的事業審查",
+    "question": "臺中某保留地臨時使用圖面已按地方標準完成配置，擬辦與該使用有關的所需行政核准。只問地方標準第11條，何者正確？",
+    "options": [
+      "只要土地所有權人書面同意，即免目的事業核准",
+      "須等到臨時使用結束，再報目的事業主管機關備查",
+      "只要建築師完成簽證，即完成此條核准程序",
+      "仍應經目的事業主管機關核准，圖面不能代替核准"
+    ],
+    "answer": 3,
+    "solution": "地方標準第11條對公共設施保留地申請臨時建築使用，要求經目的事業主管機關核准。圖面符合位置、面積或停車等個別要求，並非主管機關已完成核准；土地權利人同意和專業簽證也分屬不同文件或責任。",
+    "explanation": "地方標準第11條對公共設施保留地申請臨時建築使用，要求經目的事業主管機關核准。圖面符合位置、面積或停車等個別要求，並非主管機關已完成核准；土地權利人同意和專業簽證也分屬不同文件或責任。",
+    "optionExplanations": [
+      "私法同意不改變公法核准要求。",
+      "核准不是使用結束後備查。",
+      "專業簽證不等同行政核准。",
+      "正確：仍保留目的事業主管機關的核准程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市都市計畫公共設施保留地臨時建築使用標準；100年4月27日府授法規字第1000073186號令發布；依第12條和地方制度法第32條，100年4月29日發生效力。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市計畫公共設施保留地臨時建築使用標準第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000599"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4355",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4355,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "鋁木複合帷幕牆豎梃由室內木件、室外鋁件及機械接合組合。若報告說兩種材料均存在於同一橫剖面，何者尚未確立？",
+    "options": [
+      "豎梃橫剖面含有木材",
+      "兩材已完全共同抗彎",
+      "可以分別標記鋁木所在部位",
+      "豎梃橫剖面含有鋁材"
+    ],
+    "answer": 1,
+    "solution": "同一橫剖面使用兩種材料只說明構造組成，未證明界面可傳遞多少縱向力，也未證明兩者沒有相對滑移。完全共同作用須由接合特性和整體彎曲反應支持，不能從材料清單直接得出。",
+    "explanation": "同一橫剖面使用兩種材料只說明構造組成，未證明界面可傳遞多少縱向力，也未證明兩者沒有相對滑移。完全共同作用須由接合特性和整體彎曲反應支持，不能從材料清單直接得出。",
+    "optionExplanations": [
+      "題目已指明有木件",
+      "正確：共同作用須有相容及傳力證據",
+      "兩材位置可以依剖面標記",
+      "題目已指明有鋁件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4356",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4356,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "在同一款鋁木豎梃截面中，木件沿厚度方向佔比較大，但鋁件具有不同的彈性性質。要判斷關於室外方向彎曲的整體反應，哪些資料最有必要？",
+    "options": [
+      "兩材的外露顏色與室內用途",
+      "各材重量合計與包裝箱尺寸",
+      "鋁材表面完成顏色及出廠日期",
+      "材料、位置及接合傳力"
+    ],
+    "answer": 3,
+    "solution": "彎曲反應取決於各部分的彈性性質、在截面的位置及界面能否共同變形。即使某材體積占較多，也可能離中性軸較近或彈性性質不同，不能只以材量或外表推定抗彎貢獻。",
+    "explanation": "彎曲反應取決於各部分的彈性性質、在截面的位置及界面能否共同變形。即使某材體積占較多，也可能離中性軸較近或彈性性質不同，不能只以材量或外表推定抗彎貢獻。",
+    "optionExplanations": [
+      "不給機械參數",
+      "重量未交代位置與相容性",
+      "完成面不是彎曲模型",
+      "正確：涵蓋幾何、材料與界面作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4357",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4357,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "鋁木帷幕豎梃受同一大小的力，但甲試驗沿面板進深方向施力，乙沿立面平面施力。只看豎梃跨度完全一樣，可否把位移圖直接疊成同一方向結果？",
+    "options": [
+      "不可，兩種載向可能激發不同截面彎曲反應",
+      "可以，相同跨度足以確定兩者方向等效",
+      "可以，只要兩組都用毫米表示位移",
+      "不可，所以乙試驗的每個位移讀數必為零"
+    ],
+    "answer": 0,
+    "solution": "豎梃的複合橫剖面在兩個方向上的面積分布、木材性質及接合布置可以不同。跨度一致只控制一項幾何量，不能把面外及面內位移當成同一反應；比較時應分別註明載入方向。",
+    "explanation": "豎梃的複合橫剖面在兩個方向上的面積分布、木材性質及接合布置可以不同。跨度一致只控制一項幾何量，不能把面外及面內位移當成同一反應；比較時應分別註明載入方向。",
+    "optionExplanations": [
+      "正確：檢查正交方向截面差異",
+      "跨度不足以決定彎曲方向反應",
+      "相同單位不是相同分量",
+      "資料不足不能推為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4358",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4358,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "帷幕豎梃剖面另有僅作收邊的鋁蓋板。試驗前圖說把鋁蓋板標入材料總面積；分析欲將其算入共同抗彎截面。還應先確認什麼？",
+    "options": [
+      "只要剖面包含它，就不須檢查其接合",
+      "蓋板是否與主要鋁材表面顏色一致",
+      "蓋板能否經接點傳遞縱向力",
+      "室內是否能從同一位置看到蓋板"
+    ],
+    "answer": 2,
+    "solution": "材料畫入同一剖面不必然表示能和主構件共同承受軸向伸縮。若蓋板只負責完成面或可相對滑動，不能因有面積就計入共同抗彎；應依實際接合和受力性質確定分析範圍。",
+    "explanation": "材料畫入同一剖面不必然表示能和主構件共同承受軸向伸縮。若蓋板只負責完成面或可相對滑動，不能因有面積就計入共同抗彎；應依實際接合和受力性質確定分析範圍。",
+    "optionExplanations": [
+      "剖面圖形不能替代接合資訊",
+      "相同顏色不提供傳力",
+      "正確：是否參與取決於傳力與相容",
+      "可見性不是承彎條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4359",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4359,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "假想鋁木豎梃的同向變形為三毫米時，未連結的木與鋁單件反力分別一點八及二點二千牛頓，完整件反力五千牛頓。同位移定義下，完整件比兩單件反力和高百分之幾？",
+    "options": [
+      "百分之二十",
+      "百分之五十",
+      "百分之一百二十五",
+      "百分之二十五"
+    ],
+    "answer": 3,
+    "solution": "依題設，基準是兩單件的反力總和四千牛頓，不是完整件本身。完整件多一千牛頓，以基準分母計算為百分之二十五。這是相對指標，不足以單獨證明連接在所有荷載級均完全相容。",
+    "explanation": "依題設，基準是兩單件的反力總和四千牛頓，不是完整件本身。完整件多一千牛頓，以基準分母計算為百分之二十五。這是相對指標，不足以單獨證明連接在所有荷載級均完全相容。",
+    "optionExplanations": [
+      "用完整件作分母",
+      "基準不能只選一種單件",
+      "百分之一百二十五是完整比例不是增幅",
+      "正確：一除以四即為四分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4360",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4360,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "若兩複合豎梃只調換鋁件在面外剖面上的偏心方向、木件配置不變，同時試驗用相同位置夾具量出位移，何者最重要？",
+    "options": [
+      "直接用相同夾具證明兩組偏心都為零",
+      "把木件設在原位便可消除兩截面的一切差異",
+      "先將兩件的位移都改成相同零點即可排除偏心",
+      "檢查夾具施力線與兩個截面參考線相對關係"
+    ],
+    "answer": 3,
+    "solution": "改變鋁件位置可能改變截面質心或作用參考線。夾具在試驗室位置相同不代表與兩個試件的有效作用線偏距相同；需要從截面及實際接觸定位比對，不能用數值調零消掉幾何差。",
+    "explanation": "改變鋁件位置可能改變截面質心或作用參考線。夾具在試驗室位置相同不代表與兩個試件的有效作用線偏距相同；需要從截面及實際接觸定位比對，不能用數值調零消掉幾何差。",
+    "optionExplanations": [
+      "夾具位置相同不保證偏心相同",
+      "鋁材仍改變截面分布",
+      "改零點不能改施力幾何",
+      "正確：對照實際載荷作用線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4361",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4361,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "比較鋁木豎梃室外向推與室內向推的曲線，若要分辨有無反向受力差，哪種資料記錄合適？",
+    "options": [
+      "把兩方向反力一律改成正值後不標方向",
+      "分方向保存力位移曲線，並註記試驗順序",
+      "只將兩方向位移取平均並省略原始曲線",
+      "完全不記方向，改用兩材各自重量說明"
+    ],
+    "answer": 1,
+    "solution": "對於不對稱的複合截面，正反向可能各自對應不同位置的受拉、受壓與界面反應。將方向與歷程保留下來，才能區別反向差異及先前載入的影響；只有平均值會遺失這些資訊。",
+    "explanation": "對於不對稱的複合截面，正反向可能各自對應不同位置的受拉、受壓與界面反應。將方向與歷程保留下來，才能區別反向差異及先前載入的影響；只有平均值會遺失這些資訊。",
+    "optionExplanations": [
+      "將正負合併會失去對應",
+      "正確：方向與先後皆可追蹤",
+      "平均會隱藏方向差",
+      "重量與載向標記不互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4362",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4362,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜複合剖面及載入方向",
+    "question": "鋁木帷幕牆實驗的「木材對鋁材滑移」保持相同基準，但報告中全體豎梃中央撓度改成從兩端支座的實時位置起算。哪個說法恰當？",
+    "options": [
+      "兩數相等即可證明完全共同作用",
+      "兩者都用毫米所以必是同一位移",
+      "更動中央撓度基準便自動更動所有界面滑移",
+      "兩種讀值有不同的參考範圍，須分清再比較"
+    ],
+    "answer": 3,
+    "solution": "局部鋁木滑移以兩個構件交界附近的量測點為基準，而中央撓度是長跨的相對變形。即使單位一致，調整其中一項的參照範圍不會改寫另一個量；也不能用兩量數值相等推斷完全相容。",
+    "explanation": "局部鋁木滑移以兩個構件交界附近的量測點為基準，而中央撓度是長跨的相對變形。即使單位一致，調整其中一項的參照範圍不會改寫另一個量；也不能用兩量數值相等推斷完全相容。",
+    "optionExplanations": [
+      "完全共同作用須查局部相對位移",
+      "同單位不保證同一定義",
+      "兩者不是同一組測點",
+      "正確：分開全跨及界面參照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4363",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4363,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "同一帷幕牆鋁木豎梃需區分兩個試驗：一個測獨立接合試片的縱向力滑移，另一個測整根構件的彎曲。哪個比較合理？",
+    "options": [
+      "只憑任一試驗即可直接得到兩材逐點應力",
+      "整根彎曲曲線只含界面而與截面無關",
+      "試片測界面，整根測整體彎曲",
+      "接合試片的位移可直接代作整根跨中撓度"
+    ],
+    "answer": 2,
+    "solution": "局部試片和整根構件反映的尺度不同。接合試片便於量連接中的力與滑移，整根彎曲還同時受到全跨、材料及截面分布影響。兩者可互相補充，卻不能簡單交換量測結果。",
+    "explanation": "局部試片和整根構件反映的尺度不同。接合試片便於量連接中的力與滑移，整根彎曲還同時受到全跨、材料及截面分布影響。兩者可互相補充，卻不能簡單交換量測結果。",
+    "optionExplanations": [
+      "應力場尚需模型及額外量測",
+      "忽略彎曲中的多項影響",
+      "正確：分開界面辨識和構件驗證",
+      "局部位移和跨中撓度不是同一量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4364",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4364,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "鋁木試片上的接合設計各有兩道接觸線。觀測只有其中一條線的鋁對木相對位移，卻想宣布所有接觸線完全無滑移。主要缺失是什麼？",
+    "options": [
+      "未量到其他接觸線的滑移",
+      "未把現有讀值換成英制後再作結論",
+      "沒列出外露鋁材色澤和木板外觀",
+      "沒把現有滑移乘構件名義長度"
+    ],
+    "answer": 0,
+    "solution": "界面相對位移具方向與空間位置，單一接觸線的資料不代表其他線及其他高度。若要論證整個界面的相容性，需要相應位置的獨立量測或可驗證的傳力模型，不可直接外推。",
+    "explanation": "界面相對位移具方向與空間位置，單一接觸線的資料不代表其他線及其他高度。若要論證整個界面的相容性，需要相應位置的獨立量測或可驗證的傳力模型，不可直接外推。",
+    "optionExplanations": [
+      "正確：需要空間覆蓋及對應測點",
+      "單位換算不產生新資料",
+      "外觀無法補足滑移觀測",
+      "乘長度不會增加觀測位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4365",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4365,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "假想鋁木接合的單片試驗，沿豎梃方向施力；兩接合相同滑移時，其反力分別三及五千牛頓。全體接合總反力若另由儀器記錄為八千牛頓，可由此單點確認什麼？",
+    "options": [
+      "此點總力與兩分力相符",
+      "兩個接合已達完全無滑移的條件",
+      "全試驗程的兩條局部剛度曲線都完全相同",
+      "這兩個接合在任何荷載時各有同一半反力"
+    ],
+    "answer": 0,
+    "solution": "同一狀態下兩量得分力的和與總力相符，可作為該點的力平衡檢查。單點沒有給不同位移條件下的曲線，也不能由力守恆直接推定局部接合是否完全相容或剛度相同。",
+    "explanation": "同一狀態下兩量得分力的和與總力相符，可作為該點的力平衡檢查。單點沒有給不同位移條件下的曲線，也不能由力守恆直接推定局部接合是否完全相容或剛度相同。",
+    "optionExplanations": [
+      "正確：三加五與八相同",
+      "符合力平衡不代表無滑移",
+      "缺少不同位移的資料",
+      "這一點已顯示負擔不等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4366",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4366,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "鋁木接合試片的荷載上升時滑移不大，但一定荷載下放置一段時間後滑移繼續變動。若要辨識是木材局部變形或裝置位移漂移，下一步宜做何事？",
+    "options": [
+      "把所有隨時間位移一律歸成木材潛變",
+      "以荷載水平一致便直接宣布儀器無漂移",
+      "同時保存接合局部位移及獨立裝置參考訊號",
+      "只以作動器位移與當天室溫代替局部位移"
+    ],
+    "answer": 2,
+    "solution": "所見的滑移變化可能包含試體變形，也可能混入量測裝置參考位置的變動。同步讀取局部接合與可靠的獨立參考線，可核對各自的時間歷程，避免只由一條曲線唯一判斷物理原因。",
+    "explanation": "所見的滑移變化可能包含試體變形，也可能混入量測裝置參考位置的變動。同步讀取局部接合與可靠的獨立參考線，可核對各自的時間歷程，避免只由一條曲線唯一判斷物理原因。",
+    "optionExplanations": [
+      "尚有未排除的儀器原因",
+      "力沒有變不排除位移零點漂移",
+      "正確：可辨別試體與參考裝置的差異",
+      "不能直接分離量測邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4367",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4367,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "獨立接合試片比較兩種鋁木連接，試片較短且施力沿豎梃長向。為何不能用它單獨確認豎梃對反向面外載入的全長撓度？",
+    "options": [
+      "試片短所以只能量出材料顏色差異",
+      "只要試片能傳縱向力就可忽略整根豎梃",
+      "試片沒包含完整跨度、載向和支承變形",
+      "試片有兩個材料即可自動具同一彎矩分布"
+    ],
+    "answer": 2,
+    "solution": "局部連接試驗可以量到連接中的傳力與相對變形，卻沒有呈現全長彎曲的受力路徑及跨距。完整豎梃的反向面外撓度還受截面及支承影響，應另以全長試驗或驗證模型評估。",
+    "explanation": "局部連接試驗可以量到連接中的傳力與相對變形，卻沒有呈現全長彎曲的受力路徑及跨距。完整豎梃的反向面外撓度還受截面及支承影響，應另以全長試驗或驗證模型評估。",
+    "optionExplanations": [
+      "短試片仍可提供接合力學資料",
+      "傳力能力無法取代整體反應",
+      "正確：尺度、載向及邊界不同",
+      "材料構成不足以指定彎矩分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4368",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4368,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "兩不同鋁木豎梃接合的力滑移曲線，在零點三毫米時讀值三及兩千牛頓，但一點二毫米時分別為六及八千牛頓。要描述同滑移的反力排序，哪項成立？",
+    "options": [
+      "乙在所列所有滑移都較高",
+      "甲在所列所有滑移都較高",
+      "低滑移甲較高，高滑移乙較高",
+      "兩曲線所列所有點反力皆相同"
+    ],
+    "answer": 2,
+    "solution": "在同一滑移值內做兩試片的對照，而不是把不同滑移位置交叉相比。較低的滑移位置，甲高於乙；較高的滑移位置，乙又高於甲。資料只有兩處，不能用某一點的大小推所有位移。",
+    "explanation": "在同一滑移值內做兩試片的對照，而不是把不同滑移位置交叉相比。較低的滑移位置，甲高於乙；較高的滑移位置，乙又高於甲。資料只有兩處，不能用某一點的大小推所有位移。",
+    "optionExplanations": [
+      "低位移是甲較高",
+      "高位移是乙較高",
+      "正確：排序確實隨位移區段反轉",
+      "兩組數值均不相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4369",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4369,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "全長豎梃的局部接合試片試驗，在兩個對向裝置中，一組量測的單調最大位移大於另一組，但停止條件分別是儀器達行程上限與試件反力下降。關於試片變形能力，何者較妥？",
+    "options": [
+      "終止位移較大者一定有較大的材料變形能耐",
+      "儀器停止可直接視為試件失去承載",
+      "兩條曲線都應把末點稱為同一材料極限",
+      "先區分停止原因，不靠末點排序"
+    ],
+    "answer": 3,
+    "solution": "實驗末點可能由儀器限制而非試件反應決定。若兩組終止條件不同，末點不具同樣物理意義，應分開標註資料截斷及真正受力狀態，再在相容的範圍或判準下討論。",
+    "explanation": "實驗末點可能由儀器限制而非試件反應決定。若兩組終止條件不同，末點不具同樣物理意義，應分開標註資料截斷及真正受力狀態，再在相容的範圍或判準下討論。",
+    "optionExplanations": [
+      "兩末點物理意義不同",
+      "裝置行程不等於試件反應下降",
+      "沒有統一的材料基準",
+      "正確：先確認觀測截斷和能力指標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4370",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4370,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜接合試片與局部傳力",
+    "question": "鋁木豎梃上木材和鋁材在同站位量得等量縱向應變。如想估算此兩區總縱向力，還須知道何者？",
+    "options": [
+      "只取木材方向與軸線一致的資訊即可",
+      "材料本構、面積及應變代表性",
+      "只要知道此站是跨中就能算出力",
+      "只需同一應變值就能直接換成合力"
+    ],
+    "answer": 1,
+    "solution": "應變為無因次變形量，即使兩材料應變一致，也不能假定兩者應力相同。估算兩區力需將相應應變依各材料的有效性質轉成應力，並依面積分布加總；局部讀值仍須有足夠代表性。",
+    "explanation": "應變為無因次變形量，即使兩材料應變一致，也不能假定兩者應力相同。估算兩區力需將相應應變依各材料的有效性質轉成應力，並依面積分布加總；局部讀值仍須有足夠代表性。",
+    "optionExplanations": [
+      "只記方向不足以得材料模數及面積",
+      "正確：材料不同須另外轉成應力與力",
+      "幾何站位不給各材應力",
+      "應變沒有力的量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4371",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4371,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "同一研究先做不同鋁木接合試片，再做豎梃四點彎曲。下列何者是四點試驗可直接報告且不是單一接合試片的結果？",
+    "options": [
+      "整根豎梃指定測點的實測撓度",
+      "未受力裝飾件全部位置的界面反力",
+      "不同製造批次木料的含水長期變化",
+      "接合片材料單軸彈性模數的真值"
+    ],
+    "answer": 0,
+    "solution": "整根構件彎曲可以量到外加力及指定跨內位置的位移，因而描述足尺豎梃在試驗邊界的全跨反應。它並不單獨給出局部接合材料性質或與試驗無關的長期含水歷程。",
+    "explanation": "整根構件彎曲可以量到外加力及指定跨內位置的位移，因而描述足尺豎梃在試驗邊界的全跨反應。它並不單獨給出局部接合材料性質或與試驗無關的長期含水歷程。",
+    "optionExplanations": [
+      "正確：全跨位移屬整根試驗觀測",
+      "沒有對應裝飾位置量測",
+      "試驗目標不是長期含水變化",
+      "模數需材料試驗或核對模型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4372",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4372,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "鋁木豎梃在四點彎曲中央等彎矩區的跨中量得鋁件和木件沿梁軸的應變。研究者需追蹤它們的相對縱向位移，為何還應設跨界面滑移計？",
+    "options": [
+      "符合彎矩區設置即排除任何相對運動",
+      "只要兩材伸縮同向，局部滑移必為零",
+      "任何應變計都可直接給出兩材相對位移",
+      "應變差不是界面位移差"
+    ],
+    "answer": 3,
+    "solution": "應變描述某一標距內的相對伸縮比，而界面滑移描述兩材指定點之間的相對移動。即使量到相同或不同應變，也還需要位移參考及相容性資訊；跨界面滑移計可直接補充。",
+    "explanation": "應變描述某一標距內的相對伸縮比，而界面滑移描述兩材指定點之間的相對移動。即使量到相同或不同應變，也還需要位移參考及相容性資訊；跨界面滑移計可直接補充。",
+    "optionExplanations": [
+      "等彎矩不消除全部界面滑移",
+      "同向不等於同量",
+      "單一應變片沒有兩材相對參考",
+      "正確：區分局部伸縮比與相對運動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4373",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4373,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "假想鋁木豎梃在兩個加載方向的支座間實測跨中位移分別為向室外二毫米與向室內二點五毫米；各為同等大小荷載所致。將室外定為正，兩個終點之間的位移跨度是多少？",
+    "options": [
+      "四點五毫米",
+      "二點五毫米",
+      "零點五毫米",
+      "二點二五毫米"
+    ],
+    "answer": 0,
+    "solution": "先寫帶號坐標，向室外是正二毫米，向室內是負二點五毫米。兩終點間的距離是正值扣掉負值，等於四點五毫米；若討論的是兩個變形幅度的差，才比較其絕對值而得到另一個結果。",
+    "explanation": "先寫帶號坐標，向室外是正二毫米，向室內是負二點五毫米。兩終點間的距離是正值扣掉負值，等於四點五毫米；若討論的是兩個變形幅度的差，才比較其絕對值而得到另一個結果。",
+    "optionExplanations": [
+      "正確：正二減負二點五",
+      "只採室內向幅值",
+      "只求兩幅度的差",
+      "取兩幅度的算術平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4374",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4374,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "四點彎曲測試的兩個加載頭，一組具有相同的接觸墊片，另一組將其中一個頭改成狹窄線接觸。若研究想比較豎梃室外與室內方向，這種操作有何缺點？",
+    "options": [
+      "只要總力相同就不會帶入其他差異",
+      "接觸方式不同使實驗一定無法量到整體位移",
+      "把載向效應和局部接觸差異混在一起",
+      "兩頭接觸不同只改變試件顏色"
+    ],
+    "answer": 2,
+    "solution": "加載頭的接觸範圍可影響局部變形及力的進入方式。若反向載入同時還改了接觸，曲線差異便不能只歸給載向。比較前應採一致或明確可換算的加載邊界，並保留裝置資訊。",
+    "explanation": "加載頭的接觸範圍可影響局部變形及力的進入方式。若反向載入同時還改了接觸，曲線差異便不能只歸給載向。比較前應採一致或明確可換算的加載邊界，並保留裝置資訊。",
+    "optionExplanations": [
+      "合力不包含局部分布",
+      "仍可量測但解讀範圍改變",
+      "正確：改動了兩項變因",
+      "接觸面對力學反應有影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4375",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4375,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "一支鋁木豎梃做對稱四點彎曲，兩個外側支座旁也有位移計。跨中位移以實驗桌為基準，兩支座若一起沉降，應怎麼比較真正的跨中相對撓度？",
+    "options": [
+      "從跨中讀值扣除支座基準線的跨中平移",
+      "取施力頭位移代替跨中，略過支座變動",
+      "跨中讀值保持不變，因支座也受到豎梃的力",
+      "把兩支座讀值相加，直接當作跨中撓度"
+    ],
+    "answer": 0,
+    "solution": "撓度應相對於構件兩支點的連線定義，不能把支承裝置的共同沉降全部歸給豎梃。用相同座標的支座讀數建立基準線，在跨中扣除其位移後，才可比較材料及接合所反映的撓曲反應。",
+    "explanation": "撓度應相對於構件兩支點的連線定義，不能把支承裝置的共同沉降全部歸給豎梃。用相同座標的支座讀數建立基準線，在跨中扣除其位移後，才可比較材料及接合所反映的撓曲反應。",
+    "optionExplanations": [
+      "正確：保留量測相對於支座的幾何定義。",
+      "施力頭也可能受裝置或不同測點影響。",
+      "絕對讀值含裝置移動，無法直接當構件撓度。",
+      "兩支座相加不等於其連線在跨中的移動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4376",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4376,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "教學四點彎曲中，兩施力頭之間同一截面的鋁材拉力估為六千牛頓、木材拉力估為九千牛頓，題設忽略其餘縱向力且截面無外加軸力。壓區合力應為何？",
+    "options": [
+      "三千牛頓，抵銷兩拉力彼此的差",
+      "十五千牛頓，與兩拉力總和反向",
+      "九千牛頓，只與木材拉力配對",
+      "零，因測試裝置未施加縱向外力"
+    ],
+    "answer": 1,
+    "solution": "截面無外加軸力表示內部縱向合力總和應為零，不代表各個分材的內力都等於零。兩個拉力同向，先將其相加；因此壓區合力應取相同大小及相反方向，才能滿足截面軸向平衡。",
+    "explanation": "截面無外加軸力表示內部縱向合力總和應為零，不代表各個分材的內力都等於零。兩個拉力同向，先將其相加；因此壓區合力應取相同大小及相反方向，才能滿足截面軸向平衡。",
+    "optionExplanations": [
+      "兩種拉力不是反向",
+      "正確：六加九後由壓力抵銷",
+      "漏算鋁材拉力",
+      "無外軸力不等於內部分力零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4377",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4377,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "豎梃模型依整根試驗調整接合滑移剛度後，可吻合跨中曲線。若還有未用於調整的另一個加載方向試驗，較好的驗證安排是什麼？",
+    "options": [
+      "只保留原曲線的圖形不再比對任何資料",
+      "固定模型，再預測未用的載向",
+      "取兩條試驗曲線最大值平均並認定模型正確",
+      "用另一方向重新調參再稱為完全獨立驗證"
+    ],
+    "answer": 1,
+    "solution": "獨立比較要讓保留的量測不參與此次參數調整。可先固定原先參數，再預測另一載向的變形和力曲線。若把保留資料也用來調整，就只能另承認為重新校正，須再找資料驗證。",
+    "explanation": "獨立比較要讓保留的量測不參與此次參數調整。可先固定原先參數，再預測另一載向的變形和力曲線。若把保留資料也用來調整，就只能另承認為重新校正，須再找資料驗證。",
+    "optionExplanations": [
+      "原試驗核對不是外部驗證",
+      "正確：保留資料未參與參數擬合",
+      "峰值平均不驗證曲線",
+      "重新調參破壞其獨立性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4378",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4378,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "鋁木複合帷幕牆豎梃｜全長彎曲與驗證範圍",
+    "question": "本項鋁木豎梃研究證實某些試件的受彎表現，但建築外殼還要看熱與防水。哪一類說法符合試驗資料邊界？",
+    "options": [
+      "四點載入峰值能確定任何風雨下的外牆密封",
+      "僅依彎曲結果可論述試件機械反應，其他性能需對應證據",
+      "鋁木都存在可替代整組外牆熱傳量測",
+      "彎曲合格即可確認所有水密項目也合格"
+    ],
+    "answer": 1,
+    "solution": "載重位移曲線主要提供機械反應的資訊，並非熱流或水密觀測。即使多用途構件同時考量結構與環境需求，也要使用適合的試驗或資料分開驗證，避免將一項表現的證據套到其他性能。",
+    "explanation": "載重位移曲線主要提供機械反應的資訊，並非熱流或水密觀測。即使多用途構件同時考量結構與環境需求，也要使用適合的試驗或資料分開驗證，避免將一項表現的證據套到其他性能。",
+    "optionExplanations": [
+      "機械峰值不描述風雨密封",
+      "正確：按證據所量的性能分開論述",
+      "材料組成不是熱流實測",
+      "水密不由彎曲曲線得出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jiao 等：鋁木複合豎梃接合試片與四點彎曲試驗，Griffith University 作者稿",
+        "url": "https://research-repository.griffith.edu.au/bitstreams/c1ea7145-def0-4303-a04e-6321d932d70d/download"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
