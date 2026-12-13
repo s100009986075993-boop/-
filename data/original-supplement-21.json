@@ -3722,5 +3722,3789 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4384",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4384,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：名義高度與範圍",
+    "question": "IKEA 日本 METOD 505.560.68 腳座產品名義 8 公分。查對廠圖實際可調區間時，哪份紀錄正確？",
+    "options": [
+      "八至十一公分",
+      "七點五至九點五公分",
+      "八至九點五公分",
+      "七點五至八點五公分"
+    ],
+    "answer": 1,
+    "solution": "產品名稱的八公分是名義尺寸，不是調整的上下端點。該貨號產品頁將最低與最高分列為七點五和九點五公分，檢核完成位置要讀兩個端點，而非把名義值當成最低或假設調整量必然對稱。設計尚需另核對選定底飾板，不能只以腳座行程推定適用。",
+    "explanation": "產品名稱的八公分是名義尺寸，不是調整的上下端點。該貨號產品頁將最低與最高分列為七點五和九點五公分，檢核完成位置要讀兩個端點，而非把名義值當成最低或假設調整量必然對稱。設計尚需另核對選定底飾板，不能只以腳座行程推定適用。",
+    "optionExplanations": [
+      "兩個端點都未依該貨號",
+      "正確：完整引用兩個原廠端點",
+      "把名義八公分當作最低端",
+      "最高值少了一公分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 505.560.68 腳座技術表",
+        "url": "https://www.ikea.com/jp/en/p/metod-leg-for-cabinet-50556068/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4385",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4385,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：水平面行程驗算",
+    "question": "METOD 505.560.68 樣櫃水平底面的左角距完成地板 9.2 公分。右角地板比左角高 1.8 公分。只按原廠腳座高度區間，右側會怎樣？",
+    "options": [
+      "要求十一公分，低於最大值一點五",
+      "要求九點二公分，兩邊都維持原長",
+      "要求七點四公分，高於最小值零點一",
+      "要求七點四公分，低於最小值零點一"
+    ],
+    "answer": 3,
+    "solution": "櫃底水平表示兩腳頂端同高，右側地面較高則右腳需要較短，九點二扣一點八為七點四公分。原廠最低為七點五公分，故僅就腳座範圍已少零點一可縮量。這是量測紀錄的高程差，不能反過來延長高處，也不評估是否可用其他構造墊補。",
+    "explanation": "櫃底水平表示兩腳頂端同高，右側地面較高則右腳需要較短，九點二扣一點八為七點四公分。原廠最低為七點五公分，故僅就腳座範圍已少零點一可縮量。這是量測紀錄的高程差，不能反過來延長高處，也不評估是否可用其他構造墊補。",
+    "optionExplanations": [
+      "以錯誤方向加了地坪高差",
+      "同長腳配不同地面不能保持櫃底水平",
+      "尺寸算對但大小關係錯誤",
+      "正確：高地側要較短且短於最低允許值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 505.560.68 腳座技術表",
+        "url": "https://www.ikea.com/jp/en/p/metod-leg-for-cabinet-50556068/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4386",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4386,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：採購包裝取整",
+    "question": "IKEA METOD 505.560.68 工程依核定配置需 17 支，原廠日本頁每包 2 支。不接受拆包採購，最少幾包且多幾支？",
+    "options": [
+      "八包，少一支",
+      "九包，多一支",
+      "十包，多三支",
+      "九包，多兩支"
+    ],
+    "answer": 1,
+    "solution": "按清冊確認此貨號是兩支一包，十七支除以二向上取整為九包，因此取得十八支，足數後多一支。少一包不能滿足核定數量，多買一包也不是最低採購方案。這是包裝單位算量，既不改變現場已核定數量，也不適用每箱支數不同的區域貨號。",
+    "explanation": "按清冊確認此貨號是兩支一包，十七支除以二向上取整為九包，因此取得十八支，足數後多一支。少一包不能滿足核定數量，多買一包也不是最低採購方案。這是包裝單位算量，既不改變現場已核定數量，也不適用每箱支數不同的區域貨號。",
+    "optionExplanations": [
+      "買八包只有十六支",
+      "正確：九包十八支，滿足且多一支",
+      "十包雖足量但不是所求最少",
+      "九包十八支並非多兩支"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 505.560.68 腳座技術表",
+        "url": "https://www.ikea.com/jp/en/p/metod-leg-for-cabinet-50556068/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4387",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4387,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：底飾板配件分供",
+    "question": "採購 VEDHAMN 305.051.88 底飾板配 SEKTION 腳座。供應商把固定底飾板的原廠安裝五金列為底飾板包內必有。按該板產品資訊如何更正？",
+    "options": [
+      "其安裝五金全部隨 VEDHAMN 板供應",
+      "其安裝五金應改用抽屜的兩條滑軌",
+      "其安裝五金只隨檯面供應",
+      "其安裝五金隨 SEKTION 腳座供應"
+    ],
+    "answer": 3,
+    "solution": "原廠在底飾板頁特別指出，安裝這塊底飾板時需要的五金隨 SEKTION 腳座供應。色飾板、支撐腳與底板固定件在點收時可能分在不同包內，不能因板件用來遮腳就把固定五金列成板箱漏件。應從核定配套清冊查腳座的聯合供貨。",
+    "explanation": "原廠在底飾板頁特別指出，安裝這塊底飾板時需要的五金隨 SEKTION 腳座供應。色飾板、支撐腳與底板固定件在點收時可能分在不同包內，不能因板件用來遮腳就把固定五金列成板箱漏件。應從核定配套清冊查腳座的聯合供貨。",
+    "optionExplanations": [
+      "原廠不把這組五金列為板箱隨附",
+      "抽屜滑軌不能代替飾板扣合件",
+      "腳座飾板安裝和檯面供應無關",
+      "正確：正確列到腳座隨箱配件的來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA VEDHAMN 305.051.88 底飾板配件",
+        "url": "https://www.ikea.com/us/en/p/vedhamn-toekick-oak-effect-30505188/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4388",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4388,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：兩貨號可調域判別",
+    "question": "僅比較 IKEA 美國 CAPITA 602.635.74 與 SEKTION 905.560.71 原廠英制高度範圍，不視為互相替代。樣板所需腳高 5 英吋，哪項對高度正確？",
+    "options": [
+      "SEKTION 在域內，CAPITA 超過上界",
+      "兩款上界均低於五英吋",
+      "兩款名義相近，所以高度都通過",
+      "CAPITA 在域內，SEKTION 超過上界"
+    ],
+    "answer": 0,
+    "solution": "CAPITA 雖標名義四又二分之一英吋，其原廠產品表列可調四又八分之三至四又四分之三；五英吋已超出。SEKTION 此貨號列三又二分之一到五又八分之一，五位於其中。這只是按英制高度初核，不表示腳座固定或踢腳飾板介面可以交叉通用。",
+    "explanation": "CAPITA 雖標名義四又二分之一英吋，其原廠產品表列可調四又八分之三至四又四分之三；五英吋已超出。SEKTION 此貨號列三又二分之一到五又八分之一，五位於其中。這只是按英制高度初核，不表示腳座固定或踢腳飾板介面可以交叉通用。",
+    "optionExplanations": [
+      "正確：僅 SEKTION 上界可包住五英吋",
+      "SEKTION 公布之上界高於五",
+      "名義值相近和行程上限是兩回事",
+      "把上界與款式對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA CAPITA 602.635.74 裝飾腳",
+        "url": "https://www.ikea.com/us/en/p/capita-leg-stainless-steel-60263574/"
+      },
+      {
+        "title": "IKEA SEKTION 905.560.71 調整腳",
+        "url": "https://www.ikea.com/us/en/p/sektion-leg-for-cabinet-90556071/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4389",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4389,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：外露腳與底飾板外觀",
+    "question": "IKEA METOD 樣櫃立面經業主變更，確定不做底部遮板並希望腳座外露成為裝飾。按 IKEA Netherlands 的搭配說明，五金清冊如何註記較合理？",
+    "options": [
+      "沿用只為遮住腳所設的飾板且必須封滿",
+      "改審作可外露的裝飾腳，明列不做底飾板",
+      "完全取消腳座，外露即表示不需任何支撐",
+      "將腳座改列為美觀抽屜把手，不再查腳樣"
+    ],
+    "answer": 1,
+    "solution": "原廠在配腳說明區分用底飾板遮住腳架，或在沒有底飾板時選擇裝飾腳，使成品有可見外觀。取消遮板是裝修立面決定，不是取消櫃體原應有的支承。應依改後設計明辨配件與表面，並保留該櫃完整組裝規格與其他查驗項目。",
+    "explanation": "原廠在配腳說明區分用底飾板遮住腳架，或在沒有底飾板時選擇裝飾腳，使成品有可見外觀。取消遮板是裝修立面決定，不是取消櫃體原應有的支承。應依改後設計明辨配件與表面，並保留該櫃完整組裝規格與其他查驗項目。",
+    "optionExplanations": [
+      "題設已改為不做底飾板",
+      "正確：符合原廠提出的無飾板外露替代構成",
+      "把外觀變更誤當支承可取消",
+      "把承接櫃體的腳與拉手混同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 配腳與底飾板官方說明",
+        "url": "https://www.ikea.com/nl/en/customer-service/knowledge/articles/f5b1e698-1b8b-403c-gf9e-2294cf419252.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4390",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4390,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：掛櫃條件下不硬套腳數",
+    "question": "IKEA METOD 整套清單裡，某款壁面固定方式已按該型號核定；驗收人員一律以每櫃四支判斷少料。原廠 Netherlands 說明支持哪項檢查？",
+    "options": [
+      "以成品寬除腳座名義高度當支數",
+      "每櫃一律四支，無需看壁面固定",
+      "依相應組裝圖逐櫃查腳數，不預設全為四支",
+      "每櫃一律兩支，剩餘支數均是贈品"
+    ],
+    "answer": 2,
+    "solution": "原廠指出依相應組裝方式不一定每櫃都需要四支，櫃體與牆的固定方式會影響其配置。採購入料量應由核定型號及其各腳點詳圖統計，不把一般外觀上看得到的腳數當規則。不能因此任意少裝，也不應靠一項立面尺寸計算實際裝配支數。",
+    "explanation": "原廠指出依相應組裝方式不一定每櫃都需要四支，櫃體與牆的固定方式會影響其配置。採購入料量應由核定型號及其各腳點詳圖統計，不把一般外觀上看得到的腳數當規則。不能因此任意少裝，也不應靠一項立面尺寸計算實際裝配支數。",
+    "optionExplanations": [
+      "高度和幅寬不會給出原廠裝配支數",
+      "無視原廠已說有不同裝配",
+      "正確：以型號圖和明定條件作點料標準",
+      "又改成另一個未經核定的固定支數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 配腳與底飾板官方說明",
+        "url": "https://www.ikea.com/nl/en/customer-service/knowledge/articles/f5b1e698-1b8b-403c-gf9e-2294cf419252.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4391",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4391,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：臨界域的不同型號",
+    "question": "Häfele AXILO 78 的 637.76.351 公布高程範圍 53–80 毫米，637.76.352 為 70–100 毫米。核定模型需要一支 68 毫米和另一支 86 毫米。何者符合單一腳座區間？",
+    "options": [
+      "六十八和八十六均使用 352",
+      "六十八和八十六均使用 351",
+      "六十八用 352，八十六用 351",
+      "六十八用 351，八十六用 352"
+    ],
+    "answer": 3,
+    "solution": "兩款的區間在七十至八十毫米有重疊，不能因為同一工具或系列就套同一個高度。六十八在五十三至八十之內，八十六在七十至一百之內，各選一相符貨號。本題只針對腳座名義找平的幾何範圍，未確認該型的上部連接或配件互換。",
+    "explanation": "兩款的區間在七十至八十毫米有重疊，不能因為同一工具或系列就套同一個高度。六十八在五十三至八十之內，八十六在七十至一百之內，各選一相符貨號。本題只針對腳座名義找平的幾何範圍，未確認該型的上部連接或配件互換。",
+    "optionExplanations": [
+      "六十八低於 352 下端",
+      "八十六超出 351 上端",
+      "兩個高度與適配型號均對調",
+      "正確：各高度分別落在相符產品區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 腳座範圍原廠圖表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-76-357-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4392",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4392,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：低底座品類",
+    "question": "Häfele 技術表中，已核定一款只須 44 毫米地面至底座空間，櫃底有對應的直徑 35 毫米孔，需選低型壓入腳。哪項原廠特徵相符？",
+    "options": [
+      "637.76.460 低型腳，裝入三十五毫米孔並配螺固耳",
+      "一般踢腳板遮條，裝在三十五毫米孔作可調腳",
+      "637.76.422 底部增高墊，當作一整支低型腳",
+      "637.76.352 高型腳，裝入三十五毫米孔後可無限縮短"
+    ],
+    "answer": 0,
+    "solution": "原廠把低型壓入腳列為三十五毫米的配孔與另用螺固耳固定，名義底座區間三十五到四十八毫米包含題定四十四。這跟一般長腳軸或抬高用增高墊分屬不同配件，不能因色相同就選來替用。仍須對照已批准的開孔位置和相應固定方式。",
+    "explanation": "原廠把低型壓入腳列為三十五毫米的配孔與另用螺固耳固定，名義底座區間三十五到四十八毫米包含題定四十四。這跟一般長腳軸或抬高用增高墊分屬不同配件，不能因色相同就選來替用。仍須對照已批准的開孔位置和相應固定方式。",
+    "optionExplanations": [
+      "正確：型號行程和配孔尺寸皆符合",
+      "飾條不具腳座支承和調整部件",
+      "增高墊不能構成完整腳座",
+      "一般高腳並非該高度範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 腳座範圍原廠圖表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-76-357-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4393",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4393,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：獨立增高墊件",
+    "question": "Häfele 637.76.422 原廠表列可疊放且每片名義增加 10 毫米。核准的兩處既有腳底分別只要增加 20 與 30 毫米，各用獨立組。按幾何算數共需幾片？",
+    "options": [
+      "六片",
+      "三片",
+      "五片",
+      "四片"
+    ],
+    "answer": 2,
+    "solution": "增高墊扣合在既有腳的底部，題設以每片十毫米計。第一處需二片，第二處需三片，合五片。工程上還要查腳型、核定配件與組裝條件，這裡只按兩組獨立片數清點，不以疊片數去推估構件承載，也不把共用備料算入。",
+    "explanation": "增高墊扣合在既有腳的底部，題設以每片十毫米計。第一處需二片，第二處需三片，合五片。工程上還要查腳型、核定配件與組裝條件，這裡只按兩組獨立片數清點，不以疊片數去推估構件承載，也不把共用備料算入。",
+    "optionExplanations": [
+      "把兩處都當需要三片",
+      "只算了第二處的三片",
+      "正確：兩片與三片相加為五",
+      "把兩處都當需要兩片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 腳座範圍原廠圖表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-76-357-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4394",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4394,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：工具仰角驗核",
+    "question": "Häfele AXILO 78 的靜態找平樣板，工具前端接合後因旁邊有固定隔板，軸線只能上仰 13 度。手冊圖示容許零至十度，應怎麼記錄？",
+    "options": [
+      "超出三度，這條接近路徑需重新檢討",
+      "恰在容許最大值，可列合格",
+      "水平誤差無關，任何仰角都可操作",
+      "仍有三度餘裕，可以照核定示意"
+    ],
+    "answer": 0,
+    "solution": "手冊上仰容許值至十度，十三減十得超出三度。工具能伸到某位置不等於在原廠準許的姿勢接合，應檢查障礙來自何處與是否有按圖的其他接近方向。這是側向工具的運動幾何查項，不能用多轉幾圈或換成其他家具五金來取消限制。",
+    "explanation": "手冊上仰容許值至十度，十三減十得超出三度。工具能伸到某位置不等於在原廠準許的姿勢接合，應檢查障礙來自何處與是否有按圖的其他接近方向。這是側向工具的運動幾何查項，不能用多轉幾圈或換成其他家具五金來取消限制。",
+    "optionExplanations": [
+      "正確：按手冊上限取得正的超出量",
+      "十三不等於十",
+      "手冊已限定角度範圍",
+      "把超出誤判為餘裕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 原廠操作圖",
+        "url": "https://cdnimages.opentip.com/Docs/HFL/ins-doc-04496027.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4395",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4395,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：櫃身姿態查驗",
+    "question": "對照 Häfele AXILO 78 原廠操作圖，某施工流程先將櫃身斜靠牆再做腳座微調。與原廠標示核對，哪一項正確？",
+    "options": [
+      "可斜靠櫃體調，只要腳不滑動",
+      "可橫置調整，只要讀到所需長度",
+      "工具調整時櫃身須保持直立",
+      "原廠只查腳座顏色，不約束櫃身姿態"
+    ],
+    "answer": 2,
+    "solution": "原廠對正確與錯誤的櫃身姿勢有成對示意，垂直放置才是高度微調所畫的正確狀態，斜靠並不視為同一條件。即使最後能得到一個量測數字，也不能證明在不合姿勢下作業是依圖。這項只是讀手冊作業前置條件，不從中推算家具最大重量。",
+    "explanation": "原廠對正確與錯誤的櫃身姿勢有成對示意，垂直放置才是高度微調所畫的正確狀態，斜靠並不視為同一條件。即使最後能得到一個量測數字，也不能證明在不合姿勢下作業是依圖。這項只是讀手冊作業前置條件，不從中推算家具最大重量。",
+    "optionExplanations": [
+      "斜角姿勢是圖示排除項",
+      "橫置也不是垂直調整示意",
+      "正確：直立是已標正確示意的狀態",
+      "手冊明確區分櫃身的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 櫃身直立調整圖",
+        "url": "https://cdnimages.opentip.com/Docs/HFL/ins-doc-04496027.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4396",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4396,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：零件尺寸不是整體高度",
+    "question": "Häfele 三角固定盤配套表列 637.80.362「120 毫米 base height」。製圖人員擬把固定盤厚度及調整腳基部再加一次。應怎麼核對？",
+    "options": [
+      "一百二十是櫃底板外露寬，和腳高無關",
+      "一百二十只代表固定盤，不含管與腳",
+      "一百二十已含固定盤、管軸及腳座",
+      "一百二十只代表管軸，不含盤與腳"
+    ],
+    "answer": 2,
+    "solution": "原廠說明該系列列出的底座高度是本組三個配合構件裝成一組時的總高度，並把調整幅度另外列出。因此不能將固定盤或腳座高度再加到名義值，否則工作臺完成高會被高估。也不可把整體高寫成單一管軸長，拆件與整組的量測應分欄。",
+    "explanation": "原廠說明該系列列出的底座高度是本組三個配合構件裝成一組時的總高度，並把調整幅度另外列出。因此不能將固定盤或腳座高度再加到名義值，否則工作臺完成高會被高估。也不可把整體高寫成單一管軸長，拆件與整組的量測應分欄。",
+    "optionExplanations": [
+      "產品欄是高度而非櫃底寬",
+      "忽略套組之其他組成部分",
+      "正確：按原廠總高定義不重複累加",
+      "錯當成管軸本身尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4397",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4397,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：非對稱調幅上下限",
+    "question": "按 Häfele 英國 637.81.372 的表，名義 100 毫米，腳座調幅負十、正十八。設計需要 89 毫米位置，單就已列範圍判斷哪項正確？",
+    "options": [
+      "最低八十二毫米，離下限尚七毫米",
+      "最低一百毫米，不能降低一毫米",
+      "最高一百一十毫米，所以任何較低值皆可",
+      "最低九十毫米，還差一毫米可縮量"
+    ],
+    "answer": 3,
+    "solution": "型錄對這一腳座機構的下降及上升幅度不相等。由一百減十得最低九十，原設八十九比它還低一毫米，不能仿照上調十八去當作下修幅度。此題不表示可現場磨短或替換成其他任意規格，若固定高度未定，應留待後續具體型號審查。",
+    "explanation": "型錄對這一腳座機構的下降及上升幅度不相等。由一百減十得最低九十，原設八十九比它還低一毫米，不能仿照上調十八去當作下修幅度。此題不表示可現場磨短或替換成其他任意規格，若固定高度未定，應留待後續具體型號審查。",
+    "optionExplanations": [
+      "誤把正十八用在下面",
+      "忽略原廠的向下調整幅度",
+      "上端合格與低於下端無關",
+      "正確：正確取負十方向作最低值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 櫃腳與底板夾件技術圖",
+        "url": "https://files.hafele.co.uk/catalogfiles/www/15KD202.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4398",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4398,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：同盤不同安裝方式",
+    "question": "Häfele Ø46 毫米腳配三角安裝盤，核定細部選螺固而非壓入。採購誤提 637.79.310，依原廠表哪個型號應改？",
+    "options": [
+      "637.79.311 螺固安裝盤",
+      "637.81.589 釘式底飾片扣",
+      "637.79.310 壓入安裝盤",
+      "637.81.591 溝式底飾片扣"
+    ],
+    "answer": 0,
+    "solution": "依原廠配套，同型腳可有不同方式的三角上盤，壓入與螺固在料號上不是同一欄。指定螺固應從兩款固定盤中取三一一，不能用壓入盤視為等同；而另兩件是和底飾片相關的夾具，不能固定上盤到櫃底。入料後仍按核定孔位查板。",
+    "explanation": "依原廠配套，同型腳可有不同方式的三角上盤，壓入與螺固在料號上不是同一欄。指定螺固應從兩款固定盤中取三一一，不能用壓入盤視為等同；而另兩件是和底飾片相關的夾具，不能固定上盤到櫃底。入料後仍按核定孔位查板。",
+    "optionExplanations": [
+      "正確：原廠列為螺固的三角盤",
+      "該件不是固定腳到櫃體的盤",
+      "原廠列此料號為壓入",
+      "此款使用在底飾片部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4399",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4399,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：底飾板槽夾選配",
+    "question": "Häfele 三角腳配套底飾板已核定背面用溝型夾座，不需預裝釘。兩種原廠料號 637.81.589 與 637.81.591，哪項正確？",
+    "options": [
+      "兩款都只用掛螺紋，無須查看飾板做法",
+      "選五九一溝裝件，勿混用五八九預釘型",
+      "兩款皆原廠預裝釘，不存在溝裝款",
+      "選五八九溝裝件，勿用五九一"
+    ],
+    "answer": 1,
+    "solution": "原廠在同一頁分列帶已裝釘的夾座及按槽裝的另一款，兩者同為黑色塑膠但安裝面不同。題設保留既有溝形加工，應配明列 groove mounted 的五九一，不能靠顏色、夾面弧形或型號相鄰去接受不同安裝條件，也不牽涉改動腳座支承。",
+    "explanation": "原廠在同一頁分列帶已裝釘的夾座及按槽裝的另一款，兩者同為黑色塑膠但安裝面不同。題設保留既有溝形加工，應配明列 groove mounted 的五九一，不能靠顏色、夾面弧形或型號相鄰去接受不同安裝條件，也不牽涉改動腳座支承。",
+    "optionExplanations": [
+      "飾板上需看配件安裝面",
+      "正確：配對原廠的溝裝料號與飾板構造",
+      "五九一不是原廠預釘版",
+      "料號功能正好相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4400",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4400,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：飾板可卸與彈片",
+    "question": "Häfele 637.81.330 正面飾板用彈片已到料。採購將它登作「不鏽鋼腳管」。依原廠資料什麼描述較妥？",
+    "options": [
+      "是正面底飾板彈片，原廠另說配卸拆環可卸板",
+      "是不鏽鋼伸縮管，用於調整腳的管身",
+      "是其他系列十毫米增高墊，用來疊高",
+      "是服務孔的蓋板，完工須永久焊封"
+    ],
+    "answer": 0,
+    "solution": "這個料號在型錄屬正面底飾板的彈片，金屬材質為不鏽鋼，另提到配用拆卸環可取下飾板。其作用是面板配合，與腳軸找平、管身承托不同。驗收應分開確認完成外觀和保留「可拆」的構造，不能看到不鏽鋼就把它算進腳管料單。",
+    "explanation": "這個料號在型錄屬正面底飾板的彈片，金屬材質為不鏽鋼，另提到配用拆卸環可取下飾板。其作用是面板配合，與腳軸找平、管身承托不同。驗收應分開確認完成外觀和保留「可拆」的構造，不能看到不鏽鋼就把它算進腳管料單。",
+    "optionExplanations": [
+      "正確：兩個原廠示範功能皆為底飾面",
+      "材質相近但名稱與用途不合",
+      "增高墊有不同料號及位置",
+      "與可卸的飾板用途相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4401",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4401,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：固定盤與管的卡合",
+    "question": "Häfele 三角固定盤樣件圖示管軸上的卡口結合。驗收照片只看到腳已旋入管端，沒有拍到管軸在上盤的卡合。依原廠能否視為完成？",
+    "options": [
+      "不能，只因兩件材料不是白色",
+      "可以，腳旋入下端就表示上盤一定卡緊",
+      "可以，正面底飾板已遮住就不用查",
+      "不能，管到盤的卡合須另外核對"
+    ],
+    "answer": 3,
+    "solution": "原廠特別把管軸與固定盤之間的卡口式結合列為防止拉出的構造。看見下端調整腳旋好，只說明另一個接面，不能證明上部已卡。應按不同配合部位查驗，並保留上盤入槽或成品配合證據，不因正面看不見而省略隱蔽檢查。",
+    "explanation": "原廠特別把管軸與固定盤之間的卡口式結合列為防止拉出的構造。看見下端調整腳旋好，只說明另一個接面，不能證明上部已卡。應按不同配合部位查驗，並保留上盤入槽或成品配合證據，不因正面看不見而省略隱蔽檢查。",
+    "optionExplanations": [
+      "顏色不是不能放行的原因",
+      "由下端推斷上端沒有證據",
+      "飾板遮蔽不等於隱蔽工序完成",
+      "正確：上部管盤是獨立的原廠接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4402",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4402,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：地坪與櫃底名義標註",
+    "question": "IKEA METOD AA-2410132-2 尾圖在腳座旁標 80 毫米。工作圖誤把它寫為完成地面到門片最下端。原廠箭頭實際跨在哪兩點？",
+    "options": [
+      "樓地板基準與門片最下端",
+      "腳座上盤至櫃體最上端",
+      "樓地板基準與櫃底板下表面",
+      "底部飾板背面至櫃子正面"
+    ],
+    "answer": 2,
+    "solution": "原廠尾圖的高度標線沿垂直方向，以地面為下基準，以櫃底的下表面為上基準。不表示所有門片底緣恰在此處，也不是底飾板的水平退縮。把端點在施工圖明列，可把外觀門縫及家具腳座的相對高度分開確認，避免放樣員用錯控制點。",
+    "explanation": "原廠尾圖的高度標線沿垂直方向，以地面為下基準，以櫃底的下表面為上基準。不表示所有門片底緣恰在此處，也不是底飾板的水平退縮。把端點在施工圖明列，可把外觀門縫及家具腳座的相對高度分開確認，避免放樣員用錯控制點。",
+    "optionExplanations": [
+      "門片最下緣是另個外觀量測端",
+      "此標線不延伸到櫃頂",
+      "正確：兩端和原廠側圖箭頭一致",
+      "將垂直高度誤當前後距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 腳座與櫃底放樣原廠圖",
+        "url": "https://www.ikea.com/es/en/assembly_instructions/metod-leg-for-cabinet__AA-2410132-2-100.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4403",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4403,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：飾板扣片裝入方式",
+    "question": "IKEA STENSUND 底飾板樣板不見外用螺絲，班組認為扣片必須從裝飾正面穿透。對照 AA-2194901-1，哪項符合原廠所畫配合作法？",
+    "options": [
+      "由可見正面用螺絲穿透板，直接進地坪",
+      "先由底飾板長條內槽放入配件，再和腳座扣合",
+      "先把扣片焊到腳座，再把整片飾板黏牆",
+      "用櫃門鉸鏈替代，需保留斜開縫"
+    ],
+    "answer": 1,
+    "solution": "原廠在第二步畫出扣件由長條的槽端套入並沿其定位，接著將底飾板就位到櫃腳。這是在飾板背面及腳的組裝面處工作，並未要求從裝飾正面穿孔。驗收若看到正面無螺絲，應查其背槽與扣件而非擅自判定漏鎖。",
+    "explanation": "原廠在第二步畫出扣件由長條的槽端套入並沿其定位，接著將底飾板就位到櫃腳。這是在飾板背面及腳的組裝面處工作，並未要求從裝飾正面穿孔。驗收若看到正面無螺絲，應查其背槽與扣件而非擅自判定漏鎖。",
+    "optionExplanations": [
+      "圖中不以正面穿孔固定到地坪",
+      "正確：對應圖示背槽配件及腳座介面",
+      "焊接和牆面黏接均非圖示",
+      "櫃門鉸鏈不是底飾板扣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA STENSUND 底飾板裝配圖 AA-2194901-1",
+        "url": "https://www.ikea.com/gb/en/assembly_instructions/stensund-plinth__AA-2194901-1_pub.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4404",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4404,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：線性飾板接頭配置",
+    "question": "IKEA STENSUND 底飾板樣段依原廠圖需要將兩條長型件端部接齊。現場附有扁平連接件。依同號手冊末圖，它要放在哪個構造？",
+    "options": [
+      "放在門片表面當成新拉手",
+      "插在兩條長型件的端部槽內接合",
+      "墊在兩支腳的底端以提高櫃身",
+      "固定在牆面掛軌的兩個外側端"
+    ],
+    "answer": 1,
+    "solution": "原廠末段圖把扁平連接件沿著長型件端部的槽放入，作為長條相接的部件。其任務是讓飾面兩段的接口對應，不需讓金屬片承受櫃體垂直找平或用作門把。組裝清冊應把這個接頭件和與腳座咬合的扣件分開，而不僅以外形大小統稱配件。",
+    "explanation": "原廠末段圖把扁平連接件沿著長型件端部的槽放入，作為長條相接的部件。其任務是讓飾面兩段的接口對應，不需讓金屬片承受櫃體垂直找平或用作門把。組裝清冊應把這個接頭件和與腳座咬合的扣件分開，而不僅以外形大小統稱配件。",
+    "optionExplanations": [
+      "不是門片外觀五金",
+      "正確：符合圖示長型條端槽用法",
+      "接頭件不是腳底找平墊",
+      "底飾板接頭不是掛櫃軌端部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA STENSUND 底飾板裝配圖 AA-2194901-1",
+        "url": "https://www.ikea.com/gb/en/assembly_instructions/stensund-plinth__AA-2194901-1_pub.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4405",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4405,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：找平前製品搬位",
+    "question": "IKEA METOD AA-2410132-2 的相鄰兩櫃已組腳，驗收發現有紀錄把原廠畫叉的「撐在腳上直接水平推移」寫成標準做法。圖示支持什麼？",
+    "options": [
+      "用完成飾板當滑軌拖動整櫃",
+      "留在腳底直接側推，快到位就停止",
+      "按圖扶持並垂直下放，不直接把腳當滑件推拉",
+      "單靠拉門把在地面橫向移位"
+    ],
+    "answer": 2,
+    "solution": "原廠搬位的對照圖一側顯示有人扶持櫃身並下放就位，另一側把在腳座上直接橫推的動作標為不符。腳用來在正確位置承接及找平，不是家具滾輪。施工紀錄應把櫃身的搬位方式同最後的高度調整分開寫清，避免以最終看似水平作為先前做法合格的證據。",
+    "explanation": "原廠搬位的對照圖一側顯示有人扶持櫃身並下放就位，另一側把在腳座上直接橫推的動作標為不符。腳用來在正確位置承接及找平，不是家具滾輪。施工紀錄應把櫃身的搬位方式同最後的高度調整分開寫清，避免以最終看似水平作為先前做法合格的證據。",
+    "optionExplanations": [
+      "飾板不作搬移承托",
+      "原廠叉圖排除了直接橫推",
+      "正確：正確辨識原廠圖中的允許和排除動作",
+      "門把不是搬位支承點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 腳座與櫃底放樣原廠圖",
+        "url": "https://www.ikea.com/es/en/assembly_instructions/metod-leg-for-cabinet__AA-2410132-2-100.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4406",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4406,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：左右上盤方位讀圖",
+    "question": "IKEA METOD AA-2410132-2 的腳座資訊圖顯示依不同櫃底位置有兩種上件示意。一方已畫出對應櫃底圖，另一方想一律取同方向裝。何者是正確的送審做法？",
+    "options": [
+      "只要圓底朝下，上件方位與位置均任意",
+      "全部照立面右端的方向而不查看底圖",
+      "逐個對照櫃底位置及該處上件方向，不以同一方向覆製",
+      "拿底飾板端接件當不同方位的安裝上盤"
+    ],
+    "answer": 2,
+    "solution": "原廠在腳座內置的圖示中分出不同的裝配方向，並在櫃底位置示意上畫出相對應的安裝盤。圓腳自身能調高不代表櫃底接觸盤可以任取方向。送審先對照是哪一處櫃底，再比配件方向和圖示，不能用較長的裝飾板包住後就算接口吻合。",
+    "explanation": "原廠在腳座內置的圖示中分出不同的裝配方向，並在櫃底位置示意上畫出相對應的安裝盤。圓腳自身能調高不代表櫃底接觸盤可以任取方向。送審先對照是哪一處櫃底，再比配件方向和圖示，不能用較長的裝飾板包住後就算接口吻合。",
+    "optionExplanations": [
+      "鞋底方向不能取代上盤對位",
+      "只套一側示意未看各部位",
+      "正確：將固定盤方向和局部櫃底位置一起查對",
+      "底飾板接頭不等於腳座接盤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 腳座與櫃底放樣原廠圖",
+        "url": "https://www.ikea.com/es/en/assembly_instructions/metod-leg-for-cabinet__AA-2410132-2-100.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4407",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4407,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：通風飾板系列名義高度",
+    "question": "IKEA Netherlands 官方搭配說明列兩種通風底飾板。一處核定立面需要型錄名義 11 公分通風板，另一處需要 8 公分。依該文件應如何配對？",
+    "options": [
+      "十一公分 MARKILLA，八公分 METOD",
+      "兩處均列 MARKILLA，型錄只有十一公分",
+      "十一公分 METOD，八公分 MARKILLA",
+      "兩處都列一般實面板，不必區分高度"
+    ],
+    "answer": 0,
+    "solution": "該市場說明把不同高度的通風底飾板分到兩個名稱：十一公分為 MARKILLA，八公分為 METOD。比對的是產品外型名義分類，不應根據所配設備反推可任意裁改，也不從這兩個高度推估通風量。正式施工仍按本案設備詳圖查正確的開孔與型號。",
+    "explanation": "該市場說明把不同高度的通風底飾板分到兩個名稱：十一公分為 MARKILLA，八公分為 METOD。比對的是產品外型名義分類，不應根據所配設備反推可任意裁改，也不從這兩個高度推估通風量。正式施工仍按本案設備詳圖查正確的開孔與型號。",
+    "optionExplanations": [
+      "正確：系列與兩個名義高度皆與文件相符",
+      "有明列八公分通風品",
+      "把兩種產品名義高度反寫",
+      "題目指定通風件不能改實面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA METOD 配腳與底飾板官方說明",
+        "url": "https://www.ikea.com/nl/en/customer-service/knowledge/articles/f5b1e698-1b8b-403c-gf9e-2294cf419252.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4408",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4408,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：三角盤的腳座介面",
+    "question": "Häfele Ø46 三角固定盤體系選定一款樣品。施工圖將圖表所列「for Ø46 foot」誤讀為原廠必須在櫃底開直徑 46 毫米大孔。此註應如何處理？",
+    "options": [
+      "四十六毫米描述相配的腳徑，櫃底孔應另按固定盤圖",
+      "四十六毫米是固定盤最低安裝高度",
+      "四十六毫米是前飾板最小厚度",
+      "四十六毫米是每款上盤的螺絲孔直徑"
+    ],
+    "answer": 0,
+    "solution": "原廠的對應說明是在指三角固定盤所配的腳件直徑，不能拿它充當上盤鑽孔尺寸。固定盤有不同裝法，是否用壓入、螺固或其他定位，應各依其安裝型號的實際尺圖。把腳徑與製櫃加工孔分別註記，才不會把配對尺寸拿去當鑽孔工具規格。",
+    "explanation": "原廠的對應說明是在指三角固定盤所配的腳件直徑，不能拿它充當上盤鑽孔尺寸。固定盤有不同裝法，是否用壓入、螺固或其他定位，應各依其安裝型號的實際尺圖。把腳徑與製櫃加工孔分別註記，才不會把配對尺寸拿去當鑽孔工具規格。",
+    "optionExplanations": [
+      "正確：正確辨識腳徑與櫃底孔是不同資料",
+      "不是垂直高度資料",
+      "與飾板的材料厚度無關",
+      "錯把配腳尺寸當固定螺絲孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele 三角固定盤與底飾板扣件原廠表",
+        "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/hafele/637-81-591-catalog.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4409",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4409,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：工具外廓與通過開口",
+    "question": "Häfele 637.76.360 長調整工具原廠尺寸圖的叉頭最大橫向尺寸為 86 毫米。靜態樣板有寬 83 毫米的通直前孔，要求叉頭以所示橫向不旋轉穿過。名義干涉幾毫米？",
+    "options": [
+      "恰好不干涉",
+      "干涉四十五毫米",
+      "還餘三毫米",
+      "干涉三毫米"
+    ],
+    "answer": 3,
+    "solution": "造樣先辨識要通過的是工具叉頭外側同方向尺寸，不是叉口內部較窄尺寸。八十六減八十三為三毫米，表示在題目限制的不旋轉方向下名義外廓會干涉。不能把內鉤開口或全工具長度當作橫向比較；這不是實際操作教程，而是檢查預留檢修介面。",
+    "explanation": "造樣先辨識要通過的是工具叉頭外側同方向尺寸，不是叉口內部較窄尺寸。八十六減八十三為三毫米，表示在題目限制的不旋轉方向下名義外廓會干涉。不能把內鉤開口或全工具長度當作橫向比較；這不是實際操作教程，而是檢查預留檢修介面。",
+    "optionExplanations": [
+      "八十六不等於八十三",
+      "誤拿叉外徑與內部的差",
+      "正負號顛倒",
+      "正確：以叉外廓對開口得到三毫米干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Häfele AXILO 78 原廠操作圖",
+        "url": "https://cdnimages.opentip.com/Docs/HFL/ins-doc-04496027.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4410",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4410,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：替換飾板材料清冊",
+    "question": "IKEA FÖRBÄTTRA 602.744.88 的白色板已核定，送審將它同色改列為黏合木皮的實木底飾板。只依該貨號產品頁，原廠材料組合是哪一個？",
+    "options": [
+      "環氧粉體鋼板、不鏽鋼及木皮",
+      "單一塑膠，無其他外表或下緣材料",
+      "實木、天然橡膠及原木薄片",
+      "合成橡膠、聚丙烯塑膠及塑膠薄膜"
+    ],
+    "answer": 3,
+    "solution": "原廠材料欄列有合成橡膠、聚丙烯塑膠及塑膠薄膜。成品看起來是白色平板不能因此改寫成實木或金屬，也不能把複合成品當單一塑膠以致遺漏橡膠和覆面。驗收應以確定的貨號與顏色為準，不從外觀反推板件基材。",
+    "explanation": "原廠材料欄列有合成橡膠、聚丙烯塑膠及塑膠薄膜。成品看起來是白色平板不能因此改寫成實木或金屬，也不能把複合成品當單一塑膠以致遺漏橡膠和覆面。驗收應以確定的貨號與顏色為準，不從外觀反推板件基材。",
+    "optionExplanations": [
+      "不是粉體金屬面",
+      "忽略了原廠分列的組成",
+      "未標為實木或木皮",
+      "正確：三項材質均符合該產品頁"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA FÖRBÄTTRA 602.744.88 底飾板成品規格",
+        "url": "https://www.ikea.com/jp/en/p/foerbaettra-plinth-white-60274488/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4411",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4411,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "系統櫃腳座：定尺板等切取料",
+    "question": "IKEA 日本 FÖRBÄTTRA 602.744.88 原廠長 220 公分。乾燥樣板要切三件各長 64 公分，不准拼接，每件另計一刀損耗 0.2 公分。按題設理論上餘料長多少？",
+    "options": [
+      "二十七點八公分",
+      "二十七點四公分",
+      "二十五點四公分",
+      "二十八公分"
+    ],
+    "answer": 1,
+    "solution": "三片成品合長一百九十二公分，假設每片耗一刀，三刀共零點六公分。一根二百二十公分減去上述總消耗後剩二十七點四公分。題目已把刀數及損耗定義清楚，不能只算成品長；實際若要修兩端或保留接頭，須增加另列的加工餘料。",
+    "explanation": "三片成品合長一百九十二公分，假設每片耗一刀，三刀共零點六公分。一根二百二十公分減去上述總消耗後剩二十七點四公分。題目已把刀數及損耗定義清楚，不能只算成品長；實際若要修兩端或保留接頭，須增加另列的加工餘料。",
+    "optionExplanations": [
+      "只算了一次刀損",
+      "正確：扣除合計成品長與三刀損耗",
+      "並非依題設兩個耗用量計得",
+      "只扣成品而漏掉整組刀損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA FÖRBÄTTRA 602.744.88 底飾板成品規格",
+        "url": "https://www.ikea.com/jp/en/p/foerbaettra-plinth-white-60274488/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3376",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3376,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉淨開口風速",
+    "question": "隔音百葉的正面面積為 2 m²，扣除葉片後的自由面積率為 40%。流量 1.2 m³/s 時，自由面積平均風速為多少？",
+    "options": [
+      "1.50 m/s",
+      "0.60 m/s",
+      "3.00 m/s",
+      "0.80 m/s"
+    ],
+    "answer": 0,
+    "solution": "先用正面面積乘開口比例，求得實際供氣流穿過的面積零點八平方公尺；流量除以這個面積才是自由面積風速，結果一點五公尺每秒。若除以正面面積，算出的是另一種速度，須和圖表口徑一致。",
+    "explanation": "先用正面面積乘開口比例，求得實際供氣流穿過的面積零點八平方公尺；流量除以這個面積才是自由面積風速，結果一點五公尺每秒。若除以正面面積，算出的是另一種速度，須和圖表口徑一致。",
+    "optionExplanations": [
+      "正確：流量除以自由面積",
+      "這是以正面面積為分母的速度",
+      "把尺度誤當成較小的通風面",
+      "零點八是自由面積的數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3377",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3377,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉測試曲線反求流量",
+    "question": "某聲學百葉的測試圖顯示，在本題容許壓降處的自由面積風速是 2.4 m/s。已知自由面積 0.65 m²，沿原圖的條件換算流量，是多少？",
+    "options": [
+      "0.65 m³/s",
+      "1.56 m³/s",
+      "2.40 m³/s",
+      "3.69 m³/s"
+    ],
+    "answer": 1,
+    "solution": "曲線橫軸的速度屬實際淨開口，不是按整個外框正面面積算出的面速。以兩點四乘零點六五得到一點五六立方公尺每秒。這是指定壓降對應的換算點；不能將曲線讀出的速度直接當體積流量。",
+    "explanation": "曲線橫軸的速度屬實際淨開口，不是按整個外框正面面積算出的面速。以兩點四乘零點六五得到一點五六立方公尺每秒。這是指定壓降對應的換算點；不能將曲線讀出的速度直接當體積流量。",
+    "optionExplanations": [
+      "此為面積數值而沒有乘速度",
+      "正確：自由面積乘以對應速度",
+      "這是曲線速度的數值",
+      "以速度除面積的量綱不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3378",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3378,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉針對主導頻帶選型",
+    "question": "排風口工程試題指定 250 Hz 傳輸損失至少 14 dB、500 Hz 至少 20 dB。甲表列 15 和 20 dB，乙為 13 和 25 dB。哪款通過兩個頻帶？",
+    "options": [
+      "兩款都可，因皆有一帶較佳",
+      "僅甲，兩個指定頻帶各達下限",
+      "都不通過，甲在高頻正好等於門檻",
+      "僅乙，因其兩帶合計較大"
+    ],
+    "answer": 1,
+    "solution": "兩個限制分別適用不同頻帶，任一頻帶不足便不能以另一頻帶的餘量補足。甲在五百赫茲剛好達到門檻而未低於它，較低頻帶也達標；乙則低頻不足，即使高頻較好仍不符合題設。",
+    "explanation": "兩個限制分別適用不同頻帶，任一頻帶不足便不能以另一頻帶的餘量補足。甲在五百赫茲剛好達到門檻而未低於它，較低頻帶也達標；乙則低頻不足，即使高頻較好仍不符合題設。",
+    "optionExplanations": [
+      "乙的低頻不足",
+      "正確：甲的兩筆資料分別滿足限制",
+      "題意至少包含等於下限",
+      "加總不能取代逐頻判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3379",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3379,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉功率比解讀",
+    "question": "同一頻帶，百葉甲與乙的傳輸損失相差 10 dB，甲較大。以相同入射聲功率檢視通過元件的聲功率，甲約為乙的多少？",
+    "options": [
+      "一半",
+      "千分之一",
+      "十倍",
+      "十分之一"
+    ],
+    "answer": 3,
+    "solution": "聲功率的分貝以十倍常用對數表示，損失多十分貝意謂在相同入射下通過功率少十倍。這個換算只比較傳輸路徑與同一頻帶的能量，不等於說任何接收點的聲壓或整體主觀響度必然變成十分之一。",
+    "explanation": "聲功率的分貝以十倍常用對數表示，損失多十分貝意謂在相同入射下通過功率少十倍。這個換算只比較傳輸路徑與同一頻帶的能量，不等於說任何接收點的聲壓或整體主觀響度必然變成十分之一。",
+    "optionExplanations": [
+      "半功率約只差三分貝",
+      "此功率比差約三十分貝",
+      "方向錯誤，較大損失應透過較少",
+      "正確：十分貝等於相應功率比十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3380",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3380,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉安裝開口與旁通",
+    "question": "假定文字試題中 99% 有效面積的隔音百葉在同一頻帶傳輸損失 30 dB，另 1% 邊縫完全透聲，各區入射功率密度相同。組合透聲比例約多少？",
+    "options": [
+      "0.10%",
+      "1.10%",
+      "0.01%",
+      "30.00%"
+    ],
+    "answer": 1,
+    "solution": "完整區域透過的比例為千分之一，乘上零點九九；邊縫按題意完全透聲，需再加百分之一，合計約百分之一點一。分區功率需先按入射面積加權再相加，不能以面積平均分貝。",
+    "explanation": "完整區域透過的比例為千分之一，乘上零點九九；邊縫按題意完全透聲，需再加百分之一，合計約百分之一點一。分區功率需先按入射面積加權再相加，不能以面積平均分貝。",
+    "optionExplanations": [
+      "這大致只算完整區而漏掉邊縫",
+      "正確：兩區透過的比例相加",
+      "低於邊縫單項的百分之一",
+      "把分貝讀值誤當成百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3381",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3381,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉不同流量的壓降比較",
+    "question": "供應商表格寫甲百葉 22 Pa（1.0 m³/s），乙百葉 28 Pa（1.6 m³/s）。設計流量要求 1.4 m³/s。哪個比較方式可靠？",
+    "options": [
+      "把壓降各除以流量就保證全域線性",
+      "按流量接近度選乙就能確知優劣",
+      "讀取或取得兩款在需求流量的資料",
+      "直接採甲，帕數比較小"
+    ],
+    "answer": 2,
+    "solution": "壓降隨流量及開口處氣速而改變。原來兩筆對應不同工況，不能直接以較小的帕數排序。應在相同的目標流量、所需尺寸及可比的測試條件下讀取兩條曲線，或補適用數據再比。",
+    "explanation": "壓降隨流量及開口處氣速而改變。原來兩筆對應不同工況，不能直接以較小的帕數排序。應在相同的目標流量、所需尺寸及可比的測試條件下讀取兩條曲線，或補適用數據再比。",
+    "optionExplanations": [
+      "壓降曲線不一定是通過原點的直線",
+      "接近需求流量不保證較小壓降",
+      "正確：以共同的設計工況對照才有可比性",
+      "只對比了不同工況的壓降"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3382",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3382,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉平方壓降近似",
+    "question": "某試件在 1.0 m³/s 壓降 16 Pa，題設該速度區間可用壓降與流量平方成正比。改至 1.5 m³/s，估計壓降為何？",
+    "options": [
+      "24 Pa",
+      "36 Pa",
+      "40 Pa",
+      "54 Pa"
+    ],
+    "answer": 1,
+    "solution": "流量乘以一點五，在題給的平方模型下壓降要乘上一點五的平方，得到十六乘二點二五，即三十六帕。這是依指定近似與速度區間的試算，不代表任何百葉的所有流況都可套同一倍率。",
+    "explanation": "流量乘以一點五，在題給的平方模型下壓降要乘上一點五的平方，得到十六乘二點二五，即三十六帕。這是依指定近似與速度區間的試算，不代表任何百葉的所有流況都可套同一倍率。",
+    "optionExplanations": [
+      "這採用的是一次線性放大",
+      "正確：十六乘平方倍率二點二五",
+      "把兩次方因子用錯",
+      "此倍率不是流量比的平方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3383",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3383,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉試件阻抗指標",
+    "question": "某區原百葉在需求流量 0.9 m³/s 壓降 24 Pa，新試件同流量壓降 34 Pa。只算百葉新增的空氣功率，忽略效率，增加多少？",
+    "options": [
+      "9 W",
+      "30.6 W",
+      "21.6 W",
+      "10 W"
+    ],
+    "answer": 0,
+    "solution": "空氣功率是體積流量乘上元件壓降。兩方案同流量，只取增量十帕再乘零點九立方公尺每秒，得到九瓦；若要算風機用電，還得知道整體系統與效率，不能直接把此空氣功率等同電功率。",
+    "explanation": "空氣功率是體積流量乘上元件壓降。兩方案同流量，只取增量十帕再乘零點九立方公尺每秒，得到九瓦；若要算風機用電，還得知道整體系統與效率，不能直接把此空氣功率等同電功率。",
+    "optionExplanations": [
+      "正確：壓升增量乘流量得到瓦",
+      "這是新樣件的空氣功率不是增量",
+      "這是原樣件的空氣功率",
+      "這是壓差的數值，單位是帕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3384",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3384,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉孔口支路並聯",
+    "question": "兩塊相同隔音百葉並排於同壓的兩空間，均勻分流，無額外互擾。總流量 1.6 m³/s，單塊曲線在 0.8 m³/s 是 18 Pa。並聯端的壓差為何？",
+    "options": [
+      "18 Pa",
+      "72 Pa",
+      "36 Pa",
+      "9 Pa"
+    ],
+    "answer": 0,
+    "solution": "各塊都跨越同一對空間，故端點壓差相同，而總流量是兩個支路相加。題設均勻時各塊流量零點八，對應壓差十八帕；並聯時不能把兩塊元件的壓降像串聯一樣相加。",
+    "explanation": "各塊都跨越同一對空間，故端點壓差相同，而總流量是兩個支路相加。題設均勻時各塊流量零點八，對應壓差十八帕；並聯時不能把兩塊元件的壓降像串聯一樣相加。",
+    "optionExplanations": [
+      "正確：兩支路共用同一壓差",
+      "錯以系統總流量單獨通過每塊",
+      "把並聯元件當成串聯",
+      "分半的是流量，不是共同壓差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3385",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3385,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉傳輸與插入的邊界",
+    "question": "供應商報告列出元件試驗的傳輸損失。現場顧問將它直接寫成更換百葉後在走道某點必定下降的聲壓級。如何審查？",
+    "options": [
+      "現場差異只能由百葉色澤解釋",
+      "可等同，只要兩數都用 dB",
+      "只要固定麥克風距離就可完全等同",
+      "元件傳輸與更換前後現場插入效果應分開"
+    ],
+    "answer": 3,
+    "solution": "傳輸損失描述聲能穿過指定試樣的關係，現場更換前後測點的差還可能包括兩側空間吸聲、其他聲源及繞行路徑。即使兩者都用分貝，也要依測量定義與相同運轉條件判斷，不能直接互換。",
+    "explanation": "傳輸損失描述聲能穿過指定試樣的關係，現場更換前後測點的差還可能包括兩側空間吸聲、其他聲源及繞行路徑。即使兩者都用分貝，也要依測量定義與相同運轉條件判斷，不能直接互換。",
+    "optionExplanations": [
+      "顏色不是判斷現場聲路的證據",
+      "單位相同不表示觀察量相同",
+      "固定距離僅控制一個條件",
+      "正確：分辨元件測試與現場前後效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3386",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3386,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉話音路徑對照",
+    "question": "機房牆上有百葉，量測中關閉風機後，機房內的獨立聲源仍在走道被清楚聽見。這一筆最能提醒應查哪件事？",
+    "options": [
+      "可把測到的聲全歸為百葉氣流再生音",
+      "仍要區分透過百葉及其他開口的空氣傳聲",
+      "聲音必定只沿樓板固體傳遞",
+      "設備關閉就能證明所有風口隔音達標"
+    ],
+    "answer": 1,
+    "solution": "風機停止時不應把仍存在的聲音全歸為通過葉片高速氣流產生的聲響。機房內本來存在獨立聲源，開口、門縫或其他路徑都可能讓聲音到達走道；宜以分路對照或局部封測辨別。",
+    "explanation": "風機停止時不應把仍存在的聲音全歸為通過葉片高速氣流產生的聲響。機房內本來存在獨立聲源，開口、門縫或其他路徑都可能讓聲音到達走道；宜以分路對照或局部封測辨別。",
+    "optionExplanations": [
+      "沒有證據指向高速葉片流動",
+      "正確：符合仍有室內聲源與多路傳遞的觀察",
+      "未排除空氣傳聲前不能直接下此結論",
+      "關掉單一聲源不等同元件性能測試"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3387",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3387,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉聲學試驗的底限",
+    "question": "兩室測試先把整面試驗隔牆封實，得到 42 dB 的隔音上限；再裝入百葉後在該頻帶得到 41 dB。這時，該頻帶的試驗重點是什麼？",
+    "options": [
+      "把受測百葉自由開口一律算成零",
+      "直接宣稱真實百葉隔音一定為 41 dB",
+      "以 42 減 41 當百葉的傳輸損失",
+      "檢查隔牆繞射或旁路是否限制辨識"
+    ],
+    "answer": 3,
+    "solution": "實牆對照試驗用於辨認試驗室本身的隔音能力與旁路底限。若裝百葉的測試結果幾乎觸及該頻帶的實牆上限，宜檢查量測是否被試驗設施的旁路限制，不能任意相減或斷言元件真值。",
+    "explanation": "實牆對照試驗用於辨認試驗室本身的隔音能力與旁路底限。若裝百葉的測試結果幾乎觸及該頻帶的實牆上限，宜檢查量測是否被試驗設施的旁路限制，不能任意相減或斷言元件真值。",
+    "optionExplanations": [
+      "聲路量測不能證明自由開口為零",
+      "過於接近實牆對照，須先檢查量測限制",
+      "直接相減不是求元件傳輸損失的方法",
+      "正確：先確認測試設施的隔音上限是否影響結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3388",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3388,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉同面槽風速",
+    "question": "兩款隔音百葉框外尺寸相同，流量也相同。甲自由面積率 60%，乙為 30%。以開口平均速度衡量，乙約為甲的幾倍？",
+    "options": [
+      "一半",
+      "一樣",
+      "兩倍",
+      "四倍"
+    ],
+    "answer": 2,
+    "solution": "流量固定時，開口平均速度與自由面積成反比。正面相同而乙的自由面積率只有甲的一半，通過開口的平均速度就是甲的兩倍。這個結果不表示壓降必然兩倍或四倍，因兩款流道與測試曲線可能不同。",
+    "explanation": "流量固定時，開口平均速度與自由面積成反比。正面相同而乙的自由面積率只有甲的一半，通過開口的平均速度就是甲的兩倍。這個結果不表示壓降必然兩倍或四倍，因兩款流道與測試曲線可能不同。",
+    "optionExplanations": [
+      "將反比當成正比",
+      "面速相同但自由面積速度不同",
+      "正確：實際淨面積減半時風速加倍",
+      "平方不是此處的面積速度關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3389",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3389,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉方向性讀圖",
+    "question": "風管出口裝聲學百葉後，同距離的測點正向讀 52 dB，斜向某點讀 60 dB，測點條件可比。只依這兩筆資料可作何結論？",
+    "options": [
+      "整個房間均提高了八分貝",
+      "正向是任意方向的最大讀值",
+      "該次測量斜向比正向高八分貝",
+      "可以證明元件傳輸損失為八分貝"
+    ],
+    "answer": 2,
+    "solution": "資料是不同方位的現場聲壓讀值，只能指出本次這兩個角度有八分貝的差異。這可提醒在有方向性的出口周圍增加測點，但不能從兩點推出向所有角度輻射的總聲功率或試樣傳輸損失。",
+    "explanation": "資料是不同方位的現場聲壓讀值，只能指出本次這兩個角度有八分貝的差異。這可提醒在有方向性的出口周圍增加測點，但不能從兩點推出向所有角度輻射的總聲功率或試樣傳輸損失。",
+    "optionExplanations": [
+      "沒有比較更換前後，無法說整體提高",
+      "讀到的斜向值已高於正向",
+      "正確：正確限制在同次量測的兩角度",
+      "兩點方位差不是跨試件的能量比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3390",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3390,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉接收房間的吸聲",
+    "question": "同一百葉、同一聲源，在第一輪把走道吸聲材料拆掉後重測，固定測點更吵。若要把差異全寫成百葉傳輸損失下降，何者正確？",
+    "options": [
+      "可直接歸因，因測點相同",
+      "應用走道聲音較高證明自由面積變大",
+      "可依空間聲級差直接得到元件開孔數",
+      "不能這樣歸因，走道接收條件已改變"
+    ],
+    "answer": 3,
+    "solution": "更換接收空間吸聲條件會改變到達測點的反射與累積聲能，即使百葉和聲源未換，走道聲級也可能改變。要比較百葉本身的聲傳輸，應維持兩側測試條件或按適用試驗法修正。",
+    "explanation": "更換接收空間吸聲條件會改變到達測點的反射與累積聲能，即使百葉和聲源未換，走道聲級也可能改變。要比較百葉本身的聲傳輸，應維持兩側測試條件或按適用試驗法修正。",
+    "optionExplanations": [
+      "座標相同不能控制改變的吸聲",
+      "聲級差無法直接證明自由面積改變",
+      "開孔數需按幾何實測",
+      "正確：同一測點仍受接收環境的變動影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3391",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3391,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉樣品尺寸的適用性",
+    "question": "原廠資料的聲學測試用一個指定尺寸。送審改為兩個更小框並排，名目總外框面積未變。採購稱原曲線可毫無條件照用。怎麼判定較好？",
+    "options": [
+      "可把原有分貝除二當成單件",
+      "只要總面積相同就有相同曲線",
+      "小框數加倍就能保證壓降減半",
+      "須核對小框、框間構造及測試系列適用範圍"
+    ],
+    "answer": 3,
+    "solution": "縮小單件並增加中間框，可能改變遮擋比例、自由面積、邊緣流動或聲路。不能只以總正面面積視為和受測件相同，應查原廠及試驗文件是否涵蓋指定尺寸、構造與拼接方式。",
+    "explanation": "縮小單件並增加中間框，可能改變遮擋比例、自由面積、邊緣流動或聲路。不能只以總正面面積視為和受測件相同，應查原廠及試驗文件是否涵蓋指定尺寸、構造與拼接方式。",
+    "optionExplanations": [
+      "無法以除二換算分貝",
+      "名目面積不能代表自由面積或框間界面",
+      "並聯壓降需依各支路與曲線分析",
+      "正確：主動核對變動的尺寸及證據適用條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3392",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3392,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉背景噪音證據極限",
+    "question": "小型爐房百葉測試中，下游測點讀值恰好等於聲源關閉時的背景量。關於透過元件的聲，哪項結論適當？",
+    "options": [
+      "這筆結果受背景限制，不能據此定出透過聲量",
+      "把背景值再加三分貝即可取得聲源訊號",
+      "確定沒有任何穿過的聲音",
+      "正確的透過聲量等於背景量"
+    ],
+    "answer": 0,
+    "solution": "開源與關源的讀值相同，代表在這組量測解析與背景條件下，沒有足夠差異可以可靠地拆出透過聲。真實訊號仍可能低於辨識界限，應降低背景、提高對照或依試驗方法標示量測限制。",
+    "explanation": "開源與關源的讀值相同，代表在這組量測解析與背景條件下，沒有足夠差異可以可靠地拆出透過聲。真實訊號仍可能低於辨識界限，應降低背景、提高對照或依試驗方法標示量測限制。",
+    "optionExplanations": [
+      "正確：這是對量測能力的妥適說明",
+      "固定加值不能從相同讀值分離背景",
+      "低於偵測能力不等於物理上為零",
+      "沒有證據顯示兩種成分的聲能相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3393",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3393,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉頻帶輸出和權重",
+    "question": "百葉受兩個頻帶同樣各 1 W 入射聲功率，題設其傳輸損失分別為 10、20 dB；忽略其他聲路。透過百葉的總聲功率為多少？",
+    "options": [
+      "0.011 W",
+      "1.10 W",
+      "0.11 W",
+      "0.20 W"
+    ],
+    "answer": 2,
+    "solution": "十分貝損失時穿過十分之一，二十分貝損失時穿過百分之一；兩帶各一瓦入射，所以兩筆通過功率是零點一及零點零一瓦。先將分貝還原到各頻帶功率再相加，不能直接平均兩個損失。",
+    "explanation": "十分貝損失時穿過十分之一，二十分貝損失時穿過百分之一；兩帶各一瓦入射，所以兩筆通過功率是零點一及零點零一瓦。先將分貝還原到各頻帶功率再相加，不能直接平均兩個損失。",
+    "optionExplanations": [
+      "這將兩項功率都再減了一個十倍",
+      "高估第二個頻帶及總穿過功率",
+      "正確：各頻帶轉換後加總為此值",
+      "較高傳輸損失的頻帶不會也穿過十分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3394",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3394,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉安裝防雨的獨立證據",
+    "question": "聲學百葉送審資料已有傳輸損失與通風壓降，建築師還要確認外牆迎風面防雨。現有兩份數據能直接證明防雨嗎？",
+    "options": [
+      "不能，應查對應雨況及元件的防雨資料",
+      "能，風量達標就代表外牆水密",
+      "能，隔音能力就是抗雨能力",
+      "能，壓降較大表示不會入雨"
+    ],
+    "answer": 0,
+    "solution": "聲學與通風文件分別支持傳聲與壓降的場景，未必量過有雨與風時的進水。防雨要以適用的產品測試、排水及安裝界面證據確認；不能由隔音級或壓降值倒推外牆防雨能力。",
+    "explanation": "聲學與通風文件分別支持傳聲與壓降的場景，未必量過有雨與風時的進水。防雨要以適用的產品測試、排水及安裝界面證據確認；不能由隔音級或壓降值倒推外牆防雨能力。",
+    "optionExplanations": [
+      "正確：確認需要補足的防雨證據",
+      "通風達標不是水密試驗",
+      "聲音和水的傳遞結果不同",
+      "高阻力不能保證無雨滴進入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "AMCA 認證產品刊載：聲學百葉頻帶傳輸、自由面積及壓降圖",
+        "url": "https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/24505/Catalog/6-BC06%29%20Acoustic%20Louvers-AMCA-May-2026.pdf#page=9"
+      },
+      {
+        "title": "ACL 聲學百葉原廠資料：獨立傳聲、壓降及水滲透試驗項目",
+        "url": "https://www.acousticlouvers.com/assets/files/performance-data-1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3395",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3395,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築聲學與通風｜隔音百葉等風量條件作公平比較",
+    "question": "測試組把原本無百葉的開口換成隔音百葉，換後聽起來更小聲，但也使實際風量減半。若目標是評估在原設計風量下的效果，接下來怎麼做？",
+    "options": [
+      "只讀廠商在單一頻帶的降音評等",
+      "用新測聲級乘二補償流量",
+      "讓兩配置達到相同風量，再記錄同條件聲壓及壓降",
+      "維持原測數，不必再量風量"
+    ],
+    "answer": 2,
+    "solution": "更換元件和流量變小同時發生，現有的前後差不能單獨代表原設計風量下的隔音結果。把實際風量調到可比、記錄聲源及測點條件並補量壓降，可避免以犧牲通風量來換得表面上較佳的結果。",
+    "explanation": "更換元件和流量變小同時發生，現有的前後差不能單獨代表原設計風量下的隔音結果。把實際風量調到可比、記錄聲源及測點條件並補量壓降，可避免以犧牲通風量來換得表面上較佳的結果。",
+    "optionExplanations": [
+      "單頻且未在相同風量不能回答問題",
+      "分貝不能按流量比例直接倍乘",
+      "正確：同時控制比較工況且如實呈現阻力",
+      "改變了重要條件仍未校正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "建築通風開口與消聲器：聲學與氣流實驗室量測",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003682X14000450"
+      },
+      {
+        "title": "通風管出口聲學百葉：聲音、方向性及氣動量測",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2498/1/012046"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4302",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4302,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜綠覆率與綠容率的母數",
+    "question": "臺北市某基地有法定空地300平方公尺，全基地800平方公尺。審查表要分列綠覆率與綠容率。依第3條，各自分母何者正確？",
+    "options": [
+      "綠覆率及綠容率一律用300平方公尺",
+      "綠覆率及綠容率一律用800平方公尺",
+      "綠覆率用800平方公尺；綠容率用300平方公尺",
+      "綠覆率用300平方公尺；綠容率用800平方公尺"
+    ],
+    "answer": 3,
+    "solution": "第3條區分兩個指標。綠覆率用總綠覆面積除以法定空地面積，綠容率則以等效綠覆面積總和除以建築基地面積。兩個分母都取自同一宗基地，卻分別代表依法留設空間與基地總面積，不能交換。",
+    "explanation": "第3條區分兩個指標。綠覆率用總綠覆面積除以法定空地面積，綠容率則以等效綠覆面積總和除以建築基地面積。兩個分母都取自同一宗基地，卻分別代表依法留設空間與基地總面積，不能交換。",
+    "optionExplanations": [
+      "綠容率不能用較小的空地面積。",
+      "綠覆率不以全基地為分母。",
+      "兩種母數被對調。",
+      "正確：法定空地及全基地分別對應其指標。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第3條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4303",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4303,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜多類符合的先序規則",
+    "question": "一個面積達1,400平方公尺的完整街廓新建基地，同時符合第二類與第三類的文字條件，不屬第一類。依第4條第三項，應歸哪類？",
+    "options": [
+      "第三類，面積條件優先於其他條件",
+      "由起造人任選一類申報",
+      "兩類取平均綠化門檻後，自訂為中間類",
+      "第二類，依較前的類別序號"
+    ],
+    "answer": 3,
+    "solution": "第4條第三項專門處理同時符合第一至第四類的案子，應取類別序號在前者。題中完整街廓本已落入第二類，面積也符合第三類時，仍採第二類，不是以不同條件的難易程度選擇或再混成新類別。",
+    "explanation": "第4條第三項專門處理同時符合第一至第四類的案子，應取類別序號在前者。題中完整街廓本已落入第二類，面積也符合第三類時，仍採第二類，不是以不同條件的難易程度選擇或再混成新類別。",
+    "optionExplanations": [
+      "面積條件不凌駕明定的排序。",
+      "非起造人可任意選擇。",
+      "規則沒有取兩類平均的分類。",
+      "正確：依條文明定順序，第二類在第三類之前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4304",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4304,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜跨使用分區採計方法",
+    "question": "同一宗建築基地共900平方公尺，520為住宅區、380為其他土地使用分區。僅問第4條第二項，分類時應採哪個分區和面積？",
+    "options": [
+      "住宅區及整宗900平方公尺",
+      "住宅區及住宅區部分的520平方公尺",
+      "兩個分區各自分類，沒有整宗面積",
+      "其他分區及整宗900平方公尺"
+    ],
+    "answer": 0,
+    "solution": "基地跨二個以上使用分區時，第4條第二項取占地較大的使用分區，再用整宗建築基地面積認定類別。住宅區五百二十比其他三百八十大，應以住宅區作分區，卻不能將面積縮為住宅部分。",
+    "explanation": "基地跨二個以上使用分區時，第4條第二項取占地較大的使用分區，再用整宗建築基地面積認定類別。住宅區五百二十比其他三百八十大，應以住宅區作分區，卻不能將面積縮為住宅部分。",
+    "optionExplanations": [
+      "正確：兼顧主分區選擇與整宗面積。",
+      "分區選得對，但錯把部分面積用作分類母數。",
+      "條文要求用整宗基地歸類。",
+      "三百八十不是占比最大的分區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第4條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4305",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4305,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜綠容率加權植栽算式",
+    "question": "基地500平方公尺，依規則合格量計入的高遮蔭喬木100、低遮蔭喬木90、灌木50、其他植栽40平方公尺。僅按第5條，綠容率是多少？",
+    "options": [
+      "0.56",
+      "1.16",
+      "0.92",
+      "1.36"
+    ],
+    "answer": 1,
+    "solution": "第5條的降溫係數分別為高遮蔭三、低遮蔭二、灌木一點二與其他一。等效面積是三百加一百八十加六十加四十，合計五百八十平方公尺；以基地五百平方公尺作分母，所得綠容率為一點一六。",
+    "explanation": "第5條的降溫係數分別為高遮蔭三、低遮蔭二、灌木一點二與其他一。等效面積是三百加一百八十加六十加四十，合計五百八十平方公尺；以基地五百平方公尺作分母，所得綠容率為一點一六。",
+    "optionExplanations": [
+      "是未按降溫係數加權的原始面積比。",
+      "正確：正確逐項加權再除基地面積。",
+      "忽略部分加權，總數未達五百八十。",
+      "另加了不存在的等效面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4306",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4306,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜同一基地局部新建",
+    "question": "在單一宗臺北市基地只辦局部新建執照。依第5條末項，綠覆率及綠容率可採何種檢討範圍？",
+    "options": [
+      "只能用全街廓面積，不能用本宗地",
+      "只能使用建物投影面積作範圍",
+      "局部新建得不做兩項法定檢討",
+      "整宗綜合檢討，或依基地內合理分割範圍單獨檢討"
+    ],
+    "answer": 3,
+    "solution": "第5條末項對單一宗建築基地內的局部新建，保留整宗基地進行綜合檢討與依合理分割範圍單獨檢討兩條路徑。這是檢討邊界的選擇，不是免除兩指標本身，也不是任意擴及整街廓。",
+    "explanation": "第5條末項對單一宗建築基地內的局部新建，保留整宗基地進行綜合檢討與依合理分割範圍單獨檢討兩條路徑。這是檢討邊界的選擇，不是免除兩指標本身，也不是任意擴及整街廓。",
+    "optionExplanations": [
+      "法定選項之一正是使用本宗基地。",
+      "建物投影不是條文指定的獨立範圍。",
+      "仍須檢討，只是有範圍選擇。",
+      "正確：符合條文明列的兩種檢討範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第5條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4307",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4307,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜固碳基準的嚴格比較",
+    "question": "第三類基地的最小綠化面積為200平方公尺，依技術規範算得總固碳當量83公斤每年。僅依第6條，是否符合？",
+    "options": [
+      "符合，第三類的法定比較值只有66",
+      "不符合，總固碳當量須大於198",
+      "不符合，總固碳當量須大於83而非等於",
+      "符合，總固碳當量至少83即可"
+    ],
+    "answer": 2,
+    "solution": "第三類基準值為零點八三，先取最小綠化面積的一半一百，再乘零點八三，得到八十三公斤每年。第6條明定總量要大於乘積，不是以上。題示正等於八十三，仍未到嚴格大於。",
+    "explanation": "第三類基準值為零點八三，先取最小綠化面積的一半一百，再乘零點八三，得到八十三公斤每年。第6條明定總量要大於乘積，不是以上。題示正等於八十三，仍未到嚴格大於。",
+    "optionExplanations": [
+      "第四、五類才採零點六六。",
+      "錯採其他類別或漏算二分之一。",
+      "正確：乘積及嚴格比較均符合規則。",
+      "把大於誤換成包含相等。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第6條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4308",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4308,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜法定空地喬木折算",
+    "question": "一般法定空地喬木不是道路退縮處的行道樹；規定計算前的綠覆面積100平方公尺，覆土恰120公分。依第7條第一款，可計入綠覆多少？",
+    "options": [
+      "60平方公尺",
+      "零平方公尺",
+      "80平方公尺",
+      "100平方公尺"
+    ],
+    "answer": 2,
+    "solution": "本項對喬木及棕櫚的全額標準為覆土一百五十公分；一百二十以上未達一百五十屬百分之八十，一百以上未達一百二十才按百分之六十。恰到一百二十落在前段，故一百乘零點八為八十平方公尺。",
+    "explanation": "本項對喬木及棕櫚的全額標準為覆土一百五十公分；一百二十以上未達一百五十屬百分之八十，一百以上未達一百二十才按百分之六十。恰到一百二十落在前段，故一百乘零點八為八十平方公尺。",
+    "optionExplanations": [
+      "百分之六十級距不含一百二十。",
+      "這種厚度有法定折算，非完全不能列。",
+      "正確：一百二十已進入百分之八十級距。",
+      "未到一百五十，非全額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4309",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4309,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜指定退縮開放空間喬木比例",
+    "question": "臨道路指定退縮恰3.64公尺，形成100平方公尺的帶狀開放空間。該區喬木的合格綠覆面積78平方公尺。依第7條第二款第一目，還缺多少？",
+    "options": [
+      "2平方公尺",
+      "8平方公尺",
+      "不缺，三點六四公尺未觸發",
+      "22平方公尺"
+    ],
+    "answer": 0,
+    "solution": "指定退縮達三點六四公尺以上的帶狀開放空間，喬木綠覆面積應至少占開放空間八成。剛好三點六四達到觸發值；一百平方公尺要八十，實有七十八，差二。此處面積是指定開放空間，不是整宗建築基地。",
+    "explanation": "指定退縮達三點六四公尺以上的帶狀開放空間，喬木綠覆面積應至少占開放空間八成。剛好三點六四達到觸發值；一百平方公尺要八十，實有七十八，差二。此處面積是指定開放空間，不是整宗建築基地。",
+    "optionExplanations": [
+      "正確：門檻包含等號，八十減七十八為二。",
+      "錯當需求為八十六。",
+      "三點六四達規定起點。",
+      "二十二是距百分百的位置，非距八成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4310",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4310,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜帶狀樹穴尺寸",
+    "question": "道路退縮帶內採帶狀樹穴種中喬木，每株平均配置1.5平方公尺，但樹穴寬0.9公尺。僅查第7條第二款第三目，何者正確？",
+    "options": [
+      "每株面積不足，帶狀樹穴寬度已符合",
+      "每株面積符合，帶狀樹穴寬度不足",
+      "面積與寬度均不得適用帶狀樹穴標準",
+      "兩者都達到標準"
+    ],
+    "answer": 1,
+    "solution": "本目將單獨樹穴與帶狀樹穴分列。帶狀配置的中、小喬木每株至少一點五平方公尺，帶狀樹穴本身寬至少一公尺。題示面積取得下限但寬度仍少零點一公尺，不能以面積合格代替寬度。",
+    "explanation": "本目將單獨樹穴與帶狀樹穴分列。帶狀配置的中、小喬木每株至少一點五平方公尺，帶狀樹穴本身寬至少一公尺。題示面積取得下限但寬度仍少零點一公尺，不能以面積合格代替寬度。",
+    "optionExplanations": [
+      "面積與寬度結果對調。",
+      "正確：以帶狀樹穴的個別下限分別檢查。",
+      "題目明確採帶狀配置，當然適用。",
+      "零點九小於一公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4311",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4311,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜混凝土上方的三項設計",
+    "question": "法定空地一處植栽位於地下室頂版上方，圖說只有植栽穴和排水。依第7條第三款，還須整合哪項設計？",
+    "options": [
+      "圍牆廣告照明線路",
+      "道路護欄防撞測試",
+      "新增法定停車位",
+      "防水設施"
+    ],
+    "answer": 3,
+    "solution": "本款針對植栽生長處在混凝土構造上方，要求植栽穴、排水設施及防水設施同時設計。排水處理積水的流向，防水另應維護構造與下方空間，不能因為已畫排水就把防水工程省略或只用景觀標示帶過。",
+    "explanation": "本款針對植栽生長處在混凝土構造上方，要求植栽穴、排水設施及防水設施同時設計。排水處理積水的流向，防水另應維護構造與下方空間，不能因為已畫排水就把防水工程省略或只用景觀標示帶過。",
+    "optionExplanations": [
+      "廣告線路不影響本款防水要求。",
+      "防撞性能無法補足防水。",
+      "停車位不在本款列舉。",
+      "正確：三項需併設，題中缺的是防水。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第7條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4312",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4312,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜立體綠化覆土選擇",
+    "question": "陽臺立體綠化配置一株喬木，覆土68公分；另有灌木覆土40公分。單查第8條第一項第一款的覆土數值，何者正確？",
+    "options": [
+      "兩類植栽均達標",
+      "喬木不足，灌木達標",
+      "喬木達標，灌木不足",
+      "兩類均不足，最低一律150公分"
+    ],
+    "answer": 1,
+    "solution": "立體綠化與法定空地使用不同覆土標準。第8條規定立體喬木及棕櫚至少七十公分，灌木至少四十公分。題中喬木距門檻還差兩公分，灌木剛好達下限，不能搬用法定空地喬木的一百五十公分。",
+    "explanation": "立體綠化與法定空地使用不同覆土標準。第8條規定立體喬木及棕櫚至少七十公分，灌木至少四十公分。題中喬木距門檻還差兩公分，灌木剛好達下限，不能搬用法定空地喬木的一百五十公分。",
+    "optionExplanations": [
+      "喬木還差兩公分。",
+      "正確：依兩種植栽各有不同下限判斷。",
+      "六十八低於七十，四十已達下限。",
+      "一百五十不是立體綠化標準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4313",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4313,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜立面藤蔓竣工檢核",
+    "question": "立體綠化按立面種藤蔓，基準綠覆面積40平方公尺，竣工實際被覆12平方公尺，植栽長度6公尺共有28株且均勻。僅查第8條第一項第三款，何者正確？",
+    "options": [
+      "被覆少於門檻，株數已達標",
+      "被覆達標，株數不足兩株",
+      "被覆已達，但株數仍少十二株",
+      "被覆與株數均達標"
+    ],
+    "answer": 1,
+    "solution": "立面藤蔓的竣工被覆須達計算綠覆面積百分之三十，四十乘零點三恰為十二。另每公尺至少五株，六公尺須三十株，實有二十八少兩株。因此被覆結果合格不能代替植株密度另一次檢核。",
+    "explanation": "立面藤蔓的竣工被覆須達計算綠覆面積百分之三十，四十乘零點三恰為十二。另每公尺至少五株，六公尺須三十株，實有二十八少兩株。因此被覆結果合格不能代替植株密度另一次檢核。",
+    "optionExplanations": [
+      "十二恰達被覆，二十八未到三十。",
+      "正確：十二和三十為兩項門檻，僅株數差二。",
+      "株數差是三十減二十八，不是十二。",
+      "忽略每公尺至少五株。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4314",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4314,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜陽露臺外緣欄杆基準",
+    "question": "陽臺外緣立體綠化的深度及綠覆比例均符合，規劃實體不透視欄杆，從覆土完成面至欄杆頂的高度只有1.10公尺。依第8條第二項第一款，哪項正確？",
+    "options": [
+      "不足1.20公尺的部分應採透空或透視欄杆",
+      "欄杆應改為完全不透視，高低均不影響",
+      "以結構樓板面計算即可忽略覆土完成面",
+      "只要設施深度符規，欄杆可不再檢查"
+    ],
+    "answer": 0,
+    "solution": "本條對陽臺或露臺外緣立體綠化，另以覆土完成面為欄杆高度的量測基準，不足一點二公尺的部分應設透空或透視欄杆。以樓板面代替覆土面會高估使用者面前高度，深度及綠覆合格不能免除這項要求。",
+    "explanation": "本條對陽臺或露臺外緣立體綠化，另以覆土完成面為欄杆高度的量測基準，不足一點二公尺的部分應設透空或透視欄杆。以樓板面代替覆土面會高估使用者面前高度，深度及綠覆合格不能免除這項要求。",
+    "optionExplanations": [
+      "正確：正確保留量測基準及透空或透視要求。",
+      "欄杆不透空透視與題示高度的規定衝突。",
+      "規則指定覆土完成面。",
+      "深度是另一項獨立檢核。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4315",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4315,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜陽臺上方的間距替代條件",
+    "question": "一組陽臺外緣立體綠化直上方高度5.6公尺，但立體綠化之間確已間隔一樓層。依第8條第二項第二款，僅查這一項何者正確？",
+    "options": [
+      "可依至少間隔一樓層的擇一條件判斷",
+      "不符，間隔至少須為兩樓層",
+      "不符，六公尺及間隔一樓層必須同時達到",
+      "不符，直上方高度最少要八公尺"
+    ],
+    "answer": 0,
+    "solution": "本款寫陽臺外緣設置的直上方高度應達六公尺以上，或至少間隔一樓層。題中未達六公尺，但已達間隔一樓層，因此符合所問單項的擇一要求。不能改用同時符合兩個條件或任意增設樓層門檻。",
+    "explanation": "本款寫陽臺外緣設置的直上方高度應達六公尺以上，或至少間隔一樓層。題中未達六公尺，但已達間隔一樓層，因此符合所問單項的擇一要求。不能改用同時符合兩個條件或任意增設樓層門檻。",
+    "optionExplanations": [
+      "正確：條文使用「或」，兩種條件擇一。",
+      "規定最低間隔一樓層。",
+      "把擇一誤讀為並行。",
+      "不是八公尺上限或下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4316",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4316,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜立體綠化附加載重",
+    "question": "立體綠化施工圖已有重量概估，但結構計算書未列新增靜載重。依第8條第二項第六款，何者正確？",
+    "options": [
+      "因綠化非主結構，新增靜載重永久不必計入",
+      "先交景觀植栽圖即免除結構計算",
+      "應考量風力並核實新增靜載重，詳列結構計算書",
+      "以已完工的照片可取代風力與載重檢討"
+    ],
+    "answer": 2,
+    "solution": "第8條就立體綠化設施設置要求考量風力安全因素，且把新增靜載重核實計算、詳列於結構計算書。景觀圖的概估不足以讓審查核對實際設施重量，也不能因其非主要結構就忽略作用於構造的負荷。",
+    "explanation": "第8條就立體綠化設施設置要求考量風力安全因素，且把新增靜載重核實計算、詳列於結構計算書。景觀圖的概估不足以讓審查核對實際設施重量，也不能因其非主要結構就忽略作用於構造的負荷。",
+    "optionExplanations": [
+      "非主結構仍可造成附加荷載。",
+      "景觀資料不能取代結構計算。",
+      "正確：兩種安全面向和文件載錄均適當。",
+      "現場影像無法顯示設計負荷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第8條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4317",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4317,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜屋頂灌木綠覆分母",
+    "question": "某屋頂平臺面積400平方公尺，合格屋頂綠覆面積共220平方公尺，其中灌木60平方公尺。以灌木替換同面積其他植栽、保持總綠覆面積220平方公尺。僅依第9條第一項第三款，至少須替換多少？",
+    "options": [
+      "已達門檻，無須再增加",
+      "18平方公尺",
+      "60平方公尺",
+      "6平方公尺"
+    ],
+    "answer": 3,
+    "solution": "第9條第三款用屋頂平臺綠覆面積作為灌木面積比率的分母，而非整片屋頂總面積。二百二十乘三成為六十六平方公尺，現有六十還差六。屋頂整體綠覆比例屬另一項獨立檢核。",
+    "explanation": "第9條第三款用屋頂平臺綠覆面積作為灌木面積比率的分母，而非整片屋頂總面積。二百二十乘三成為六十六平方公尺，現有六十還差六。屋頂整體綠覆比例屬另一項獨立檢核。",
+    "optionExplanations": [
+      "六十小於所需六十六。",
+      "錯用基準得出錯誤差額。",
+      "採全屋頂作分母不是本款計法。",
+      "正確：正確使用已綠覆面積計算三成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第9條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4318",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4318,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜屋頂綠化設備層之高度計入",
+    "question": "屋頂依法設置綠化，新增隔熱、防水及管線構成的必要設備層連同植栽覆土，題示認定高度恰80公分。依第9條第四項，此高度如何處理？",
+    "options": [
+      "只要屋頂增加覆土，任何高度全部免計",
+      "一律按增加高度的一半計入",
+      "要少於八十才可不計，恰八十須計入",
+      "可不計入建築物高度"
+    ],
+    "answer": 3,
+    "solution": "第9條第四項對屋頂綠化增加的必要設備層或植栽覆土，在高度八十公分以下不計入建築物高度。這裡的以下包含八十本身，且只作用於條文指涉之必要組成，不能擴大成所有高度均排除。",
+    "explanation": "第9條第四項對屋頂綠化增加的必要設備層或植栽覆土，在高度八十公分以下不計入建築物高度。這裡的以下包含八十本身，且只作用於條文指涉之必要組成，不能擴大成所有高度均排除。",
+    "optionExplanations": [
+      "超過限定不能由本項推論全免。",
+      "條文不是按半數折算。",
+      "把以下誤作嚴格小於。",
+      "正確：八十公分恰落在含等號的範圍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第9條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4319",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4319,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜非緊鄰女兒牆的淨退縮",
+    "question": "屋頂平臺的綠化設施採不緊鄰女兒牆方案，兩者間的淨空為0.85公尺。僅就第9條第五項但書，何者正確？",
+    "options": [
+      "須再增加0.15公尺淨空，達至少一公尺",
+      "須改由樓板厚度折減再檢討，不看淨空",
+      "已符合，八十公分淨空即足",
+      "只要女兒牆已有實體欄杆即不必退縮"
+    ],
+    "answer": 0,
+    "solution": "第9條第五項把緊鄰女兒牆與不緊鄰的方案分開。本題適用後者，須自女兒牆退縮淨空至少一公尺，目前零點八五公尺，差零點一五。緊鄰方案的欄杆檢核不是不緊鄰方案的通用代替。",
+    "explanation": "第9條第五項把緊鄰女兒牆與不緊鄰的方案分開。本題適用後者，須自女兒牆退縮淨空至少一公尺，目前零點八五公尺，差零點一五。緊鄰方案的欄杆檢核不是不緊鄰方案的通用代替。",
+    "optionExplanations": [
+      "正確：一減零點八五為零點一五。",
+      "法條查實際水平淨空，不以樓板厚度折算。",
+      "一公尺才是本題下限。",
+      "欄杆不是本項但書退縮的替代條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第9條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4320",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4320,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜必要設備與無法綠化面積",
+    "question": "屋頂已依法配置洗窗機軌道及通氣墩座。依第9條第六項，這些區位在圖說裡可如何列？",
+    "options": [
+      "只能從基地法定空地面積扣掉",
+      "一律不得納入任何屋頂面積檢討",
+      "得計入屋頂平臺無法綠化之面積",
+      "得直接列為相同面積的屋頂綠覆面積"
+    ],
+    "answer": 2,
+    "solution": "第9條第六項針對屋頂依法設置的必要設備，列舉洗窗機軌道、通氣墩座及其他設備，得計入屋頂平臺無法綠化面積。不能把無法綠化的設備占用範圍同時當成已完成綠覆，也不能移去扣除地面法定空地的面積。",
+    "explanation": "第9條第六項針對屋頂依法設置的必要設備，列舉洗窗機軌道、通氣墩座及其他設備，得計入屋頂平臺無法綠化面積。不能把無法綠化的設備占用範圍同時當成已完成綠覆，也不能移去扣除地面法定空地的面積。",
+    "optionExplanations": [
+      "屋頂設備與地面法定空地是不同檢討。",
+      "條文明定可計入無法綠化面積項。",
+      "正確：對應明列的設備及分類用途。",
+      "軌道和墩座不構成植栽綠覆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第9條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4321",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4321,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜透水植草磚綠覆折算",
+    "question": "一塊符合規則的透水性植草磚舖面為150平方公尺。若只核第10條第一項第四款，這一項可計多少綠覆面積？",
+    "options": [
+      "150平方公尺",
+      "75平方公尺",
+      "50平方公尺",
+      "45平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第10條將透水性植草磚按鋪設面積三分之一計為綠覆面積。實際舖設一百五十平方公尺，除三等於五十；這不等於具有透水效益的舖面面積本身，也不是以通用的百分之三十近似法替代法定分數。",
+    "explanation": "第10條將透水性植草磚按鋪設面積三分之一計為綠覆面積。實際舖設一百五十平方公尺，除三等於五十；這不等於具有透水效益的舖面面積本身，也不是以通用的百分之三十近似法替代法定分數。",
+    "optionExplanations": [
+      "把透水舖面全額當成可計綠覆。",
+      "七十五是使用一半的結果。",
+      "正確：一百五十除三為五十。",
+      "四十五誤採百分之三十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第10條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4322",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4322,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜灌木密度與實際被覆",
+    "question": "一區依法以被覆面積計入20平方公尺的灌木，均勻種植75株。按第10條第一項第二款，若維持這個面積還缺幾株？",
+    "options": [
+      "恰好合格，毋須增設",
+      "至少缺5株",
+      "至少缺15株",
+      "至少缺25株"
+    ],
+    "answer": 1,
+    "solution": "灌木以實際被覆面積計算，又有每平方公尺至少四株的條件。二十平方公尺須八十株，實際七十五，少五。只提供養護成熟後的被覆面積不能補足栽植密度，面積與株數須以同一區段核對。",
+    "explanation": "灌木以實際被覆面積計算，又有每平方公尺至少四株的條件。二十平方公尺須八十株，實際七十五，少五。只提供養護成熟後的被覆面積不能補足栽植密度，面積與株數須以同一區段核對。",
+    "optionExplanations": [
+      "七十五小於應有八十。",
+      "正確：八十減七十五為五。",
+      "誤將最低株數加到九十。",
+      "並非用一百株的虛構門檻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第10條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4323",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4323,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜雙層植生遮陽牆綠覆尺度",
+    "question": "三層各有一段雙層植生遮陽牆的合格植栽槽，依第10條第一項第六款的槽寬分別為2、2.5及3公尺。單按此計算法，綠覆面積合計為何？",
+    "options": [
+      "15平方公尺",
+      "67.5平方公尺",
+      "7.5平方公尺",
+      "22.5平方公尺"
+    ],
+    "answer": 3,
+    "solution": "此種遮陽牆以各樓層設置的植栽槽寬度乘固定三公尺高度，其餘條件已假定合格。研究對象三層的寬度和為七點五公尺，再乘三得二十二點五平方公尺；不能把整棟總高度重覆套到每一層。",
+    "explanation": "此種遮陽牆以各樓層設置的植栽槽寬度乘固定三公尺高度，其餘條件已假定合格。研究對象三層的寬度和為七點五公尺，再乘三得二十二點五平方公尺；不能把整棟總高度重覆套到每一層。",
+    "optionExplanations": [
+      "等同把高度誤取二公尺。",
+      "以九公尺套每層，將高度算重複。",
+      "只加槽寬，缺三公尺高度。",
+      "正確：逐層寬度加計並乘規定高度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第10條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4324",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4324,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜特殊基地的審議途徑",
+    "question": "基地條件特殊而不能滿足第8條的立體綠化一般設置。都市計畫未另定。依第11條，何者是規則列出的可不受該限制途徑？",
+    "options": [
+      "自行檢具較低成本估價單而不經審議",
+      "在建物銷售文件勾選自願放棄綠化",
+      "經指定的臺北市都設或都更審議會審議通過",
+      "只由承造人出具施工困難切結"
+    ],
+    "answer": 2,
+    "solution": "第11條以特殊基地不能符合第五條或第七至九條為前提，並列經特定都市設計及土地使用開發許可審議、都市更新及爭議處理審議通過，或都市計畫另有規定。題目排除後者，一般私人切結不能取代法定審議。",
+    "explanation": "第11條以特殊基地不能符合第五條或第七至九條為前提，並列經特定都市設計及土地使用開發許可審議、都市更新及爭議處理審議通過，或都市計畫另有規定。題目排除後者，一般私人切結不能取代法定審議。",
+    "optionExplanations": [
+      "成本資訊不是主管審議通過。",
+      "私人銷售文件不能行使規則例外。",
+      "正確：適用規則明列的兩種審議機制之一。",
+      "簽切結不會取得法定審議同意。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第11條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4325",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4325,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜透水性舖面面積下限",
+    "question": "基地車道、人行步道、廣場等合計460平方公尺，已有符合材料及構造的透水舖面210平方公尺。僅問第12條的面積比例，還須增加多少？",
+    "options": [
+      "20平方公尺",
+      "40平方公尺",
+      "10平方公尺",
+      "已符合，不須增加"
+    ],
+    "answer": 0,
+    "solution": "第12條要求車道、人行步道或廣場等舖面設置至少百分之五十透水性材料。四百六十的一半為二百三十，扣現有二百一十還差二十平方公尺；計算不是以整宗基地或屋頂面積為分母，也不做植草磚綠覆折算。",
+    "explanation": "第12條要求車道、人行步道或廣場等舖面設置至少百分之五十透水性材料。四百六十的一半為二百三十，扣現有二百一十還差二十平方公尺；計算不是以整宗基地或屋頂面積為分母，也不做植草磚綠覆折算。",
+    "optionExplanations": [
+      "正確：二百三十減二百一十為二十。",
+      "誤把門檻計為二百五十。",
+      "誤把百分之五十門檻算成二百二十。",
+      "二百一十未達兩百三十。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第12條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4326",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4326,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜透水舖面下的級配層",
+    "question": "一處透水廣場已和臨接人行道順平，面積也合規，但剖面圖的透水舖面下只設25公分砂石級配層。依第12條，其最少尚差多少？",
+    "options": [
+      "15公分",
+      "不欠，滿二十五公分即可",
+      "5公分",
+      "10公分"
+    ],
+    "answer": 2,
+    "solution": "第12條除透水面積和與臨接道路人行道順平外，另外規定透水舖面下方應至少有三十公分砂石級配層。現有二十五公分，還少五。不能以鋪面比例合格或標高順平抵換規定的下層厚度。",
+    "explanation": "第12條除透水面積和與臨接道路人行道順平外，另外規定透水舖面下方應至少有三十公分砂石級配層。現有二十五公分，還少五。不能以鋪面比例合格或標高順平抵換規定的下層厚度。",
+    "optionExplanations": [
+      "將實際下限誤認為四十。",
+      "二十五低於三十。",
+      "正確：三十減二十五等於五。",
+      "將實際下限誤認為三十五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第12條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4327",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4327,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜坡道與空地綠化界面",
+    "question": "汽車坡道與法定空地綠化交接處已設95公分景觀設施，但兩者沒有分別的出入口。依第13條，哪項正確？",
+    "options": [
+      "只有坡道路權超過十公尺時才分別設出入口",
+      "區隔高度符合，還須分別設置出入口",
+      "兩者共用出入口即符規，不查區隔",
+      "九十五公分不足，設施一律最少一百二十"
+    ],
+    "answer": 1,
+    "solution": "第13條對交接處有兩個並行規定，應以至少九十公分高的綠化或景觀設施區隔，而且坡道與法定空地綠化的出入口應各自設置。題示高九十五已達要求，但不因此讓出入口區分的責任消失。",
+    "explanation": "第13條對交接處有兩個並行規定，應以至少九十公分高的綠化或景觀設施區隔，而且坡道與法定空地綠化的出入口應各自設置。題示高九十五已達要求，但不因此讓出入口區分的責任消失。",
+    "optionExplanations": [
+      "法條沒有十公尺路權的例外前提。",
+      "正確：區隔高度與出入口配置分項核對。",
+      "仍須區隔並設分別出入口。",
+      "本條的最低高度是九十公分。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第13條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4328",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4328,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜植栽建照圖面比例尺",
+    "question": "一般基地無特殊條件，建照植栽配置平面圖採一比一百，剖面詳圖採一比七十五。依第14條第一、二款，結果為何？",
+    "options": [
+      "平面圖達標，剖面圖比例太小",
+      "兩張圖均合格，比例分母越大越詳細",
+      "兩張圖均未達標，應一律採一比二十",
+      "平面圖比例太小，剖面圖達標"
+    ],
+    "answer": 0,
+    "solution": "第14條一般植栽配置平面圖比例不得小於一比一百，剖面詳圖則不得小於一比五十。平面圖正好在允許界線；一比七十五小於一比五十，所以剖面須修正，不能把圖面要求合併成同一比例。",
+    "explanation": "第14條一般植栽配置平面圖比例不得小於一比一百，剖面詳圖則不得小於一比五十。平面圖正好在允許界線；一比七十五小於一比五十，所以剖面須修正，不能把圖面要求合併成同一比例。",
+    "optionExplanations": [
+      "正確：對兩類圖分別使用一比一百與一比五十。",
+      "分母越大時分數越小。",
+      "一比二十不是條文共同的最低值。",
+      "兩種圖的判斷結果被顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第14條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4329",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4329,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺北市新建綠化｜使照階段綠化文件交付",
+    "question": "綠化施工完成後，起造人要申請使用執照。依第15條第二項，維護相關文件如何處理？",
+    "options": [
+      "把現況照片交景觀供應商後就免附計畫",
+      "檢附含竣工圖說及現況照片的維護計畫，並交付維護責任方",
+      "養護計畫留在起造人，不得交付任何所有權人或使用人",
+      "只用建照送過的圖面，不必提供竣工圖及照片"
+    ],
+    "answer": 1,
+    "solution": "第15條要求申請使照時檢附綠化管理維護計畫，內含綠化設施竣工圖及現況照片，且交付負責維護的所有權人、使用人或管理人。審查表達與後續管理交接同時重要，設計圖或單獨相片不能取代完整資料。",
+    "explanation": "第15條要求申請使照時檢附綠化管理維護計畫，內含綠化設施竣工圖及現況照片，且交付負責維護的所有權人、使用人或管理人。審查表達與後續管理交接同時重要，設計圖或單獨相片不能取代完整資料。",
+    "optionExplanations": [
+      "照片不能取代維護計畫，受交付者也不由廠商替代。",
+      "正確：包含使用執照檢附與日後養護資料交接。",
+      "維護責任人正是依條文應收資料者。",
+      "設計資料不等於法定竣工資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺北市新建建築物綠化實施規則（114年7月31日府法綜字第1143034143號令修正發布全文17條；第17條明定自115年1月1日施行）",
+    "explanationSources": [
+      {
+        "title": "臺北市新建建築物綠化實施規則第15條",
+        "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL080927"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3683",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3683,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "拉擠玻纖閉室板某型錄只公布沿拉擠方向的彈性模數。為什麼不能直接把它當成橫向模數？",
+    "options": [
+      "玻纖排列與截面對兩方向的作用不同",
+      "只要都是彈性模數，兩方向就可直接交換",
+      "試片長度一樣便不須區分所測的方向",
+      "連續拉擠製程保證在所有平面方向各向同性"
+    ],
+    "answer": 0,
+    "solution": "複合材料內的纖維配置在不同方向未必相同，加上閉室板面與腹壁在兩個方向可能具有不同傳力方式。既有材料數字只對應原測方向，除非來源另外說明橫向相同，否則應保留方向標示並找相應橫向試驗。",
+    "explanation": "複合材料內的纖維配置在不同方向未必相同，加上閉室板面與腹壁在兩個方向可能具有不同傳力方式。既有材料數字只對應原測方向，除非來源另外說明橫向相同，否則應保留方向標示並找相應橫向試驗。",
+    "optionExplanations": [
+      "正確：方向是解讀複材與面板性質的必要條件",
+      "同物理量不表示不同方向的值相等",
+      "長度一致不表示方向資訊已足夠",
+      "製程名稱不能證明面內各向同性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3684",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3684,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "假想 GFRP 閉室板材料的有效縱向彈性模數為 24 GPa、橫向為 8 GPa。若兩個平板試片截面相同、各做固定 12 MPa 的單軸拉伸，橫向試片應變是縱向幾倍？",
+    "options": [
+      "三分之一倍",
+      "三倍",
+      "兩倍",
+      "九倍"
+    ],
+    "answer": 1,
+    "solution": "兩件在單軸線彈性理想下，應變等於同一應力除以對應方向的模數。縱向為五百微應變，橫向為一千五百微應變。橫向的模數較小，所以相同應力下變形較大，其倍數直接由兩模數反比得出。",
+    "explanation": "兩件在單軸線彈性理想下，應變等於同一應力除以對應方向的模數。縱向為五百微應變，橫向為一千五百微應變。橫向的模數較小，所以相同應力下變形較大，其倍數直接由兩模數反比得出。",
+    "optionExplanations": [
+      "將較小橫向模數錯當較小應變",
+      "正確：在相同應力下應變和模數成反比",
+      "兩模數的比值不是兩倍",
+      "應變不與模數的平方成反比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3685",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3685,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "假想拉擠多室板有兩個平行長腹壁，截面積分別 160、240 mm²。兩壁使用同一縱向材料、與面板同伸長；兩壁合計縱向力為 10 kN。第二壁分得多少？",
+    "options": [
+      "4.0 kN",
+      "6.0 kN",
+      "2.4 kN",
+      "5.0 kN"
+    ],
+    "answer": 1,
+    "solution": "兩片腹壁的縱向應變相同且使用相同材料，對應平均應力也相同。各自力量遂按材料面積分配，面積總共四百平方毫米，第二壁占四百中的兩百四十，也就是六成。這裡只分配題給由兩壁共同負擔的力量，不包含別處的面板。",
+    "explanation": "兩片腹壁的縱向應變相同且使用相同材料，對應平均應力也相同。各自力量遂按材料面積分配，面積總共四百平方毫米，第二壁占四百中的兩百四十，也就是六成。這裡只分配題給由兩壁共同負擔的力量，不包含別處的面板。",
+    "optionExplanations": [
+      "四成是第一壁的份額",
+      "正確：第二壁的面積占比為六成",
+      "不能用第二壁面積裸數改成力",
+      "同應變不要求不同面積承受相同力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3686",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3686,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "兩個理想面板用料質量同，試驗件均為一公尺長。甲線密度 12 kg/m，乙標稱板的公稱有效拼寬 0.8 m、線密度 12 kg/m，甲的拼寬為 1.0 m。比較每平方米重量如何？",
+    "options": [
+      "甲 12 kg/m²、乙 9.6 kg/m²",
+      "兩者皆 12 kg/m²",
+      "甲 10 kg/m²、乙 12 kg/m²",
+      "甲 12 kg/m²、乙 15 kg/m²"
+    ],
+    "answer": 3,
+    "solution": "每一公尺長的試片本身同重，然而兩片在安裝方向所代表的面積不相同。必須用線質量再除每件實際有效拼寬，甲除一公尺，乙除零點八公尺。相同單件質量不表示覆蓋相同樓面所需的材料量也相同。",
+    "explanation": "每一公尺長的試片本身同重，然而兩片在安裝方向所代表的面積不相同。必須用線質量再除每件實際有效拼寬，甲除一公尺，乙除零點八公尺。相同單件質量不表示覆蓋相同樓面所需的材料量也相同。",
+    "optionExplanations": [
+      "把線質量乘寬而不是除寬",
+      "忽略乙需要較多同長件覆蓋相同面積",
+      "未以所給兩件的寬度分別正規化",
+      "正確：用有效拼寬將線質量化成面密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3687",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3687,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "拉擠 GFRP 面板被稱作閉室型。報告圖只畫外輪廓，若要估算截面紙面模型的材料面積，最需要補什麼？",
+    "options": [
+      "用同寬接合面照片替代截面幾何",
+      "各空室面積與內腹壁所在，不能把外包矩形全計入",
+      "板寬一樣便可把任一閉室板都當實心",
+      "面板外框顏色與是否有透光"
+    ],
+    "answer": 1,
+    "solution": "外輪廓包住的不只有複材，也含中空部分。估算材料面積時可以在清楚的截面上由外截面扣去空室，或把壁材面積加總；計算軸向或彎曲性質時又會涉及材料的方向與距離權重。因此單一外包尺寸不足以恢復完整截面資料。",
+    "explanation": "外輪廓包住的不只有複材，也含中空部分。估算材料面積時可以在清楚的截面上由外截面扣去空室，或把壁材面積加總；計算軸向或彎曲性質時又會涉及材料的方向與距離權重。因此單一外包尺寸不足以恢復完整截面資料。",
+    "optionExplanations": [
+      "照片不能替代已標明尺寸的整截面",
+      "正確：空室與腹壁區分影響材料量與其位置",
+      "閉室不等於內部為實心材料",
+      "顏色不能界定實際空室"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3688",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3688,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "同一多室板的外包面積為 15,000 mm²，內有三個互不重疊淨空室，面積各為 3,000、2,500、2,000 mm²。只算橫截面複材所占的比例。",
+    "options": [
+      "83%",
+      "50%",
+      "25%",
+      "33%"
+    ],
+    "answer": 1,
+    "solution": "外包面積可分成所有空室與複合材料部分。三空室相加為七千五百平方毫米，把這個空間面積從一萬五千平方毫米扣除，剩七千五百平方毫米是材料，因此占一半。邊壁與內壁若已留在剩餘面積中，不另重複加一次。",
+    "explanation": "外包面積可分成所有空室與複合材料部分。三空室相加為七千五百平方毫米，把這個空間面積從一萬五千平方毫米扣除，剩七千五百平方毫米是材料，因此占一半。邊壁與內壁若已留在剩餘面積中，不另重複加一次。",
+    "optionExplanations": [
+      "只扣其中一個空室，材料比估得過高",
+      "正確：先合併三處空室再扣除並除外包面積",
+      "又將剩餘面積多除一次",
+      "漏算或多扣一處空室的結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3689",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3689,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "假想多室板截面一半面積為方向模數 20 GPa 的上下壁條，另一半為 10 GPa 的內腹壁條。在各條帶沿板長方向同應變且線性的模型下，全部實體面積的等效平均縱向模數為何？",
+    "options": [
+      "15 GPa",
+      "13.3 GPa",
+      "10 GPa",
+      "30 GPa"
+    ],
+    "answer": 0,
+    "solution": "同應變時，各部分的應力會隨自己的模數而異。要使合力一致，可把各材料模數先乘各存在的面積，再除總實體面積，取得面積加權等效值。這裡兩材料各占一半，所以二十與十各乘二分之一，合計十五吉帕。",
+    "explanation": "同應變時，各部分的應力會隨自己的模數而異。要使合力一致，可把各材料模數先乘各存在的面積，再除總實體面積，取得面積加權等效值。這裡兩材料各占一半，所以二十與十各乘二分之一，合計十五吉帕。",
+    "optionExplanations": [
+      "正確：並聯同應變的區域取面積加權",
+      "以倒數平均混入同力串接的假定",
+      "只採硬度較低的腹壁模數",
+      "只加兩模數而未依面積作權重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3690",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3690,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜截面方向與材料用量",
+    "question": "一段 GFRP 多室板已全長沿長向架設，若要報某跨的「橫向反應」，哪個做法較好？",
+    "options": [
+      "從材料拉伸證明組件兩向相同",
+      "只寫方向名稱，對照相片哪面有反光",
+      "改成標稱厚度相同就可共用所有方向資料",
+      "說清量測方向相對拉擠長軸及支座位置"
+    ],
+    "answer": 3,
+    "solution": "試片材料具方向性，結構支座位置又會影響實測變形路徑。若只在報告使用「橫向」卻未定義是對製程、支承或圖紙哪一軸，就不能與其他試驗正確配對。宜標明試片長向、支承及量點，再使用讀值分析。",
+    "explanation": "試片材料具方向性，結構支座位置又會影響實測變形路徑。若只在報告使用「橫向」卻未定義是對製程、支承或圖紙哪一軸，就不能與其他試驗正確配對。宜標明試片長向、支承及量點，再使用讀值分析。",
+    "optionExplanations": [
+      "材料單方向測試不等於整件雙方向試驗",
+      "照片反光不能當成正式的軸定義",
+      "同厚度不保證試驗的是同一變形模式",
+      "正確：方向和支承是數據可追溯的重要前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3691",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3691,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "一塊 GFRP 多室試件在水平壓板下，總力 18 kN，壓板接觸矩形 150×120 mm。依名義均布假設求表面平均壓力。",
+    "options": [
+      "1.50 MPa",
+      "0.10 MPa",
+      "1.00 MPa",
+      "10.0 MPa"
+    ],
+    "answer": 2,
+    "solution": "壓力的面積分母應是載入矩形的接觸面積，而非整片試件的樓面面積。接觸矩形為一萬八千平方毫米，作用力一萬八千牛頓除以上述面積，為每平方毫米一牛頓也就是一兆帕。名義平均不提供小區域分布。",
+    "explanation": "壓力的面積分母應是載入矩形的接觸面積，而非整片試件的樓面面積。接觸矩形為一萬八千平方毫米，作用力一萬八千牛頓除以上述面積，為每平方毫米一牛頓也就是一兆帕。名義平均不提供小區域分布。",
+    "optionExplanations": [
+      "使用與題述不同的有效面積",
+      "少算了一個一致單位的十倍",
+      "正確：由總力除指定墊板的名義接觸面",
+      "壓力因單位換算誤大一個數量級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3692",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3692,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "假想 GFRP 多室試片的載入墊為矩形，尺寸 100×80 mm。照片以有色薄膜辨認實際接觸範圍僅占墊板平面的 60%；總載為 12 kN，若假定力皆由此區承擔，受力區平均壓力為何？",
+    "options": [
+      "3.75 MPa",
+      "1.50 MPa",
+      "2.50 MPa",
+      "0.90 MPa"
+    ],
+    "answer": 2,
+    "solution": "墊板全面積八千平方毫米，但照片條件要求只在其中六成集中同樣的總力量，因此有效分母為四千八百平方毫米。一萬兩千牛頓除以較小的有效面積，得到二點五兆帕。這只代表該覆蓋區的平均值，未推知分布形狀。",
+    "explanation": "墊板全面積八千平方毫米，但照片條件要求只在其中六成集中同樣的總力量，因此有效分母為四千八百平方毫米。一萬兩千牛頓除以較小的有效面積，得到二點五兆帕。這只代表該覆蓋區的平均值，未推知分布形狀。",
+    "optionExplanations": [
+      "誤用未接觸的四成範圍",
+      "這是整塊墊板全面積的名義壓力",
+      "正確：以可識別承壓範圍的面積為分母",
+      "誤將接觸比乘上壓力而不是縮小分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3693",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3693,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "閉室面板在跨中局部載入，報告同時記載載入墊下的豎向位移與相鄰兩室交界的位移。哪個比較合理？",
+    "options": [
+      "相近或不相近均應保留測點位置，不宣稱整面同位移",
+      "跨中讀值一旦存在，其他位置可稱精確已知",
+      "只要同一載重等級，所有測點必得相同變位",
+      "將兩個豎向位移相加即可代表整板平均"
+    ],
+    "answer": 0,
+    "solution": "集中區域的反應和其他位置可能有不同的變形來源，且試片腹壁和蒙皮位置會影響量到的形變。單點讀值定義的是對應點與參考的相對移動；除非題明定剛體，沒有理由把整面變位等同於某一顆量具的數字。",
+    "explanation": "集中區域的反應和其他位置可能有不同的變形來源，且試片腹壁和蒙皮位置會影響量到的形變。單點讀值定義的是對應點與參考的相對移動；除非題明定剛體，沒有理由把整面變位等同於某一顆量具的數字。",
+    "optionExplanations": [
+      "正確：位置資訊是直接量測可比性的必要條件",
+      "單點不能重建全域變形場",
+      "同荷重下不同位置可以移動不同",
+      "把兩點相加既非平均，也不代表全板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3694",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3694,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "理想閉室試片的墊板正好接在三條相鄰的腹壁上方，示意模型指定每壁依序接受 3、7、5 kN。只問中間腹壁的分力占總反力多少？",
+    "options": [
+      "約 33.3%",
+      "約 53.3%",
+      "約 70.0%",
+      "約 46.7%"
+    ],
+    "answer": 3,
+    "solution": "三條壁力在同一方向相加得到十五千牛頓。中間一條拿到七千牛頓，因此它的份額是七除以十五，約百分之四十六點七。要按每條實際給出的分力比較，不能因三條壁都存在就假定均分。這些分力是題設模型紀錄，不是設計規定。",
+    "explanation": "三條壁力在同一方向相加得到十五千牛頓。中間一條拿到七千牛頓，因此它的份額是七除以十五，約百分之四十六點七。要按每條實際給出的分力比較，不能因三條壁都存在就假定均分。這些分力是題設模型紀錄，不是設計規定。",
+    "optionExplanations": [
+      "假定三壁均分而未使用試驗數字",
+      "是兩條外壁合起來的比例",
+      "將總分力誤取成十千牛頓",
+      "正確：七千牛頓除以三壁力和十五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3695",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3695,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "同一多室板的假想試驗，在左右相距 0.30 m 的跨中兩個位置各放垂直力 8 和 4 kN。若只指定等量同向單力保存兩力對左點的合矩，作用線距左點多遠？",
+    "options": [
+      "0.15 m",
+      "0.30 m",
+      "0.10 m",
+      "0.20 m"
+    ],
+    "answer": 2,
+    "solution": "取左邊的放置點為參考，左力的力臂為零，只有右邊四千牛頓在零點三公尺處作出一點二千牛頓公尺。合力十二千牛頓若要保留這個矩，應放在一點二除以十二所得的零點一公尺處，而不是等分兩放置點距離。",
+    "explanation": "取左邊的放置點為參考，左力的力臂為零，只有右邊四千牛頓在零點三公尺處作出一點二千牛頓公尺。合力十二千牛頓若要保留這個矩，應放在一點二除以十二所得的零點一公尺處，而不是等分兩放置點距離。",
+    "optionExplanations": [
+      "只取兩加載點的幾何中點",
+      "僅保留右側的作用線，與總矩不符",
+      "正確：總矩除以總力得到等效作用線",
+      "將較大八千牛頓錯置於右側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3696",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3696,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "一篇原始研究以某種墊板大小做局部載重，多室板上還有聚合物混凝土面層。若改變墊板尺寸，何項比較最穩妥？",
+    "options": [
+      "用面層顏色決定哪組更適用於樓面",
+      "保留總力即可，因不用對應局部載重面積",
+      "將墊板面積、位置、邊界與試件類別一起報告",
+      "只要照片看起來相似便可合併荷重曲線"
+    ],
+    "answer": 2,
+    "solution": "局部載重會經接觸面進入面層與下面複材，各條界面與腹壁分到的反應還可能與接觸區相對位置有關。研究若更改墊板幾何，除了總載也要留下試體與支座的條件。少了這些，無法清楚知道比較差異從何而來。",
+    "explanation": "局部載重會經接觸面進入面層與下面複材，各條界面與腹壁分到的反應還可能與接觸區相對位置有關。研究若更改墊板幾何，除了總載也要留下試體與支座的條件。少了這些，無法清楚知道比較差異從何而來。",
+    "optionExplanations": [
+      "顏色不能判讀結構受力證據",
+      "同總力也可形成不同的局部名義壓力",
+      "正確：保留可能影響力路與相對變位的條件",
+      "照片外觀不能保證接面或支承條件相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3697",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3697,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "多室板加載配重靜置時，兩支反力計顯示 11.2、8.6 kN，施加垂直力讀值 20.0 kN，其他項已扣除。只求兩支合計與施力的差絕對值。",
+    "options": [
+      "19.8 kN",
+      "0.2 kN",
+      "2.6 kN",
+      "39.8 kN"
+    ],
+    "answer": 1,
+    "solution": "先用同一方向把兩支反力加起來，十一點二加八點六得十九點八千牛頓。與施加的二十相比相差零點二千牛頓。這個差可當作量測平衡的殘差報告，但單憑一個差值不能判定是哪一支表失準或是哪個物理機制。",
+    "explanation": "先用同一方向把兩支反力加起來，十一點二加八點六得十九點八千牛頓。與施加的二十相比相差零點二千牛頓。這個差可當作量測平衡的殘差報告，但單憑一個差值不能判定是哪一支表失準或是哪個物理機制。",
+    "optionExplanations": [
+      "這是支點合計，還未比較施力",
+      "正確：將反力合計與施力相比而非只比支點",
+      "這是兩個反力計的彼此差值",
+      "施力與反力不能以絕對值全部當成同向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3698",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3698,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜載入接觸與試驗邊界",
+    "question": "集中載重試驗觀察外皮與下腹壁。模型輸出全板網格，試驗只留一點的力量與位移曲線。哪項聲明不能只憑曲線吻合而成立？",
+    "options": [
+      "整板每個點的局部應變分布都已驗證",
+      "做比較時應使用同一力量及位移定義",
+      "數值模型與實驗在所測位置的數字可互相比較",
+      "對未量測的區域應標示模型推估而非直接量測"
+    ],
+    "answer": 0,
+    "solution": "與一條全局或指定點曲線接近，說明模型在該觀測量上有一定程度的再現。整板局部量卻可能受其他參數控制，並有多個不同分布都能產生相同的單點結果。若要宣告局部分布可信，還要由相應位置的觀測或獨立證據補足。",
+    "explanation": "與一條全局或指定點曲線接近，說明模型在該觀測量上有一定程度的再現。整板局部量卻可能受其他參數控制，並有多個不同分布都能產生相同的單點結果。若要宣告局部分布可信，還要由相應位置的觀測或獨立證據補足。",
+    "optionExplanations": [
+      "正確：全域場的有效性沒有由單點結果證成",
+      "共同物理量的定義是必要比較條件",
+      "所測位置可以配對比較",
+      "如實標示模型與量測是合理作法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3699",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3699,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "假想的 GFRP 閉室樓板模型在 12 kN 時裸板撓度 4 mm、加面層試件撓度 3 mm。只以同一點的原點割線剛度比較，哪項成立？",
+    "options": [
+      "裸板為 3、加面層為 4 kN/mm",
+      "兩件同為 12 kN/mm，因作用力同為十二",
+      "裸板為 0.33、加面層為 0.25 kN/mm",
+      "裸板為 4、加面層為 3 kN/mm"
+    ],
+    "answer": 0,
+    "solution": "割線剛度是以原點至給定點的力變化除位移變化，沒有用位移除力。將相同外力十二千牛頓分別除裸板四毫米與有面層三毫米，得到每毫米三與四千牛頓。此處只比較題目指定的整體試件斜率，不直接取代材料彈性模數。",
+    "explanation": "割線剛度是以原點至給定點的力變化除位移變化，沒有用位移除力。將相同外力十二千牛頓分別除裸板四毫米與有面層三毫米，得到每毫米三與四千牛頓。此處只比較題目指定的整體試件斜率，不直接取代材料彈性模數。",
+    "optionExplanations": [
+      "正確：相同力時撓度較小的試件割線剛度較大",
+      "沒有依兩件相應的位移分別計算",
+      "寫成位移除力，是柔度",
+      "兩件的力位移數值配對顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3700",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3700,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "同尺寸的兩塊閉室板，一件有可傳界面剪力的面層，另一件面層在測試中可沿其頂面自由滑移。哪個比較合理？",
+    "options": [
+      "兩面層都靠自重，因此沿跨的共同作用必相同",
+      "兩個使用同一面層材料就等於界面條件相同",
+      "若面層厚度一致，滑移不再影響應變分配",
+      "不能只因面層在上就推定兩組共同抗彎相同"
+    ],
+    "answer": 3,
+    "solution": "面層若與閉室板共同彎曲，兩者須藉界面傳力使長向變形有一定相容性。可自由滑的模型與能傳剪力的模型並不一定走相同的力路。面層材料和厚度相同只描述部分幾何與物性，不足以認定有一樣的有效整體抗彎。",
+    "explanation": "面層若與閉室板共同彎曲，兩者須藉界面傳力使長向變形有一定相容性。可自由滑的模型與能傳剪力的模型並不一定走相同的力路。面層材料和厚度相同只描述部分幾何與物性，不足以認定有一樣的有效整體抗彎。",
+    "optionExplanations": [
+      "自重存在並不保證剪力傳遞",
+      "材料特性相同而界面仍可能不同",
+      "滑動仍可使上與下的長向變形不同",
+      "正確：共同作用還要看荷載下能否互傳界面力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3701",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3701,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "有面層閉室板的實驗做兩次，圖上的最大觀測力為 24 與 30 kN，但第二次因儀器行程終止、沒有找到更後狀態。何者最適合標記第二筆？",
+    "options": [
+      "強度提升必為百分之二十五，可做一般設計值",
+      "原始量測與未觀測到的後續可直接視作相同",
+      "最高已觀測力 30 kN，試驗未量到上限狀態",
+      "極限力恰為 30 kN，因資料到此結束"
+    ],
+    "answer": 2,
+    "solution": "資料的終點可能由設備行程或實驗停止條件決定，並不自動構成試體的物理上限。如果較高的載入狀態沒有被量到，宜用最高已觀測力描述，並交代停止原因。兩載入值可比數字，但不代表兩個峰值強度實測或普遍提升比例。",
+    "explanation": "資料的終點可能由設備行程或實驗停止條件決定，並不自動構成試體的物理上限。如果較高的載入狀態沒有被量到，宜用最高已觀測力描述，並交代停止原因。兩載入值可比數字，但不代表兩個峰值強度實測或普遍提升比例。",
+    "optionExplanations": [
+      "這個比值未有相同終點條件，不是普遍強度",
+      "未量到的部分不能冒充原始資料",
+      "正確：區分儀器邊界和真正的極限讀值",
+      "曲線已停止不能推出是材料達上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3702",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3702,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "理想的兩批 GFRP 面板分別採相同裝置測定，裸板沉降為 6 mm，其中已獨立測得機架移動 1.5 mm；有面層板沉降 4.5 mm，機架移動 1.0 mm。讀值皆可直接扣去同向機架移動。校正後裸板比有面層板多變形多少？",
+    "options": [
+      "1.0 mm",
+      "2.0 mm",
+      "1.5 mm",
+      "3.5 mm"
+    ],
+    "answer": 0,
+    "solution": "兩批試驗各有自己的機架位移，故應分別從總讀值扣相應部分。裸板留下四點五毫米，有面層試件留下三點五毫米，再相減得到一毫米。若直接拿總讀值比較，機架差零點五毫米會被誤當成試體之間的實際變形差。",
+    "explanation": "兩批試驗各有自己的機架位移，故應分別從總讀值扣相應部分。裸板留下四點五毫米，有面層試件留下三點五毫米，再相減得到一毫米。若直接拿總讀值比較，機架差零點五毫米會被誤當成試體之間的實際變形差。",
+    "optionExplanations": [
+      "正確：對每批扣其機架位移後才比較",
+      "未在兩批使用相應的同向扣除",
+      "這是包含兩次機架移動的原總差",
+      "這是有面層的校正後位移，不是兩件差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3703",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3703,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "試驗以兩相同樓面積的 GFRP 樣本做對照，附加面層會讓每件的總質量增加 4 kg，初始線性斜率增 6 kN/mm。若報告算「單位新增質量對應的斜率增量」是多少？",
+    "options": [
+      "6 kN/(mm·kg)",
+      "24 kN·kg/mm",
+      "0.67 mm·kg/kN",
+      "1.5 kN/(mm·kg)"
+    ],
+    "answer": 3,
+    "solution": "題指定的是兩組斜率之差除以新增質量，而非總試樣質量或其他面積。在所給兩數相除後，六除四得一點五，並保留每毫米每公斤的力單位。若另一面積或另一質量案例引用此表，尚須明確其比較範圍。",
+    "explanation": "題指定的是兩組斜率之差除以新增質量，而非總試樣質量或其他面積。在所給兩數相除後，六除四得一點五，並保留每毫米每公斤的力單位。若另一面積或另一質量案例引用此表，尚須明確其比較範圍。",
+    "optionExplanations": [
+      "漏了對新增質量做正規化",
+      "誤作兩個增量相乘",
+      "這是指定指標的倒數",
+      "正確：將新增斜率六除新增質量四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3704",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3704,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "一小塊拉擠複材試片由材料試驗得到縱向模數，另一份紀錄是加面層整件板的載重斜率。能否將兩者放在同一欄當成同一「剛度」？",
+    "options": [
+      "能，數值都與變形有關不必保留單位",
+      "能，有面層試片也可用複材縱向模數替代",
+      "不能，所以兩筆資料只能保留其中一筆",
+      "不能，應分辨材料模數與配置依賴的整件斜率"
+    ],
+    "answer": 3,
+    "solution": "材料模數按應力除應變定義，和某一個裝置下構件荷載除位移的斜率不是同一物理量。後者還會反映支承、跨度、集中加載與組件接面。在資料庫可同時保存這兩種結果，但必須標清試件與對應物理量。",
+    "explanation": "材料模數按應力除應變定義，和某一個裝置下構件荷載除位移的斜率不是同一物理量。後者還會反映支承、跨度、集中加載與組件接面。在資料庫可同時保存這兩種結果，但必須標清試件與對應物理量。",
+    "optionExplanations": [
+      "單位和所屬層級不同而必須保留",
+      "材料單方向模數不能替代完整構件的量測",
+      "不同結果可分欄或分節而非刪掉一筆",
+      "正確：這兩種指標可並存但不可同義混置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3705",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3705,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "教學對照同一天測兩片閉室板，裸板各循環開始原點已歸零；有面層試件的位移表於測完後發現固定多讀 0.2 mm。在 2 與 6 kN 兩點，該表分別讀 0.8 與 2.4 mm。求兩點間的斜率。",
+    "options": [
+      "4.0 kN/mm",
+      "2.0 kN/mm",
+      "2.5 kN/mm",
+      "3.3 kN/mm"
+    ],
+    "answer": 2,
+    "solution": "固定偏移在同一支表的前後讀值取差時消去，各點的位移實際差仍為一點六毫米。兩時點的力差為四千牛頓，故斜率為四除一點六也就是二點五。在此只問兩點斜率，不應用較高讀值回連原點來替代。",
+    "explanation": "固定偏移在同一支表的前後讀值取差時消去，各點的位移實際差仍為一點六毫米。兩時點的力差為四千牛頓，故斜率為四除一點六也就是二點五。在此只問兩點斜率，不應用較高讀值回連原點來替代。",
+    "optionExplanations": [
+      "只算力差卻沒有除位移差",
+      "位移差算得過大，未正確相減",
+      "正確：同一固定偏差不改變兩點之間差值",
+      "未依題指定的兩點位移計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3706",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3706,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "拉擠玻纖複材閉室板｜面層變形與資料解讀",
+    "question": "以假想多室板試驗檢查面層與外皮的局部相對運動，兩感測器與同一固定架比較。在相同位置和時間，面層標靶沿板長讀 +0.20 mm、外皮標靶讀 −0.15 mm。面層相對外皮的有號滑移為何？",
+    "options": [
+      "−0.35 mm",
+      "+0.35 mm",
+      "+0.20 mm",
+      "+0.05 mm"
+    ],
+    "answer": 1,
+    "solution": "兩支感測器的正方向和參考架相同，所以可直接從面層位移扣外皮位移。由於兩數符號相反，扣掉負零點一五等於增加零點一五，總差為正零點三五毫米。這是長向介面的相對讀值，不是整片板在集中力下的豎向下移。",
+    "explanation": "兩支感測器的正方向和參考架相同，所以可直接從面層位移扣外皮位移。由於兩數符號相反，扣掉負零點一五等於增加零點一五，總差為正零點三五毫米。這是長向介面的相對讀值，不是整片板在集中力下的豎向下移。",
+    "optionExplanations": [
+      "交換相對位置的前後順序",
+      "正確：扣除外皮位移時要保留其負號",
+      "只取面層對固定架的獨立位置讀值",
+      "把兩支表的有號數當成相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alsaleh、Cunningham 與 Achintha 原始研究：拉擠閉室玻纖面板與聚合物混凝土面層的集中載重試驗",
+        "url": "https://link.springer.com/article/10.1007/s42107-026-01736-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
