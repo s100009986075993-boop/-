@@ -7511,5 +7511,3713 @@ if (typeof originalBank !== "undefined" && originalBank.length === 14841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4188",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4188,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：背面留隙",
+    "question": "Wall Control 直式孔板樣品的側剖面有四分之三英吋內折邊。為使板面盡量貼牆，班組想切掉折邊，將穿孔板面直接靠在實牆上。品管如何判斷？",
+    "options": [
+      "增加穿孔直徑，然後把板面直接貼牆",
+      "換較厚表面鋼板，即可省掉後方留距",
+      "切除兩側折邊，以圓孔正面直接貼牆",
+      "保留原折邊，維持板後預留的掛件空間"
+    ],
+    "answer": 3,
+    "solution": "此型板的折邊不只是外觀輪廓，它把板面抬離牆面形成後側空間，讓掛件的插入部分可進到板後。直接把孔板背面壓在實牆上，就算更動板厚或孔徑也不會產生所需背隙。應按原廠成形斷面查驗，不把它修成另一種平板。",
+    "explanation": "此型板的折邊不只是外觀輪廓，它把板面抬離牆面形成後側空間，讓掛件的插入部分可進到板後。直接把孔板背面壓在實牆上，就算更動板厚或孔徑也不會產生所需背隙。應按原廠成形斷面查驗，不把它修成另一種平板。",
+    "optionExplanations": [
+      "孔徑與孔後淨距是不同條件",
+      "表面厚度不能取代牆後留距",
+      "移除折邊也移除了空間來源",
+      "正確：原折邊維持原設計的板後空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式鋼製孔板與折邊",
+        "url": "https://wallcontrol.com/products/signature-series-textured-matte-metal-pegboard-panel-vertical-32in-x-16in"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4189",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4189,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：產品方向與淨高",
+    "question": "某工作檯上方只有 17 英吋淨高，牆面寬度可容 32 英吋板。在不旋轉產品、只檢核標稱高寬的前提下，兩款標準孔板應選哪一式？",
+    "options": [
+      "直式與橫式都超過高度限制",
+      "高 32 英吋、寬 16 英吋的直式",
+      "高 16 英吋、寬 32 英吋的橫式",
+      "直式與橫式都符合高度限制"
+    ],
+    "answer": 2,
+    "solution": "同一對數字可以指兩種方向，不可以看見十六乘三十二就忽略原廠把哪個標為高度。此處橫式高十六英吋，能進入十七英吋淨空；直式高三十二英吋則不能。本題只審核標稱幾何，實際施工還應另留配件操作與檯面上方的使用空間。",
+    "explanation": "同一對數字可以指兩種方向，不可以看見十六乘三十二就忽略原廠把哪個標為高度。此處橫式高十六英吋，能進入十七英吋淨空；直式高三十二英吋則不能。本題只審核標稱幾何，實際施工還應另留配件操作與檯面上方的使用空間。",
+    "optionExplanations": [
+      "橫式仍可低於現場高度",
+      "直式三十二英吋高超出上限",
+      "正確：橫式高度低於上限且寬度可容",
+      "直式不通過這個高度條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 橫式鋼製孔板",
+        "url": "https://wallcontrol.com/products/16in-x-32in-horizontal-metal-pegboard-tool-board-panel?variant=43983636168747"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4190",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4190,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：混型孔列交界",
+    "question": "同一牆面的 Wall Control 橫板與不同方向的孔板貼邊排列，兩片框線與安裝孔皆正常，但凹槽與圓孔沒有跨縫對成同一列。依橫式板原廠資料，何者最合理？",
+    "options": [
+      "必須把兩板合鎖成一片，才能承接原廠掛鈎",
+      "必須將板緣重新裁切，直到所有開孔跨板對線",
+      "只要框邊貼齊，板內的孔列就必須連續",
+      "可屬正常的孔陣偏置，掛件在各片上獨立使用"
+    ],
+    "answer": 3,
+    "solution": "橫式型號會因固定孔與可用面積而調整正面的圓孔及狹槽圖陣，遇到其他方向或規格的板時，貼邊不保證孔列延續。原廠指出各片功能是獨立的，不需讓凹槽跨界承接單一附件。查驗外輪廓、固定點和孔列圖案要分成不同事項。",
+    "explanation": "橫式型號會因固定孔與可用面積而調整正面的圓孔及狹槽圖陣，遇到其他方向或規格的板時，貼邊不保證孔列延續。原廠指出各片功能是獨立的，不需讓凹槽跨界承接單一附件。查驗外輪廓、固定點和孔列圖案要分成不同事項。",
+    "optionExplanations": [
+      "各板本來可以獨立使用",
+      "裁邊不是原廠指出的必要處理",
+      "板緣對齊不能保證孔陣同相位",
+      "正確：產品資料已說明混拼可能有孔陣偏置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 橫式鋼製孔板",
+        "url": "https://wallcontrol.com/products/16in-x-32in-horizontal-metal-pegboard-tool-board-panel?variant=43983636168747"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4191",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4191,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：掛軌系統相容性",
+    "question": "Wall Control 的專用牆掛軌收貨後，工務先分配給全場不同型號。依原廠掛軌頁，哪一份配置符合型式適用條件？",
+    "options": [
+      "把此掛軌分到任何高十六英吋的板",
+      "把此掛軌分到指定直式孔板系統",
+      "把此掛軌分到任何標稱寬度相同的橫板",
+      "把此掛軌分到圓孔直徑一致的他牌板"
+    ],
+    "answer": 1,
+    "solution": "原廠清楚把這一款掛軌限定配合本廠直式孔板系列。掛軌承接的是整片板的折邊及固定板形，正面孔能否使用某個掛鈎不等同於背側可掛配件相容。使用其他方向、尺寸或廠牌前，不能只靠表面孔徑、寬度或高度相同直接互換。",
+    "explanation": "原廠清楚把這一款掛軌限定配合本廠直式孔板系列。掛軌承接的是整片板的折邊及固定板形，正面孔能否使用某個掛鈎不等同於背側可掛配件相容。使用其他方向、尺寸或廠牌前，不能只靠表面孔徑、寬度或高度相同直接互換。",
+    "optionExplanations": [
+      "板高不能證明板型與掛軌相容",
+      "正確：與原廠指明的直式系列相符",
+      "相同寬度不會取消方向限制",
+      "圓孔不是背掛軌的配合基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4192",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4192,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：不等柱距定位",
+    "question": "牆面為已核定可用木骨架，但骨架軸線不是標準等距，指定使用 Wall Control 直式板專用掛軌。哪項特徵使掛軌可依現況取固定點？",
+    "options": [
+      "掛軌沿長度可利用連續長孔配置固定點",
+      "由掛鉤的接舌代替對木骨架固定",
+      "由孔板正面的每個圓孔固定至木架",
+      "掛軌只有每十六英吋一組固定圓孔"
+    ],
+    "answer": 0,
+    "solution": "牆掛軌的長向開槽讓固定點能選在實際有木骨材之處，不必把板上原先固定孔位置硬對到每一根不等距立柱。這是配件介面對放樣的功能，不是說不論牆背狀況均可任意固定；題目已限定核定基材，仍須依實設位置和標準詳圖檢查。",
+    "explanation": "牆掛軌的長向開槽讓固定點能選在實際有木骨材之處，不必把板上原先固定孔位置硬對到每一根不等距立柱。這是配件介面對放樣的功能，不是說不論牆背狀況均可任意固定；題目已限定核定基材，仍須依實設位置和標準詳圖檢查。",
+    "optionExplanations": [
+      "正確：連續長孔配合不等距位置",
+      "掛鉤不能代替牆面固定",
+      "正面掛件孔不是掛軌固定點",
+      "描述的是固定格距而非該掛軌"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4193",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4193,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：整排掛軌點收",
+    "question": "Wall Control 直式板一段採專用牆掛軌，配件包內有兩條，工班想都固定在上面以「間距加倍」。原廠的兩條軌分工應怎麼列？",
+    "options": [
+      "兩條均作下邊承接，上方只靠牆",
+      "一條作上邊承接，一條作下邊承接",
+      "兩條分置左右側邊，上下都不放",
+      "兩條均作上邊承接，下方只靠牆"
+    ],
+    "answer": 1,
+    "solution": "產品清單指出隨套件的兩條掛軌，一條安置於孔板排列上方，一條安置於下方，與掛板正面兩種開孔無關。數量吻合還要位置吻合，不能只見有兩條就判合格；改成同邊或改到左右，會和手冊定義的構造位置不同。",
+    "explanation": "產品清單指出隨套件的兩條掛軌，一條安置於孔板排列上方，一條安置於下方，與掛板正面兩種開孔無關。數量吻合還要位置吻合，不能只見有兩條就判合格；改成同邊或改到左右，會和手冊定義的構造位置不同。",
+    "optionExplanations": [
+      "缺少上方掛軌配置",
+      "正確：同時對應上軌與下軌的規定",
+      "兩軌應水平配在上與下而非左右",
+      "缺少下方掛軌配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4194",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4194,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：圓孔與槽兩用",
+    "question": "樣品標為 Wall Control 16 英吋高、32 英吋寬橫式組合孔板。配件表哪一項符合原廠列出的兩種可用介面？",
+    "options": [
+      "四分之一英吋傳統圓孔掛件但不支援槽件",
+      "只支援任意尺寸的三方槽式掛件",
+      "只支援同廠槽式掛件而沒有圓孔介面",
+      "四分之一英吋傳統圓孔掛件及同廠槽式掛件"
+    ],
+    "answer": 3,
+    "solution": "原廠對這一式橫板有兩種用途：圓孔可接指定尺寸的傳統掛件，板面狹槽又可接原廠槽式配件。確認板型時看兩種孔形與相應配件，不應因名稱只有工具孔板就說不能用槽件，也不應把支援同廠狹槽解讀成任意品牌或尺寸可用。",
+    "explanation": "原廠對這一式橫板有兩種用途：圓孔可接指定尺寸的傳統掛件，板面狹槽又可接原廠槽式配件。確認板型時看兩種孔形與相應配件，不應因名稱只有工具孔板就說不能用槽件，也不應把支援同廠狹槽解讀成任意品牌或尺寸可用。",
+    "optionExplanations": [
+      "忽略其狹槽掛件用途",
+      "原廠沒有宣布第三方槽件通用",
+      "忽略其四分之一英吋圓孔用途",
+      "正確：兩種均在指定產品的配件範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 橫式鋼製孔板",
+        "url": "https://wallcontrol.com/products/16in-x-32in-horizontal-metal-pegboard-tool-board-panel?variant=43983636168747"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4195",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4195,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：短條槽向",
+    "question": "Wall Control 16 英吋短條工具孔板可配指定單列接合槽鉤。鋼板外框同樣能貼在樣牆，安裝時應以哪個方向特徵確認槽鉤配合？",
+    "options": [
+      "核對狹槽為垂直方向，不只看外框水平",
+      "只看孔板外寬，狹槽可依餘料方向",
+      "只看圓孔直徑，狹槽可任意方向",
+      "核對狹槽為水平方向，不只看外框水平"
+    ],
+    "answer": 0,
+    "solution": "短條安裝文件特別提醒，要使用原廠單列槽鉤時，槽長向必須是垂直放置。外框尺量吻合只是短條可放入空間的判斷，不能取代正面孔的使用方向檢查。若只按圓孔、外形或牆面剩餘量決定旋轉，仍可能讓預定的槽鉤介面不符。",
+    "explanation": "短條安裝文件特別提醒，要使用原廠單列槽鉤時，槽長向必須是垂直放置。外框尺量吻合只是短條可放入空間的判斷，不能取代正面孔的使用方向檢查。若只按圓孔、外形或牆面剩餘量決定旋轉，仍可能讓預定的槽鉤介面不符。",
+    "optionExplanations": [
+      "正確：符合短條手冊的槽向條件",
+      "外寬不能代替狹槽方向查核",
+      "圓孔不代表槽件能正確配合",
+      "將垂直要求轉成水平"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 孔板短模組安裝手冊",
+        "url": "https://www.wallcontrol.com/content/MountPegboardStripRail.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4196",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4196,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：短條分配排程",
+    "question": "Wall Control 八英尺工具短條組有六片各寬 16 英吋。工班擬在 A 區占 45 英吋、B 區占 32 英吋，僅併接整片不裁切，各區盡量填滿而不逾界。共剩幾片？",
+    "options": [
+      "2 片",
+      "1 片",
+      "3 片",
+      "0 片"
+    ],
+    "answer": 0,
+    "solution": "每區須各自向下取整而不是先把總寬加起來。四十五英吋能排兩片，放三片會到四十八英吋；三十二英吋也剛好兩片。六片扣去四片後剩兩片，可分放到未施作區。這種核對應在鋼製短條不裁切、不可跨越兩區的前提下使用。",
+    "explanation": "每區須各自向下取整而不是先把總寬加起來。四十五英吋能排兩片，放三片會到四十八英吋；三十二英吋也剛好兩片。六片扣去四片後剩兩片，可分放到未施作區。這種核對應在鋼製短條不裁切、不可跨越兩區的前提下使用。",
+    "optionExplanations": [
+      "正確：兩處各用兩片，因此六減四",
+      "可能把第一區向上取整而超界",
+      "會少計已剛好可放的整片",
+      "沒有把每處尾端未滿一片的空間扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 六片組短條產品資料",
+        "url": "https://wallcontrol.com/products/2-5in-x-96in-metal-pegboard-strip-pegboard-rail-pack"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4197",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4197,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：短條與掛鉤分購",
+    "question": "Wall Control 八英尺工具短條整組交貨，安裝五金齊全但箱內未找到掛鉤。按原廠清單，驗收如何記錄？",
+    "options": [
+      "只要六片短條齊全，五金一律不必點",
+      "掛鉤非標準包裝，另按掛具清冊點貨",
+      "掛鉤可以用短條固定螺絲料號替代",
+      "每短條皆須有一槽鉤，缺件必須補足"
+    ],
+    "answer": 1,
+    "solution": "這款套件列有六片金屬短條及安裝五金，並特別說明不包含掛鉤或工具。驗收應依實際採購項目區分短條固定件和正面放物掛件：標準箱內沒有掛鉤本身不構成少裝，但如契約另訂掛鉤，仍須以獨立的配件訂單核對交貨。",
+    "explanation": "這款套件列有六片金屬短條及安裝五金，並特別說明不包含掛鉤或工具。驗收應依實際採購項目區分短條固定件和正面放物掛件：標準箱內沒有掛鉤本身不構成少裝，但如契約另訂掛鉤，仍須以獨立的配件訂單核對交貨。",
+    "optionExplanations": [
+      "五金屬套箱內容仍應清點",
+      "正確：符合原廠套箱與另購配件之分",
+      "牆面固定件不是正面工具掛鈎",
+      "型錄並無每片附掛鉤的承諾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 六片組短條產品資料",
+        "url": "https://wallcontrol.com/products/2-5in-x-96in-metal-pegboard-strip-pegboard-rail-pack"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4198",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4198,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：短條鎖固面缺陷",
+    "question": "Wall Control 兩片短條試作在合格基材上。第一片鎖固後短條面在螺絲頭周圍凹陷；第二片手緊後平整且未見鬆動。依短條手冊，哪項最適合列為第一片待查原因？",
+    "options": [
+      "第一片凹陷證明牆後木骨寬度不足",
+      "固定螺絲可能鎖過緊，致面板受損",
+      "凹陷是原廠要求的螺絲頭周圍形狀",
+      "第一片一定用了錯誤掛鉤而與螺絲無關"
+    ],
+    "answer": 1,
+    "solution": "短條安裝手冊提醒固定螺絲過度鎖緊可能傷害面板。品管應留存凹陷位置及工序並檢查接觸點，不宜僅由一種缺陷斷定唯一原因，也不能視凹陷為應有的加工。掛鉤未直接作用在這次鎖固位置，牆後骨架寬也不能單靠面板凹陷一事判定。",
+    "explanation": "短條安裝手冊提醒固定螺絲過度鎖緊可能傷害面板。品管應留存凹陷位置及工序並檢查接觸點，不宜僅由一種缺陷斷定唯一原因，也不能視凹陷為應有的加工。掛鉤未直接作用在這次鎖固位置，牆後骨架寬也不能單靠面板凹陷一事判定。",
+    "optionExplanations": [
+      "單一外觀不能證明骨架寬度",
+      "正確：最直接對應手冊提醒的風險",
+      "手冊是提醒避免面板受損",
+      "題設未能把缺陷歸咎掛鉤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 孔板短模組安裝手冊",
+        "url": "https://www.wallcontrol.com/content/MountPegboardStripRail.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4199",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4199,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：短條鎖件用量",
+    "question": "Wall Control 四片 16 英吋短條分設於已核定的樣牆，依原廠短條手冊每片用兩支安裝螺絲。若領料單另外加兩支試組備品，最少領幾支？",
+    "options": [
+      "8 支",
+      "6 支",
+      "12 支",
+      "10 支"
+    ],
+    "answer": 3,
+    "solution": "每片短條的牆面固定件是兩支，所以四片實裝用八支，再加題設的兩支備用達十支。不是依圓孔數量發螺絲，也不要把備品二支誤當每片各二支。若工程後續換成全尺寸板或其他配件，應重新按其本身的固定要求清點，不沿用本題短條表。",
+    "explanation": "每片短條的牆面固定件是兩支，所以四片實裝用八支，再加題設的兩支備用達十支。不是依圓孔數量發螺絲，也不要把備品二支誤當每片各二支。若工程後續換成全尺寸板或其他配件，應重新按其本身的固定要求清點，不沿用本題短條表。",
+    "optionExplanations": [
+      "只有實裝未加備料",
+      "將片數當固定件數再加備料",
+      "加了多於指定的備品",
+      "正確：實裝八支加兩支備品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 孔板短模組安裝手冊",
+        "url": "https://www.wallcontrol.com/content/MountPegboardStripRail.PDF#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4200",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4200,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：純槽板選錯",
+    "question": "設計原本保留客戶的一批四分之一英吋圓銷掛件，採購卻提出 Wall Control 高八英吋、寬三十二英吋的純槽板。若要求圓銷仍直接掛入面板，送審該如何處理？",
+    "options": [
+      "純槽板可將任意槽轉九十度配圓銷",
+      "純槽板以外框折邊孔取代全部圓孔",
+      "純槽板寬度合格即可直接接所有圓銷",
+      "純槽板缺圓孔，不能按原直接配件方案驗收"
+    ],
+    "answer": 3,
+    "solution": "這片產品是只有槽孔的面板。即使外形與位置適合，傳統圓銷的原定連接仍需要對應的圓孔；鋼板本體或外折邊不直接提供同一介面。應要求變更方案核對面板與配件組合，而非因同品牌或外寬一致就接受，尤其不能用轉向代替缺少孔形。",
+    "explanation": "這片產品是只有槽孔的面板。即使外形與位置適合，傳統圓銷的原定連接仍需要對應的圓孔；鋼板本體或外折邊不直接提供同一介面。應要求變更方案核對面板與配件組合，而非因同品牌或外寬一致就接受，尤其不能用轉向代替缺少孔形。",
+    "optionExplanations": [
+      "槽孔的轉向並不改變介面限制",
+      "固定折邊不是可替代的掛件孔",
+      "寬度不會增加圓孔界面",
+      "正確：指定型別沒有題設所需的圓孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 八英吋高純槽板",
+        "url": "https://wallcontrol.com/products/slotted-only-wall-storage-panel-8in-tall-x-32in-wide"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4201",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4201,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：鋼板與磁性件區分",
+    "question": "Wall Control 的十二英吋鋼擱板被寫成「鋼擱板本身是磁鐵，所以不帶磁性的一般鋼收納盒會吸住」。原廠資料對這項標註的正確修正為何？",
+    "options": [
+      "擱板本身就是磁鐵，可吸附普通無磁鋼盒",
+      "擱板只有底面是磁鐵，正面不能配磁性附件",
+      "擱板雖是鋼製，卻不能搭配任何磁性附件",
+      "擱板可吸附帶磁性附件，但擱板本身不是磁鐵"
+    ],
+    "answer": 3,
+    "solution": "原廠確實說磁性配件能附著到所列鋼擱板，接著釐清擱板本身不是一個磁鐵。材料能回應磁性物件與自己可作磁力源是兩件事，不能用這段資料保證不含磁鐵的鋼盒會自行附著。使用磁性件時仍需核對配件本身及其實際接觸狀況。",
+    "explanation": "原廠確實說磁性配件能附著到所列鋼擱板，接著釐清擱板本身不是一個磁鐵。材料能回應磁性物件與自己可作磁力源是兩件事，不能用這段資料保證不含磁鐵的鋼盒會自行附著。使用磁性件時仍需核對配件本身及其實際接觸狀況。",
+    "optionExplanations": [
+      "忽略原廠對自身不是磁鐵的明示",
+      "原廠沒有說只有背面具有磁源",
+      "原廠明列可接受磁性件",
+      "正確：區分被磁鐵吸附與自行產生磁力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 十二英吋槽式擱板",
+        "url": "https://wallcontrol.com/products/12in-deep-slotted-metal-pegboard-shelf-assembly-blue"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4202",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4202,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：槽式擱板適配",
+    "question": "工務提出把 Wall Control 大面板用的 12 英吋槽式擱板配到狹長的 3 英吋高短條上，理由是兩者都有狹槽。按原廠應如何處理？",
+    "options": [
+      "擱板放輕物時即可免除原廠面板適配條件",
+      "會接合一個狹槽即可，掛上擱板不需另核規格",
+      "不同構件需核對完整適用性，該款擱板不配短條",
+      "把擱板向左平移一孔，就變為短條專用擱板"
+    ],
+    "answer": 2,
+    "solution": "原廠即使在全尺寸孔板中提供槽式擱板，也明示這款擱架不可用於所列的短條。凹槽的存在是基本外觀，尚不能證明整個擱板需用的掛接空間已存在；只減重量、移動位置也不能讓清冊所列的板型因此相容。施工送審應以兩項配件的完整組合為準。",
+    "explanation": "原廠即使在全尺寸孔板中提供槽式擱板，也明示這款擱架不可用於所列的短條。凹槽的存在是基本外觀，尚不能證明整個擱板需用的掛接空間已存在；只減重量、移動位置也不能讓清冊所列的板型因此相容。施工送審應以兩項配件的完整組合為準。",
+    "optionExplanations": [
+      "物品重量不是原廠對孔板型式限制的替代條件",
+      "某一接點卡進去不構成整體相容",
+      "正確：原廠擱板頁明列排除短條",
+      "平移不能改變配件分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 十二英吋槽式擱板",
+        "url": "https://wallcontrol.com/products/12in-deep-slotted-metal-pegboard-shelf-assembly-blue"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4203",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4203,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：可調掛軌平面方向",
+    "question": "Wall Control 直式板專用掛軌已水平裝妥，兩邊成品留縫尚需微調。原廠明示可在掛軌固定後用哪一方向調整面板位置？",
+    "options": [
+      "沿縱向取下下軌作為調高方法",
+      "將整排直式板轉成橫式再勾入",
+      "沿掛軌左右微調板的位置",
+      "翻轉掛軌斷面取得同樣的左右調整"
+    ],
+    "answer": 2,
+    "solution": "原廠描述固定後的調整，是沿水平掛軌微移直式板以配合排列位置，不表示軌道可任意旋轉或拆掉下方承接。把需要調的邊縫留到定位後複核，可以利用這個方向的微調能力；若是整排高度不合，仍須查放樣或上下兩軌的實際位置。",
+    "explanation": "原廠描述固定後的調整，是沿水平掛軌微移直式板以配合排列位置，不表示軌道可任意旋轉或拆掉下方承接。把需要調的邊縫留到定位後複核，可以利用這個方向的微調能力；若是整排高度不合，仍須查放樣或上下兩軌的實際位置。",
+    "optionExplanations": [
+      "取下下軌不是所說的調高功能",
+      "該軌不因微調而可接橫式板",
+      "正確：對應型錄所說的水平位置微調",
+      "無依據把軌剖面反裝"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4204",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4204,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：正面包裝不含掛板",
+    "question": "Wall Control 直式板專用掛軌的五金清冊已確認上下軌和原廠所列木用安裝件齊全。開箱沒有鋼製孔板本體，依原廠應如何登錄？",
+    "options": [
+      "成品孔板應由原廠折在掛軌鋼料中供應",
+      "上軌及下軌各應附一片鋼製板",
+      "掛軌套裝不含面板，本體需按另單確認",
+      "只有上軌需附一片鋼板，下軌不需"
+    ],
+    "answer": 2,
+    "solution": "掛軌包裝是安裝介面零件，不是整面收納板的組合箱。原廠頁明示不含孔板，故應分別查掛軌包和面板訂單；若板件根本未下單，不能把掛軌物件點收全數齊全當成安裝可開始，也不能在掛軌箱登錄面板短裝。",
+    "explanation": "掛軌包裝是安裝介面零件，不是整面收納板的組合箱。原廠頁明示不含孔板，故應分別查掛軌包和面板訂單；若板件根本未下單，不能把掛軌物件點收全數齊全當成安裝可開始，也不能在掛軌箱登錄面板短裝。",
+    "optionExplanations": [
+      "軌與面板為分開的產品",
+      "未承諾兩條掛軌各附板",
+      "正確：原廠明示面板不隨掛軌供應",
+      "上軌也不附孔板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4205",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4205,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：盒具轉接掛條",
+    "question": "維修間希望保留帶有凸唇、原可掛在百葉式置物牆上的塑膠零件箱，改配 Wall Control 孔板系統時不希望在原箱鑽孔。哪種查驗方案最適合？",
+    "options": [
+      "查凸唇能否搭在原廠 Accessory Hanger 樣件",
+      "把外箱光滑背面視為四分之一英吋孔銷",
+      "以金屬短槽鉤尖刺穿箱背形成固定端",
+      "把塑膠盒直接吸附在鋼板正面再驗收"
+    ],
+    "answer": 0,
+    "solution": "原廠 Accessory Hanger 提供安置凸唇的轉接介面，讓部分原為百葉式背板設計的塑膠箱可以利用固有凸唇掛上。可先拿現物試配轉接條，確認形狀後登錄，不必把第三方凸唇互換性當成無條件承諾，更不用改動箱體或錯用孔銷。",
+    "explanation": "原廠 Accessory Hanger 提供安置凸唇的轉接介面，讓部分原為百葉式背板設計的塑膠箱可以利用固有凸唇掛上。可先拿現物試配轉接條，確認形狀後登錄，不必把第三方凸唇互換性當成無條件承諾，更不用改動箱體或錯用孔銷。",
+    "optionExplanations": [
+      "正確：以原有凸唇與轉掛件實物確認配合",
+      "光滑背面不能當成圓銷",
+      "鑽刺箱體超出保留原件的條件",
+      "塑膠容器本身不會直接吸附在鋼面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 箱盒轉掛條",
+        "url": "https://wallcontrol.com/products/8in-slotted-metal-pegboard-accessory-hanger-red"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4206",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4206,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：槽鉤突出尺寸",
+    "question": "示範間把 Wall Control 標準短槽鉤與九英吋延伸槽鉤各掛在同一面板上。以原廠名義水平伸出尺寸計，不含所掛物，兩者從板面起算的差約幾英吋？",
+    "options": [
+      "9 英吋",
+      "8⅛ 英吋",
+      "9⅞ 英吋",
+      "8⅜ 英吋"
+    ],
+    "answer": 1,
+    "solution": "標準短槽鉤伸出七分之八英吋，延伸型約九英吋，兩者都從面板同一平面量起。九減七分之八約為八又八分之一英吋，不能把末端凸唇高度和前伸量混算。本題只比配件空載的標稱外廓，若有門扇交會還應另外套入掛物尺寸。",
+    "explanation": "標準短槽鉤伸出七分之八英吋，延伸型約九英吋，兩者都從面板同一平面量起。九減七分之八約為八又八分之一英吋，不能把末端凸唇高度和前伸量混算。本題只比配件空載的標稱外廓，若有門扇交會還應另外套入掛物尺寸。",
+    "optionExplanations": [
+      "只列長掛鉤的名義前伸量",
+      "正確：相同基準的兩個前伸量相減",
+      "把伸出量相加而非求差",
+      "把鉤尖尺寸混為同一方向而非規定值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control Standard 短槽鉤",
+        "url": "https://wallcontrol.com/products/standard-slotted-hook-6-pack-7-8in-reach-black"
+      },
+      {
+        "title": "Wall Control Extended Reach 九英吋槽鉤",
+        "url": "https://wallcontrol.com/products/extended-reach-slotted-pegboard-hook-2-pack-9in-reach-red?variant=43953210327083"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4207",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4207,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：形狀配合的開口寬",
+    "question": "同一 Wall Control U 型槽鉤原廠標示伸出 3 英吋、開口 2 英吋。圓柱形展示樣品直徑 2¼ 英吋，欲沿開口進入 U 鉤而不擠壓變形。只按這兩個名義尺度應如何判斷？",
+    "options": [
+      "開口短少 ¼ 英吋，不能由此方向穿入",
+      "直徑等同開口，不必看其他安裝資料",
+      "前伸尚餘 ¾ 英吋，因此必能穿入開口",
+      "直徑比開口小 ¼ 英吋，能無變形穿入"
+    ],
+    "answer": 0,
+    "solution": "伸出三英吋是離面板的深度方向，並不是物體進入兩臂之間的開口寬。應以二英吋的開口減二又四分之一英吋的樣品外徑，得到負四分之一英吋，表示在題設的剛性條件下短少。不能因所掛物直徑小於前伸量就判斷能從正面進入。",
+    "explanation": "伸出三英吋是離面板的深度方向，並不是物體進入兩臂之間的開口寬。應以二英吋的開口減二又四分之一英吋的樣品外徑，得到負四分之一英吋，表示在題設的剛性條件下短少。不能因所掛物直徑小於前伸量就判斷能從正面進入。",
+    "optionExplanations": [
+      "正確：比較的是物體直徑與有效開口",
+      "兩個名義尺寸不相等",
+      "前伸餘量不是夾口寬度",
+      "把差值正負顛倒了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control U 形槽鉤",
+        "url": "https://wallcontrol.com/products/u-shaped-slotted-pegboard-hook-2-pack-3in-reach-black?variant=43953210425387"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4208",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4208,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：穩定耳加工容差",
+    "question": "同款 Wall Control 短槽鉤安在兩種色的板樣上，孔槽幾何形式相同，但一者穩定耳接觸較鬆。原廠指出什麼可能讓微調需求不同？",
+    "options": [
+      "顏色不同會互換圓孔與槽孔的分工",
+      "同款直板的標稱高度會隨顏色增倍",
+      "掛件前伸量會隨牆面顏色而改變",
+      "不同面板顏色的表面塗層厚度不同"
+    ],
+    "answer": 3,
+    "solution": "原廠在短槽鉤產品說明提及穩定耳與板面接觸時，可能需依不同完成面厚度作微調，並指出顏色不同的塗層可有厚度差。外觀色不決定孔形用途、名義尺寸或鉤臂長短；若板形與配件已核對，仍應試配該批表面的接觸狀況。",
+    "explanation": "原廠在短槽鉤產品說明提及穩定耳與板面接觸時，可能需依不同完成面厚度作微調，並指出顏色不同的塗層可有厚度差。外觀色不決定孔形用途、名義尺寸或鉤臂長短；若板形與配件已核對，仍應試配該批表面的接觸狀況。",
+    "optionExplanations": [
+      "塗色不會把圓孔改為槽孔",
+      "原廠沒有依顏色倍增板高",
+      "掛鉤前伸由產品幾何決定",
+      "正確：手冊指出不同完成面厚度的影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control Standard 短槽鉤",
+        "url": "https://wallcontrol.com/products/standard-slotted-hook-6-pack-7-8in-reach-black"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4209",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4209,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：擱板護沿分項",
+    "question": "工班訂購 Wall Control 六英吋 Shelf Guard，並期待箱內附有承物檯面。照原廠清冊如何核對用途與交貨？",
+    "options": [
+      "護沿只裝於紙巾箱，無工具孔板的用法",
+      "護沿只作背板折邊，自帶固定用整面孔板",
+      "護沿是另件，可作緣擋，擱板組另購",
+      "護沿是整片承物檯面，自帶完整擱板組"
+    ],
+    "answer": 2,
+    "solution": "原廠把 Shelf Guard 定義為可與擱架搭配作前方緣擋，使物件不易由面板前緣滑落，也可另作圍束件，但擱板組明列另售。清冊如只列護沿並不足以取得可水平擺放物品的完整檯面，不應以未含擱板指為一箱缺件，除非另有訂購。",
+    "explanation": "原廠把 Shelf Guard 定義為可與擱架搭配作前方緣擋，使物件不易由面板前緣滑落，也可另作圍束件，但擱板組明列另售。清冊如只列護沿並不足以取得可水平擺放物品的完整檯面，不應以未含擱板指為一箱缺件，除非另有訂購。",
+    "optionExplanations": [
+      "此配件本來就是對應工具孔板",
+      "此產品不包含整面孔板",
+      "正確：護沿與擱架是不同交付項目",
+      "原廠未表示護沿已附擱板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 六英吋擱板前緣擋件",
+        "url": "https://wallcontrol.com/products/6in-deep-shelf-guard-and-wall-containment-stabilizing-bracket-10-lp-1406"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4210",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4210,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：一體擱板點收",
+    "question": "Wall Control 10-OPS-1459 報驗時只有一件成形鋼擱板、未附另裝兩支托架。按原廠產品資料，哪個查核結果合理？",
+    "options": [
+      "它是分件式，另兩支托架必為漏件",
+      "它是一體式，先檢查標稱寬深及前緣",
+      "它只有擱板前緣，缺整塊水平承物板",
+      "它是短條套裝，箱內至少應有六片板"
+    ],
+    "answer": 1,
+    "solution": "產品號碼對應一體式擱板，原廠描述不需把多個擱板零件先行組裝。報驗應核對實物包含預定的擱面與前端緣擋以及產品外形，不該把其他類型擱板的獨立托架清冊搬進來。這也不代表省略整件擱板與指定工具孔板的掛接查驗。",
+    "explanation": "產品號碼對應一體式擱板，原廠描述不需把多個擱板零件先行組裝。報驗應核對實物包含預定的擱面與前端緣擋以及產品外形，不該把其他類型擱板的獨立托架清冊搬進來。這也不代表省略整件擱板與指定工具孔板的掛接查驗。",
+    "optionExplanations": [
+      "分件托架要求不是本款清單",
+      "正確：所述是一體型的正確到貨檢驗",
+      "本款同時包含擱面和前緣",
+      "短條套箱是另一種產品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 一體式九英吋擱板",
+        "url": "https://wallcontrol.com/products/9-inch-uni-shelf-one-piece-metal-pegboard-shelving-10-ops-1459"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4211",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4211,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：存物從前送入驗算",
+    "question": "展示模型用 Wall Control 10-OPS-1459 擱板，前緣高 2 英吋。若將高 5¾ 英吋的剛性包裝從前方水平移入、底面剛好抬平護沿頂，不得歪斜，從擱板底面承物水平起至少要多少上方淨高？",
+    "options": [
+      "6¾ 英吋",
+      "5¾ 英吋",
+      "7¾ 英吋",
+      "3¾ 英吋"
+    ],
+    "answer": 2,
+    "solution": "放在擱板上之後，包裝只有自身高度，但由前方水平送入時，底面要先抬到與二英吋前緣同一水平才能通過。二加五又四分之三為七又四分之三英吋，是題設假定零施工餘量的幾何極限；現場應再考慮包裝尺度偏差和手部操作空間。",
+    "explanation": "放在擱板上之後，包裝只有自身高度，但由前方水平送入時，底面要先抬到與二英吋前緣同一水平才能通過。二加五又四分之三為七又四分之三英吋，是題設假定零施工餘量的幾何極限；現場應再考慮包裝尺度偏差和手部操作空間。",
+    "optionExplanations": [
+      "只算了一英吋抬升",
+      "只算靜置高度未避開前緣",
+      "正確：加總抬升量和物件高度",
+      "將抬升量反向扣除了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 一體式九英吋擱板",
+        "url": "https://wallcontrol.com/products/9-inch-uni-shelf-one-piece-metal-pegboard-shelving-10-ops-1459"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4212",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4212,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：橫板固定五金適用界面",
+    "question": "Wall Control 橫式大孔板包裝有螺絲和石膏板用錨件。業主要求裝在另作的混凝土樣牆，不接受直接照搬輕隔間細節。原廠資料支持何種點收結論？",
+    "options": [
+      "箱內標為石膏板的錨件同樣直接核定給混凝土",
+      "將板上四分之一英吋掛具充當牆面固定件",
+      "分開查牆材用固定件，不能視箱內錨件為混凝土選配",
+      "只要螺絲數六支就已證明牆材固定適用"
+    ],
+    "answer": 2,
+    "solution": "該產品箱內所列錨件用途為石膏板，而產品頁另外針對混凝土提示使用對應螺絲或同等配件。因此到貨數量合格與適用牆材是分開的兩個查驗點，現場仍須依核定配件和基材確認，正面懸掛小工具的掛件也不是移用來固定整板的五金。",
+    "explanation": "該產品箱內所列錨件用途為石膏板，而產品頁另外針對混凝土提示使用對應螺絲或同等配件。因此到貨數量合格與適用牆材是分開的兩個查驗點，現場仍須依核定配件和基材確認，正面懸掛小工具的掛件也不是移用來固定整板的五金。",
+    "optionExplanations": [
+      "石膏板包內配件未必符合混凝土方案",
+      "正面掛具不承擔整板的固定",
+      "正確：把供貨和實際牆材適用性分開",
+      "數量正確不等同配件型式正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 橫式鋼製孔板",
+        "url": "https://wallcontrol.com/products/16in-x-32in-horizontal-metal-pegboard-tool-board-panel?variant=43983636168747"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4213",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4213,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：外廓色差非定位診斷",
+    "question": "Wall Control 橫式孔板與另款相鄰，正面圖陣錯開已確認為原廠容許的款式差；現在實際外框卻明顯偏離核定邊界。如何判定這項新缺失？",
+    "options": [
+      "孔陣偏置允許外框避開任何設計邊界",
+      "另核外框與固定孔定位，不以孔陣偏置作理由",
+      "正面孔位錯開必然造成同量外寬偏差",
+      "只按兩種板的烤漆顏色作尺寸判定"
+    ],
+    "answer": 1,
+    "solution": "原廠資料說正面的槽孔及圓孔配置偏置不會改變此款板的外部尺寸與固定孔位置。圖案錯開與實體邊界偏移是兩個不同項目：前者可以是板型選擇的結果，後者仍要查軸線、開孔與實際尺度。不能用原廠允許圖陣差的說明免除外框定位偏差。",
+    "explanation": "原廠資料說正面的槽孔及圓孔配置偏置不會改變此款板的外部尺寸與固定孔位置。圖案錯開與實體邊界偏移是兩個不同項目：前者可以是板型選擇的結果，後者仍要查軸線、開孔與實際尺度。不能用原廠允許圖陣差的說明免除外框定位偏差。",
+    "optionExplanations": [
+      "偏置說明範圍不包括外框任意偏移",
+      "正確：外框固定與孔列圖案應分開驗收",
+      "兩種尺度變化並沒有等同關係",
+      "烤漆表色不能作為定位尺寸紀錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 橫式鋼製孔板",
+        "url": "https://wallcontrol.com/products/16in-x-32in-horizontal-metal-pegboard-tool-board-panel?variant=43983636168747"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4214",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4214,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：掛軌備品成對",
+    "question": "三區直式孔板依核定詳圖各需一套 Wall Control 專用 48 英吋掛軌。另庫房備一個完整套件，不拆三區用料。依每套上下兩條的原廠清單，共點幾條 48 英吋軌？",
+    "options": [
+      "8 條",
+      "6 條",
+      "4 條",
+      "7 條"
+    ],
+    "answer": 0,
+    "solution": "原廠一套內含上與下各一條。三區共三套實裝，再額外加一個完整備品套，須四套乘每套二條，合八條。備品若只登記一條，發生單件問題或許暫能替換，但不能滿足題目要求的一整組上下配對。此清點不計另外採購的孔板本體。",
+    "explanation": "原廠一套內含上與下各一條。三區共三套實裝，再額外加一個完整備品套，須四套乘每套二條，合八條。備品若只登記一條，發生單件問題或許暫能替換，但不能滿足題目要求的一整組上下配對。此清點不計另外採購的孔板本體。",
+    "optionExplanations": [
+      "正確：四套完整套件乘每套二條",
+      "只計三區實裝未備一套",
+      "把套數誤當零件條數",
+      "把備品一套錯計成一條"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control 直式孔板專用安裝掛軌",
+        "url": "https://wallcontrol.com/products/wall-cleat-installation-bracket"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4215",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4215,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼製工具孔板：回折與可用櫃深",
+    "question": "Wall Control 直板正面距牆 ¾ 英吋，裝上原廠標準短鉤再從板面前伸 ⅞ 英吋。若以同一完成牆面起算到關閉門扇內表面只有 1½ 英吋，忽略掛物、公差及門轉動，最突出端比可用靜止深度多多少？",
+    "options": [
+      "超出 ⅛ 英吋",
+      "剛好碰到門扇",
+      "超出 ⅞ 英吋",
+      "尚餘 ⅛ 英吋"
+    ],
+    "answer": 0,
+    "solution": "從牆到板面及從板到鉤端是相連的同向尺寸，應合計四分之三加八分之七，得到一又八分之五英吋。與一又二分之一英吋相比超出八分之一。這個簡算只核對門關閉的幾何，不能取代日後包含掛物外形、門軸路徑及施工公差的完整檢討。",
+    "explanation": "從牆到板面及從板到鉤端是相連的同向尺寸，應合計四分之三加八分之七，得到一又八分之五英吋。與一又二分之一英吋相比超出八分之一。這個簡算只核對門關閉的幾何，不能取代日後包含掛物外形、門軸路徑及施工公差的完整檢討。",
+    "optionExplanations": [
+      "正確：用共同牆面基準加總再比櫃深",
+      "鉤端已超越而非剛接觸",
+      "拿單一鉤長當干涉量",
+      "把鉤前伸干涉誤算為餘裕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wall Control Standard 短槽鉤",
+        "url": "https://wallcontrol.com/products/standard-slotted-hook-6-pack-7-8in-reach-black"
+      },
+      {
+        "title": "Wall Control 直式鋼製孔板與折邊",
+        "url": "https://wallcontrol.com/products/signature-series-textured-matte-metal-pegboard-panel-vertical-32in-x-16in"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3236",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3236,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：穿過孔隙與空腔並流",
+    "question": "實驗室要從兩種外殼樣本中挑出「透氣式動態隔熱牆」供傳熱研究。哪一種配置最符合題意？",
+    "options": [
+      "氣流橫向穿過牆材連通孔道",
+      "氣流只在不透氣牆板外的空腔沿牆上行",
+      "穿牆金屬肋只在兩側固體間導熱",
+      "兩層面板間填密閉空氣且無進排風"
+    ],
+    "answer": 0,
+    "solution": "透氣式牆的關鍵是空氣真正通過多孔材料厚度，並在途中和材料交換熱量。若空氣僅在相鄰外腔沿牆面流動，換熱機制與分析路徑便不同，不能把所有帶通風空腔或有熱橋的外牆都歸入此類。",
+    "explanation": "透氣式牆的關鍵是空氣真正通過多孔材料厚度，並在途中和材料交換熱量。若空氣僅在相鄰外腔沿牆面流動，換熱機制與分析路徑便不同，不能把所有帶通風空腔或有熱橋的外牆都歸入此類。",
+    "optionExplanations": [
+      "正確：流線穿過試體孔道是辨識重點",
+      "流向沿外腔而非穿牆材料",
+      "只有固體傳導未描述空氣輸熱",
+      "無穿越氣流就沒有題設的作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣式動態隔熱牆穩態實驗",
+        "url": "https://re.public.polimi.it/handle/11311/1031898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3237",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3237,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：相向流的符號",
+    "question": "透氣牆試驗中室內側 23°C、室外側 8°C，空氣由冷側通往暖側。若僅比較熱傳導的自發方向與空氣流動方向，應如何判讀？",
+    "options": [
+      "兩者方向相反，屬對向流試驗",
+      "兩者都向室內，屬同向流試驗",
+      "只有氣流而無任何傳導方向可判定",
+      "兩者都向室外，屬同向流試驗"
+    ],
+    "answer": 0,
+    "solution": "題設溫度從暖側往冷側下降，因此在整體兩側的條件下，固體傳導將熱由暖側帶向冷側。空氣被控制從冷側流向暖側，方向相反；這個分類不直接告訴我們空氣顯熱與傳導相加後的總值。",
+    "explanation": "題設溫度從暖側往冷側下降，因此在整體兩側的條件下，固體傳導將熱由暖側帶向冷側。空氣被控制從冷側流向暖側，方向相反；這個分類不直接告訴我們空氣顯熱與傳導相加後的總值。",
+    "optionExplanations": [
+      "正確：比較流向與溫度梯度的傳導方向即可",
+      "導熱不是由冷向暖",
+      "對向氣流不會自動消除傳導",
+      "氣流明確朝暖側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室熱箱與對向流模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1039674"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3238",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3238,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：對照中保留框邊界",
+    "question": "研究者要用雙氣室熱箱比較同一多孔試體的通風與零穿流狀態，並盡量只改變穿流這個變數。何者是合理的對照？",
+    "options": [
+      "兩次試驗只匹配暖室溫度，冷室漂移不記錄",
+      "改善框側隔熱並增加進氣，把兩項視為同一變因",
+      "保留同一試體及框邊，匹配兩側溫度，只調整淨穿流",
+      "換成不同厚度的不透氣板再把送風保持不變"
+    ],
+    "answer": 2,
+    "solution": "用相同試體和邊緣構造能保持材料導熱與周邊熱路近似，兩側溫度相同則提供可比的驅動條件。記錄實際穿流量並令對照組接近零流，可以把觀察到的差別較合理地連到氣流，而不是厚度或邊緣改動。",
+    "explanation": "用相同試體和邊緣構造能保持材料導熱與周邊熱路近似，兩側溫度相同則提供可比的驅動條件。記錄實際穿流量並令對照組接近零流，可以把觀察到的差別較合理地連到氣流，而不是厚度或邊緣改動。",
+    "optionExplanations": [
+      "冷側溫度是跨牆傳熱的邊界",
+      "框邊隔熱也是一個熱路變項",
+      "正確：一次只改穿流使比較有意義",
+      "材料與厚度已不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室通風熱箱實驗設備",
+        "url": "https://re.public.polimi.it/handle/11311/980775"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3239",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3239,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：暖側控制面的能量積分",
+    "question": "假設穩態對向流牆的暖面法向正向定義為「流入暖室」。由暖室向牆的傳導為 180 W，回到暖室的空氣相對同一焓基準帶回 72 W；不計其他路徑。該控制面向暖室的淨熱率為何？",
+    "options": [
+      "−252 W",
+      "−108 W",
+      "+108 W",
+      "+252 W"
+    ],
+    "answer": 1,
+    "solution": "同一控制面須使用同一方向定義。從暖室流出的傳導是負一百八十瓦，隨空氣進來的是正七十二瓦，兩者代數相加為負一百零八瓦。負值表示在題設的同一焓基準下，已列兩項合成仍為暖室失熱。",
+    "explanation": "同一控制面須使用同一方向定義。從暖室流出的傳導是負一百八十瓦，隨空氣進來的是正七十二瓦，兩者代數相加為負一百零八瓦。負值表示在題設的同一焓基準下，已列兩項合成仍為暖室失熱。",
+    "optionExplanations": [
+      "將兩股不同方向當成同向流出",
+      "正確：相反方向的熱流取代數和",
+      "把控制面的正負弄反",
+      "將兩股當成同向流入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室熱箱與對向流模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1039674"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3240",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3240,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：流量與顯熱預熱量",
+    "question": "透氣牆的空氣由 9°C 升至 15°C；穩態跨牆空氣質量流率為 0.018 kg/s，比熱取 1,000 J/(kg·K)。只算這股空氣增加的顯熱，每秒增加多少？",
+    "options": [
+      "18 W",
+      "108 W",
+      "333 W",
+      "270 W"
+    ],
+    "answer": 1,
+    "solution": "穩定質量流的增熱率等於質量流率乘定壓比熱再乘出入口溫差。進出溫差為六開爾文，每開爾文的熱容量流率為十八瓦，兩者相乘是一百零八瓦。這是空氣所得的顯熱，未包含牆框或其他負載。",
+    "explanation": "穩定質量流的增熱率等於質量流率乘定壓比熱再乘出入口溫差。進出溫差為六開爾文，每開爾文的熱容量流率為十八瓦，兩者相乘是一百零八瓦。這是空氣所得的顯熱，未包含牆框或其他負載。",
+    "optionExplanations": [
+      "十八是熱容量流率，少乘溫差",
+      "正確：十八乘六得到顯熱率",
+      "將溫差除以質量流率沒有熱率的單位",
+      "以出口相對零度取代出入口差值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆的熱回收率與動態量測",
+        "url": "https://re.public.polimi.it/handle/11311/1090429"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3241",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3241,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：試樣面速轉流量",
+    "question": "某通風熱箱的透氣牆淨通風面為 0.75 m²，量報的 8 mm/s 是依總截面定義的表觀面速。換算總體積流量，何者正確？",
+    "options": [
+      "2,160 m³/h",
+      "28.8 m³/h",
+      "6.0 m³/h",
+      "21.6 m³/h"
+    ],
+    "answer": 3,
+    "solution": "把表觀速度換成每秒零點零零八公尺，再乘已定義的淨通風截面，得每秒零點零零六立方公尺。每小時有三千六百秒，換算為二十一點六立方公尺每小時。表觀速度已採該面積基準，不再另乘孔隙率。",
+    "explanation": "把表觀速度換成每秒零點零零八公尺，再乘已定義的淨通風截面，得每秒零點零零六立方公尺。每小時有三千六百秒，換算為二十一點六立方公尺每小時。表觀速度已採該面積基準，不再另乘孔隙率。",
+    "optionExplanations": [
+      "對毫米與秒的轉換多乘了倍率",
+      "忽略了實際截面不是一平方公尺",
+      "六是以公升每秒表示的對應數值",
+      "正確：速度與截面乘積換到每小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室通風熱箱實驗設備",
+        "url": "https://re.public.polimi.it/handle/11311/980775"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3242",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3242,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：孔隙內平均速度",
+    "question": "理想透氣試體的連通孔道有效截面占總截面的 40%。若題設孔道內流速均勻、材料外圍不漏氣，表觀面速 0.010 m/s 對應的孔道平均流速為何？",
+    "options": [
+      "0.004 m/s",
+      "0.040 m/s",
+      "0.010 m/s",
+      "0.025 m/s"
+    ],
+    "answer": 3,
+    "solution": "同一空氣流量先以總截面定義表觀速度，再除以實際讓空氣經過的截面才得孔道速度。有效截面只有四成，所以孔道中等效平均速度是表觀值的二點五倍。所給條件是簡化假設，不是複雜材料孔網的逐點速度。",
+    "explanation": "同一空氣流量先以總截面定義表觀速度，再除以實際讓空氣經過的截面才得孔道速度。有效截面只有四成，所以孔道中等效平均速度是表觀值的二點五倍。所給條件是簡化假設，不是複雜材料孔網的逐點速度。",
+    "optionExplanations": [
+      "誤把表觀面速再乘有效比例",
+      "將孔道比例直接當成速度數字",
+      "表觀與孔道均速的分母不同",
+      "正確：固定流量除以四成面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣式動態隔熱牆穩態實驗",
+        "url": "https://re.public.polimi.it/handle/11311/1031898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3243",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3243,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：歸一化預熱指標",
+    "question": "定義本題的預熱比為「穿牆空氣升溫除以暖室與入口冷空氣的溫差」。空氣從 5°C 進、14°C 出，暖室 23°C。求這個預熱比。",
+    "options": [
+      "0.50",
+      "0.61",
+      "0.39",
+      "1.00"
+    ],
+    "answer": 0,
+    "solution": "入口到出口實得升溫是九度，入口到暖室狀態的參考溫差是十八度，兩者相除為二分之一。定義已限定比較空氣溫度，不能用出口和暖室的絕對攝氏數值相除，也不能將該比直接視為全室節能比例。",
+    "explanation": "入口到出口實得升溫是九度，入口到暖室狀態的參考溫差是十八度，兩者相除為二分之一。定義已限定比較空氣溫度，不能用出口和暖室的絕對攝氏數值相除，也不能將該比直接視為全室節能比例。",
+    "optionExplanations": [
+      "正確：實際升溫九度除以基準十八度",
+      "用出口對暖室的攝氏數字作比",
+      "誤以暖室的攝氏數字當分母",
+      "不是以出口到暖室剩餘溫差為分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆的熱回收率與動態量測",
+        "url": "https://re.public.polimi.it/handle/11311/1090429"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3244",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3244,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：旁通漏流衡算",
+    "question": "透氣牆由鼓風端箱提供 48 L/s，直接穿過牆材的量為 36 L/s。假設各分流密度相等、箱內不蓄積且無其他進口，唯一剩餘路徑是框邊旁通。旁通流量占鼓風端多少？",
+    "options": [
+      "33⅓%",
+      "25%",
+      "12%",
+      "75%"
+    ],
+    "answer": 1,
+    "solution": "流量先依質量守恆拆開，同一密度題設下四十八減三十六得到十二公升每秒的框邊旁通。所求分母是鼓風端總量四十八，不是直接穿過材料的三十六，因此旁通占四分之一。若將總量當作穿流，會高估多孔區域的換熱。",
+    "explanation": "流量先依質量守恆拆開，同一密度題設下四十八減三十六得到十二公升每秒的框邊旁通。所求分母是鼓風端總量四十八，不是直接穿過材料的三十六，因此旁通占四分之一。若將總量當作穿流，會高估多孔區域的換熱。",
+    "optionExplanations": [
+      "分母錯用試體的通過量",
+      "正確：旁通十二除以總量四十八",
+      "把流量的數字誤當百分率",
+      "此為試體的通過比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室通風熱箱實驗設備",
+        "url": "https://re.public.polimi.it/handle/11311/980775"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3245",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3245,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：穩態定溫邊界",
+    "question": "研究報告稱對向流透氣牆採「定溫邊界」來驗證穿牆穩態溫度剖面。下列哪項最直接描述此邊界條件？",
+    "options": [
+      "空氣通過孔隙時沿程溫度完全固定",
+      "試體中段必定維持零溫度梯度",
+      "試體兩側溫度各有固定指定值",
+      "試體兩側固定施加相同淨熱通量"
+    ],
+    "answer": 2,
+    "solution": "定溫邊界指定的是試體兩端的溫度，不是預先給定兩側熱流率。空氣與固體交換熱時，牆內溫度仍可隨位置變化；穩態只表示同一位置不隨時間累積變化，不能和空間內各點等溫混為一談。",
+    "explanation": "定溫邊界指定的是試體兩端的溫度，不是預先給定兩側熱流率。空氣與固體交換熱時，牆內溫度仍可隨位置變化；穩態只表示同一位置不隨時間累積變化，不能和空間內各點等溫混為一談。",
+    "optionExplanations": [
+      "恆定指各點不隨時間變，不表示一路等溫",
+      "牆內梯度需由傳熱求得",
+      "正確：指定邊界溫度是這個名詞所指",
+      "固定熱流是不同類的邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室熱箱與對向流模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1039674"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3246",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3246,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：中央符合模型的界線",
+    "question": "一維透氣牆模型能重現試體中央的厚度溫度剖面，但牆樣上方與下方量測都系統性偏離。依原研究提出的候選解釋，接著優先比對什麼？",
+    "options": [
+      "不同高度的氣流分布和各自溫度剖面",
+      "只更換中央溫度計並取消上下量測",
+      "將所有偏差歸到同一固體比熱數值",
+      "把模型換成完全不含流動的純導熱"
+    ],
+    "answer": 0,
+    "solution": "中央位置貼合不能排除試體上緣或下緣的入流條件不同。研究指出高度間流速可能不均，兩側箱內也可能存在混合對流。將氣流資訊按高度分開配對溫度量測，能檢驗這個解釋，而不是先宣稱材料常數錯誤。",
+    "explanation": "中央位置貼合不能排除試體上緣或下緣的入流條件不同。研究指出高度間流速可能不均，兩側箱內也可能存在混合對流。將氣流資訊按高度分開配對溫度量測，能檢驗這個解釋，而不是先宣稱材料常數錯誤。",
+    "optionExplanations": [
+      "正確：可檢驗沿高度入流不均的假說",
+      "刪資料無法解釋已見偏差",
+      "比熱不一定造成高度間規律差異",
+      "忽略氣流會失去要檢驗的機制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣式動態隔熱牆穩態實驗",
+        "url": "https://re.public.polimi.it/handle/11311/1031898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3247",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3247,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：通量計與接觸誤差",
+    "question": "透氣牆穩態週期實驗中，牆內溫度與模型吻合良好，表面熱流計卻顯示偏差。最合適的第一步為何？",
+    "options": [
+      "因內溫吻合而把所有熱流資料捨棄",
+      "查探頭接觸熱阻、位置與表面放射率差異",
+      "直接以熱流差量代替暖室和冷室溫差",
+      "只用牆內溫度計重新換算空氣密度"
+    ],
+    "answer": 1,
+    "solution": "表面探頭本身的接觸狀況與熱阻會影響傳熱，感測器與裸露表面的放射率差異也可能改變它感受到的交換。能重現牆內溫度不代表兩種觀測量都沒有量測限制，應先查對探頭與兩側邊界。",
+    "explanation": "表面探頭本身的接觸狀況與熱阻會影響傳熱，感測器與裸露表面的放射率差異也可能改變它感受到的交換。能重現牆內溫度不代表兩種觀測量都沒有量測限制，應先查對探頭與兩側邊界。",
+    "optionExplanations": [
+      "仍應釐清來源而非直接忽略",
+      "正確：先檢查傳感器及界面可能改變局部熱流",
+      "熱流與溫差不是同一物理量",
+      "空氣密度不是熱流計接觸偏差的通用修正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆週期解析模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1122746"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3248",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3248,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：週期延遲的讀法",
+    "question": "某透氣牆週期測試每 24 小時重複，冷側驅動溫度每天 15:00 最高，位於牆中點的溫度探頭每天 18:00 最高。若已達穩態週期，輸出峰值的相位滯後為何？",
+    "options": [
+      "15°",
+      "90°",
+      "45°",
+      "120°"
+    ],
+    "answer": 2,
+    "solution": "相位角將一整個重複週期對應到三百六十度。量測峰晚三小時，已知週期二十四小時，時間差是一週期的八分之一，因此等於四十五度的滯後。峰值遲到只量出相位，不能由此確定溫度振幅。",
+    "explanation": "相位角將一整個重複週期對應到三百六十度。量測峰晚三小時，已知週期二十四小時，時間差是一週期的八分之一，因此等於四十五度的滯後。峰值遲到只量出相位，不能由此確定溫度振幅。",
+    "optionExplanations": [
+      "這是每一小時而非三小時對應角度",
+      "九十度等於六小時",
+      "正確：三除以二十四再乘三百六十",
+      "一百二十度等於八小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆週期解析模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1122746"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3249",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3249,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：衰減比與振幅定義",
+    "question": "透氣牆週期實驗中，表面溫度在 6 至 22°C 變化，某深度在 12 至 16°C 變化。定義衰減比為後者振幅除以前者振幅，求其值。",
+    "options": [
+      "0.75",
+      "1.00",
+      "0.50",
+      "0.25"
+    ],
+    "answer": 3,
+    "solution": "在週期訊號中，振幅取峰到谷溫差的一半。表面峰谷差十六，對應振幅八；內部峰谷差四，對應振幅二，故衰減比為四分之一。這個比和兩條訊號的平均溫度不同，也不直接表示達峰的時間差。",
+    "explanation": "在週期訊號中，振幅取峰到谷溫差的一半。表面峰谷差十六，對應振幅八；內部峰谷差四，對應振幅二，故衰減比為四分之一。這個比和兩條訊號的平均溫度不同，也不直接表示達峰的時間差。",
+    "optionExplanations": [
+      "此為減少的相對割合，非剩餘振幅比",
+      "兩個溫度訊號的振幅明顯不同",
+      "只能用相同定義的振幅相除",
+      "正確：兩者都用半峰谷差，二除以八"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆週期解析模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1122746"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3250",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3250,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：完成週期的儲熱項",
+    "question": "兩次透氣牆動態試驗都連續記錄 24 小時。甲樣的整個溫度分布在起終點一致；乙樣仍在升溫。若不涉及含水量或相變，何者有理由把該日牆體淨儲熱視為零？",
+    "options": [
+      "只有甲樣可由起終熱狀態相同判定",
+      "兩樣都可，因為牆都有持續氣流",
+      "只有乙樣可，因為升溫代表熱進出平衡",
+      "兩樣都可，因記錄時長剛好是一天"
+    ],
+    "answer": 0,
+    "solution": "固定質量與比熱下，儲熱變化由起點和終點的整體溫度狀態決定。甲樣分布完全回到起點，一日積分中的儲熱項可抵銷；乙樣仍升溫，日內熱收支就可能有部分留在材料裡。記錄剛好一天不是充分條件。",
+    "explanation": "固定質量與比熱下，儲熱變化由起點和終點的整體溫度狀態決定。甲樣分布完全回到起點，一日積分中的儲熱項可抵銷；乙樣仍升溫，日內熱收支就可能有部分留在材料裡。記錄剛好一天不是充分條件。",
+    "optionExplanations": [
+      "正確：相同整體溫度分布支持淨儲熱為零",
+      "穿流不能消除固體暫存熱量",
+      "持續升溫反而指出可能有淨儲熱",
+      "時間長短不能證明狀態返回"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆週期解析模型驗證",
+        "url": "https://re.public.polimi.it/handle/11311/1122746"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3251",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3251,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：有流與停流的材料參數",
+    "question": "同一透氣牆試體在三種流量下量得不同的表觀傳熱係數。若要在材料表列出不含穿流效應的導熱性質，何者最適當？",
+    "options": [
+      "將有風時最小的傳熱係數當通用材料常數",
+      "把三個係數平均成不需註明條件的數值",
+      "只選最高流量的係數代表所有情形",
+      "另用零淨穿流的試驗定義靜態基準"
+    ],
+    "answer": 3,
+    "solution": "有穿流的試驗同時受材料熱傳、空氣搬熱和邊界條件影響。不同流量下的表觀值屬於所測組合狀態，不能直接當材料固有導熱係數。若欲建立靜態基準，應控制淨穿流接近零並用適當的導熱試驗方法。",
+    "explanation": "有穿流的試驗同時受材料熱傳、空氣搬熱和邊界條件影響。不同流量下的表觀值屬於所測組合狀態，不能直接當材料固有導熱係數。若欲建立靜態基準，應控制淨穿流接近零並用適當的導熱試驗方法。",
+    "optionExplanations": [
+      "最小值仍對應特定工況",
+      "平均不會消除工況依賴性",
+      "最高流量也不是材料固有特性",
+      "正確：可區分靜態導熱與有流組合效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣式動態隔熱牆穩態實驗",
+        "url": "https://re.public.polimi.it/handle/11311/1031898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3252",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3252,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：升溫分率與回收瓦數",
+    "question": "兩個透氣牆穩態工況有同一入口冷氣及暖室參考溫度。甲通過 0.010 kg/s、升溫 12°C；乙通過 0.030 kg/s、升溫 6°C。比熱相同，哪一項成立？",
+    "options": [
+      "甲的升溫分率和所得顯熱率都較高",
+      "甲的升溫分率較高，乙的空氣所得顯熱率較高",
+      "升溫分率相同，空氣所得顯熱率也相同",
+      "乙的升溫分率和所得顯熱率都較高"
+    ],
+    "answer": 1,
+    "solution": "在相同參考溫差下，升溫分率由各自冷氣升高多少決定，因此甲較大。可是每秒吸收的熱量還需乘質量流率；兩者乘積為零點一二及零點一八，乙的顯熱率較高。不能只依溫度比判定熱量大小。",
+    "explanation": "在相同參考溫差下，升溫分率由各自冷氣升高多少決定，因此甲較大。可是每秒吸收的熱量還需乘質量流率；兩者乘積為零點一二及零點一八，乙的顯熱率較高。不能只依溫度比判定熱量大小。",
+    "optionExplanations": [
+      "甲的升溫較大但流量也小",
+      "正確：兩種指標分母與尺度不同",
+      "兩者的升溫與流量皆不相同",
+      "乙的升溫分率較低"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆的熱回收率與動態量測",
+        "url": "https://re.public.polimi.it/handle/11311/1090429"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3253",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3253,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：熱回收淨效益比較",
+    "question": "兩個透氣牆工況中，牆體都令進氣預熱。要比較同一寒冷時段「整體供暖系統節電」，下列哪組資料更必要？",
+    "options": [
+      "牆樣中間一點溫度與原材料成分",
+      "外側暖風速度與原始圖面比例",
+      "各試驗最高預熱比與其頂點時間",
+      "空氣換熱、剩餘供熱效率與額外風機電耗"
+    ],
+    "answer": 3,
+    "solution": "空氣預熱可減少後續熱設備負載，但氣流通過牆體可能需要額外壓差及送風用電。要把實測熱量換成可比較的電耗，需知道後續供熱設備效率與風機所需電力，並維持所提供的新風服務相當。",
+    "explanation": "空氣預熱可減少後續熱設備負載，但氣流通過牆體可能需要額外壓差及送風用電。要把實測熱量換成可比較的電耗，需知道後續供熱設備效率與風機所需電力，並維持所提供的新風服務相當。",
+    "optionExplanations": [
+      "單點與成分不會直接給出系統耗電",
+      "不能補足供暖或風機的能量分項",
+      "高預熱比不足以判定整體用電",
+      "正確：可把熱收益與電成本放在同一系統比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣牆的熱回收率與動態量測",
+        "url": "https://re.public.polimi.it/handle/11311/1090429"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3254",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3254,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：暖冷兩室的壓差符號",
+    "question": "雙氣室透氣牆試驗只考慮壓差驅動，暖側靜壓 2 Pa、冷側 8 Pa，皆相對同一參考點。若定義冷側至暖側壓差為冷側減暖側，何者正確？",
+    "options": [
+      "0 Pa，因為兩值都相對同一參考點",
+      "+10 Pa，空氣傾向由冷側流向暖側",
+      "+6 Pa，空氣傾向由冷側流向暖側",
+      "−6 Pa，空氣傾向由暖側流向冷側"
+    ],
+    "answer": 2,
+    "solution": "在排除浮力與其他壓力作用的題設下，空氣由較高靜壓往較低靜壓移動。同一基準使兩側數值可以直接相減，八減二為六帕，符號為正，符合冷側到暖側的方向。兩側壓力讀值不應加總。",
+    "explanation": "在排除浮力與其他壓力作用的題設下，空氣由較高靜壓往較低靜壓移動。同一基準使兩側數值可以直接相減，八減二為六帕，符號為正，符合冷側到暖側的方向。兩側壓力讀值不應加總。",
+    "optionExplanations": [
+      "共同基準不會令兩讀數相等",
+      "誤將兩側壓力相加",
+      "正確：正差對應冷側較高壓",
+      "將符號及流向都倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：雙氣室通風熱箱實驗設備",
+        "url": "https://re.public.polimi.it/handle/11311/980775"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3255",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3255,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "建築熱環境／透氣式動態隔熱牆：低速線性流量的面阻比較",
+    "question": "低速區間假設兩個透氣牆試體滿足線性壓降與表觀面速關係。甲量得 12 Pa 對 0.006 m/s，乙為 15 Pa 對 0.010 m/s，同面積同空氣。若均改為壓降 6 Pa，乙與甲的面速比為何？",
+    "options": [
+      "5：4",
+      "1：1",
+      "4：3",
+      "3：4"
+    ],
+    "answer": 2,
+    "solution": "先取壓差除以表觀面速得到甲、乙的面阻，分別為兩千及一千五百帕秒每公尺。在同一壓降下速度與面阻成反比，乙除以甲的速度比為兩千除以一千五百，即四比三。不能直接比較原先不相同的兩個風壓。",
+    "explanation": "先取壓差除以表觀面速得到甲、乙的面阻，分別為兩千及一千五百帕秒每公尺。在同一壓降下速度與面阻成反比，乙除以甲的速度比為兩千除以一千五百，即四比三。不能直接比較原先不相同的兩個風壓。",
+    "optionExplanations": [
+      "只看原始壓降比，未計面速",
+      "兩種面阻不同，同壓降不代表同面速",
+      "正確：固定壓差時速度比為反向面阻比",
+      "取成了面阻正比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Alongi 等：透氣式動態隔熱牆穩態實驗",
+        "url": "https://re.public.polimi.it/handle/11311/1031898"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4106",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4106,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜區域與設施之區別",
+    "question": "森林遊樂區經核定後，顧問稱區的核定同時就是每一座遊客服務設施的核准。依第2條何者正確？",
+    "options": [
+      "核定育樂區等同所有規劃設施都核准",
+      "有收費場所時區與設施設立都免核准",
+      "一項育樂設施核准使周邊成為遊樂區",
+      "區的核定不等於個別設施核准"
+    ],
+    "answer": 3,
+    "solution": "本條先定義森林遊樂區是經中央主管機關核定而設置的區域，另定義育樂設施是在區內經主管機關核准以提供活動或食宿服務的設施。兩個行政對象範圍不同，一種核定文件不能證明另一種設施均已合法。",
+    "explanation": "本條先定義森林遊樂區是經中央主管機關核定而設置的區域，另定義育樂設施是在區內經主管機關核准以提供活動或食宿服務的設施。兩個行政對象範圍不同，一種核定文件不能證明另一種設施均已合法。",
+    "optionExplanations": [
+      "區的核定效果不會延伸到所有設施。",
+      "收費與否不取代法定核准條件。",
+      "單一設施不能替代區域設置程序。",
+      "正確：區域核定和設施核准應分層核對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4107",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4107,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜最小面積",
+    "question": "甲、乙兩森林基地都有特殊地質景觀和發展潛力，面積分別49.9與50.0公頃。依第3條何者符合面積條件？",
+    "options": [
+      "兩基地均符合",
+      "僅乙符合",
+      "僅甲符合",
+      "兩基地均不符合"
+    ],
+    "answer": 1,
+    "solution": "森林遊樂區面積不得少於五十公頃，等於五十並未少於下限。甲少零點一公頃，不能因地質景觀價值而跳過獨立的面積限制；乙雖符合面積條件，卻不表示已完成後續中央與地方的實質審核。",
+    "explanation": "森林遊樂區面積不得少於五十公頃，等於五十並未少於下限。甲少零點一公頃，不能因地質景觀價值而跳過獨立的面積限制；乙雖符合面積條件，卻不表示已完成後續中央與地方的實質審核。",
+    "optionExplanations": [
+      "自然價值不能免除甲的面積限制。",
+      "正確：乙達面積下限，甲低於該值。",
+      "將大小與判斷方向相互倒置。",
+      "五十本身並未排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4108",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4108,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜特殊森林資源",
+    "question": "一處六十公頃且有發展潛力的森林具重要教育性歷史價值，但沒有特殊氣象或地質景觀。就第3條資源條件如何判斷？",
+    "options": [
+      "面積足夠即不必查森林資源價值",
+      "須同時具歷史價值與特殊氣象景觀",
+      "具歷史價值可符合一類資源",
+      "歷史價值不能納入森林遊樂區考量"
+    ],
+    "answer": 2,
+    "solution": "第一項以有列舉情形之一為條件，具教育意義的重要學術、歷史或生態價值之森林環境是一類，特殊景觀是另一類。題示森林可符合前者，並非每類都要具備；面積與發展潛力則另外檢核。",
+    "explanation": "第一項以有列舉情形之一為條件，具教育意義的重要學術、歷史或生態價值之森林環境是一類，特殊景觀是另一類。題示森林可符合前者，並非每類都要具備；面積與發展潛力則另外檢核。",
+    "optionExplanations": [
+      "面積不能取代資源條件。",
+      "把選擇條件誤作合併條件。",
+      "正確：有其一即可，不要求同時具備特殊氣象。",
+      "歷史價值是列舉類型。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4109",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4109,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜民有林綱要程序",
+    "question": "私人森林所有人完成綱要規劃書。依第4條，正確的審查與公告順序為何？",
+    "options": [
+      "地方初審、中央審核後公告",
+      "地方先公告，再由中央事後備查",
+      "顧問提出書件後可自行公告",
+      "中央初審，地方直接核定"
+    ],
+    "answer": 0,
+    "solution": "擬具綱要規劃書後須報所在地直轄市或縣市主管機關初審，之後送請中央主管機關審核通過，再公告地點與範圍。題設是私人森林，不能類推到國有林得逕報中央的特別路徑。",
+    "explanation": "擬具綱要規劃書後須報所在地直轄市或縣市主管機關初審，之後送請中央主管機關審核通過，再公告地點與範圍。題設是私人森林，不能類推到國有林得逕報中央的特別路徑。",
+    "optionExplanations": [
+      "正確：符合地方初審與中央審核的順序。",
+      "公告不得早於中央審核通過。",
+      "顧問沒有代替機關審核的權限。",
+      "各層級分工顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4110",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4110,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜土地證明",
+    "question": "綱要規劃含其他權利人的土地。依第4條第三款，土地有權使用的依據應用何種文件表明？",
+    "options": [
+      "權屬證明或土地使用同意書",
+      "地形剖面與空照影像",
+      "水文觀測及歷年場勘紀錄",
+      "遊樂設施營運收費與人流預估"
+    ],
+    "answer": 0,
+    "solution": "土地面積與位置圖屬第4條第二款，土地權屬或使用同意證明則屬第三款。測繪及空照可描述設置區位，但不表彰有權使用；營運預測和自然現況資料也不能取代土地權限文件。",
+    "explanation": "土地面積與位置圖屬第4條第二款，土地權屬或使用同意證明則屬第三款。測繪及空照可描述設置區位，但不表彰有權使用；營運預測和自然現況資料也不能取代土地權限文件。",
+    "optionExplanations": [
+      "正確：直接對應土地權屬或同意使用證據。",
+      "影像和地形不證明使用權。",
+      "自然現況紀錄不構成使用同意。",
+      "營運和土地權限是不同事項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4111",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4111,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜既有管制與區內規劃",
+    "question": "綱要書已附擬劃營林區與育樂設施區圖。有人說可省略既有都市或區域計畫分區管制說明，依第4條如何判斷？",
+    "options": [
+      "兩項均等營業備查時再提供",
+      "既有管制與擬劃計畫皆列明",
+      "既有管制在竣工勘驗後才需查",
+      "擬劃分區一旦完成即可不寫既有管制"
+    ],
+    "answer": 1,
+    "solution": "第四款要求說明都市計畫或區域計畫土地使用分區管制現況，第五款另要求規劃目標及依第八條劃區的計畫說明。兩者分別描述現在受到何種管制與區內如何配置，文件不可互換。",
+    "explanation": "第四款要求說明都市計畫或區域計畫土地使用分區管制現況，第五款另要求規劃目標及依第八條劃區的計畫說明。兩者分別描述現在受到何種管制與區內如何配置，文件不可互換。",
+    "optionExplanations": [
+      "營業備查屬另一後階段程序。",
+      "正確：包含法定管制的現在與區內規劃的未來。",
+      "綱要階段已明列現況說明。",
+      "新配置不能替代當前管制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4112",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4112,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜擬訂計畫期間",
+    "question": "森林遊樂區範圍已公告，一段期間後環評審查通過。依第5條第一項，一年內擬訂計畫的起算基準是什麼？",
+    "options": [
+      "地方首次收受綱要規劃書",
+      "環境影響評估審查通過",
+      "公告設置地點及範圍",
+      "主要設施取得使用執照"
+    ],
+    "answer": 1,
+    "solution": "第5條把地點及範圍經公告作為此階段之前提，但明定環評審查通過後一年內擬訂森林遊樂區計畫。公告和環評通過是不同事件，不能因為條文先提公告就把它當成法定一年期間的起點。",
+    "explanation": "第5條把地點及範圍經公告作為此階段之前提，但明定環評審查通過後一年內擬訂森林遊樂區計畫。公告和環評通過是不同事件，不能因為條文先提公告就把它當成法定一年期間的起點。",
+    "optionExplanations": [
+      "收綱要書是更早的設置流程。",
+      "正確：條文明確以環評審查通過起算。",
+      "公告是前置條件而非起算日。",
+      "使照非本計畫期間起點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4113",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4113,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜育樂設施區上限",
+    "question": "森林遊樂區共86公頃，規劃育樂設施區8.8公頃。僅依第5條第二項面積，結果為何？",
+    "options": [
+      "未劃營林區才會超過",
+      "還可增加0.2公頃",
+      "恰達上限",
+      "超出0.2公頃"
+    ],
+    "answer": 3,
+    "solution": "育樂設施區總面積不得超過全區面積百分之十。八十六公頃乘百分之十為八點六公頃，規劃八點八公頃多出零點二。這裡所比較的是使用分區的面積，不是單棟建築的投影，也不先扣營林區。",
+    "explanation": "育樂設施區總面積不得超過全區面積百分之十。八十六公頃乘百分之十為八點六公頃，規劃八點八公頃多出零點二。這裡所比較的是使用分區的面積，不是單棟建築的投影，也不先扣營林區。",
+    "optionExplanations": [
+      "營林區不改變全區母數。",
+      "差值方向顛倒。",
+      "把超出情形認作恰好達限。",
+      "正確：八點八比八點六大零點二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4114",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4114,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜定期計畫檢討",
+    "question": "一份核定森林遊樂區計畫擬規定每十二年檢討一次；不看其他臨時狀況，依第5條第三項是否適合？",
+    "options": [
+      "適合，沒有變更便無定期檢討",
+      "不適合，每十年至少檢討一次",
+      "適合，每十五年才須檢討一次",
+      "不適合，法律要求每三年一次"
+    ],
+    "answer": 1,
+    "solution": "第5條第三項把森林遊樂區計畫的定期檢討設為每十年至少一次，故十二年作固定間隔會超過規定。計畫是否提出變更及區內是否新增設施，不能取代這項獨立的週期義務；必要時可以更早檢討。",
+    "explanation": "第5條第三項把森林遊樂區計畫的定期檢討設為每十年至少一次，故十二年作固定間隔會超過規定。計畫是否提出變更及區內是否新增設施，不能取代這項獨立的週期義務；必要時可以更早檢討。",
+    "optionExplanations": [
+      "是否變更不是定期檢討之前提。",
+      "正確：十二年比每十年至少一次的週期長。",
+      "條文明定十年，不是十五年。",
+      "條文不要求三年為最長間隔。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4115",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4115,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜育樂設施區整體設計",
+    "question": "育樂設施區總面積低於上限，但每項主要設施各自設計，未統整基地的自然文化景觀與水保安全。依第5條第二項，何者正確？",
+    "options": [
+      "只有超過面積上限時才要求整體規劃設計",
+      "只要建物立面採木色，就免作整體規劃",
+      "面積低於門檻，即可把水保及安全留待營業",
+      "仍須整體考量景觀、水保與安全"
+    ],
+    "answer": 3,
+    "solution": "第5條第二項不只有總面積上限，還要求對主要育樂設施作整體規劃設計，顧及自然文化景觀、水土保持維護及安全措施。面積符合只是其中一項，不能替代不同設施與周邊自然環境的整合規劃。",
+    "explanation": "第5條第二項不只有總面積上限，還要求對主要育樂設施作整體規劃設計，顧及自然文化景觀、水土保持維護及安全措施。面積符合只是其中一項，不能替代不同設施與周邊自然環境的整合規劃。",
+    "optionExplanations": [
+      "整體規劃義務並不限超標情形。",
+      "單一立面色彩不等於整體合理性。",
+      "水保安全不是等開業才考量。",
+      "正確：同時涵蓋整體設計和列舉的注意事項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4116",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4116,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜國有林之逕報與副知",
+    "question": "某森林遊樂區是國有林，辦理第4及第5條的事項。依第6條，哪一組行政處理方式符合條文？",
+    "options": [
+      "完成綱要書即得自動實施，不必報核",
+      "可逕報中央，核定時副知地方主管機關",
+      "先由地方核定，中央只負責副知森林所有人",
+      "須與民有林完全一樣作地方初審且無副知"
+    ],
+    "answer": 1,
+    "solution": "第6條對國有林另有行政路徑，就前兩條事項可逕報中央主管機關核定；中央核定時仍應副知所在地直轄市或縣市主管機關。得直報不是免除核定本身，也不是使選址所在地的法定主管機關完全不被通知。",
+    "explanation": "第6條對國有林另有行政路徑，就前兩條事項可逕報中央主管機關核定；中央核定時仍應副知所在地直轄市或縣市主管機關。得直報不是免除核定本身，也不是使選址所在地的法定主管機關完全不被通知。",
+    "optionExplanations": [
+      "直報仍然需要主管機關核定。",
+      "正確：符合例外直報和後續副知。",
+      "地方核定與中央副知的順序、職權顛倒。",
+      "國有林有特別直報選項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4117",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4117,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜屆期未提出計畫",
+    "question": "森林遊樂區已公告地點及範圍，申請人未依規定擬訂計畫，經中央限期提出後仍未提出。依第7條第一項，該作何處理？",
+    "options": [
+      "廢止地點及範圍的公告",
+      "維持公告並直接替申請人發營業登記",
+      "廢止尚不存在的計畫核定",
+      "剔除無關的使用區後讓原公告自動展延"
+    ],
+    "answer": 0,
+    "solution": "第7條第一項對尚未提出森林遊樂區計畫的情形，先由中央主管機關命限期提出，屆期未提出則廢止原地點及範圍公告。此時尚無計畫核定可廢止，不應把未提出計畫和已核定未實施混成同一種處分。",
+    "explanation": "第7條第一項對尚未提出森林遊樂區計畫的情形，先由中央主管機關命限期提出，屆期未提出則廢止原地點及範圍公告。此時尚無計畫核定可廢止，不應把未提出計畫和已核定未實施混成同一種處分。",
+    "optionExplanations": [
+      "正確：已存在須廢止的是地點及範圍公告。",
+      "未有計畫不能逕行進營業程序。",
+      "計畫未提出，不具備可廢止之核定。",
+      "條文沒有原公告自動展延的效果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4118",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4118,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜核定後未依計畫實施",
+    "question": "某森林遊樂區已有核定計畫，經查未依計畫實施，中央限期改正屆滿仍未改。依第7條第二項，何種處理適用？",
+    "options": [
+      "僅要求在服務中心公布新的收費表",
+      "廢止森林遊樂區計畫核定並公告",
+      "按照從未提出計畫處理，只撤回書件收執",
+      "將核定內容自動修改為現況並另予備查"
+    ],
+    "answer": 1,
+    "solution": "本題已存在依法核定的森林遊樂區計畫，且不依計畫實施、經限期改正未改。第7條第二項要求廢止計畫核定並公告，和第一項未擬訂計畫時廢止其地點與範圍公告，是不同的事實及處置對象。",
+    "explanation": "本題已存在依法核定的森林遊樂區計畫，且不依計畫實施、經限期改正未改。第7條第二項要求廢止計畫核定並公告，和第一項未擬訂計畫時廢止其地點與範圍公告，是不同的事實及處置對象。",
+    "optionExplanations": [
+      "公開收費不處理違反核定計畫。",
+      "正確：處置對象是已存在的計畫核定。",
+      "本案有核定，不能用從未提出計畫作處理。",
+      "現況不會自行改寫法定計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4119",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4119,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜已無設置必要之程序",
+    "question": "一處已公告地點及範圍的森林遊樂區，經規劃檢討確認不再有設置必要。若不涉及逾期或違規，依第7條第三項該怎麼辦？",
+    "options": [
+      "由設計團隊更新圖說後即停止公告的效力",
+      "以業者停車告示直接廢止公告",
+      "敘明理由報中央主管機關廢止地點及範圍公告",
+      "在下次營業備查時一併取消中央核定"
+    ],
+    "answer": 2,
+    "solution": "第7條第三項設定的是已無設置必要時的退場程序，不以申請人違規或逾期為必要。須說明不再設置的理由，報經中央主管機關廢止地點及範圍公告；實地告示或設計圖更新不會自行消除公告效力。",
+    "explanation": "第7條第三項設定的是已無設置必要時的退場程序，不以申請人違規或逾期為必要。須說明不再設置的理由，報經中央主管機關廢止地點及範圍公告；實地告示或設計圖更新不會自行消除公告效力。",
+    "optionExplanations": [
+      "書圖更新不能發生法定廢止。",
+      "業者告示不屬主管機關處置。",
+      "正確：理由及中央廢止程序完整。",
+      "營業備查不是廢止地點範圍之程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4120",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4120,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜法定區內用地分類",
+    "question": "森林遊樂區草案使用營林區、育樂設施區、景觀保護區及集合住宅區。依第8條，要把末一類改成哪個法定區內使用區名稱？",
+    "options": [
+      "一般住宅發展區",
+      "農產加工設施區",
+      "商業遊憩服務區",
+      "森林生態保育區"
+    ],
+    "answer": 3,
+    "solution": "第8條列出營林、育樂設施、景觀保護與森林生態保育四種使用區。題目是森林遊樂區內的法定分區分類，不是在一般都市計畫圖上找商住類用地；集合住宅及其他改寫的商農用地名稱均未被列為本條類型。",
+    "explanation": "第8條列出營林、育樂設施、景觀保護與森林生態保育四種使用區。題目是森林遊樂區內的法定分區分類，不是在一般都市計畫圖上找商住類用地；集合住宅及其他改寫的商農用地名稱均未被列為本條類型。",
+    "optionExplanations": [
+      "普通住宅發展區不屬法定四區。",
+      "農產加工不列在這四種區類。",
+      "商業服務不是此處法定分區名稱。",
+      "正確：補上第八條列出的第四種用途區。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4121",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4121,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜保安林管理之併用",
+    "question": "森林遊樂區內的一部分已編為保安林。僅依第8條前段，既有保安林管理如何處理？",
+    "options": [
+      "地主可在森林法與本辦法任選一種",
+      "保安林規定只在遊客停業時適用",
+      "森林遊樂區一公告即取消保安林管理",
+      "仍併依森林法中保安林規定管理經營"
+    ],
+    "answer": 3,
+    "solution": "第8條先列森林遊樂區得劃分的使用區，另說編為保安林者並依森林法有關保安林的規定管理經營。條文採併行管理的結構，兩套要求不是任選一套，遊樂區公告本身也不構成取消保安林的程序。",
+    "explanation": "第8條先列森林遊樂區得劃分的使用區，另說編為保安林者並依森林法有關保安林的規定管理經營。條文採併行管理的結構，兩套要求不是任選一套，遊樂區公告本身也不構成取消保安林的程序。",
+    "optionExplanations": [
+      "不能選擇性擇一適用。",
+      "條文並非按開業或停業切換。",
+      "公告不自動廢除編為保安林的管理。",
+      "正確：「並依」表示保安林規定一併適用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4122",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4122,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜營林區必要附屬設施",
+    "question": "營林區主要目的仍為林木營造維護，但園區需要一處供步道服務的簡易衛生設施。依第9條第三項，何者正確？",
+    "options": [
+      "任何衛生設施都得不限必要性逕行設置",
+      "必要時得設衛生等列舉的附屬設施",
+      "可因此改成經常營運的大型室內遊樂館",
+      "營林區只容許種植，不得設任何服務設施"
+    ],
+    "answer": 1,
+    "solution": "營林區的主體仍是天然或人工林的營造與維護，第9條第三項才在必要時允許步道、涼亭、衛生、安全及解說等設施。承認必要附屬設施不是允許改變營林區主要目的，也不是解除對設置必要性的檢討。",
+    "explanation": "營林區的主體仍是天然或人工林的營造與維護，第9條第三項才在必要時允許步道、涼亭、衛生、安全及解說等設施。承認必要附屬設施不是允許改變營林區主要目的，也不是解除對設置必要性的檢討。",
+    "optionExplanations": [
+      "「必要時」就是限制，而非無條件設置。",
+      "正確：設施類型與必要條件都符合法條。",
+      "大型室內遊樂館非此項列舉。",
+      "忽略條文明列附屬設施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4123",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4123,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜營林維護兼顧事項",
+    "question": "營林區擬辦林木撫育與更新，提案只以短期木材產量作考量。依第9條第一項，哪兩個面向仍應兼顧？",
+    "options": [
+      "地籍重劃及地價公告",
+      "營業收益及旅館住房率",
+      "森林美學及生態",
+      "建築容積及樓層高度"
+    ],
+    "answer": 2,
+    "solution": "第9條第一項把林木營造維護作為營林區重點，並要求林木撫育與更新兼顧森林美學及生態。只考慮短期產量，未說明森林整體景觀及生態關係是否維持，不能視為已涵蓋本項的考量。",
+    "explanation": "第9條第一項把林木營造維護作為營林區重點，並要求林木撫育與更新兼顧森林美學及生態。只考慮短期產量，未說明森林整體景觀及生態關係是否維持，不能視為已涵蓋本項的考量。",
+    "optionExplanations": [
+      "土地行政事項非本項要求。",
+      "經營收益未補上生態與美學。",
+      "正確：森林美學與生態均為法條指定。",
+      "建築管制尺度不是林木撫育判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4124",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4124,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜年度更新總面積",
+    "question": "某營林區共90公頃，林木因劣化需用皆伐方式作必要更新；不是病蟲特例。若三塊各1.1公頃，只問第9條每年更新總面積，如何判定？",
+    "options": [
+      "超過年度上限0.3公頃",
+      "超過年度上限3.3公頃",
+      "符合，年上限按營林區百分之三十計",
+      "符合，每塊只要低於3公頃就沒有年度限制"
+    ],
+    "answer": 0,
+    "solution": "第9條以營林區總面積三十分之一作全年總量上限，九十除以三十得三公頃。三塊合計三點三公頃超過零點三，雖個別小區低於另外的三公頃單區上限，卻不能因此免核全年總量。",
+    "explanation": "第9條以營林區總面積三十分之一作全年總量上限，九十除以三十得三公頃。三塊合計三點三公頃超過零點三，雖個別小區低於另外的三公頃單區上限，卻不能因此免核全年總量。",
+    "optionExplanations": [
+      "正確：正確同時區分年度總量和面積差。",
+      "三點三是預計總量，不是超出量。",
+      "百分之三十不是皆伐的年度面積上限。",
+      "單區限制不取代全年限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第9條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=9"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4125",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4125,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜設施造形色彩",
+    "question": "育樂設施區兩方案均達面積與功能條件，甲採與周邊明顯脫節的造形色彩，乙以量體造形及色彩呼應環境。僅依第10條第二項，何種判斷正確？",
+    "options": [
+      "僅設施色彩需要配合，建築物無此要求",
+      "只要使用一定面積綠建材即可省略造形檢討",
+      "建築物與設施造形及色彩應配合周圍環境",
+      "造形與色彩只依經營品牌，不看周圍"
+    ],
+    "answer": 2,
+    "solution": "第10條第二項分別處理育樂設施區內建築物和設施的造形色彩，要求配合周圍環境；同句也鼓勵儘量選擇竹木石材或其他綠建材。材料選擇與造形色彩的相容性不能相互抵銷。",
+    "explanation": "第10條第二項分別處理育樂設施區內建築物和設施的造形色彩，要求配合周圍環境；同句也鼓勵儘量選擇竹木石材或其他綠建材。材料選擇與造形色彩的相容性不能相互抵銷。",
+    "optionExplanations": [
+      "法規同時涵蓋建築物。",
+      "綠建材不能免除造形色彩要求。",
+      "正確：建築物與設施皆須合於環境相容原則。",
+      "品牌識別不能取代周遭環境的對照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4126",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4126,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜綠建材規定的力度",
+    "question": "育樂設施區設計審查紀錄寫道，建築物須全棟只使用竹材，石材或其他綠建材不得使用。依第10條第二項，何者正確？",
+    "options": [
+      "法條要求儘量採用竹木石材或其他綠建材，並未限定只用竹",
+      "法規強制全部建材一律採竹，不得有任何例外",
+      "只要是永久建築便排除石材及其他綠建材",
+      "法條未提建材選擇，只有是否提供遊客住宿的要求"
+    ],
+    "answer": 0,
+    "solution": "本條對建材使用採儘量採用的設計原則，並同時列竹、木、石材及其他綠建材。把鼓勵適宜建材的用語改為所有構件一律使用單一材料，會擴張法條的限制，也把原本明列的其他材料錯誤排除。",
+    "explanation": "本條對建材使用採儘量採用的設計原則，並同時列竹、木、石材及其他綠建材。把鼓勵適宜建材的用語改為所有構件一律使用單一材料，會擴張法條的限制，也把原本明列的其他材料錯誤排除。",
+    "optionExplanations": [
+      "正確：保留條文原有的力度及列舉範圍。",
+      "把儘量採用擴張成無例外竹材義務。",
+      "石材及其他綠建材就在條文列舉。",
+      "本條第二項確有材料原則。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第10條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=10"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4127",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4127,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜景觀保護區附設解說",
+    "question": "規劃團隊在景觀保護區要設一座必要的解說教育設施；另一方案是在同區興建大規模住宿群。僅依第11條末項，何者正確？",
+    "options": [
+      "住宿與解說同為遊客服務，一律可設",
+      "一經劃為景觀保護區，即無任何設施例外",
+      "解說只可在遊客中心，不得於景觀保護區設置",
+      "必要解說教育設施在列舉範圍，住宿群不在其中"
+    ],
+    "answer": 3,
+    "solution": "景觀保護區重在維護自然文化景觀並保持自然景觀完整。第11條允許必要時設步道、涼亭、衛生、安全及解說教育設施，但未把大規模住宿列進這項例外。以必要的小型解說助理解景觀，與另開發住宿用途並不相同。",
+    "explanation": "景觀保護區重在維護自然文化景觀並保持自然景觀完整。第11條允許必要時設步道、涼亭、衛生、安全及解說教育設施，但未把大規模住宿列進這項例外。以必要的小型解說助理解景觀，與另開發住宿用途並不相同。",
+    "optionExplanations": [
+      "不能從服務遊客推出全部設施可設。",
+      "法規有明列必要附屬設施。",
+      "景觀保護區可在必要時有解說設施。",
+      "正確：必要且是條文明列的解說項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第11條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=11"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4128",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4128,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜保育區遊客進入許可",
+    "question": "園區擬開放森林生態保育區的部分步道，稱只要公告遊客行為守則就能開放。依第12條，應如何理解？",
+    "options": [
+      "地方主管機關口頭同意即可開放",
+      "只要每日有人流管制便免請許可",
+      "遊客須先獲中央許可",
+      "園區公告行為守則即可開放遊客"
+    ],
+    "answer": 2,
+    "solution": "第12條為保存森林生態系與珍稀動植物繁衍，將中央主管機關許可列為遊客進入森林生態保育區的前提，並限制改變或破壞原自然狀態的行為。園方自身的公告、人員管理或守則不能取代上位許可。",
+    "explanation": "第12條為保存森林生態系與珍稀動植物繁衍，將中央主管機關許可列為遊客進入森林生態保育區的前提，並限制改變或破壞原自然狀態的行為。園方自身的公告、人員管理或守則不能取代上位許可。",
+    "optionExplanations": [
+      "地方口頭同意不符條文。",
+      "人流管制是營運方法，不是許可。",
+      "正確：指出例外開放的指定機關及許可前提。",
+      "園方公告不能行使中央權限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第12條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4129",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4129,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜園區費額公開",
+    "question": "園區有環境美化費與育樂設施使用費，只在內部會計表顯示，遊客進場前無法得知。依第13條，法定公開方式為何？",
+    "options": [
+      "在明顯處所公告各相關收費費額",
+      "由購票者付款後主動索取內部報表",
+      "每年將營運總收入交股東查閱即可",
+      "只公布活動名稱，不必標示費額"
+    ],
+    "answer": 0,
+    "solution": "第13條對環境美化、清潔維護與育樂設施使用收費要求於明顯處所公告費額。這項公開的對象是需要理解園區收費的使用者，非只提供內部會計查詢；公布項目名稱也不足以讓人知道價格。",
+    "explanation": "第13條對環境美化、清潔維護與育樂設施使用收費要求於明顯處所公告費額。這項公開的對象是需要理解園區收費的使用者，非只提供內部會計查詢；公布項目名稱也不足以讓人知道價格。",
+    "optionExplanations": [
+      "正確：地點的顯著性及公布金額均符合。",
+      "付款後索取內部資料非指定公告方式。",
+      "股東資料不是遊客可見公告。",
+      "項目名稱沒有告知費額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第13條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=13"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4130",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4130,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜勘驗與營業登記",
+    "question": "主要遊樂設施已取得使用執照。依第14條，申請人擬營業登記前尚須做什麼？",
+    "options": [
+      "只須會同設計人自行清點設備，不須報中央",
+      "先完成營業登記，再把使用執照等交中央勘驗",
+      "填申請書並附主要設施使照影本等，報中央會同機關勘驗合格",
+      "取得使用執照後即可直接營業，不需其他機關勘驗"
+    ],
+    "answer": 2,
+    "solution": "第14條要求開業前填申請書並檢附主要遊樂設施使用執照影本等文件，報中央主管機關會同有關機關勘驗合格後，才可申請營業登記。使照供勘驗作業使用，不是免除其餘程序的證明。",
+    "explanation": "第14條要求開業前填申請書並檢附主要遊樂設施使用執照影本等文件，報中央主管機關會同有關機關勘驗合格後，才可申請營業登記。使照供勘驗作業使用，不是免除其餘程序的證明。",
+    "optionExplanations": [
+      "自行清點沒有完成中央會同勘驗。",
+      "先登記後勘驗，順序顛倒。",
+      "正確：文件與勘驗、登記的次序都正確。",
+      "使照不會取代中央會同勘驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第14條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=14"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4131",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4131,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜復業後之備查期間",
+    "question": "某已合法營運的森林遊樂區停業後於本月復業。依第15條，復業事件怎麼報備？",
+    "options": [
+      "復業不在規定之列，僅初次營業應備查",
+      "復業滿一年時才報中央主管機關備查",
+      "自復業起一個月內報中央主管機關備查",
+      "復業只要通知地方營業機關，毋須中央備查"
+    ],
+    "answer": 2,
+    "solution": "第15條對開始營業設有一個月內向中央主管機關備查之要求，停業、歇業、復業或轉讓均比照辦理。因此復業不因不是初次營業而免報，期間從復業發生時起依本條的一個月要求辦理。",
+    "explanation": "第15條對開始營業設有一個月內向中央主管機關備查之要求，停業、歇業、復業或轉讓均比照辦理。因此復業不因不是初次營業而免報，期間從復業發生時起依本條的一個月要求辦理。",
+    "optionExplanations": [
+      "復業明文列入「亦同」。",
+      "一年並非本條期限。",
+      "正確：兼顧復業、中央機關與一個月期間。",
+      "地方通知不能代替中央備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第15條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=15"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4132",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4132,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜單項遊樂設施停用",
+    "question": "場區其他部分安全，但某一項遊樂設施有危及遊客安全之虞。只問第16條末段，園區經營者立即應做什麼？",
+    "options": [
+      "停用該設施並明顯標示",
+      "只設警示牌，不限制遊客繼續使用",
+      "保持使用並於下次稽查揭露情況",
+      "只在內部紀錄，不採對遊客的措施"
+    ],
+    "answer": 0,
+    "solution": "第16條前段處理園區整體有安全之虞，後段則明定各項設施有危及遊客安全之虞即停止使用並明顯標示。本題只交代單項設施，至少要立刻切斷該項遊客使用，文字提醒不能取代停用。",
+    "explanation": "第16條前段處理園區整體有安全之虞，後段則明定各項設施有危及遊客安全之虞即停止使用並明顯標示。本題只交代單項設施，至少要立刻切斷該項遊客使用，文字提醒不能取代停用。",
+    "optionExplanations": [
+      "正確：停止使用和在明顯處標示都須辦理。",
+      "僅警告仍允許使用，不完整。",
+      "定期稽查不能延後立即措施。",
+      "內部登錄不能防止遊客接觸。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第16條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=16"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4133",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4133,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "森林遊樂區｜主管機關聯合檢查",
+    "question": "對既有森林遊樂區，主管機關欲對經營項目與各項設施作不定期檢查。依第17條第一項，哪一種安排符合權限？",
+    "options": [
+      "只允許定期檢查，不得不定期查驗",
+      "只有中央可檢查，地方一律不得參與",
+      "由業者內部品質部門單獨取代法定機關檢查",
+      "中央或地方主管機關會同各目的事業主管機關檢查"
+    ],
+    "answer": 3,
+    "solution": "第17條允許中央或直轄市縣市主管機關對轄區內設施及經營項目，會同各目的事業主管機關作定期或不定期檢查。聯合檢查可把園區主管和設備或特定業務的專業管轄相接，業者自查不會替代。",
+    "explanation": "第17條允許中央或直轄市縣市主管機關對轄區內設施及經營項目，會同各目的事業主管機關作定期或不定期檢查。聯合檢查可把園區主管和設備或特定業務的專業管轄相接，業者自查不會替代。",
+    "optionExplanations": [
+      "法律明列不定期檢查。",
+      "地方主管機關也在條文列舉。",
+      "自主管理不足以替代機關聯合檢查。",
+      "正確：指定機關及不定期檢查皆對。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "森林遊樂區設置管理辦法（94年7月8日農授林務字第0941750355號令修正發布全文，依第19條及中央法規標準法第13條於94年7月10日發生效力；112年8月1日起相關權限由農業部及所屬機關依法承接）",
+    "explanationSources": [
+      {
+        "title": "森林遊樂區設置管理辦法第17條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=M0040008&flno=17"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3515",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3515,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "假定圓形玻纖複合管與內填混凝土密合、未施加預應力，初始不承受徑向壓力。軸壓使混凝土自由外擴趨勢增大時，何者描述被動圍束？",
+    "options": [
+      "混凝土推管壁，管壁環向拉力回傳約束",
+      "混凝土向外推管壁時，管壁環向受壓",
+      "管壁僅與軸向力平衡，不作用於混凝土",
+      "管壁先起固定環向壓力，混凝土才外擴"
+    ],
+    "answer": 0,
+    "solution": "被動圍束來自混凝土橫向變形與外管互相作用，而不是預先設定一個與載入無關的壓力。核心向外推使閉合管壁有環向伸長趨勢，環向拉力以徑向向內的接觸反力回到核心。此機制與外管是否另外有軸向受力須分開看。",
+    "explanation": "被動圍束來自混凝土橫向變形與外管互相作用，而不是預先設定一個與載入無關的壓力。核心向外推使閉合管壁有環向伸長趨勢，環向拉力以徑向向內的接觸反力回到核心。此機制與外管是否另外有軸向受力須分開看。",
+    "optionExplanations": [
+      "正確：內外接觸互制讓環拉轉成向內壓力",
+      "向外推時閉合薄管的膜應力是拉",
+      "圓形管壁內也可出現環向膜拉力",
+      "題設沒有預應力及初始側壓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 與 Rizkalla：軸壓圓形纖維複合管填充混凝土的圍束模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=10288&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3516",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3516,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "假想圓形薄膜管壁的中面半徑 150 mm、厚 3 mm，環向拉應力 25 MPa 且均勻。忽略端部效應，求平衡的向外接觸壓力。",
+    "options": [
+      "12.50 MPa",
+      "0.50 MPa",
+      "1.00 MPa",
+      "0.25 MPa"
+    ],
+    "answer": 1,
+    "solution": "把圓管沿軸剖半，在單位長度內，向外壓力在徑向切割方向的淨合力是壓力乘投影直徑。兩個切邊各受環向應力乘厚度，因而壓力等於應力乘厚度再除半徑。在均勻薄膜理想化下，二十五乘三除一百五十得到零點五。",
+    "explanation": "把圓管沿軸剖半，在單位長度內，向外壓力在徑向切割方向的淨合力是壓力乘投影直徑。兩個切邊各受環向應力乘厚度，因而壓力等於應力乘厚度再除半徑。在均勻薄膜理想化下，二十五乘三除一百五十得到零點五。",
+    "optionExplanations": [
+      "未正確乘上厚度與半徑的比",
+      "正確：兩切邊膜力與直徑投影壓力平衡",
+      "誤將題設半徑當作直徑使用",
+      "使用直徑為分母但未保留兩切邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 與 Rizkalla：軸壓圓形纖維複合管填充混凝土的圍束模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=10288&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3517",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3517,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "兩個假想圓形薄膜試體在相同環向應變下有效環向模數相同。原試體半徑 R、厚 t；另一試體半徑 1.5R、厚 1.2t。只比較此應變下的均勻圍束壓力。",
+    "options": [
+      "新試體為原來的 1.25 倍",
+      "新試體為原來的 0.8 倍",
+      "新試體為原來的 1.8 倍",
+      "新試體為原來的 1.2 倍"
+    ],
+    "answer": 1,
+    "solution": "在題設模數與應變相同時，兩薄膜的環向拉應力一致。均勻接觸壓力與環向應力乘厚度成正比、與半徑成反比。試體雖增厚，半徑增加比例更高；所以壓力比為一點二除一點五，即零點八。此比例只比較某應變狀態。",
+    "explanation": "在題設模數與應變相同時，兩薄膜的環向拉應力一致。均勻接觸壓力與環向應力乘厚度成正比、與半徑成反比。試體雖增厚，半徑增加比例更高；所以壓力比為一點二除一點五，即零點八。此比例只比較某應變狀態。",
+    "optionExplanations": [
+      "將比例的分子與分母倒置",
+      "正確：厚度放大係數除以半徑放大係數",
+      "把半徑錯當成正比因素",
+      "只計厚度變動而忽略半徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 與 Rizkalla：軸壓圓形纖維複合管填充混凝土的圍束模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=10288&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3518",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3518,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "同一批圓管複材試體採幾何相同、纖維質量相同但方向不同的管壁。要比較環向膜拉剛度，哪個解讀最具根據？",
+    "options": [
+      "應只用芯部混凝土模數替代環向管壁模數",
+      "應依總纖維量相同判定兩者環向剛度相同",
+      "應只比空管的軸向剛度後直接代入環向剛度",
+      "應區分方向；總纖維量不唯一決定環向剛度"
+    ],
+    "answer": 3,
+    "solution": "複材纖維對沿纖維方向的拉伸與對橫向拉伸的反應一般不同。相同纖維總量不能確定鋪層方向與各方向的有效模數。為辨別實際環向剛度，至少要有環向的材料資訊或相應測試，不能直接借用軸向量測值。",
+    "explanation": "複材纖維對沿纖維方向的拉伸與對橫向拉伸的反應一般不同。相同纖維總量不能確定鋪層方向與各方向的有效模數。為辨別實際環向剛度，至少要有環向的材料資訊或相應測試，不能直接借用軸向量測值。",
+    "optionExplanations": [
+      "核心模數與管壁環向模數是不同物性",
+      "質量資訊不含方向配置",
+      "軸向測試不能保證適用於另一方向",
+      "正確：必須辨認鋪層方向和對應環向量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "作者實驗：纖維角度與試體端部接觸對填充試體軸壓行為的影響",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061813004832"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3519",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3519,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "假想圓管試片只考慮薄膜面內應變，軸向 −800 με、環向 +1,200 με，工程剪應變為零。纖維與軸線夾角 60°，其正向應變為何？",
+    "options": [
+      "−300 με",
+      "+200 με",
+      "+700 με",
+      "+1,200 με"
+    ],
+    "answer": 2,
+    "solution": "沿纖維的正向應變要使用應變轉換。剪項為零時，以方向餘弦平方對軸向與環向應變加權。六十度的軸向權重四分之一，環向權重四分之三，故為負兩百加九百微應變，答案是拉伸七百微應變。",
+    "explanation": "沿纖維的正向應變要使用應變轉換。剪項為零時，以方向餘弦平方對軸向與環向應變加權。六十度的軸向權重四分之一，環向權重四分之三，故為負兩百加九百微應變，答案是拉伸七百微應變。",
+    "optionExplanations": [
+      "交換方向權重會得到負三百",
+      "只用簡單平均，適用角度不是六十度",
+      "正確：以平方餘弦與平方正弦正確加權",
+      "把斜向纖維錯看成完整環向纖維"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "作者實驗：纖維角度與試體端部接觸對填充試體軸壓行為的影響",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061813004832"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3520",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3520,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "薄管壁某處量測兩對稱纖維方向 +45° 與 −45° 的正應變為 480、160 με。以軸向轉往環向為正角，採工程剪應變 γ。兩方向應變差可辨認何量？",
+    "options": [
+      "γ = +640 με",
+      "γ = +320 με",
+      "γ = −320 με",
+      "γ = +160 με"
+    ],
+    "answer": 1,
+    "solution": "正負四十五度的正常應變具有同一個軸向與環向平均項，但剪應變項剛好一正一負，各為工程剪應變的一半。把正角量測值減負角量測值，平均項相消而兩個半值相加。以題設方向與符號可得正三百二十微應變。",
+    "explanation": "正負四十五度的正常應變具有同一個軸向與環向平均項，但剪應變項剛好一正一負，各為工程剪應變的一半。把正角量測值減負角量測值，平均項相消而兩個半值相加。以題設方向與符號可得正三百二十微應變。",
+    "optionExplanations": [
+      "用半項轉回完整量時重複乘以二",
+      "正確：相減後兩半剪分量合成完整工程剪應變",
+      "顛倒正與負角量測的差",
+      "把工程剪應變錯取為張量剪應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "作者實驗：纖維角度與試體端部接觸對填充試體軸壓行為的影響",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061813004832"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3521",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3521,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "有報告以圓芯橫向直徑從 200.0 到 200.6 mm 的均勻變形，推估與芯部密合的圓管環向應變。依小應變近似為何？",
+    "options": [
+      "3,000 με",
+      "1,500 με",
+      "6,000 με",
+      "600 με"
+    ],
+    "answer": 0,
+    "solution": "圓周是直徑乘圓周率，因此只要截面仍保持圓形，以周長變化除原周長與以直徑變化除原直徑有相同結果。零點六毫米除以兩百毫米為千分之三。不能把半徑變化與全直徑混用，也不能只以毫米變量當成應變。",
+    "explanation": "圓周是直徑乘圓周率，因此只要截面仍保持圓形，以周長變化除原周長與以直徑變化除原直徑有相同結果。零點六毫米除以兩百毫米為千分之三。不能把半徑變化與全直徑混用，也不能只以毫米變量當成應變。",
+    "optionExplanations": [
+      "正確：均勻圓形變形的周長與直徑相對增量相同",
+      "以半徑增量除以直徑，少了一半",
+      "將直徑增量除以原始半徑，多一倍",
+      "把毫米位移未除原直徑即誤換成應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 與 Rizkalla：軸壓圓形纖維複合管填充混凝土的圍束模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?ID=10288&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3522",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3522,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜環向圍束與鋪層方向",
+    "question": "縱向玻纖與環向玻纖都存在於假想混凝土填充管的管壁。哪個說法最能區分兩種量測指標？",
+    "options": [
+      "由縱向拉伸斜率可無條件取相同環向斜率",
+      "環向指標只反映填料，與外管鋪層無關",
+      "環向伸長數值可直接當作軸向變形",
+      "縱向耦合與環向圍束要各自定義並查證"
+    ],
+    "answer": 3,
+    "solution": "軸向以整根管的長度方向為基準，環向則沿截面周邊。管壁與核心變形可以耦合，但讀值關聯不表示取值或方向可以交換。報告應清楚交代應變的量測方向以及試體加載方式，否則不能辨識這些數據描述的是哪個機制。",
+    "explanation": "軸向以整根管的長度方向為基準，環向則沿截面周邊。管壁與核心變形可以耦合，但讀值關聯不表示取值或方向可以交換。報告應清楚交代應變的量測方向以及試體加載方式，否則不能辨識這些數據描述的是哪個機制。",
+    "optionExplanations": [
+      "複材不同方向的測試不必得相同斜率",
+      "管壁鋪層是環向力學的組成之一",
+      "環向讀值不能充當縱向讀值",
+      "正確：兩方向可能耦合但需要分開表述"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3523",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3523,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "某矩形纏繞玻纖管填充試驗，同一高度四角附近各測 2,000 με，四平面中央各測 800 με。算術平均為 1,400 με。可做哪個推論？",
+    "options": [
+      "只要八個點數相同，平均就是精確的周長積分",
+      "八個測點的平均成立，但不是周長加權或局部應變",
+      "平均與峰值相差不大，所以分布可視為齊次",
+      "該高度周邊每個點的環向應變都是這個平均"
+    ],
+    "answer": 1,
+    "solution": "算術平均將八個測點等權處理，並不先知道每個測點代表的周長區段。角部與平面中央顯示有明顯差異，故既不能推定每處相同，也不能把離散點平均直接視為周長積分。若要求周長平均，必須另建立分布或各測點的代表區段。",
+    "explanation": "算術平均將八個測點等權處理，並不先知道每個測點代表的周長區段。角部與平面中央顯示有明顯差異，故既不能推定每處相同，也不能把離散點平均直接視為周長積分。若要求周長平均，必須另建立分布或各測點的代表區段。",
+    "optionExplanations": [
+      "相同測點數不能決定測點覆蓋的周長",
+      "正確：點數權重與整段長度權重是不同的量",
+      "角部平均與平面平均差一千二百微應變",
+      "角部與平面中央讀值本身就已不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：矩形纏繞玻璃纖維複合管填充混凝土的抗彎和軸壓實驗",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%291090-0268%282005%299%3A1%2825%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3524",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3524,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "假想矩形管周長一半可用 1,700 με 表示，其餘分成等長的兩段，各為 900、500 με。求此分區假設下的周長平均。",
+    "options": [
+      "1,100 με",
+      "1,033 με",
+      "1,200 με",
+      "1,300 με"
+    ],
+    "answer": 2,
+    "solution": "三個應變量所代表的周長不同，所以平均不能單純除以三。第一區段是總長的一半，其餘兩段各占四分之一。應變乘各自周長比例再求和，為八百五十、二百二十五及一百二十五微應變相加，得到一千二百微應變。",
+    "explanation": "三個應變量所代表的周長不同，所以平均不能單純除以三。第一區段是總長的一半，其餘兩段各占四分之一。應變乘各自周長比例再求和，為八百五十、二百二十五及一百二十五微應變相加，得到一千二百微應變。",
+    "optionExplanations": [
+      "只用最大與最小讀值平均，少計第三段",
+      "直接三數平均漏掉分區長度不同",
+      "正確：依半、四分之一、四分之一的長度比例加權",
+      "只取最大與次大讀值平均也不符分區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：矩形纏繞玻璃纖維複合管填充混凝土的抗彎和軸壓實驗",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%291090-0268%282005%299%3A1%2825%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3525",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3525,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "矩形管填充試體的平面中點與圓角量得環向正應變不同。若只有貼在管壁表面的應變計，何者不可直接當成原始量測值？",
+    "options": [
+      "不同測點之間的應變差異",
+      "各片應變計在指定荷載下的讀值",
+      "核心在各位置的法向圍束壓力",
+      "同一片表在不同荷載階段的讀值差"
+    ],
+    "answer": 2,
+    "solution": "表面應變計量的是一段短測長內沿儀器指定方向的變形比。混凝土與管壁接觸壓力則是不同的物理量，若要估算還須說明局部幾何、管壁性質、接觸與平衡模型。不能因應變圖擁有空間分布，便把它重新標示成內部壓力原圖。",
+    "explanation": "表面應變計量的是一段短測長內沿儀器指定方向的變形比。混凝土與管壁接觸壓力則是不同的物理量，若要估算還須說明局部幾何、管壁性質、接觸與平衡模型。不能因應變圖擁有空間分布，便把它重新標示成內部壓力原圖。",
+    "optionExplanations": [
+      "在測點和方向對應時可由原始讀值算出",
+      "這正是應變計可提供的量",
+      "正確：要另有壓力觀測或合適的反算模型",
+      "將兩階的原始記錄相減即可得變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：矩形纏繞玻璃纖維複合管填充混凝土的抗彎和軸壓實驗",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%291090-0268%282005%299%3A1%2825%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3526",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3526,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "假想圓芯面積 20,000 mm²，外管有效軸向面積 1,000 mm²，兩者軸向模數分別為 25、40 GPa。端板同時接觸兩材，假設軸向同應變且線彈性。總軸力 270 kN 時外管份額為何？",
+    "options": [
+      "50 kN",
+      "40 kN",
+      "13.5 kN",
+      "20 kN"
+    ],
+    "answer": 3,
+    "solution": "在兩材同軸向應變時，分力隨各自的軸向剛度而分配，不是單依面積。混凝土與外管的模數面積乘積分別為五百與四十，合計五百四十。外管取其四十除以五百四十的比例，因此在總力二百七十下分得二十千牛頓。",
+    "explanation": "在兩材同軸向應變時，分力隨各自的軸向剛度而分配，不是單依面積。混凝土與外管的模數面積乘積分別為五百與四十，合計五百四十。外管取其四十除以五百四十的比例，因此在總力二百七十下分得二十千牛頓。",
+    "optionExplanations": [
+      "與根據共同應變所得的剛度份額不符",
+      "把外管模數面積乘積的數字誤寫成力",
+      "把外管面積約當核心面積的百分之五當成分力份額",
+      "正確：外管的軸向剛度份額為四十除以五百四十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3527",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3527,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "假想短柱圓芯與外管均勻彈性且同應變，兩者同長 400 mm。軸向剛度乘積 EA 分別是 160、40 MN。軸力由 0 增至 100 kN，端部縮短多少？",
+    "options": [
+      "1.25 mm",
+      "0.25 mm",
+      "0.20 mm",
+      "1.00 mm"
+    ],
+    "answer": 2,
+    "solution": "端部縮短由共同軸向應變乘試體長度得到。端板同時壓住兩材且題設同應變，外力對應兩材料剛度的總和。把一百千牛頓除以兩百百萬牛頓得萬分之五，再乘四百毫米的試體長度，得到零點二毫米。",
+    "explanation": "端部縮短由共同軸向應變乘試體長度得到。端板同時壓住兩材且題設同應變，外力對應兩材料剛度的總和。把一百千牛頓除以兩百百萬牛頓得萬分之五，再乘四百毫米的試體長度，得到零點二毫米。",
+    "optionExplanations": [
+      "錯把同縮短量的兩材當作串聯",
+      "只採混凝土剛度漏計外管貢獻",
+      "正確：同應變並列受力，先加軸向剛度乘積",
+      "只採外管剛度漏計內芯貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3528",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3528,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "乙組玻纖管填充試體只在端面對內芯施力，甲組端面同時接觸芯部與管壁。兩組研究曲線不同；哪個解讀最有證據？",
+    "options": [
+      "短柱只要長度一致，端部接觸條件可視為相同",
+      "把兩條曲線差全部換算成芯部強度提升",
+      "端部載入差異只會更改圖軸標籤而非內力路徑",
+      "曲線比較須保留端部施力差異，不能單歸因鋪層"
+    ],
+    "answer": 3,
+    "solution": "端面接觸控制的是軸力最先從何處進入試體，並影響管壁是否直接取得外加軸力。兩組即使幾何與材料相同，也不代表軸向荷載沿同一路徑進到試體。不能把觀察差異一概指向纖維角度；應先揭露並區分端部邊界。",
+    "explanation": "端面接觸控制的是軸力最先從何處進入試體，並影響管壁是否直接取得外加軸力。兩組即使幾何與材料相同，也不代表軸向荷載沿同一路徑進到試體。不能把觀察差異一概指向纖維角度；應先揭露並區分端部邊界。",
+    "optionExplanations": [
+      "長度相等不會消除端面接觸差異",
+      "總反應不只受核心一項影響",
+      "施力面定義涉及真實的試片自由體",
+      "正確：對照試驗須保留不同端部載入路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3529",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3529,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜界面與端部載入",
+    "question": "偏心壓縮的假想填充玻纖管試體，總壓力 320 kN 作用在距截面形心 20 mm 處。同時作用另一同方向壓力 80 kN，作用線在形心另一側 30 mm。等效合矩大小為何？",
+    "options": [
+      "4.0 kN·m",
+      "8.8 kN·m",
+      "6.4 kN·m",
+      "2.4 kN·m"
+    ],
+    "answer": 0,
+    "solution": "兩個力方向相同，所以合軸力相加；但轉矩方向取決於施力點處於形心的哪一側。兩力臂符號相反，對形心的矩應相減。三百二十乘零點零二減八十乘零點零三，得到四千牛頓公尺，不能只看壓力同向便將矩也相加。",
+    "explanation": "兩個力方向相同，所以合軸力相加；但轉矩方向取決於施力點處於形心的哪一側。兩力臂符號相反，對形心的矩應相減。三百二十乘零點零二減八十乘零點零三，得到四千牛頓公尺，不能只看壓力同向便將矩也相加。",
+    "optionExplanations": [
+      "正確：先依力臂的相反符號分別取矩",
+      "把形心兩側的相反矩當成同向",
+      "忘了偏至另一側的第二道軸力",
+      "只計第二道力對形心的矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3530",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3530,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "矩形複材管填充柱｜管面相對鼓出量",
+    "question": "矩形填充管試驗在同一高度轉錄一片平面外壁的三個橫向位移。兩端近圓角讀值 1.0、1.4 mm，中點 3.6 mm，方向一致。若以兩端連線為基準，中點相對鼓出量是多少？",
+    "options": [
+      "3.6 mm",
+      "2.4 mm",
+      "2.2 mm",
+      "1.2 mm"
+    ],
+    "answer": 1,
+    "solution": "題目中的兩端形成同一平面的端點基準線，故基準線在中點的橫向位移為兩端平均，也就是一點二毫米。實測中點三點六毫米減去基準值為二點四毫米。所得只是該測線沿壁面的相對鼓出量，不能當作核心的圍束壓力。",
+    "explanation": "題目中的兩端形成同一平面的端點基準線，故基準線在中點的橫向位移為兩端平均，也就是一點二毫米。實測中點三點六毫米減去基準值為二點四毫米。所得只是該測線沿壁面的相對鼓出量，不能當作核心的圍束壓力。",
+    "optionExplanations": [
+      "這是中點相對量架的原始讀值",
+      "正確：減去基準線中點的位移可隔離相對偏離",
+      "誤用一側端點讀值當基準",
+      "僅為基準線的中點位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：矩形纏繞玻璃纖維複合管填充混凝土的抗彎和軸壓實驗",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%291090-0268%282005%299%3A1%2825%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3531",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3531,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "一份充填複合管短柱研究以不同偏心量進行試驗。每個試體的力與截面矩同時記錄。建立軸力與彎矩互制圖時，哪個整理方式合理？",
+    "options": [
+      "以各自端部移動量代替軸力與彎矩的座標",
+      "以同一試體同一狀態的軸力和彎矩成一組",
+      "以所有試體的最大軸力配所有試體的最大矩",
+      "以相同位移的甲件軸力與乙件彎矩配成一組"
+    ],
+    "answer": 1,
+    "solution": "互制圖的每一點表達某狀態可同時具備的軸力與彎矩。兩軸各自的最高觀測值往往發生在不同載入路徑或不同試片上，不能拼成假想的同時量測點。整理報告時應保留試片代號、施力條件及選取該狀態的明確依據。",
+    "explanation": "互制圖的每一點表達某狀態可同時具備的軸力與彎矩。兩軸各自的最高觀測值往往發生在不同載入路徑或不同試片上，不能拼成假想的同時量測點。整理報告時應保留試片代號、施力條件及選取該狀態的明確依據。",
+    "optionExplanations": [
+      "兩軸的物理量不是端部位移",
+      "正確：兩數值必須能回到同一個實驗狀態",
+      "把各別峰值配對會造成非量測的狀態",
+      "相同位移不代表兩試片可拼成同一截面狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3532",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3532,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "某假想互制指標把軸力除以 400 kN、彎矩除以 80 kN·m。偏心載入線的各點皆保持 n 與 m 比例不變；圖上 m/n = 1.5。實體偏心距為何？",
+    "options": [
+      "0.13 m",
+      "0.20 m",
+      "0.30 m",
+      "1.50 m"
+    ],
+    "answer": 2,
+    "solution": "無因次圖斜率是彎矩比與軸力比之商，不等於有長度單位的偏心距。換回原量綱時，須將斜率乘彎矩基準除軸力基準。八十千牛頓公尺除四百千牛頓為零點二公尺，再乘一點五為零點三公尺。",
+    "explanation": "無因次圖斜率是彎矩比與軸力比之商，不等於有長度單位的偏心距。換回原量綱時，須將斜率乘彎矩基準除軸力基準。八十千牛頓公尺除四百千牛頓為零點二公尺，再乘一點五為零點三公尺。",
+    "optionExplanations": [
+      "用偏心圖斜率的倒數再乘基準比",
+      "使用了基準比但漏掉圖面斜率",
+      "正確：將無因次斜率乘恢復量綱的基準比",
+      "直接把無因次比例加上長度單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3533",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3533,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "理想扣除試驗架影響後，填充複材管柱在較小軸壓下截面矩由 12 升至 28 kN·m，曲率從 0.002 升至 0.006 m⁻¹。該區間的彎矩曲率弦線斜率為何？",
+    "options": [
+      "4,000 kN·m²",
+      "6,000 kN·m²",
+      "4,667 kN·m²",
+      "7,000 kN·m²"
+    ],
+    "answer": 0,
+    "solution": "兩點間的弦線斜率只使用這兩點的增量，不要求兩點之一為原點，也不能把指定區間視成第二點直接到原點的斜率。此處的彎矩增量為十六，曲率增量為千分之四，兩者相除得到四千，單位是千牛頓平方公尺。",
+    "explanation": "兩點間的弦線斜率只使用這兩點的增量，不要求兩點之一為原點，也不能把指定區間視成第二點直接到原點的斜率。此處的彎矩增量為十六，曲率增量為千分之四，兩者相除得到四千，單位是千牛頓平方公尺。",
+    "optionExplanations": [
+      "正確：彎矩差十六除以曲率差千分之四",
+      "起始點到原點，不是兩點之間",
+      "末點除以其曲率是到原點的割線",
+      "只取末點彎矩卻除以區間曲率差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3534",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3534,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "假想填充試體曲率 0.004 m⁻¹，長邊方向的線性應變梯度從中性軸沿正向為拉。離中性軸 +30 mm 與 −90 mm 的管壁兩點，應變分別為何？",
+    "options": [
+      "+120 με 與 +360 με",
+      "+360 με 與 −120 με",
+      "+120 με 與 −360 με",
+      "+240 με 與 −240 με"
+    ],
+    "answer": 2,
+    "solution": "依平截面模型，從零應變軸起的正應變等於曲率乘帶號距離。三十毫米換成零點零三公尺，九十毫米換成零點零九公尺，兩點的拉壓符號由位於中性軸哪側決定。兩絕對值以一比三成比例，而非對稱平均。",
+    "explanation": "依平截面模型，從零應變軸起的正應變等於曲率乘帶號距離。三十毫米換成零點零三公尺，九十毫米換成零點零九公尺，兩點的拉壓符號由位於中性軸哪側決定。兩絕對值以一比三成比例，而非對稱平均。",
+    "optionExplanations": [
+      "忽略中性軸另一側的壓縮符號",
+      "把兩個座標距離錯置",
+      "正確：恢復公尺後以同一曲率乘帶號距離",
+      "錯設中性軸在兩測點之間的中點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3535",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3535,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "同一組偏心試體比較曲線時，甲樣本以 1,500 kN 正規化、乙樣本以 1,000 kN 正規化，某點圖上的軸力比分別 0.6 與 0.8。何者正確？",
+    "options": [
+      "甲的實際力較大，但正規化軸力比低",
+      "甲乙實際力相同，因均低於各自基準",
+      "乙的實際力較大，因正規化軸力比高",
+      "甲的實際力高出乙 300 kN，等於基準差換算"
+    ],
+    "answer": 0,
+    "solution": "取圖上的比值乘各自的基準才能回到物理力。甲是零點六乘一千五百等於九百千牛頓；乙是零點八乘一千等於八百千牛頓。比值排序與力值排序不同，是因分母基準並不一致。若要比較實體反力，須先取消各自的正規化。",
+    "explanation": "取圖上的比值乘各自的基準才能回到物理力。甲是零點六乘一千五百等於九百千牛頓；乙是零點八乘一千等於八百千牛頓。比值排序與力值排序不同，是因分母基準並不一致。若要比較實體反力，須先取消各自的正規化。",
+    "optionExplanations": [
+      "正確：甲九百大於乙八百，但零點六較小",
+      "都低於自身基準不能推出力值相等",
+      "不同分母下不能直接按比值排實力大小",
+      "實際差是一百千牛頓不是三百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3536",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3536,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "研究以複材空管、混凝土單體及填充管做彎曲對照。若填充管在某位移的反力大於另兩件各單獨的反力，可直接宣稱填充效果等於兩件反力之和嗎？",
+    "options": [
+      "可以；反力大於任一單件即可證明完整相加",
+      "可以；三件使用同位移就一定有一致曲率場",
+      "不能；填充件反力應只由管外表面讀值決定",
+      "不能；總反力紀錄與兩單件相加是不同命題"
+    ],
+    "answer": 3,
+    "solution": "填充後界面可透過接觸、相容與可能的滑移改變各材的受力，填充件的大於任一單件並不是等於兩者算術加總的證據。若要檢查加總是否成立，還需比較相同測試邊界以及沿路徑的反力和變形資料。",
+    "explanation": "填充後界面可透過接觸、相容與可能的滑移改變各材的受力，填充件的大於任一單件並不是等於兩者算術加總的證據。若要檢查加總是否成立，還需比較相同測試邊界以及沿路徑的反力和變形資料。",
+    "optionExplanations": [
+      "把序關係誤當成剛度的線性疊加",
+      "位移相同不會保證整個曲率場相同",
+      "整體反力不是單一表面變量決定",
+      "正確：大於各項並不表示等於各項的總和"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 與 Rizkalla：混凝土填充纖維複合圓管彎曲實驗",
+        "url": "https://ascelibrary.org/doi/abs/10.1061/%28ASCE%291090-0268%282002%296%3A2%28123%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3537",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3537,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "假想管與芯的材料應力均保持線彈性，且管壁沿軸平均應變由 −400 至 −600 με，軸向模數 30 GPa。相同截面的管壁軸向壓應力增量為何？",
+    "options": [
+      "壓縮增加 6 MPa",
+      "壓縮增加 18 MPa",
+      "壓縮減少 6 MPa",
+      "壓縮增加 12 MPa"
+    ],
+    "answer": 0,
+    "solution": "要找增量先由末應變扣初始應變，等於負兩百微應變。與三萬兆帕的彈性模數相乘是負六兆帕，採拉正壓負時表示壓縮絕對大小增加六兆帕。初始和末端的單點應力都不能取代這個變化量。",
+    "explanation": "要找增量先由末應變扣初始應變，等於負兩百微應變。與三萬兆帕的彈性模數相乘是負六兆帕，採拉正壓負時表示壓縮絕對大小增加六兆帕。初始和末端的單點應力都不能取代這個變化量。",
+    "optionExplanations": [
+      "正確：應變差乘模數得負六，表示壓縮增量",
+      "計算末狀態的壓力而非變化",
+      "負增量代表壓應力加深而非減少",
+      "僅計初狀態的壓力而非變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：纖維複合管內填混凝土之軸壓與彎矩互制實驗和模型",
+        "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=12659&m=details"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3538",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3538,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "纖維複合管填充混凝土｜互制曲線及量測解讀",
+    "question": "以圓管試驗對照矩形管試驗，兩者均標有「偏心壓縮」，但報告只交代水平形心距，未交代矩形管荷載偏向哪一截面主向。最重要的新增資訊為何？",
+    "options": [
+      "將荷載曲線的顏色統一",
+      "僅以等效圓直徑替代方向標記",
+      "僅補各試片的同一平均力",
+      "偏心向量相對截面主軸的方向"
+    ],
+    "answer": 3,
+    "solution": "偏心壓縮的矩除了大小，也具有相對截面軸線的方向。矩形截面繞不同主軸的抗彎作用可能不同，相同偏心距未必對應同一種彎曲反應。補交偏心向量與截面主軸的關係後，讀者才能判斷兩組反應究竟是不是在比較相同方向。",
+    "explanation": "偏心壓縮的矩除了大小，也具有相對截面軸線的方向。矩形截面繞不同主軸的抗彎作用可能不同，相同偏心距未必對應同一種彎曲反應。補交偏心向量與截面主軸的關係後，讀者才能判斷兩組反應究竟是不是在比較相同方向。",
+    "optionExplanations": [
+      "視覺樣式並不能補力學定義",
+      "換成圓直徑會遺失原矩形方向差異",
+      "平均軸力不能決定偏心方向",
+      "正確：同一偏心長度可對應不同主軸彎曲"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fam 等：矩形纏繞玻璃纖維複合管填充混凝土的抗彎和軸壓實驗",
+        "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%291090-0268%282005%299%3A1%2825%29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
