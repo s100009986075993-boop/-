@@ -11439,5 +11439,3809 @@ if (typeof originalBank !== "undefined" && originalBank.length === 17241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4888",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4888,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：磁件出邊",
+    "question": "REMA 鋁支件已貼於洞口邊磚背面，但磁件仍全部退在磚邊線外的固定牆一側。貼前應改哪個位置？",
+    "options": [
+      "磁件與支件同移到蓋板中央，邊磚保持原樣",
+      "磁件留在背面原位，只把支件底面翻到外側",
+      "磁件移到洞口縫內，鋁支件貼在磚正面",
+      "磁件完整伸進洞內，支件仍黏在邊磚背面"
+    ],
+    "answer": 3,
+    "solution": "邊磚提供固定端，從邊線伸入洞中的磁件才與背面配對片形成接合。不能把支件和磁件都藏在固定磚投影內而讓接合點遠離蓋板。此項最好在洞口邊磚完成封閉前從洞內逐點查驗。",
+    "explanation": "邊磚提供固定端，從邊線伸入洞中的磁件才與背面配對片形成接合。不能把支件和磁件都藏在固定磚投影內而讓接合點遠離蓋板。此項最好在洞口邊磚完成封閉前從洞內逐點查驗。",
+    "optionExplanations": [
+      "整組上蓋板失去固定端的作用",
+      "支件翻向不能矯正磁件沒有伸出",
+      "磚正面不是鋁支件的指定位置",
+      "正確：固定端在背面且磁件進入洞口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4889",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4889,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：磁鐵反片分工",
+    "question": "同一案有 REMA 和 Byson 兩種備選樣板。工法圖的「磁鐵端」應依兩家原廠安裝指引分別放在哪裡？",
+    "options": [
+      "REMA 在可拆磚蓋；Byson 在固定洞壁",
+      "兩者都在固定洞壁，蓋板只留配對片",
+      "兩者都在可拆磚蓋，洞壁只留配對片",
+      "REMA 在固定邊磚；Byson 在可拆磚蓋"
+    ],
+    "answer": 3,
+    "solution": "兩種套件都靠磁鐵與配對片相遇，但兩家指引安排的動件和固定件相反。比對材料樣本時應在詳圖明確標註哪端帶磁鐵，不以外觀相似而套用同一畫法，否則連帶會把孔位或膠接界面畫錯。",
+    "explanation": "兩種套件都靠磁鐵與配對片相遇，但兩家指引安排的動件和固定件相反。比對材料樣本時應在詳圖明確標註哪端帶磁鐵，不以外觀相似而套用同一畫法，否則連帶會把孔位或膠接界面畫錯。",
+    "optionExplanations": [
+      "把兩套的磁鐵端完全對調",
+      "Byson 指引磁鐵在蓋板",
+      "REMA 指引磁鐵在固定邊磚",
+      "正確：與兩份原廠安裝圖文相符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      },
+      {
+        "title": "Byson 磁吸磁磚面板原廠說明",
+        "url": "https://bysonproducts.com/en-intl/products/tiled-magnetic-catches-kit-for-access-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4890",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4890,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：計畫備料配比",
+    "question": "同批三樘標準 REMA 樣板各需四個磁件與四片配對片。盤點完整好品共有十四個磁件、十一片配對片；只補不足，最少需補何物？",
+    "options": [
+      "兩個磁件，不需補配對片",
+      "兩個磁件及一片配對片",
+      "一個磁件，不需補配對片",
+      "一片配對片，不需補磁件"
+    ],
+    "answer": 3,
+    "solution": "標準套件以四個對應點來配對，三個樣板每種零件各需十二個。十四個磁件還多兩個，十一片配對片少一片。即使庫存兩種零件合計不少，磁件和配對片的角色不同，不能把多出的磁件當成缺少的配對片。",
+    "explanation": "標準套件以四個對應點來配對，三個樣板每種零件各需十二個。十四個磁件還多兩個，十一片配對片少一片。即使庫存兩種零件合計不少，磁件和配對片的角色不同，不能把多出的磁件當成缺少的配對片。",
+    "optionExplanations": [
+      "磁件有餘，且未補到不足的反片",
+      "補片數正確但磁件無須補購",
+      "磁件不是短缺的零件",
+      "正確：配對片少一，磁件仍多二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4891",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4891,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：多片合蓋構造",
+    "question": "REMA 樣板蓋面要保持兩塊相鄰磁磚的分界，但取下時應為一片組件。哪個做法符合原廠的多磚組蓋方式？",
+    "options": [
+      "兩片各自固定，靠外圍封縫形成一個組件",
+      "以背貼連接磚把兩片正面磚結成同一組",
+      "每片分別吸附，只靠對齊縫線視為同一件",
+      "正面用收邊條跨兩磚，背面不另設連接"
+    ],
+    "answer": 1,
+    "solution": "大型洞口可依蓋面所需塊數排磚，再從背面黏上一片跨接磚，使原本分開的面磚能作同一蓋件移動。正面仍可對應圖面的磁磚分格，拼接作用卻在背面完成，不能以面縫或定位線代替。",
+    "explanation": "大型洞口可依蓋面所需塊數排磚，再從背面黏上一片跨接磚，使原本分開的面磚能作同一蓋件移動。正面仍可對應圖面的磁磚分格，拼接作用卻在背面完成，不能以面縫或定位線代替。",
+    "optionExplanations": [
+      "外圈封縫不是多面磚背面連接",
+      "正確：背貼跨件能連接面磚形成整組",
+      "單片各自吸合仍然是兩個零件",
+      "面條改變視覺且不是說明的連接法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4892",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4892,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：配對片固化時序",
+    "question": "REMA 英國指引下，樣板背側剛以矽利康黏好配對片。要做正式裝蓋及周縫收尾前，最關鍵的工序放行點是什麼？",
+    "options": [
+      "配對片剛找正就先裝蓋，等周縫跟著固化",
+      "先用蓋板吸力作定位，只以表面乾燥放行",
+      "配對片矽利康充分固化後，再裝蓋並收周縫",
+      "周縫先封完才回頭核對配對片是否固化"
+    ],
+    "answer": 2,
+    "solution": "原廠程序把蓋板背面配對片固定與外圍完成面收尾分成不同階段。配對片膠層未充分固化前就正式裝蓋，可能因磁吸或移動改變已核准的相對位置。應確認膠層固化，再完成就位與周縫。",
+    "explanation": "原廠程序把蓋板背面配對片固定與外圍完成面收尾分成不同階段。配對片膠層未充分固化前就正式裝蓋，可能因磁吸或移動改變已核准的相對位置。應確認膠層固化，再完成就位與周縫。",
+    "optionExplanations": [
+      "先裝蓋容易擾動未固化定位",
+      "表面見乾不是充分固化證據",
+      "正確：保持指定的固化與就位順序",
+      "先封周縫並不能驗證反片固定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4893",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4893,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：較大樣板的加件判讀",
+    "question": "REMA 送審洞口為 65×60 公分，承商引用英國廠頁「比 30×30 公分大很多時可考慮加兩磁件」。這句應如何寫入審查？",
+    "options": [
+      "按面積比例自動放大磁件數，免再核對型號",
+      "直接判為恰好六件便合格，免檢任何現場作用",
+      "列為兩顆附加件的評估提示，合適性仍須核對",
+      "大開口只要仍配四件，就等同標準套件全部條件"
+    ],
+    "answer": 2,
+    "solution": "廠方用語屬於供較大洞口參考的做法，不是按固定件數就自然得到通用承載保證。審查應核對實際蓋面構造、受力或其他現場條件，必要時向供應商確認，而不是將尺寸提示當成工程計算公式。",
+    "explanation": "廠方用語屬於供較大洞口參考的做法，不是按固定件數就自然得到通用承載保證。審查應核對實際蓋面構造、受力或其他現場條件，必要時向供應商確認，而不是將尺寸提示當成工程計算公式。",
+    "optionExplanations": [
+      "沒有提供面積比例演算法",
+      "六件不自動證明現場適用",
+      "正確：保留原文的條件性及個案查核",
+      "開口顯著較大不能忽略加件提示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4894",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4894,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：面格線基準",
+    "question": "磁吸蓋位置已確定，要隱入一面橫直縫都很明顯的磁磚牆。試排時蓋外框與哪條資訊對位最重要？",
+    "options": [
+      "蓋板邊緣材料單的訂貨條碼線",
+      "安裝工序的最早砌牆放樣基準",
+      "背後機櫃邊線而不看正面分格",
+      "相鄰已核定磁磚分格及接縫線"
+    ],
+    "answer": 3,
+    "solution": "此類磁吸套件用來使蓋面融入周邊的磁磚排列，指定的正面接縫是重要的查驗線。若僅依後方構件或早期粗坯定位，硬體或許能裝上，但蓋板周圍的縫線會偏離整體面格，削弱隱藏效果。",
+    "explanation": "此類磁吸套件用來使蓋面融入周邊的磁磚排列，指定的正面接縫是重要的查驗線。若僅依後方構件或早期粗坯定位，硬體或許能裝上，但蓋板周圍的縫線會偏離整體面格，削弱隱藏效果。",
+    "optionExplanations": [
+      "條碼與圖面縫線所在位置無關",
+      "粗坯線不一定是最後完成面線",
+      "背後邊線不能代表完成面平面",
+      "正確：正面分格能讓板縫接續周邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4895",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4895,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：套件收件把手組",
+    "question": "Byson 未拆封新套件供一片單蓋。收料表在四組磁扣之外，還需對照哪一組原廠隨附品？",
+    "options": [
+      "一只把手與兩支把手固定螺釘",
+      "一只吸盤與兩支磁扣調整螺釘",
+      "兩只把手與兩支把手固定螺釘",
+      "一只把手與四支把手固定螺釘"
+    ],
+    "answer": 0,
+    "solution": "這個套件清單把四組磁扣、外露操作把手和固定用螺釘分別列示。點收應直接比對把手數及其固定螺釘數，不應把另一品牌的吸盤取件方式或磁扣本體備件混作這一組開啟配件。",
+    "explanation": "這個套件清單把四組磁扣、外露操作把手和固定用螺釘分別列示。點收應直接比對把手數及其固定螺釘數，不應把另一品牌的吸盤取件方式或磁扣本體備件混作這一組開啟配件。",
+    "optionExplanations": [
+      "正確：原廠配一把手及兩支固定螺釘",
+      "吸盤並非此套件清單的把手組",
+      "該標配只有一只把手",
+      "把手螺絲標配不是四支"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Byson 磁吸磁磚面板原廠說明",
+        "url": "https://bysonproducts.com/en-intl/products/tiled-magnetic-catches-kit-for-access-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4896",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4896,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：用途適用界線",
+    "question": "核定 REMA 樣板原在一般室內牆，後改到會接觸特殊清洗介質的區域。施工班組只證實同一蓋板依然能吸合；如何決定是否放行？",
+    "options": [
+      "用蓋板能吸合證明全部作用情境下仍可使用",
+      "查預期化學作用與產品適用性",
+      "視為同一磁磚所以化學條件未變，直接沿用原放行",
+      "先比較兩處的磚面花色，看起來相近便判材料相容"
+    ],
+    "answer": 1,
+    "solution": "原廠把一般磁磚牆用途與特殊化學、機械或其他作用下的適用性分開。能裝回只證明當時這一組的功能狀態，不能回答表面或黏接層與特定介質是否相容。用途改變要重新比對預期條件。",
+    "explanation": "原廠把一般磁磚牆用途與特殊化學、機械或其他作用下的適用性分開。能裝回只證明當時這一組的功能狀態，不能回答表面或黏接層與特定介質是否相容。用途改變要重新比對預期條件。",
+    "optionExplanations": [
+      "局部功能試驗不能涵蓋所有作用",
+      "正確：補做原廠提醒的特殊情況核對",
+      "磁磚同款不表示曝露情境相同",
+      "花色一致不是化學相容證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4897",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4897,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：厚度判讀不跨廠",
+    "question": "同案把原送審 REMA 更換為 Edplit 通用型套件，面磚厚 13 毫米。批核者主張可照搬 REMA 的不受磚厚限制說明。何者合理？",
+    "options": [
+      "不可直接照搬，Edplit 通用型所列最大厚度是十二毫米",
+      "只核對磚寬就好，厚度不影響 Edplit 送審條件",
+      "可略去厚度限制，因 Edplit 磁件位置可以調整",
+      "可以直接照搬，兩家採磁吸所以用同一厚度條件"
+    ],
+    "answer": 0,
+    "solution": "不同產品的原廠限制不是彼此通用。REMA 對磁磚厚度的產品說明不能視作替代品的承諾；Edplit 通用套件文件列厚度上限十二毫米。十三毫米實料超界，應改選或取得具體可接受的原廠依據。",
+    "explanation": "不同產品的原廠限制不是彼此通用。REMA 對磁磚厚度的產品說明不能視作替代品的承諾；Edplit 通用套件文件列厚度上限十二毫米。十三毫米實料超界，應改選或取得具體可接受的原廠依據。",
+    "optionExplanations": [
+      "正確：分開識別產品且判出實厚超界",
+      "面磚厚度明列於適用資料",
+      "有位置調整仍不能推翻資料上限",
+      "同為磁吸不代表同一配置與能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      },
+      {
+        "title": "Edplit 隱藏磁吸面板套件原廠說明",
+        "url": "https://edplit.com/products/edplit-universal-concealed-access-hatch-full-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4898",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4898,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：開啟版本核樣",
+    "question": "室內樣板規格指定 Edplit Standard，不接受外露把手；驗收文件應列哪個原廠開啟方式？",
+    "options": [
+      "由吸盤取下，不把輕壓作為標準版功能",
+      "依原廠指定右側壓點觸發，無須吸盤",
+      "拉動套件外露把手，拆下鋁框後取板",
+      "壓面中央自行彈開，不須用任何取件器"
+    ],
+    "answer": 0,
+    "solution": "Edplit 同系列不是單一開啟配置。原廠把 Standard 列為吸盤開啟，輕壓款屬於其他版本。現場驗收表要對應已批准的實際品項，避免測到了不同版本的功能後，錯將正常的標準品判為故障。",
+    "explanation": "Edplit 同系列不是單一開啟配置。原廠把 Standard 列為吸盤開啟，輕壓款屬於其他版本。現場驗收表要對應已批准的實際品項，避免測到了不同版本的功能後，錯將正常的標準品判為故障。",
+    "optionExplanations": [
+      "正確：吸盤符合 Standard 的原廠功能",
+      "右側指定壓點是另一款說明",
+      "此標準方式不是外露把手拉動",
+      "推按方式不屬此 Standard 版"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Edplit 隱藏磁吸面板套件原廠說明",
+        "url": "https://edplit.com/products/edplit-universal-concealed-access-hatch-full-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4899",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4899,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：規格框線尺寸",
+    "question": "Edplit 通用型原廠頁列最大 400×500 毫米。依圖說同向比較且不旋轉，僅比尺寸時，哪個開孔未超過這組上限？",
+    "options": [
+      "寬 380、高 510 毫米",
+      "寬 410、高 485 毫米",
+      "寬 401、高 499 毫米",
+      "寬 390、高 495 毫米"
+    ],
+    "answer": 3,
+    "solution": "寬及高是分別檢核的尺寸，不能拿某一邊的剩餘空間補另一邊的超限。按題目的方向，寬不超過四百毫米、高不超過五百毫米的只有三百九十與四百九十五這組。此判定仍只限尺寸，不代表所有其他條件合格。",
+    "explanation": "寬及高是分別檢核的尺寸，不能拿某一邊的剩餘空間補另一邊的超限。按題目的方向，寬不超過四百毫米、高不超過五百毫米的只有三百九十與四百九十五這組。此判定仍只限尺寸，不代表所有其他條件合格。",
+    "optionExplanations": [
+      "高超過十毫米",
+      "寬超過十毫米",
+      "寬超過一毫米仍屬超限",
+      "正確：兩方向都沒超過指定上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Edplit 隱藏磁吸面板套件原廠說明",
+        "url": "https://edplit.com/products/edplit-universal-concealed-access-hatch-full-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4900",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4900,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：材料分解圖",
+    "question": "為保留施工記錄，監造需在 REMA 零件圖註解「供磁件所在的角形支件」與「配對片」的材質。哪組註解吻合英國原廠資料？",
+    "options": [
+      "角形支件為鋁；配對片為鐵磁性金屬",
+      "角形支件為塑膠；配對片為鋁合金",
+      "角形支件為鐵磁性金屬；配對片為鋁",
+      "角形支件為鋁；配對片為非磁性塑膠"
+    ],
+    "answer": 0,
+    "solution": "原廠拆解資料把角形鋁支件、活動導件上的磁件以及鐵磁性金屬配對片分開描述。雖然都可能看起來是同一組金屬零件，支件與被磁吸的配對片不是同一材料角色，收料圖不能只合寫為一片鋁件。",
+    "explanation": "原廠拆解資料把角形鋁支件、活動導件上的磁件以及鐵磁性金屬配對片分開描述。雖然都可能看起來是同一組金屬零件，支件與被磁吸的配對片不是同一材料角色，收料圖不能只合寫為一片鋁件。",
+    "optionExplanations": [
+      "正確：分開標示兩種零件的真實材料",
+      "這兩項都不符產品材料表",
+      "支件和配對片的材料顛倒",
+      "非磁性塑膠並非原廠配對片材質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4901",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4901,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：表面縫色留樣",
+    "question": "依 REMA 英國指南做最後周縫，現場把牆體色、磁磚本體色、磚面圖紋和相鄰磚縫色做成四項比色欄位。要隱藏蓋板分界，靠哪一項評估所用封縫色最直接？",
+    "options": [
+      "相鄰磚縫的完成色",
+      "磁磚中央圖樣顏色",
+      "磁磚胎體露邊顏色",
+      "洞口背面基層顏色"
+    ],
+    "answer": 0,
+    "solution": "原廠做法把蓋板邊界的封縫色與整體接縫外觀相配。比色比較的對象應是同一視野裡的磚縫完成色，而不是洞後看不到的構造或面磚中央可能與接縫刻意不同的顏色。這是外觀要求，不是防水性能判定。",
+    "explanation": "原廠做法把蓋板邊界的封縫色與整體接縫外觀相配。比色比較的對象應是同一視野裡的磚縫完成色，而不是洞後看不到的構造或面磚中央可能與接縫刻意不同的顏色。這是外觀要求，不是防水性能判定。",
+    "optionExplanations": [
+      "正確：同類可見接縫最能直接比較",
+      "圖紋顏色不代表分格縫色",
+      "磁磚胎色非相鄰完成縫色",
+      "洞口基層不等同完成面色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4902",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4902,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：固定配對片分布",
+    "question": "Byson 四組配對片收到後都先排在矩形洞口的上、下兩邊，各兩片。依原廠配置，點位應怎麼改？",
+    "options": [
+      "上、下兩側仍各兩片但移到外牆面",
+      "四片集中在上側保持同一水平線",
+      "洞內四側各設一片配對片",
+      "左右兩側各設兩片配對片"
+    ],
+    "answer": 2,
+    "solution": "Byson 的安裝說明要求在凹槽內壁分布配對片，每側一片；不能因左右有空間或上側走直線方便便把四片集中。查驗不只看配對片總數，還要看它們是否佔了指定的四個邊位。",
+    "explanation": "Byson 的安裝說明要求在凹槽內壁分布配對片，每側一片；不能因左右有空間或上側走直線方便便把四片集中。查驗不只看配對片總數，還要看它們是否佔了指定的四個邊位。",
+    "optionExplanations": [
+      "只佔兩側且移出內壁",
+      "四片集中欠缺其餘三側",
+      "正確：同時符合位置在洞內及四邊分配",
+      "只佔兩側不符分布要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Byson 磁吸磁磚面板原廠說明",
+        "url": "https://bysonproducts.com/en-intl/products/tiled-magnetic-catches-kit-for-access-panels"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4903",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4903,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：不同供應版本",
+    "question": "承商看見 Edplit 通用套件切割耗材版及無耗材版，擬因無耗材版不附某些刀具，就判它也不含基本磁吸件。怎麼依原廠清單核對？",
+    "options": [
+      "兩版都不供磁吸件，要依現場採買通用件",
+      "分列磁件與選配耗材",
+      "有耗材版僅增加磁件，刀具一律另外購買",
+      "無耗材版等於只供紙樣，磁件皆須另購"
+    ],
+    "answer": 1,
+    "solution": "原廠將磁性角部等列在套件共有結構，另對若干鑽、切配件註明僅有耗材版本才包含。收料清單要依實際訂單版本逐項勾稽，不能以未見刀具便推定基本組件缺漏，也不宜以其他廠牌磁件替代。",
+    "explanation": "原廠將磁性角部等列在套件共有結構，另對若干鑽、切配件註明僅有耗材版本才包含。收料清單要依實際訂單版本逐項勾稽，不能以未見刀具便推定基本組件缺漏，也不宜以其他廠牌磁件替代。",
+    "optionExplanations": [
+      "原廠套件清單有磁性元件",
+      "正確：符合共有零件與選配耗材的分組",
+      "列出選配的部分就是加工耗材",
+      "把基本磁件錯歸為不包含"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Edplit 隱藏磁吸面板套件原廠說明",
+        "url": "https://edplit.com/products/edplit-universal-concealed-access-hatch-full-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4904",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4904,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：施工定位紙樣",
+    "question": "Edplit 套件中的自黏紙樣在完成品分工單上，被列作「磁角底部永久墊材」。圖說審核如何更正？",
+    "options": [
+      "它是磁角調整墊，需剪成四片填滿交界",
+      "只供精準標記開孔輪廓",
+      "它是永久埋入的背襯框，可整片留在蓋面後",
+      "它是完成面蓋板邊帶，最後用來連接周縫"
+    ],
+    "answer": 1,
+    "solution": "產品頁將自黏紙樣列為準備鑲片時的標記輔具，目的是在加工前把邊界移到正確位置。能短時間黏在表面不表示應成為成品構造。材料表宜把紙樣列為施工輔料，不和實際保留的磁性零件混在一起。",
+    "explanation": "產品頁將自黏紙樣列為準備鑲片時的標記輔具，目的是在加工前把邊界移到正確位置。能短時間黏在表面不表示應成為成品構造。材料表宜把紙樣列為施工輔料，不和實際保留的磁性零件混在一起。",
+    "optionExplanations": [
+      "沒有作為磁角墊片的功能",
+      "正確：用於施工定位標記而非永久零件",
+      "原廠未列為背襯框",
+      "不是用來形成完工周縫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Edplit 隱藏磁吸面板套件原廠說明",
+        "url": "https://edplit.com/products/edplit-universal-concealed-access-hatch-full-kit"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4905",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4905,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：蓋片替換基準",
+    "question": "REMA 舊樣板換了同規格、但尚未裝背面配對片的新蓋面，固定洞邊磁件維持原位。要正確把磁吸位置移到新蓋，最直接的基準是什麼？",
+    "options": [
+      "依新蓋四角外框任取等距點，免量原洞",
+      "依磁磚的印刷圖案中心取相同偏移量",
+      "依固定磁件實際對應點轉印至新蓋背面",
+      "依原廠包裝件數在蓋背隨機均分位置"
+    ],
+    "answer": 2,
+    "solution": "原廠施工圖以固定磁件和蓋背配對片相互對位。替換時舊洞已存在實際點位，尺寸同名不保證新蓋的加工或背件位置自動吻合。用實際固定點配合方向基準移位，比只按外框四角猜測更能保留接合關係。",
+    "explanation": "原廠施工圖以固定磁件和蓋背配對片相互對位。替換時舊洞已存在實際點位，尺寸同名不保證新蓋的加工或背件位置自動吻合。用實際固定點配合方向基準移位，比只按外框四角猜測更能保留接合關係。",
+    "optionExplanations": [
+      "角部等距不保證對到實際安裝點",
+      "磚面裝飾圖案不是磁鐵定位基準",
+      "正確：以固定件實際位置作一對一定位",
+      "套件數量不能決定座標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schlüter-REMA 英國原廠安裝與材料",
+        "url": "https://eu.schluter.com/en-GB/access-panel-336/e/24249/rema"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4906",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4906,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：面板底材辨認",
+    "question": "MAGNA 到貨清單把兩個構件都寫成「塑膠板」。原廠資料的實際組合是哪一種？",
+    "options": [
+      "固定框與貼磚承片都用鍍鋅鋼板",
+      "固定框用鍍鋅鋼，貼磚承片用塑膠板",
+      "固定框與貼磚承片都用塑膠板",
+      "固定框用塑膠，貼磚承片用鍍鋅鋼板"
+    ],
+    "answer": 3,
+    "solution": "這款面板不是把磁磚直接黏到外框，而是黏在可拆的鍍鋅鋼承片上，由框內磁件吸附。原廠另將固定框寫為塑膠。因此收料應分開記錄兩個不同材質和部位，才能確認後續樣板構造未被換錯。",
+    "explanation": "這款面板不是把磁磚直接黏到外框，而是黏在可拆的鍍鋅鋼承片上，由框內磁件吸附。原廠另將固定框寫為塑膠。因此收料應分開記錄兩個不同材質和部位，才能確認後續樣板構造未被換錯。",
+    "optionExplanations": [
+      "不能把固定塑膠框寫成鋼框",
+      "把承片與固定框材質互換了",
+      "漏掉貼磚的鍍鋅鋼承片",
+      "正確：塑膠固定框與鍍鋅承片各有其作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4907",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4907,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：多小磚替換",
+    "question": "MAGNA 型號圖畫出四塊磁磚，現場希望換成同蓋面構圖的更多小塊。依原廠商品頁何者為正確的會審意見？",
+    "options": [
+      "小磚可替代但要取消鋼承片才能排入",
+      "圖示四塊是硬性限制，不得出現第五片",
+      "因為變成小尺寸磚，無須再查蓋板尺寸",
+      "可以評估多塊小磚，依實際尺寸另行配合"
+    ],
+    "answer": 3,
+    "solution": "原廠明示可使用比圖示數量更多的小磁磚，尺寸應按個別實際配置選擇。因此圖面磚數是配例，不能解讀成排斥其他分格；但承片、蓋面邊界與留縫仍要依實物核實，不能由磚數單獨決定。",
+    "explanation": "原廠明示可使用比圖示數量更多的小磁磚，尺寸應按個別實際配置選擇。因此圖面磚數是配例，不能解讀成排斥其他分格；但承片、蓋面邊界與留縫仍要依實物核實，不能由磚數單獨決定。",
+    "optionExplanations": [
+      "承片仍是產品磁吸界面",
+      "誤把配例當硬性片數限制",
+      "小磚仍須符合整組完成外形",
+      "正確：保留方案彈性與實際尺寸查核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4908",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4908,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：平整度調整",
+    "question": "MAGNA 貼磚蓋板試裝後能吸合，卻略突出周邊完成面。依原廠資料，應先動哪個可調部位，而不是重磨磁磚表面？",
+    "options": [
+      "重磨蓋板正面，保持框內磁件原位置",
+      "在蓋板周圍增加較深的可見縫來遮差",
+      "調框內磁件，使蓋板面與周邊磚面齊平",
+      "加厚外框粉刷，以補所有蓋面高度差"
+    ],
+    "answer": 2,
+    "solution": "這款型錄明列框內磁件可調，安裝說明把調整目的定為讓蓋片與周邊面磚齊平。只驗證吸得住可能漏掉突出缺失。先檢查可調支點是否正確就位，再決定是否要返工基層，不宜立刻破壞表面。",
+    "explanation": "這款型錄明列框內磁件可調，安裝說明把調整目的定為讓蓋片與周邊面磚齊平。只驗證吸得住可能漏掉突出缺失。先檢查可調支點是否正確就位，再決定是否要返工基層，不宜立刻破壞表面。",
+    "optionExplanations": [
+      "會改變成品表面且不利用原廠調整功能",
+      "深縫不使突出表面齊平",
+      "正確：調節指定部位以修正面位",
+      "若不先校準磁件，外框粉刷可能錯改基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4909",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4909,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：成品外形與圖示模數",
+    "question": "依 MAGNA 尺寸表，編號 80704 的面磚組名目 A×B 為 450×300 毫米，表列 X×Y 為 462×309 毫米。兩欄在相應方向分別相差多少？",
+    "options": [
+      "寬差六毫米、高差六毫米",
+      "寬差十五毫米、高差六毫米",
+      "寬差十二毫米、高差九毫米",
+      "寬差九毫米、高差十二毫米"
+    ],
+    "answer": 2,
+    "solution": "兩組尺寸屬於同列但不是同一欄位。就型錄數值比對，橫向用四百六十二減四百五十，直向用三百零九減三百。差是整體尺寸的增加量，不能擅自解讀成任一邊固定分配，也不能直接視為施工公差。",
+    "explanation": "兩組尺寸屬於同列但不是同一欄位。就型錄數值比對，橫向用四百六十二減四百五十，直向用三百零九減三百。差是整體尺寸的增加量，不能擅自解讀成任一邊固定分配，也不能直接視為施工公差。",
+    "optionExplanations": [
+      "擅用等分近似取代型錄實際差值",
+      "加總或重新分派不是題目差值",
+      "正確：按寬、高手冊欄位相減為十二與九",
+      "把兩個方向的差對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4910",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4910,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：材料界面填寫",
+    "question": "加拿大 REMA 安裝卡同時有「鋁托片到固定邊磚」和「配對片到可拆蓋背」兩欄。哪項記錄明確符合原廠所列材料搭配？",
+    "options": [
+      "鋁托片用薄層瓷磚砂漿，配對片可列 KERDI-FIX",
+      "鋁托片用填縫泥，配對片用磁磚表面護劑",
+      "鋁托片用周縫封膠，配對片用磚面填縫泥",
+      "鋁托片用 KERDI-FIX，配對片只許薄層砂漿"
+    ],
+    "answer": 0,
+    "solution": "加拿大版本把固定邊磚背面鋁件的黏貼，和蓋背金屬片的黏貼寫成不同步驟。文件把薄層磁磚砂漿列入前者，指定的黏著材範例可用於後者。材料審查須對應實際界面而不能將工序用材互相對調。",
+    "explanation": "加拿大版本把固定邊磚背面鋁件的黏貼，和蓋背金屬片的黏貼寫成不同步驟。文件把薄層磁磚砂漿列入前者，指定的黏著材範例可用於後者。材料審查須對應實際界面而不能將工序用材互相對調。",
+    "optionExplanations": [
+      "正確：與加拿大資料兩個界面的作法相符",
+      "填縫泥與護劑非指定界面搭配",
+      "外圍封縫材料用途不同",
+      "把原廠公開所列例對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter-REMA 加拿大原廠安裝",
+        "url": "https://www.schluter.ca/schluter-ca/en_CA/Profiles/For-Walls/Decorative/Schluter-REMA/p/REMA"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4911",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4911,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：蓋板附加片數",
+    "question": "兩組 MAGNA 80723 依型錄示例各貼四片 150×200 毫米磚，另有一組 80704 按例貼六片 150×150 毫米。同花色若為兩規格各備一片更換料，應分別採購幾片？",
+    "options": [
+      "前規格八片，後規格八片",
+      "前規格九片，後規格七片",
+      "前規格七片，後規格九片",
+      "前規格十片，後規格六片"
+    ],
+    "answer": 1,
+    "solution": "型錄每組的搭配要乘各型號組數，並把每款的留備品各加一。長方磚兩組共八片再加一片，方磚一組六片再加一片。不能只看兩款合計總數，多備其中一款無法完全替代另一規格。",
+    "explanation": "型錄每組的搭配要乘各型號組數，並把每款的留備品各加一。長方磚兩組共八片再加一片，方磚一組六片再加一片。不能只看兩款合計總數，多備其中一款無法完全替代另一規格。",
+    "optionExplanations": [
+      "方磚多加一片而長方磚沒備品",
+      "正確：兩種規格加上各自一片備品",
+      "對調了兩種規格所需數量",
+      "把兩片備品都加到長方磚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4912",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4912,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：滿足厚度區間",
+    "question": "MAGNA 送驗批次四片成品磁磚量得 2.8、3.2、9.8、10.2 毫米。依該款原廠三至十毫米限制，哪些片可進入下一階段樣板？",
+    "options": [
+      "九點八及十點二毫米",
+      "三點二及九點八毫米",
+      "二點八及十點二毫米",
+      "二點八及三點二毫米"
+    ],
+    "answer": 1,
+    "solution": "產品明列厚度的上、下界，評估是對每片實測值而不是取四片平均。三點二及九點八都在區間內；二點八低於下界，十點二高於上界。可做下一階段樣板不表示磁面、齊平度和收邊已完成查驗。",
+    "explanation": "產品明列厚度的上、下界，評估是對每片實測值而不是取四片平均。三點二及九點八都在區間內；二點八低於下界，十點二高於上界。可做下一階段樣板不表示磁面、齊平度和收邊已完成查驗。",
+    "optionExplanations": [
+      "十點二比上界多零點二",
+      "正確：兩個數值都不超過相應界線",
+      "兩個數值各超出不同端的界線",
+      "二點八比下界少零點二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4913",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4913,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：替換蓋板方向紀錄",
+    "question": "MAGNA 外型為近方形，轉了半圈也放得進；但參考樣板上的天然紋路在上與右兩側須接到原牆。拆板前怎麼留下最能確定回裝方向的資料？",
+    "options": [
+      "只記型號及寬高，回裝時由磁吸力判斷方向",
+      "只拍已取下的蓋板，照片切掉全部鄰接磁磚",
+      "在非可見處記方向並拍跨縫紋樣及相鄰固定磚",
+      "只在配件盒註明磁件數量，不留正面參考"
+    ],
+    "answer": 2,
+    "solution": "原廠提供的面板可整片取下，並以貼磚融入周圍的排列；能在框內磁吸就位不證明轉向後紋理仍連續。低可見的方向記號搭配可核對固定鄰磚的跨縫照片，可在回裝時同時復核取向與外觀。",
+    "explanation": "原廠提供的面板可整片取下，並以貼磚融入周圍的排列；能在框內磁吸就位不證明轉向後紋理仍連續。低可見的方向記號搭配可核對固定鄰磚的跨縫照片，可在回裝時同時復核取向與外觀。",
+    "optionExplanations": [
+      "尺寸及吸力無法描述相鄰石紋方向",
+      "缺周邊參照便難確認哪邊應相接",
+      "正確：同時留下方向索引與跨縫關係",
+      "磁件數量不能代表圖案轉向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ESEM MAGNA 原廠產品與尺寸表",
+        "url": "https://www.el-vent.com/en/invisible-and-magnetic-tile-access-panels-magna"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4914",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4914,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：區域發布資料讀法",
+    "question": "REMA 加拿大頁將十二英寸與三十公分並列於大型開口註記，英國頁寫 30×30 公分。會審需要描述兩頁的公英制資料，何者正確？",
+    "options": [
+      "十二英寸精算為三十點四八公分，頁面公分值是名目近似",
+      "十二英寸皆精確等於三十公分，兩值在精密放樣可互換",
+      "兩數不可比較，因英寸是面積單位而公分是長度",
+      "三十公分必為十二點四八英寸，公制值反而較大"
+    ],
+    "answer": 0,
+    "solution": "國際英寸定義為二點五四公分，因此十二英寸精確換算是三十點四八公分。兩種尺寸標示是大型開口的說明性近似值，不能當成毫米級幾何容差，也不能據此聲稱跨市場版本的適用條件完全一樣。",
+    "explanation": "國際英寸定義為二點五四公分，因此十二英寸精確換算是三十點四八公分。兩種尺寸標示是大型開口的說明性近似值，不能當成毫米級幾何容差，也不能據此聲稱跨市場版本的適用條件完全一樣。",
+    "optionExplanations": [
+      "正確：精算與原廠近似標注分開處理",
+      "三十公分不是十二英寸的精確換算",
+      "英寸與公分在此均為線性單位",
+      "反算也不會得到十二點四八英寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter-REMA 加拿大原廠安裝",
+        "url": "https://www.schluter.ca/schluter-ca/en_CA/Profiles/For-Walls/Decorative/Schluter-REMA/p/REMA"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4915",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4915,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚牆磁吸面板：樣板見證點排程",
+    "question": "決定採 REMA，牆面試片只留出一次中間見證；目標是用照片證明鋁托片確實以指定薄層砂漿貼在固定磚背。見證宜排在哪個節點？",
+    "options": [
+      "蓋背配對片剛上膠、固定底面已完全遮住時",
+      "托片已貼、邊磚尚未就位時，拍到背面界面",
+      "周縫已收妥、只能看到全牆正面時",
+      "試排正面圖紋、全部背件仍未拆包時"
+    ],
+    "answer": 1,
+    "solution": "加拿大手冊把固定側鋁托片在邊磚就位前先貼合於背面。若要留下材料層及位置的可見證據，就要安排在貼合後而尚未遮蔽的階段。只在牆面完成後照相，不能從外觀確定背面確實使用指定界面。",
+    "explanation": "加拿大手冊把固定側鋁托片在邊磚就位前先貼合於背面。若要留下材料層及位置的可見證據，就要安排在貼合後而尚未遮蔽的階段。只在牆面完成後照相，不能從外觀確定背面確實使用指定界面。",
+    "optionExplanations": [
+      "蓋背配對片不是固定側鋁件界面",
+      "正確：見證時背面有實作且仍能拍攝",
+      "完成的外觀不足以佐證藏於背側的材料",
+      "未安裝時無法拍到實際貼合結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter-REMA 加拿大原廠安裝",
+        "url": "https://www.schluter.ca/schluter-ca/en_CA/Profiles/For-Walls/Decorative/Schluter-REMA/p/REMA"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3736",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3736,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／維恩波長",
+    "question": "以理想黑體近似建築表面，溫度為 300 K。題給波長形式維恩常數約 2898 µm·K，光譜每單位波長的峰值約在哪裡？",
+    "options": [
+      "12.42 µm",
+      "8.63 µm",
+      "9.66 µm",
+      "16.11 µm"
+    ],
+    "answer": 2,
+    "solution": "波長表示的黑體光譜峰值可用常數除以絕對溫度，二八九八除以三百等於九點六六微米。峰值是光譜分布的最高點，不表示所有輻射集中在此，也不能由此假定某台熱像儀只在這點量測。",
+    "explanation": "波長表示的黑體光譜峰值可用常數除以絕對溫度，二八九八除以三百等於九點六六微米。峰值是光譜分布的最高點，不表示所有輻射集中在此，也不能由此假定某台熱像儀只在這點量測。",
+    "optionExplanations": [
+      "此波長對應較低的黑體溫度。",
+      "此值較短，對應比題示更高的黑體溫度。",
+      "正確：代入絕對溫度後得到九點六六微米。",
+      "十六微米以上偏長，未依題設溫度取值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST CODATA，維恩位移波長及頻率形式常數",
+        "url": "https://pml.nist.gov/cuu/pdf/RevModPhys.93.025010.pdf#page=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3737",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3737,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／溫標轉換",
+    "question": "熱像校準的黑體參考源設在 26.85°C。題給絕對溫標起點差 273.15，且波長峰值常數為 2898 µm·K。工程師直接用 2898 ÷ 26.85 的問題在哪裡？",
+    "options": [
+      "公式的分母應為攝氏平方",
+      "公式常數應以攝氏值替換",
+      "應用換算後溫度的四次方",
+      "公式須代入 300 K"
+    ],
+    "answer": 3,
+    "solution": "維恩位移律的溫度必須從絕對零度起算，而不是使用攝氏讀值當比例量。二十六點八五度加二七三點一五後為三百 K，再以常數除之。兩溫標的溫差刻度雖相同，單一溫度值卻有固定偏移。",
+    "explanation": "維恩位移律的溫度必須從絕對零度起算，而不是使用攝氏讀值當比例量。二十六點八五度加二七三點一五後為三百 K，再以常數除之。兩溫標的溫差刻度雖相同，單一溫度值卻有固定偏移。",
+    "optionExplanations": [
+      "分母不是任一溫標的平方。",
+      "不能藉改標籤，用原數字抵銷攝氏零點偏移。",
+      "四次方常見於全波段黑體放射功率，不是峰位換算。",
+      "正確：絕對零度為此定律溫標基準，輸入三百 K。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST CODATA，維恩位移波長及頻率形式常數",
+        "url": "https://pml.nist.gov/cuu/pdf/RevModPhys.93.025010.pdf#page=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3738",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3738,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／頻譜表示區分",
+    "question": "兩份黑體報表用同一溫度。甲將輻射強度畫成每微米，乙畫成每赫茲。若取甲的峰值波長直接換算成頻率，為何不一定在乙曲線的峰頂？",
+    "options": [
+      "頻率對溫度的尺度必須以攝氏表示",
+      "頻率與波長的等寬分箱並不等價",
+      "兩種橫軸代表不同的絕對溫度",
+      "甲的峰值含反射而乙的峰值不含"
+    ],
+    "answer": 1,
+    "solution": "光譜強度是單位頻率或單位波長寬度的密度。頻率和波長成反比，不是等比例變換，必須乘相應的尺度因子來保住同一區間的輻射量。因此同一黑體的頻率密度與波長密度，最高點不必互為簡單的換算座標。",
+    "explanation": "光譜強度是單位頻率或單位波長寬度的密度。頻率和波長成反比，不是等比例變換，必須乘相應的尺度因子來保住同一區間的輻射量。因此同一黑體的頻率密度與波長密度，最高點不必互為簡單的換算座標。",
+    "optionExplanations": [
+      "兩種形式均採絕對溫度。",
+      "正確：等寬分箱變換寬度，造成密度曲線峰位不同。",
+      "兩報表的熱源物理溫度相同。",
+      "指定都是理想黑體光譜，不是反射假設弄錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST CODATA，維恩位移波長及頻率形式常數",
+        "url": "https://pml.nist.gov/cuu/pdf/RevModPhys.93.025010.pdf#page=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3739",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3739,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／光譜帶響應",
+    "question": "兩台熱像儀面對同一塊均溫黑體。兩台鏡頭口徑相同，但濾光帶和偵測器的光譜響應不同， raw 訊號不一致。哪種比對做法正確？",
+    "options": [
+      "按各機的頻帶響應校準",
+      "用同一波長峰值乘口徑預測兩台讀數",
+      "只取兩台 raw 平均值定義溫度",
+      "直接指定所得 raw 較高者校準更好"
+    ],
+    "answer": 0,
+    "solution": "在有效波段中，黑體的各波長放射要乘上儀器光譜響應才進入訊號模型。鏡頭口徑相同並不能讓兩台對各波長的權重一樣。應分別用已知黑體條件驗證相應的訊號到溫度關係，再比較轉換後結果。",
+    "explanation": "在有效波段中，黑體的各波長放射要乘上儀器光譜響應才進入訊號模型。鏡頭口徑相同並不能讓兩台對各波長的權重一樣。應分別用已知黑體條件驗證相應的訊號到溫度關係，再比較轉換後結果。",
+    "optionExplanations": [
+      "正確：分別確認有效波段與校準函數才有共同基準。",
+      "峰位不是頻帶響應的積分，單點不足以比較。",
+      "原始訊號屬各儀器尺度，不能直接平均成溫度。",
+      "較大訊號可能只是響應或增益較高。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3740",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3740,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／原始訊號線性內插",
+    "question": "校準表限定在此小區間內線性：黑體 20°C 讀 180 單位，30°C 讀 220 單位。相同設定且被測目標為黑體，讀 212 時內插估計多少？",
+    "options": [
+      "28°C",
+      "26°C",
+      "32°C",
+      "24°C"
+    ],
+    "answer": 0,
+    "solution": "校準區間十度對應四十訊號單位，斜率為每度四單位。二百一十二比基準讀值一百八十高三十二單位，相當於升八度，故估二十八度。這是指定區間內的內插，不能拿同一斜率跨到未知區間。",
+    "explanation": "校準區間十度對應四十訊號單位，斜率為每度四單位。二百一十二比基準讀值一百八十高三十二單位，相當於升八度，故估二十八度。這是指定區間內的內插，不能拿同一斜率跨到未知區間。",
+    "optionExplanations": [
+      "正確：增加三十二單位，以四單位每度換算為八度。",
+      "二十六度比起點高二十四單位。",
+      "訊號還在校準區間，溫度不能大於三十度。",
+      "二十四度只會比起點高十六單位。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3741",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3741,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／同一工作區間",
+    "question": "示例相機在量程一與量程二各有自己的校準。要比較兩張同一表面的原始像素讀值，操作紀錄顯示更換了量程。首要怎麼做？",
+    "options": [
+      "在兩張圖都改用同一種配色",
+      "取兩量程最大訊號的平均",
+      "以兩量程的溫標單位字樣認定一致",
+      "先以各自的有效校準曲線轉換"
+    ],
+    "answer": 3,
+    "solution": "量程改變可能連動電子增益或相關設定，使同一放射量對應不同原始訊號。要比較兩次結果，先用各自有效的校準資料，並確認儀器仍在有效區間，得到同一物理量後再比；調色只改呈現方式。",
+    "explanation": "量程改變可能連動電子增益或相關設定，使同一放射量對應不同原始訊號。要比較兩次結果，先用各自有效的校準資料，並確認儀器仍在有效區間，得到同一物理量後再比；調色只改呈現方式。",
+    "optionExplanations": [
+      "色盤一致後仍可能保有原始尺度差異。",
+      "最大訊號可能受電子上限控制，不是校準曲線。",
+      "單位標示一致不代表原始比例與偏移一致。",
+      "正確：各量程要用相容曲線，方可比較物理溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3742",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3742,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／飽和截幅",
+    "question": "用較低量程掃描供暖板，最亮的一批像素都卡在原始訊號上限。這些像素可否依圖上顏色再排序真正最高溫？",
+    "options": [
+      "不可，除非先調整顯示飽和度",
+      "不可，先使用合適量程重測",
+      "可，先減影像整張最小讀值",
+      "可，利用色盤中剩下階調細分"
+    ],
+    "answer": 1,
+    "solution": "截幅表示多個實際輸入被壓成同一最大訊號，影像已經缺乏這些輸入的區別。放大色階也不能復原被丟掉的訊息。若需要區分上端的實際溫度，應在有效量程上以可比條件重新取樣。",
+    "explanation": "截幅表示多個實際輸入被壓成同一最大訊號，影像已經缺乏這些輸入的區別。放大色階也不能復原被丟掉的訊息。若需要區分上端的實際溫度，應在有效量程上以可比條件重新取樣。",
+    "optionExplanations": [
+      "顯示飽和度不等於偵測器訊號量程。",
+      "正確：改用合適量程重測，才可能保留訊號差異。",
+      "減固定值後仍打成一樣，資料未恢復。",
+      "不同真實輸入原始值已相同，色盤無法分辨。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3743",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3743,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／像元偏移與熱圖",
+    "question": "均勻黑體充滿視場，連拍十張都在同一像元位置看到固定亮條；轉動相機後，同一感測器欄仍然偏亮。適合從哪項先查？",
+    "options": [
+      "影像覆蓋座標的單位標示",
+      "黑體設點產生的瞬時全場波動",
+      "先查該欄的固定響應偏差",
+      "黑體朝牆面反射的色溫"
+    ],
+    "answer": 2,
+    "solution": "異常固定於感測器欄，而不是固定於黑體上物理位置，指出成因較像像元響應、電子偏移或相機內部校正問題。可用均勻黑體查核列欄回應，再決定需要何種校正，不宜將亮條當真實熱源。",
+    "explanation": "異常固定於感測器欄，而不是固定於黑體上物理位置，指出成因較像像元響應、電子偏移或相機內部校正問題。可用均勻黑體查核列欄回應，再決定需要何種校正，不宜將亮條當真實熱源。",
+    "optionExplanations": [
+      "顯示單位問題不會只改某個像元欄的數值。",
+      "瞬時全場變化不易解釋固定一欄多幀重現。",
+      "正確：位置跟著感測器，先查固定圖樣非均勻性。",
+      "若是黑體表面異常，通常會隨目標映射移動。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3744",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3744,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／像斑平均",
+    "question": "以題設一階近似計算原始輻射訊號：某像元視野二成由暖點占據，暖點訊號 120，其他部分背景 80。忽略光學外溢，混合後像元讀值約多少？",
+    "options": [
+      "112",
+      "88",
+      "84",
+      "96"
+    ],
+    "answer": 1,
+    "solution": "假設同一像元以其覆蓋範圍的輻射訊號做線性加權，先算暖點二成乘一百二十，再加背景八成乘八十，等於八十八。這不是攝氏溫度直接面積加權，後續若要換算仍需對應的訊號校準。",
+    "explanation": "假設同一像元以其覆蓋範圍的輻射訊號做線性加權，先算暖點二成乘一百二十，再加背景八成乘八十，等於八十八。這不是攝氏溫度直接面積加權，後續若要換算仍需對應的訊號校準。",
+    "optionExplanations": [
+      "一百一十二是按暖區八成權重求得。",
+      "正確：二十四加六十四為八十八訊號單位。",
+      "八十四相當於暖區只占一成。",
+      "九十六相當於暖區占四成。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3745",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3745,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／取樣尺度估算",
+    "question": "熱像儀每像元的瞬時視角近似 1.5 mrad，鏡頭垂直對準平面，距離 4.0 m。用小角近似，單一像元的幾何投影寬度約多少？",
+    "options": [
+      "0.6 mm",
+      "4.0 mm",
+      "1.5 mm",
+      "6.0 mm"
+    ],
+    "answer": 3,
+    "solution": "毫米弧度先乘千分之一換成弧度，再乘由相機到平面的四公尺，得零點零零六公尺，亦即六毫米。此值是幾何投影的間距估算，實際準確溫度所需的斑點往往還受光學擴散與聚焦決定。",
+    "explanation": "毫米弧度先乘千分之一換成弧度，再乘由相機到平面的四公尺，得零點零零六公尺，亦即六毫米。此值是幾何投影的間距估算，實際準確溫度所需的斑點往往還受光學擴散與聚焦決定。",
+    "optionExplanations": [
+      "零點六毫米少了一位尺度換算。",
+      "四點零毫米把角度近似成一毫弧度。",
+      "一點五毫米只會是本題角度在一公尺的投影。",
+      "正確：四公尺乘零點零零一五弧度，得六毫米。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 6781-1:2023：建築紅外熱像量測程序與用語",
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:6781:-1:ed-1:v1:en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3746",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3746,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／離焦與峰值",
+    "question": "同一暖點在重新聚焦前後，整張平均訊號差異很小，但點中心峰值提高、邊緣也變銳。如何判讀最合宜？",
+    "options": [
+      "點中心升高證明暖點真實升溫",
+      "中心與平均值必定取自同一範圍",
+      "離焦把暖點訊號分散到背景",
+      "對焦後繪出的黑體溫標已必然變更"
+    ],
+    "answer": 2,
+    "solution": "離焦讓一小處暖點的影像擴散到較多像元，中心就會被周邊冷背景稀釋。改善聚焦後中心讀值可提高而整圖平均變化不大。應先比較相同校準設定與成像尺度，不把中心差直接讀成樣品升溫。",
+    "explanation": "離焦讓一小處暖點的影像擴散到較多像元，中心就會被周邊冷背景稀釋。改善聚焦後中心讀值可提高而整圖平均變化不大。應先比較相同校準設定與成像尺度，不把中心差直接讀成樣品升溫。",
+    "optionExplanations": [
+      "沒有獨立溫度證據，峰值上升可由成像解釋。",
+      "局部峰值與全視野平均並非同一空間範圍。",
+      "正確：把暖點訊號分散到鄰點，會壓低局部峰值。",
+      "影像清晰程度改變不代表校準溫標本身改變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3747",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3747,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／有號誤差與離散",
+    "question": "黑體確認點在定溫下測四次，誤差為 +0.8、−0.6、+0.7、−0.9 K。若只報平均有號誤差，哪項容易被藏起來？",
+    "options": [
+      "會看不到各次誤差仍達零點幾 K",
+      "看不出所有誤差都朝同一方向",
+      "這四次測量全都沒有參考值",
+      "真實的帶符號平均不是接近零"
+    ],
+    "answer": 0,
+    "solution": "四次有號值相加恰為零，但每次仍與參考源有明顯差距。平均正負抵銷只能反映樣本的平均偏差，不替代最大偏差、平均絕對誤差或重複性的評估。報表可並列有號與無號統計，避免把正負抵銷看成精確。",
+    "explanation": "四次有號值相加恰為零，但每次仍與參考源有明顯差距。平均正負抵銷只能反映樣本的平均偏差，不替代最大偏差、平均絕對誤差或重複性的評估。報表可並列有號與無號統計，避免把正負抵銷看成精確。",
+    "optionExplanations": [
+      "正確：平均恰為零，但單次差距最大達零點九 K。",
+      "誤差並非都同方向，可由正負號直接辨認。",
+      "題目已指定黑體確認點作為參考。",
+      "有號平均確實為零。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3748",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3748,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／短波與長波熱峰",
+    "question": "兩具理想黑體校準源分別為 300 K 和 600 K。按波長形式維恩位移關係，第二具的峰值波長相對第一具為何？",
+    "options": [
+      "為兩倍",
+      "為四分之一",
+      "為四倍",
+      "為一半"
+    ],
+    "answer": 3,
+    "solution": "黑體光譜按波長表示時，峰值波長與絕對溫度的乘積是常數。第二具絕對溫度為第一具的兩倍，峰值波長因此縮短為一半。這是光譜峰位的描述，不是全波段放射量的比值。",
+    "explanation": "黑體光譜按波長表示時，峰值波長與絕對溫度的乘積是常數。第二具絕對溫度為第一具的兩倍，峰值波長因此縮短為一半。這是光譜峰位的描述，不是全波段放射量的比值。",
+    "optionExplanations": [
+      "兩倍是把反比錯當正比。",
+      "四分之一誤將溫度比平方再取倒數。",
+      "四倍不具備題設反比關係。",
+      "正確：溫度加倍，峰值波長除以二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST CODATA，維恩位移波長及頻率形式常數",
+        "url": "https://pml.nist.gov/cuu/pdf/RevModPhys.93.025010.pdf#page=49"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3749",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3749,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／遠端長波視窗",
+    "question": "某相機在空氣中完成黑體校準，改裝至觀察箱後多了一片不明材質的透明保護窗。想直接沿用校準量測箱內表面，應先確定什麼？",
+    "options": [
+      "觀察窗是否能讓相機自動對白平衡",
+      "肉眼可見光透過率是否達原表值",
+      "窗材在相機工作紅外波段的光學特性",
+      "窗框是否採與相機同色的塗裝"
+    ],
+    "answer": 2,
+    "solution": "肉眼的透明只表示一定可見光會通過，不代表相機響應的紅外波段也一樣。保護窗可能吸收、反射或自行放射，造成量測量偏移。需要在相機的波段查證窗材，必要時以同一觀測光路重新驗證。",
+    "explanation": "肉眼的透明只表示一定可見光會通過，不代表相機響應的紅外波段也一樣。保護窗可能吸收、反射或自行放射，造成量測量偏移。需要在相機的波段查證窗材，必要時以同一觀測光路重新驗證。",
+    "optionExplanations": [
+      "白平衡是可見影像常用功能，不能補長波透過。",
+      "可見光透過率不能替代紅外光譜資料。",
+      "正確：確認紅外透過以及相關輻射效果，才知道校準能否沿用。",
+      "外觀色彩不是光路修正所需參數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 6781-1:2023：建築紅外熱像量測程序與用語",
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:6781:-1:ed-1:v1:en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3750",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3750,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／參考源漂移檢查",
+    "question": "上午拍攝前讀黑體校驗點符合要求，傍晚收工後同一點讀值偏高。對這段期間的工程熱圖，哪個作法最能保全後續判讀？",
+    "options": [
+      "只用上午合格結果覆蓋傍晚紀錄",
+      "按所有熱圖的平均顏色改正",
+      "紀錄兩次參照與時點，查漂移或重測",
+      "一律以兩次平均值扣除每張熱圖"
+    ],
+    "answer": 2,
+    "solution": "兩個時間點的校驗差異透露觀測鏈可能變動，但無法知道偏移是否線性或何時發生。應保留兩次校驗、測時及操作設定，再以中間記錄、穩定重測或不確定度評估分辨哪些結果可採信。",
+    "explanation": "兩個時間點的校驗差異透露觀測鏈可能變動，但無法知道偏移是否線性或何時發生。應保留兩次校驗、測時及操作設定，再以中間記錄、穩定重測或不確定度評估分辨哪些結果可採信。",
+    "optionExplanations": [
+      "刪去傍晚偏差喪失儀器穩定性的證據。",
+      "顏色尺度可重設，不能追溯溫度漂移。",
+      "正確：保存前後狀態並調查，避免假定全程同一偏移。",
+      "兩次端點不足以把全時段用同一數值更正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3751",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3751,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／解析度與準確度",
+    "question": "一台相機在輸出面板顯示小數點後兩位，但與已知參考源比較有 1.2 K 偏差。「讀值解析度較細」能推出哪項？",
+    "options": [
+      "顯示步長較細，但準確度仍須校驗",
+      "參考源已證明相機正確至 0.01 K",
+      "小數位較多會使相機誤差成為零",
+      "相機能區分所有相差 0.01 K 的斑點"
+    ],
+    "answer": 0,
+    "solution": "顯示的位數只是輸出表示法，其步長不必等於測量噪音、空間解析或跟參考源的差距。即使能呈現至百分之一度，已觀測到的一點二 K 偏差仍要查證；不得以顯示位數取代可追溯校準。",
+    "explanation": "顯示的位數只是輸出表示法，其步長不必等於測量噪音、空間解析或跟參考源的差距。即使能呈現至百分之一度，已觀測到的一點二 K 偏差仍要查證；不得以顯示位數取代可追溯校準。",
+    "optionExplanations": [
+      "正確：表示步長與準確度是不同性質。",
+      "題中明確有偏差，不能稱準確至百分之一度。",
+      "格式只改呈現，不會去掉儀器偏差。",
+      "小斑點還受像元尺寸與光學模糊影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3752",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3752,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／現場校準包絡",
+    "question": "相機只在 10、20、30°C 三個黑體溫度點核對過。本次拍攝需要可靠判斷接近 44°C 的工程樣品，又無其他文件說明。應怎麼做？",
+    "options": [
+      "假定超過 30°C 後保留相同斜率",
+      "補驗涵蓋樣品溫度的校準點",
+      "以 30°C 確認點當樣品的真正溫度",
+      "用較高的畫面色階取代參考點"
+    ],
+    "answer": 1,
+    "solution": "四十四度在已確認的十至三十度校準區間外。內插經驗在區間外不保證成立，儀器還可能有非線性或量程改變。為求可靠，應在可用量程以已知黑體擴大或補足校準包絡，記錄其適用範圍。",
+    "explanation": "四十四度在已確認的十至三十度校準區間外。內插經驗在區間外不保證成立，儀器還可能有非線性或量程改變。為求可靠，應在可用量程以已知黑體擴大或補足校準包絡，記錄其適用範圍。",
+    "optionExplanations": [
+      "未量測外推區，斜率未驗證。",
+      "正確：增加能覆蓋需量測溫度的參考點可驗證。",
+      "確認點只有校驗用途，不能當樣品讀值。",
+      "調色屬顯示動作，不提供可追溯溫度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3753",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3753,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／取景溢出與遮蔽",
+    "question": "同溫黑體校準時，甲開口充分罩住被分析區，乙開口邊緣離平均區只一個像元。乙報出的平均略偏向旁側較冷的周邊。哪項方法較好？",
+    "options": [
+      "將冷卻周邊也漆成與開口同色",
+      "直接將周邊冷區計入有效開口",
+      "只挑乙影像中單個最高像元",
+      "內縮取樣區，留足邊界距離"
+    ],
+    "answer": 3,
+    "solution": "光學系統會使邊緣兩側訊號互相混入，即使分析區在幾何開口裡也可能受到旁側較冷區域影響。按已量測的空間響應留足內縮，並固定取樣位置及大小，可避免用混合邊界來代表均溫參考。",
+    "explanation": "光學系統會使邊緣兩側訊號互相混入，即使分析區在幾何開口裡也可能受到旁側較冷區域影響。按已量測的空間響應留足內縮，並固定取樣位置及大小，可避免用混合邊界來代表均溫參考。",
+    "optionExplanations": [
+      "可見顏色相同不會讓放射訊號相同。",
+      "增加冷區權重會讓此偏差更大。",
+      "最大像元容易受噪音影響，不代表穩定區平均。",
+      "正確：在均溫區內取樣並留邊，可減少光學混疊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3754",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3754,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／輸出格式與溫標",
+    "question": "委託方要求日後以同一色階比較兩次壁面測試。手上甲只給自動色標的截圖，乙保存逐像元可轉換資料與設定。哪項做法可追溯？",
+    "options": [
+      "任意畫相同色條貼到甲的截圖上",
+      "盡量取原始可量化資料，統一量標再比較",
+      "將兩影像各自標準化到最暖與最冷",
+      "以兩張圖的紅色像素作共同最高溫"
+    ],
+    "answer": 1,
+    "solution": "在自動色標下，同一顏色可能在不同照片對應不同溫度。比較應留存可量化的逐像元或同等資料、校準設定，依一致的溫度範圍重新呈現。沒有原始資料時，不可將截圖解讀成等精度的測量證據。",
+    "explanation": "在自動色標下，同一顏色可能在不同照片對應不同溫度。比較應留存可量化的逐像元或同等資料、校準設定，依一致的溫度範圍重新呈現。沒有原始資料時，不可將截圖解讀成等精度的測量證據。",
+    "optionExplanations": [
+      "後貼的色條不能改變原截圖記錄的色階對應。",
+      "正確：可量化紀錄能支撐統一量標與後續核對。",
+      "各圖單獨標準化會丟失實際的級距與差異。",
+      "紅色是否對應同一溫度，受各圖色標影響。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ISO 6781-1:2023：建築紅外熱像量測程序與用語",
+        "url": "https://www.iso.org/obp/ui/#iso:std:iso:6781:-1:ed-1:v1:en"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3755",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3755,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "紅外熱像校準／重覆性和均值的代價",
+    "question": "已排除量程截幅、幀間相互獨立且訊號保持定溫。由單幀改為四幀平均，若隨機噪音標準差原為 0.6 K，而校準固定偏移 +0.5 K 仍在，平均後各約多少？",
+    "options": [
+      "標準差 0.3 K、偏移 +0.5 K",
+      "標準差 0.6 K、偏移 +0.125 K",
+      "標準差 0.3 K、偏移 +0.25 K",
+      "標準差 0.15 K、偏移 +0.5 K"
+    ],
+    "answer": 0,
+    "solution": "在題設四幀彼此獨立、各自噪音方差相同時，平均值的方差降為原先四分之一，因此標準差降為原先一半。固定校準偏移對四幀同方向累加再除以四，仍是正零點五 K。兩種誤差需分開看。",
+    "explanation": "在題設四幀彼此獨立、各自噪音方差相同時，平均值的方差降為原先四分之一，因此標準差降為原先一半。固定校準偏移對四幀同方向累加再除以四，仍是正零點五 K。兩種誤差需分開看。",
+    "optionExplanations": [
+      "正確：標準差除以四的平方根，固定偏移不變。",
+      "隨機標準差確會下降，偏移不應被除以四。",
+      "共同偏移並不因獨立隨機噪音平均而減半。",
+      "方差按幀數減少，標準差不直接除四。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NISTIR 8098：熱像相機校準、響應、非均勻性與光學擴散",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8098.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4806",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4806,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜公園用地面積雙門檻",
+    "question": "臺中市都市計畫區一公有公園用地面積一萬二千平方公尺，此次申請新建建築許可面積一千九百平方公尺。僅依公有建築審議要點第二點第三款，何者正確？",
+    "options": [
+      "兩面積相加逾一萬二千，即達門檻",
+      "新建面積只須一千平方公尺，兩項均達",
+      "未同時達門檻，不能單依此款送審",
+      "公園土地超過一萬即可，無須比較新建面積"
+    ],
+    "answer": 2,
+    "solution": "第二點第三款以公園等用地規模和申請新建建築許可面積設計兩道同時檢查。土地一萬二千已達一萬，但新建的許可面積一千九百未達二千，故此款不能單獨成立；其他送審依據則不在題目所問。",
+    "explanation": "第二點第三款以公園等用地規模和申請新建建築許可面積設計兩道同時檢查。土地一萬二千已達一萬，但新建的許可面積一千九百未達二千，故此款不能單獨成立；其他送審依據則不在題目所問。",
+    "optionExplanations": [
+      "兩個各別門檻不得以面積相加替代。",
+      "新建門檻不是一千。",
+      "正確：只有用地面積達標，不足以成立本款。",
+      "條文另要求新建面積達二千。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4807",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4807,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜校區整體開發的獨立條件",
+    "question": "臺中某公立學校正進行校區整體開發，新校舍總樓地板面積僅二千六百平方公尺，且未經市立高中以下校園規劃審議小組通過。僅按公有建築審議要點第二點第四款第一目，何者正確？",
+    "options": [
+      "不用送審，低於三千即不適用",
+      "須先使新校舍面積超過六千才送審",
+      "可以用校務會議同意取代送審",
+      "仍須送審，校區整體開發是獨立條件"
+    ],
+    "answer": 3,
+    "solution": "第二點第四款第一目以新建校舍總樓地板面積三千以上或進行校區整體開發列成任一即可觸發的規則。題示雖未達面積門檻，校區整體開發已成立，也沒有法定校園規劃審議小組通過的例外。",
+    "explanation": "第二點第四款第一目以新建校舍總樓地板面積三千以上或進行校區整體開發列成任一即可觸發的規則。題示雖未達面積門檻，校區整體開發已成立，也沒有法定校園規劃審議小組通過的例外。",
+    "optionExplanations": [
+      "忽略或所連結的另一個條件。",
+      "六千不是此目門檻。",
+      "校內會議並非條文指定的外部審議。",
+      "正確：校區整體開發足以觸發此目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4808",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4808,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜公有博物館等值門檻",
+    "question": "臺中某公有新建博物館總樓地板面積恰為三千平方公尺，且沒有主管機關專案審議等例外。只就公有建築審議要點第二點第四款第二目，何者正確？",
+    "options": [
+      "不用送審，只有超過三千才算達門檻",
+      "應改用校區整體開發有無作為判斷",
+      "應以基地面積判斷，樓地板面積無關",
+      "應送審，三千含等值"
+    ],
+    "answer": 3,
+    "solution": "第二點第四款第二目明列博物館，並以新建總樓地板面積達三千平方公尺以上為送審規模。三千本身已達門檻，不需多一平方公尺，且不同於同點第一款條文對某類公共設施所用的基地面積基準。",
+    "explanation": "第二點第四款第二目明列博物館，並以新建總樓地板面積達三千平方公尺以上為送審規模。三千本身已達門檻，不需多一平方公尺，且不同於同點第一款條文對某類公共設施所用的基地面積基準。",
+    "optionExplanations": [
+      "該條不是採超過三千。",
+      "校區整體開發是不同目規定。",
+      "本目以總樓地板面積為基準。",
+      "正確：博物館屬類型且面積等於包含在內的下限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4809",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4809,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜備查後仍可能補送審議",
+    "question": "臺中一公有建築已依公有建築審議要點審議通過，辦變更設計並送資料備查後，委員會認為此修改有礙公共利益。依第二點第七款，何者正確？",
+    "options": [
+      "只向原設計建築師備查即足",
+      "應直接核發建造執照而不問設計變更",
+      "仍須補提資料文件圖說送委員會審議",
+      "備查後不得再要求補送審議"
+    ],
+    "answer": 2,
+    "solution": "第七款把有礙公共利益等情形視為備查後仍應啟動實質審議的原因。題示既有都市設計審議通過與此次變更已備查，只分別說明之前階段已完成，不能消滅新變更經委員會認為有礙公共利益時補提資料再送審的義務。",
+    "explanation": "第七款把有礙公共利益等情形視為備查後仍應啟動實質審議的原因。題示既有都市設計審議通過與此次變更已備查，只分別說明之前階段已完成，不能消滅新變更經委員會認為有礙公共利益時補提資料再送審的義務。",
+    "optionExplanations": [
+      "建築師不是有權受理該審議的委員會。",
+      "不應跳過本規則的補送程序。",
+      "正確：委員會認定有礙時仍須補資料送審。",
+      "備查不排除第七款後續審議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4810",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4810,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜道路主管機關已審議的例外",
+    "question": "臺中都市計畫區公共設施用地規劃一座市區人行陸橋，該設施已由道路主管機關審議通過。只依公有建築審議要點第二點第二款，何者正確？",
+    "options": [
+      "只有地下道能適用道路主管機關例外，陸橋不能",
+      "屬該款都市設計審議要求的例外",
+      "已由道路主管機關審議，故道路設計可任意修改",
+      "仍須依該款由同一委員會實質審議，沒有例外"
+    ],
+    "answer": 1,
+    "solution": "第二點第二款通常要求公共設施用地列舉設施送都市設計審議委員會，其中包括市區人行陸橋。但該款另規定上述設施如已屬道路主管機關審議通過，便不在此限。這是免重複適用本款，不等於可變更已審議設計。",
+    "explanation": "第二點第二款通常要求公共設施用地列舉設施送都市設計審議委員會，其中包括市區人行陸橋。但該款另規定上述設施如已屬道路主管機關審議通過，便不在此限。這是免重複適用本款，不等於可變更已審議設計。",
+    "optionExplanations": [
+      "例外適用上述設施，未限地下道。",
+      "正確：人行陸橋列舉在內，且已有指定機關通過。",
+      "本條不授權任意改設計。",
+      "忽略本款明定的審議通過例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4811",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4811,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜專案審議通過後的資料去向",
+    "question": "臺中某公有圖書館屬第二點第四款，已由目的事業主管機關專案審議通過。依同要點第三點，尚應如何處理？",
+    "options": [
+      "仍須重做同樣一般實質審議，備查不能適用",
+      "專案審議通過即可，永遠不必向委員會提供圖說",
+      "相關圖說改交地政事務所審定",
+      "檢附相關資料文件圖說，送都市設計審議委員會備查"
+    ],
+    "answer": 3,
+    "solution": "第三點處理第二點第一到第四款已由各目的事業主管機關專案審議通過的案件。它保留送都市設計審議委員會的資料義務，但指定性質是備查，不是再用相同的一般實質審議程序，也不是專案機關通過就取消一切圖說傳遞。",
+    "explanation": "第三點處理第二點第一到第四款已由各目的事業主管機關專案審議通過的案件。它保留送都市設計審議委員會的資料義務，但指定性質是備查，不是再用相同的一般實質審議程序，也不是專案機關通過就取消一切圖說傳遞。",
+    "optionExplanations": [
+      "第三點的程序明確為備查。",
+      "專案通過並未免除送資料備查。",
+      "地政事務所非此規定受理者。",
+      "正確：題示第四款適用，相關資料須送委員會備查。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市公有建築應送都市設計審議委員會審議要點；市府法規資料庫載現行 108/07/24 府授都設字第1080168347號函修正第二點；公開沿革未另列生效日，不作日期考點。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有建築應送都市設計審議委員會審議要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000165"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4812",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4812,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜新建層數的嚴格界線",
+    "question": "臺中適用一般都市設計審議規範的兩件新建案，均無其他送審事由，第一案正好十二層，第二案十三層。只就第二點第三款第一目，何者須送審？",
+    "options": [
+      "兩案均不須送審",
+      "僅十三層案",
+      "僅十二層案",
+      "兩案都須送審"
+    ],
+    "answer": 1,
+    "solution": "第二點第三款第一目採超過十二層且明示不含十二層的條件。題幹已排除其他送審事由，因此十二層不符本目，而十三層要依規範送審。檢核同一條文時不可用其他案件常見的達到或以上取代超過。",
+    "explanation": "第二點第三款第一目採超過十二層且明示不含十二層的條件。題幹已排除其他送審事由，因此十二層不符本目，而十三層要依規範送審。檢核同一條文時不可用其他案件常見的達到或以上取代超過。",
+    "optionExplanations": [
+      "忽略十三層已超過法定界線。",
+      "正確：僅十三層嚴格大於十二。",
+      "較高的十三層才達規定。",
+      "錯將十二等值納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4813",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4813,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜附屬立體停車場的區別",
+    "question": "臺中兩案基地各六千平方公尺，一案為獨立新闢立體停車場，一案為建築物附屬停車場，均無其他送審原因。僅按一般審議規範第二點第四款，何者正確？",
+    "options": [
+      "兩者均不須，因六千等於門檻而非超過",
+      "僅附屬者應送審，獨立者不拘面積",
+      "獨立新闢者在規模內，附屬停車場不在此款",
+      "兩者都應按此款送審，基地面積一樣即可"
+    ],
+    "answer": 2,
+    "solution": "第二點第四款的條件是基地面積六千平方公尺以上的新闢立體停車場，並明文排除建築物附屬停車場。題示基地剛好六千已達以上，故獨立的新闢停車場落入，而附屬者不因同樣達六千就納入此款。",
+    "explanation": "第二點第四款的條件是基地面積六千平方公尺以上的新闢立體停車場，並明文排除建築物附屬停車場。題示基地剛好六千已達以上，故獨立的新闢停車場落入，而附屬者不因同樣達六千就納入此款。",
+    "optionExplanations": [
+      "以上包括六千。",
+      "把本款原則與例外對調。",
+      "正確：同時辨識包含等值及附屬例外。",
+      "面積同樣不會取消附屬停車場的排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4814",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4814,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜變更委託的設計人欄位",
+    "question": "臺中一案送都市設計變更審議，申請書只寫設計公司的名稱。依審議規範第三點，哪一組設計人資訊應補？",
+    "options": [
+      "姓名、地址、營業或開業證書字號及簽章",
+      "姓名、承攬金額、施工證照及用印",
+      "實際居住人數、樓層分配及基地謄本",
+      "公司成立日期、發票抬頭與電話"
+    ],
+    "answer": 0,
+    "solution": "第三點對審議或變更設計審議的申請書皆列法定記載內容。其中設計人要填姓名、地址、營業或開業證書字號及簽章，不是只填公司名稱或承攬金額。申請人身分與標的基地所在地用途是其他項目，也不能替代設計人資料。",
+    "explanation": "第三點對審議或變更設計審議的申請書皆列法定記載內容。其中設計人要填姓名、地址、營業或開業證書字號及簽章，不是只填公司名稱或承攬金額。申請人身分與標的基地所在地用途是其他項目，也不能替代設計人資料。",
+    "optionExplanations": [
+      "正確：補足設計人欄法定的四類資訊。",
+      "把施工承攬資料混入設計人記載。",
+      "居住及基地資料不是設計人法定欄位。",
+      "公司成立日期和發票不替代設計人證照。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4815",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4815,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜設計人的逐項自主查核",
+    "question": "臺中一都審報告書已繪製圖樣，設計人認為自主查核表應由承辦人簽名，自己無須負責。就規範第四點，何者正確？",
+    "options": [
+      "設計人逐項自查並簽名",
+      "只需審議通過後把空白表放入檔案",
+      "應由承辦人代填並簽名，設計人只提供圖說",
+      "由起造人口頭核對即可，無須查核表"
+    ],
+    "answer": 0,
+    "solution": "第四點除列報告書的設計圖樣與分析項目外，對設計人另規定至市府都市設計服務網下載自主查核表。設計人對各項填核後簽名確認，這是設計側的自主檢核責任，不能把承辦單位後續的行政審查當成代完成。",
+    "explanation": "第四點除列報告書的設計圖樣與分析項目外，對設計人另規定至市府都市設計服務網下載自主查核表。設計人對各項填核後簽名確認，這是設計側的自主檢核責任，不能把承辦單位後續的行政審查當成代完成。",
+    "optionExplanations": [
+      "正確：下載、逐項填核及設計人簽名皆為明文。",
+      "空白表不是逐項填核，也不是事後才完成。",
+      "承辦人不代行設計人的自主查核。",
+      "起造人口頭確認不替代表件與簽名。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4816",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4816,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜低碳專章的論述內容",
+    "question": "臺中都審案件依法須提出低碳規劃專章。報告書目前僅附設備品牌型錄，依第五點哪組才是專章應說明的核心內容？",
+    "options": [
+      "只有植栽種類和景觀照明色彩",
+      "施工報價和設備代理商名冊",
+      "節能設計及替代能源的設置",
+      "行政規費及土地所有權份額"
+    ],
+    "answer": 2,
+    "solution": "第五點援引臺中市發展低碳城市自治條例，要求報告書提出低碳規劃專章送委員會審議。專章應說明節能設計及替代能源的設置，不能把商品型錄視同整棟建築的節能策略，也不能只以景觀配置或費用資訊替代。",
+    "explanation": "第五點援引臺中市發展低碳城市自治條例，要求報告書提出低碳規劃專章送委員會審議。專章應說明節能設計及替代能源的設置，不能把商品型錄視同整棟建築的節能策略，也不能只以景觀配置或費用資訊替代。",
+    "optionExplanations": [
+      "植栽配置資料不替代該兩項明文。",
+      "報價不是低碳設計內容。",
+      "正確：同時涵蓋節能設計與替代能源設置。",
+      "財務與土地持分非本專章核心。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4817",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4817,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜主辦機關與審議順序",
+    "question": "臺中一般都審案首次申請，依規範第六點，受理及提會順序何者正確？",
+    "options": [
+      "都發局受理並綜理，經幹事會議通過後提都審會",
+      "都審會先核准後，幹事會議再補做初步檢核",
+      "地政事務所受理後直接由都市計畫委員會審定",
+      "設計人可逕提都審會，不經都發局及幹事會議"
+    ],
+    "answer": 0,
+    "solution": "第六點明定都發局是受理都市設計審議主辦機關，案件經綜理及幹事會議通過後再提送都市設計審議委員會。因此受理、前置審議與正式審議不是可任意對換的不同窗口，設計團隊也不能直接跳過承辦及幹事程序。",
+    "explanation": "第六點明定都發局是受理都市設計審議主辦機關，案件經綜理及幹事會議通過後再提送都市設計審議委員會。因此受理、前置審議與正式審議不是可任意對換的不同窗口，設計團隊也不能直接跳過承辦及幹事程序。",
+    "optionExplanations": [
+      "正確：主辦機關和先幹事後委員會均正確。",
+      "將都審會與幹事會議的順序倒置。",
+      "地政及都市計畫委員會是其他機關。",
+      "申請人不能以逕提取代本點程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4818",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4818,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜出席說明前的模型準備",
+    "question": "臺中某案安排經都審委員會同意的人員代設計人出席，卻只帶議程而未準備模型。僅按規範第七點，何者正確？",
+    "options": [
+      "有議程即可審議，不須模型與說明",
+      "代出席者仍應備妥模型說明",
+      "模型只需在建照核發後補交",
+      "只有本人出席必須備模型，經同意代理一律不用"
+    ],
+    "answer": 1,
+    "solution": "第七點允許由設計人或經委員會同意的人員出席，但對兩類出席者都要求備妥模型一併說明始得審議。經同意的是出席身分，而沒有因此解除應向委員會呈現案件立體資訊的要求，議程也不是用以替代模型的資料。",
+    "explanation": "第七點允許由設計人或經委員會同意的人員出席，但對兩類出席者都要求備妥模型一併說明始得審議。經同意的是出席身分，而沒有因此解除應向委員會呈現案件立體資訊的要求，議程也不是用以替代模型的資料。",
+    "optionExplanations": [
+      "議程無法呈現模型及其說明。",
+      "正確：出席者合法與備模型是兩個獨立條件。",
+      "條文明定審議前出席時備妥。",
+      "代理未被排除於模型準備義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4819",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4819,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜通知改正後的複審屆限",
+    "question": "臺中都審案被委員會要求改正，已有一次六個月展延，但展延期滿仍未送複審，沒有特殊情形。依規範第八點，何者正確？",
+    "options": [
+      "期限到了就視為修改已獲通過",
+      "市府必須移送建照而不再複審",
+      "市府得駁回申請",
+      "市府應自動再展延六個月"
+    ],
+    "answer": 2,
+    "solution": "第八點先要求當事人在通知後六個月內依限改正送複審，另容許屆期前申請展延六個月一次。展延期滿仍未送、且無特殊情形時，規定市府得駁回申請；並沒有再次自動展延或用期限屆滿推定審議通過。",
+    "explanation": "第八點先要求當事人在通知後六個月內依限改正送複審，另容許屆期前申請展延六個月一次。展延期滿仍未送、且無特殊情形時，規定市府得駁回申請；並沒有再次自動展延或用期限屆滿推定審議通過。",
+    "optionExplanations": [
+      "逾期不是審議通過的事由。",
+      "未完成複審不能當成程序已畢。",
+      "正確：期限與可展次數已用完，無例外時得駁回。",
+      "條文只給一次展延。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4820",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4820,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜審議通過後申請審定的起點",
+    "question": "臺中一案在一月五日開會審議通過，會議紀錄於一月十八日發函。依規範第九點，申請審定的六個月期限自何日起算？",
+    "options": [
+      "申請人完成第一版數位模型之日",
+      "申請人收到建造執照之日",
+      "函發紀錄的一月十八日",
+      "召開會議的一月五日"
+    ],
+    "answer": 2,
+    "solution": "第九點把審議通過後申請審定的期間連結到函發會議紀錄日，而不是都審會實際開會的日期。題目分別給了會議日與紀錄函發日，六個月應以一月十八日為基準；若有展延則另須在屆限前由申請人循規提出。",
+    "explanation": "第九點把審議通過後申請審定的期間連結到函發會議紀錄日，而不是都審會實際開會的日期。題目分別給了會議日與紀錄函發日，六個月應以一月十八日為基準；若有展延則另須在屆限前由申請人循規提出。",
+    "optionExplanations": [
+      "模型製作日沒有起算效果。",
+      "建照與審定為不同階段，不用它起算。",
+      "正確：法定起算事件為函發會議紀錄。",
+      "會議日不是本點所寫的起算事件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4821",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4821,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜逾期未審定與未展延的後果",
+    "question": "臺中某都審案早已審議通過，規定期限內未申請審定也未申請展延，且未取得本府同意例外。依審議規範第九點如何處理？",
+    "options": [
+      "經審議通過便無時間限制，可直接申請發審定書",
+      "補繳加倍規費即可免除重新審議",
+      "可以直接用舊會議紀錄申請建造執照，不須審定",
+      "應重新辦理審議"
+    ],
+    "answer": 3,
+    "solution": "第九點第二項專門釐清審議已通過但期限內未申請審定或展延時的程序，原則是重新辦理審議，只有經本府同意者另論。因此審議過關不會變成可以無限期領取審定書的資格，規範也沒有加倍繳費取代重審的機制。",
+    "explanation": "第九點第二項專門釐清審議已通過但期限內未申請審定或展延時的程序，原則是重新辦理審議，只有經本府同意者另論。因此審議過關不會變成可以無限期領取審定書的資格，規範也沒有加倍繳費取代重審的機制。",
+    "optionExplanations": [
+      "通過不會使申請期限喪失效力。",
+      "沒有以加倍規費替代重新審議的規定。",
+      "舊紀錄不等同申請核發審定書。",
+      "正確：同時未申請審定或展延且無例外，須重新審議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4822",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4822,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜資訊公開圖件組成",
+    "question": "臺中某都市設計審議案正在申請核發審定書，設計團隊必須整理上傳的資訊公開資料。依規範第九點，哪組正確？",
+    "options": [
+      "基本資料、一層景觀平面圖、量體透視圖",
+      "地籍所有權人名冊、無障礙查驗單、外牆材料出貨單",
+      "總價報告、基礎平面圖、契約付款表",
+      "屋頂結構圖、試樁報告、停車位租賃清冊"
+    ],
+    "answer": 0,
+    "solution": "第九點把審定書定稿、電子檔案、數位模型和資訊公開相關資料並列。就公開資料這一類，條文括列基本資料、一層景觀平面圖及量體透視圖。這一組面向公開瞭解案件，不是營造結算、基礎試驗或私人租賃清冊。",
+    "explanation": "第九點把審定書定稿、電子檔案、數位模型和資訊公開相關資料並列。就公開資料這一類，條文括列基本資料、一層景觀平面圖及量體透視圖。這一組面向公開瞭解案件，不是營造結算、基礎試驗或私人租賃清冊。",
+    "optionExplanations": [
+      "正確：三件都是第九點列示的資訊公開資料。",
+      "此組文件無景觀平面或量體透視。",
+      "工程契約及基礎資料非該組公開圖件。",
+      "結構和租賃資料不是本款公開資料組合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4823",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4823,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜模型與審定書不一致",
+    "question": "臺中一都審案申請審定書，數位模型刪掉審定書呈現的窗孔並將色彩改成不同方案。依規範第九點，何者正確？",
+    "options": [
+      "公開透視圖與模型任一存在即可，不必提供相符模型",
+      "只要量體尺寸相同，模型門窗和色彩可與已審定方案不同",
+      "數位模型只需包含結構軸線，外形可略",
+      "與審定書相符並包括指定內容"
+    ],
+    "answer": 3,
+    "solution": "第九點末項並非要求僅供備份的示意模型，而要求數位模型與審定書內容相符，最低還要涵蓋外形、色彩、門窗、綠化植栽及開放空間配置。題示窗孔刪除且色彩不同，都涉及明列內容，不能只看模型尺寸是否吻合。",
+    "explanation": "第九點末項並非要求僅供備份的示意模型，而要求數位模型與審定書內容相符，最低還要涵蓋外形、色彩、門窗、綠化植栽及開放空間配置。題示窗孔刪除且色彩不同，都涉及明列內容，不能只看模型尺寸是否吻合。",
+    "optionExplanations": [
+      "公開透視圖和數位模型是分列資料。",
+      "門窗和色彩都在最低內容範圍。",
+      "軸線不替代規定的外形等資料。",
+      "正確：模型一致性及最低呈現內容均有明文。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 9 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4824",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4824,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜夜間照明分時模擬",
+    "question": "臺中某都審案提交配合建築造型的夜間照明計畫，但只有兩個時段的控制模擬。依規範第十五點第二款，何者正確？",
+    "options": [
+      "須至少四時段，因此現有還缺兩個",
+      "至少三時段，應再補一個符合要求的時段",
+      "用總裝置容量可取代全部分時控制模擬",
+      "兩時段已夠，只要每時段各有兩張圖"
+    ],
+    "answer": 1,
+    "solution": "第十五點第二款對夜間照明不只要求照明計畫配合建築物造型，還要求至少檢附三時段的分時控制模擬。題示目前僅有兩個不同時段，距離三個最低數量差一；重複增加同時段圖張不等同增加一個時段。",
+    "explanation": "第十五點第二款對夜間照明不只要求照明計畫配合建築物造型，還要求至少檢附三時段的分時控制模擬。題示目前僅有兩個不同時段，距離三個最低數量差一；重複增加同時段圖張不等同增加一個時段。",
+    "optionExplanations": [
+      "條文的最低時段數是三非四。",
+      "正確：至少三時段，二加一才達標。",
+      "裝置容量不能呈現分時控制。",
+      "圖張數和時段數不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 15 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4825",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4825,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜生態池可計綠化面積",
+    "question": "臺中一都審案地面設一座九十平方公尺景觀生態池，確非一般景觀池，且具剖面詳圖及水循環系統，已經委員會審議同意。按第十五點第五款原則，綠化面積計多少？",
+    "options": [
+      "九十平方公尺",
+      "三十平方公尺",
+      "四十五平方公尺",
+      "六十平方公尺"
+    ],
+    "answer": 1,
+    "solution": "第十五點第五款對地面層景觀生態池的綠化認列，有池型、剖面詳圖、水循環系統和審議同意等條件。題幹都已滿足，再依原則用池面積三分之一計算，九十除以三是三十，不能把其他景觀水池或完整池面積一併認列。",
+    "explanation": "第十五點第五款對地面層景觀生態池的綠化認列，有池型、剖面詳圖、水循環系統和審議同意等條件。題幹都已滿足，再依原則用池面積三分之一計算，九十除以三是三十，不能把其他景觀水池或完整池面積一併認列。",
+    "optionExplanations": [
+      "九十為整個池面積，未乘認列比例。",
+      "正確：九十的三分之一為三十。",
+      "四十五係二分之一，不是本款比例。",
+      "六十係三分之二，不是本款比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 15 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4826",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4826,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜屋頂曬衣架遮蔽逐面檢驗",
+    "question": "臺中某都市設計案的屋頂附建曬衣架高二點四公尺；三向擋風板遮蔽面積約四分之一，但第四向正好三分之一。僅按規範第十五點第八款，何者正確？",
+    "options": [
+      "符合，所有立面的遮蔽平均小於三分之一",
+      "不符，只因高度超過本款二公尺上限",
+      "不符，等於三分之一不算小於",
+      "符合，等於三分之一亦可，且高度未超過上限"
+    ],
+    "answer": 2,
+    "solution": "第十五點第八款使用兩個不同的比較語句。曬衣架高度不得逾二點五公尺，而各向立面擋風板遮蔽面積均須小於三分之一。題示高度合格，第四向遮蔽剛好等於三分之一卻未嚴格低於，不能以其他較低各向做平均抵銷。",
+    "explanation": "第十五點第八款使用兩個不同的比較語句。曬衣架高度不得逾二點五公尺，而各向立面擋風板遮蔽面積均須小於三分之一。題示高度合格，第四向遮蔽剛好等於三分之一卻未嚴格低於，不能以其他較低各向做平均抵銷。",
+    "optionExplanations": [
+      "各向均須符合，不得用平均。",
+      "二點四未超過二點五，非高度失敗。",
+      "正確：逐面受嚴格小於三分之一約束。",
+      "將小於誤解為小於或等於。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 15 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4827",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4827,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜公有建築植栽圍籬的基座",
+    "question": "臺中一公有建築都審案按原則使用植栽圍籬，惟其花臺高五十公分。僅就規範第十六點，何者正確？",
+    "options": [
+      "植栽圍籬完全禁止，花臺高度無須比較",
+      "既是植栽圍籬，花臺高度沒有上限",
+      "只須花臺低於一公尺，目前即符合",
+      "植栽可用，但花臺逾四十五公分"
+    ],
+    "answer": 3,
+    "solution": "第十六點以公有建築基地原則不設圍牆圍籬為起點，並允許以植栽圍籬方式設置。即使型式屬可設，圍牆圍籬的牆基或花臺高度仍不得逾四十五公分。題案五十公分大於四十五，不能以植物形式免除這道高度上限。",
+    "explanation": "第十六點以公有建築基地原則不設圍牆圍籬為起點，並允許以植栽圍籬方式設置。即使型式屬可設，圍牆圍籬的牆基或花臺高度仍不得逾四十五公分。題案五十公分大於四十五，不能以植物形式免除這道高度上限。",
+    "optionExplanations": [
+      "規範明列可以用植栽圍籬方式。",
+      "型式與花臺高度分開檢核。",
+      "本點上限不是一公尺。",
+      "正確：型式可採植栽，但基座仍須依上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 16 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4828",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4828,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜商用機車位餘數進位",
+    "question": "臺中一般都審規範適用的建築商業使用部分，樓地板面積四百一十平方公尺。按第十八點第二款第一目，僅就這部分原則上應規劃幾個機車位？",
+    "options": [
+      "五個",
+      "三個",
+      "六個",
+      "四個"
+    ],
+    "answer": 0,
+    "solution": "第十八點第二款第一目規定商業使用部分每一百平方公尺樓地板面積設一輛機車位，餘數以一輛計。四百一十可分為四個完整的一百與十平方公尺餘數，應再計一輛，得五個；住宅一戶一輛規則不適用題示商業部分。",
+    "explanation": "第十八點第二款第一目規定商業使用部分每一百平方公尺樓地板面積設一輛機車位，餘數以一輛計。四百一十可分為四個完整的一百與十平方公尺餘數，應再計一輛，得五個；住宅一戶一輛規則不適用題示商業部分。",
+    "optionExplanations": [
+      "正確：四份整數加一個有餘數的單位。",
+      "即使忽略餘數，也已有四個完整單位。",
+      "只有一個餘數，不必加兩個。",
+      "只算整百而漏加餘數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 18 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4829",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4829,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜多面臨路選擇進出口",
+    "question": "臺中一適用一般都市設計規範的基地面臨兩條道路，一條主要道路、一條次要道路，並沒有基地特殊且委員會同意的例外。依第十八點第四款，車輛進出口應如何安排？",
+    "options": [
+      "申請人可以任選，不受次要道路原則限制",
+      "汽車設主路、機車設次路，條文規定分流",
+      "原則都設主要道路，次要道路不供車行",
+      "在次要道路設汽車及機車進出口"
+    ],
+    "answer": 3,
+    "solution": "第十八點第四款規範基地面臨兩條以上道路的情況，要求汽車與機車進出口選擇設在次要道路。基地條件特殊時可經委員會同意例外；題幹已排除，不能因主路較寬或希望車種分開，就推定有可偏離這個選址規則的空間。",
+    "explanation": "第十八點第四款規範基地面臨兩條以上道路的情況，要求汽車與機車進出口選擇設在次要道路。基地條件特殊時可經委員會同意例外；題幹已排除，不能因主路較寬或希望車種分開，就推定有可偏離這個選址規則的空間。",
+    "optionExplanations": [
+      "沒有委員會同意例外不能任意選。",
+      "規範未以車種一對一分配兩條道路。",
+      "與條文的路線選擇相反。",
+      "正確：兩種車輛均應選用次要道路。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 18 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4830",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4830,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜商業回收面積加倍",
+    "question": "臺中純商業都審案容積總樓地板面積二千平方公尺。依第十九點第一款，資源回收空間應留多大？",
+    "options": [
+      "四平方公尺",
+      "八平方公尺",
+      "二平方公尺",
+      "十平方公尺"
+    ],
+    "answer": 0,
+    "solution": "第十九點第一款以容積總樓地板面積每滿五百平方公尺留設零點五平方公尺，商業使用另加倍。本題二千整可分成四個五百，沒有餘數，基本配置二平方公尺，乘商業加倍係數得到四，不能把倍數改乘原建物總面積。",
+    "explanation": "第十九點第一款以容積總樓地板面積每滿五百平方公尺留設零點五平方公尺，商業使用另加倍。本題二千整可分成四個五百，沒有餘數，基本配置二平方公尺，乘商業加倍係數得到四，不能把倍數改乘原建物總面積。",
+    "optionExplanations": [
+      "正確：四個基準單位乘零點五，再乘二。",
+      "相當於重複加倍。",
+      "只算一般基準，漏商業加倍。",
+      "不是條文按五百級距及倍數的結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 19 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4831",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4831,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜法定空地的回收空間接通",
+    "question": "臺中都審案把回收空間設在法定空地，已附適當景觀及公共衛生維護設施。只就第十九點第三款，其場所還須接通何處？",
+    "options": [
+      "接通建物屋頂設備間",
+      "接通建築線或基地內通路",
+      "接通公共運輸轉乘站",
+      "同時接通兩條計畫道路"
+    ],
+    "answer": 1,
+    "solution": "第十九點第三款允許在法定空地設置回收空間，但同時規定環境維護及通達性。題目已給景觀與公共衛生維護設施，仍須讓場所接通建築線或基地內通路之一，不必另接兩條不同道路，也不能以連到屋頂設備空間替代。",
+    "explanation": "第十九點第三款允許在法定空地設置回收空間，但同時規定環境維護及通達性。題目已給景觀與公共衛生維護設施，仍須讓場所接通建築線或基地內通路之一，不必另接兩條不同道路，也不能以連到屋頂設備空間替代。",
+    "optionExplanations": [
+      "屋頂設備間不符合所列通路要求。",
+      "正確：兩項可替代的通達對象如條文明定。",
+      "轉乘站不是指定通達對象。",
+      "沒有須同時連兩條道路的要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 19 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4832",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4832,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜變更與原核定部分",
+    "question": "臺中都審案申請變更設計，只有東向立面經修改，其餘照舊。依第二十二點第三款，本次審議範圍為何？",
+    "options": [
+      "就變更的東向立面審議",
+      "全部都不必審議",
+      "只重新看未修改部分",
+      "全部設計一律重新審議"
+    ],
+    "answer": 0,
+    "solution": "第二十二點第三款以變更設計的實際範圍作為審議對象，變更部分審議，未變更部分不予審議。題目假定只有東向立面改動，審議依法集中於該改動，並非推翻原審定，也不是因部分未變更就連改動本身都免審。",
+    "explanation": "第二十二點第三款以變更設計的實際範圍作為審議對象，變更部分審議，未變更部分不予審議。題目假定只有東向立面改動，審議依法集中於該改動，並非推翻原審定，也不是因部分未變更就連改動本身都免審。",
+    "optionExplanations": [
+      "正確：只有東向發生變更，故僅審東向。",
+      "變更部分仍須審議。",
+      "改動部分才是本次範圍。",
+      "未變更部分依法不予審議。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 22 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4833",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4833,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市都市設計審議｜電子流程與紙本審定書",
+    "question": "臺中一般都審案件的承辦人欲指導申請人送件。依第二十二點第四款，審議過程與申請核發審定書各採何方式？",
+    "options": [
+      "審議過程及申請核發審定書都採電子化",
+      "審議過程電子化，申請核發審定書採紙本",
+      "審議過程及申請核發審定書都採紙本",
+      "審議過程採紙本，申請核發審定書採電子化"
+    ],
+    "answer": 1,
+    "solution": "第二十二點第四款區分都市設計審議過程與申請核發審定書的方式。前者以電子化取代紙本，後者仍以紙本方式辦理；第九點另有數位檔案上傳要求，也不表示紙本申請方式被取消。辦理時應分清階段再看適用的媒介。",
+    "explanation": "第二十二點第四款區分都市設計審議過程與申請核發審定書的方式。前者以電子化取代紙本，後者仍以紙本方式辦理；第九點另有數位檔案上傳要求，也不表示紙本申請方式被取消。辦理時應分清階段再看適用的媒介。",
+    "optionExplanations": [
+      "忽略審定書申請仍用紙本。",
+      "正確：兩階段各自適用電子化與紙本方式。",
+      "否認前段的審議過程電子化。",
+      "把電子化適用階段對調。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市都市設計審議規範；現行 113/09/18 修正；市府公報 113 年秋字第 6 期載即日生效（公報函第1130266146號；市府法規資料庫列第11302661461號）。",
+    "explanationSources": [
+      {
+        "title": "臺中市都市設計審議規範第 22 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000167"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4115",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4115,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "黏合木材的端對端指接試片與整根木材外觀長度相同。指接試片傳遞軸向拉力時，尚需描述什麼？",
+    "options": [
+      "只寫膠合名稱即可量出全部指齒受力",
+      "指齒接面的傳力路徑與量測範圍",
+      "只要總長度相同，原木內的路徑便完全沒改",
+      "有木紋就保證接面不承受任何應力"
+    ],
+    "answer": 1,
+    "solution": "指接樣本中的軸力必須從一件木材跨越和另一件相連的接面，而完整木樣沒有同樣的幾何分界。描寫力的傳遞應保留兩件木料、接面及使用何種量測資料，不能把外形相同誤認為每一處的受力和位移都與原木完全一樣。",
+    "explanation": "指接樣本中的軸力必須從一件木材跨越和另一件相連的接面，而完整木樣沒有同樣的幾何分界。描寫力的傳遞應保留兩件木料、接面及使用何種量測資料，不能把外形相同誤認為每一處的受力和位移都與原木完全一樣。",
+    "optionExplanations": [
+      "通稱無法決定各齒的真實力分配",
+      "正確：跨材傳力是指接試片新增的觀測邊界",
+      "同長度不會消除接面",
+      "材料紋理並不能證明接面沒有力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4116",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4116,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "假想指接剖面的一片木材有 6 個互不重疊的有效齒面，每面面積為 60 mm²。另有兩個端部非齒區，各 45 mm²，題定不計有效區。模型採計的接面面積是多少？",
+    "options": [
+      "720 mm²",
+      "270 mm²",
+      "360 mm²",
+      "450 mm²"
+    ],
+    "answer": 2,
+    "solution": "先核對哪些表面是此模型採計的受力面，題目排除了兩個端部區，且每個齒面沒有重疊。六面各六十平方毫米，相乘為三百六十。這只是指定的簡化幾何總量，並未宣告每面受力相等或任意真實膠合面都有同樣定義。",
+    "explanation": "先核對哪些表面是此模型採計的受力面，題目排除了兩個端部區，且每個齒面沒有重疊。六面各六十平方毫米，相乘為三百六十。這只是指定的簡化幾何總量，並未宣告每面受力相等或任意真實膠合面都有同樣定義。",
+    "optionExplanations": [
+      "對六個已列出的單一工作面再次倍增",
+      "誤將兩端部面積扣除原不含的齒面總量",
+      "正確：只加六個互不重疊的已指定面",
+      "把明示排除的端部區也加進來"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4117",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4117,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "一個純幾何假想指接模型中，同樣的軸向外力下，接面平均用的真實斜面面積是其投影面積的 1.25 倍。若同一分力確實用兩個面積作報表分母，較大面積所得平均值是另一個的幾倍？",
+    "options": [
+      "0.80 倍",
+      "1.25 倍",
+      "0.25 倍",
+      "1.00 倍"
+    ],
+    "answer": 0,
+    "solution": "題意保持同一作用分量不變，只有用於報表的參考面積大小改變。因此平均量隨面積取反比。原分母放大為一點二五倍，新值應除以一點二五，得到零點八；不能順乘面積比，也不能把相對下降量寫成剩餘比例。",
+    "explanation": "題意保持同一作用分量不變，只有用於報表的參考面積大小改變。因此平均量隨面積取反比。原分母放大為一點二五倍，新值應除以一點二五，得到零點八；不能順乘面積比，也不能把相對下降量寫成剩餘比例。",
+    "optionExplanations": [
+      "正確：同力下大面積換算的平均量依倒數縮小",
+      "把換算做成正比，方向錯",
+      "混淆新舊比與相對減少量",
+      "已知採用不同面積定義，不必同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4118",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4118,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "假想有三條指齒面在同一方向傳遞力量，各區平均力密度為 2 MPa、3 MPa、4 MPa，作用面積依序都是 100 mm²。個別分力相加為何？",
+    "options": [
+      "0.30 kN",
+      "2.70 kN",
+      "9.0 kN",
+      "0.90 kN"
+    ],
+    "answer": 3,
+    "solution": "各區的平均力密度乘各自面積後可換算成作用力，三區分別兩百、三百、四百牛頓。方向相同故合九百牛頓，換為零點九千牛頓。把應力相加後直接再乘三個面的總面積，會把各區自己不曾作用的面也算入。",
+    "explanation": "各區的平均力密度乘各自面積後可換算成作用力，三區分別兩百、三百、四百牛頓。方向相同故合九百牛頓，換為零點九千牛頓。把應力相加後直接再乘三個面的總面積，會把各區自己不曾作用的面也算入。",
+    "optionExplanations": [
+      "只用了其中一區的平均力",
+      "將不同區的應力和套用至每一區",
+      "在牛頓換為千牛頓時小數位置有誤",
+      "正確：各區用對應面積求力後加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4119",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4119,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "兩個指接試片圖面標相同齒數但齒面斜向長度不同。比對名義接觸面積時，為何還需保留斜面實際尺寸？",
+    "options": [
+      "只須知道木材密度便能還原每個接面長度",
+      "斜面長度只與外觀有關，不可能影響幾何面積",
+      "齒數無法決定齒面面積或投影",
+      "相同齒數本身就能確保總接合面等大"
+    ],
+    "answer": 2,
+    "solution": "每個接面的真實幾何面積還取決於齒面的長度、寬度和是哪幾面被計入。數目相同的兩個圖樣仍可有不同總面積。若一份資料甚至以投影替代真實斜面，還須先查定義。不能從數量或材料名稱單獨反推所有面的尺度。",
+    "explanation": "每個接面的真實幾何面積還取決於齒面的長度、寬度和是哪幾面被計入。數目相同的兩個圖樣仍可有不同總面積。若一份資料甚至以投影替代真實斜面，還須先查定義。不能從數量或材料名稱單獨反推所有面的尺度。",
+    "optionExplanations": [
+      "密度不會恢復幾何尺寸",
+      "斜長是面積的一個必要幾何資訊",
+      "正確：數目與每面幾何須分開保存",
+      "同數不補足寬度、長度及角度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4120",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4120,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "同一假想幾何模型的四個齒面作用線沿長向平行。由共同參考軸量其橫坐標為 −12、−4、+4、+12 mm，四分力各 3、2、2、5 kN。同向合力對軸的等效偏心為何？",
+    "options": [
+      "+2.0 mm",
+      "0 mm",
+      "−2.0 mm",
+      "+4.0 mm"
+    ],
+    "answer": 0,
+    "solution": "對所給參考軸，各力矩應用帶號橫向坐標乘相應的軸力。兩個內側的矩作用抵銷，兩外側合貢獻是五減三乘十二，得正二十四千牛頓毫米。總力十二千牛頓，故偏心二毫米。幾何本身鏡像並不會強迫四個實測分力一樣。",
+    "explanation": "對所給參考軸，各力矩應用帶號橫向坐標乘相應的軸力。兩個內側的矩作用抵銷，兩外側合貢獻是五減三乘十二，得正二十四千牛頓毫米。總力十二千牛頓，故偏心二毫米。幾何本身鏡像並不會強迫四個實測分力一樣。",
+    "optionExplanations": [
+      "正確：帶號矩和除相同方向的總力",
+      "只看幾何對稱而漏了力值不對稱",
+      "高分力在正側，不能報成負偏心",
+      "仍未按全部四道力正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4121",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4121,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "指接試驗報一個齒面的總拉傳力大於另一個面，但兩支表的工作區面積未知。可否依此宣布前者平均界面應力一定更高？",
+    "options": [
+      "可以，只要兩支表都是同一材料",
+      "不能，因此已知分力也應在報告刪除",
+      "可以，任何力較大處平均應力必比較高",
+      "不能，除非也知道各受力面積如何定義"
+    ],
+    "answer": 3,
+    "solution": "每個區的平均應力等於其力再除自己承擔該力的參考面積。較大力可能由較大面積分攤，仍不能只按分子高低決定應力次序。可直接陳述力量差，再補標取面積原資料與量測方向，而不應把力的排序誤改成應力的排序。",
+    "explanation": "每個區的平均應力等於其力再除自己承擔該力的參考面積。較大力可能由較大面積分攤，仍不能只按分子高低決定應力次序。可直接陳述力量差，再補標取面積原資料與量測方向，而不應把力的排序誤改成應力的排序。",
+    "optionExplanations": [
+      "相同材料並非接面等大",
+      "合理保留已知力量，只是限制進一步推論",
+      "分母若同時改變可改變排序",
+      "正確：沒有分母不能確定比值大小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4122",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4122,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜指齒接面及分力",
+    "question": "指接試片的夾具拉動木段，圖中有一支位移計跨過整個齒列，另一支只跨一個齒。何種記錄說法適合？",
+    "options": [
+      "標距不同可不記，因單位相同",
+      "只要同一路徑拉伸，兩個位移數值必相同",
+      "只用較短標距的表取代全部長向位移圖",
+      "分別記錄兩種觀測範圍"
+    ],
+    "answer": 3,
+    "solution": "位移計反映各自跨越的兩個位置之間相對運動。長標段可能同時涵蓋多個齒與其餘木段，而短標段只涉及局部。即便同一時刻同一力量，兩個讀值也可以不一樣；報表應保留位置、方向和標距才可正確比對。",
+    "explanation": "位移計反映各自跨越的兩個位置之間相對運動。長標段可能同時涵蓋多個齒與其餘木段，而短標段只涉及局部。即便同一時刻同一力量，兩個讀值也可以不一樣；報表應保留位置、方向和標距才可正確比對。",
+    "optionExplanations": [
+      "相同單位不能補出標距資訊",
+      "同一加載仍能在不同區域得到不同反應",
+      "局部一處資料不足以代表跨多個齒的量",
+      "正確：量測邊界的不同直接影響解讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4123",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4123,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "假想指接拉伸試件在夾具處讀總位移 0.75 mm，另有短標距相對位移 0.50 mm。若題註明總位移只由短標距內及外兩段同向相加，短標距外總位移是多少？",
+    "options": [
+      "0.75 mm",
+      "0.50 mm",
+      "0.25 mm",
+      "1.25 mm"
+    ],
+    "answer": 2,
+    "solution": "夾具讀值跨更大的範圍，題目將它分成短標距內已量到的零點五及其餘未知區域。從總零點七五扣去短標距內的量得零點二五毫米。這個差只知道在標段之外，不能自動判定是某一夾具、木材或哪個齒單獨造成。",
+    "explanation": "夾具讀值跨更大的範圍，題目將它分成短標距內已量到的零點五及其餘未知區域。從總零點七五扣去短標距內的量得零點二五毫米。這個差只知道在標段之外，不能自動判定是某一夾具、木材或哪個齒單獨造成。",
+    "optionExplanations": [
+      "只抄機架總位移",
+      "只報內區而非未量外區",
+      "正確：自總測程扣已直接量到的較短範圍",
+      "把總量和已包含的內區位移再相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4124",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4124,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "假想指接試片與木材控制件在同一荷載的標距都是 50 mm。指接試片伸長 0.20 mm，控制件 0.15 mm。若比較兩個名義平均應變的差，為何？",
+    "options": [
+      "500 με",
+      "1,000 με",
+      "3,000 με",
+      "4,000 με"
+    ],
+    "answer": 1,
+    "solution": "在此載荷點兩件相同標距下的伸長差是零點零五毫米。除以五十毫米得千分之一，也就是一千微應變。若分別換算各件，則有四千及三千微應變，同樣相差一千。由控制試件差異得到的仍是比較量，不是單齒的量測。",
+    "explanation": "在此載荷點兩件相同標距下的伸長差是零點零五毫米。除以五十毫米得千分之一，也就是一千微應變。若分別換算各件，則有四千及三千微應變，同樣相差一千。由控制試件差異得到的仍是比較量，不是單齒的量測。",
+    "optionExplanations": [
+      "未按共同五十毫米正確轉換",
+      "正確：用共同標距正規化兩件伸長之差",
+      "是控制件全標距的應變而非兩值差",
+      "是指接試件全標距的應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4125",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4125,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "假想木指接樣本有同次拉伸讀點，單調拉力 5 kN、伸長 0.10 mm；下一個力 14 kN、伸長 0.40 mm。按兩點區間取力對位移斜率，其值是多少？",
+    "options": [
+      "50 kN/mm",
+      "45 kN/mm",
+      "35 kN/mm",
+      "30 kN/mm"
+    ],
+    "answer": 3,
+    "solution": "需要使用兩指定點之差：拉力增加九千牛頓，伸長增加零點三毫米，兩者相除得到每毫米三十千牛頓。拿兩點中單獨一個接到原點，所得是另一個比較用的割線，不是這一段的弦線斜率。應在圖上保留取點位置。",
+    "explanation": "需要使用兩指定點之差：拉力增加九千牛頓，伸長增加零點三毫米，兩者相除得到每毫米三十千牛頓。拿兩點中單獨一個接到原點，所得是另一個比較用的割線，不是這一段的弦線斜率。應在圖上保留取點位置。",
+    "optionExplanations": [
+      "是把前點與原點相連",
+      "分母誤拿與指定區間不相符的長度",
+      "是把末點與原點相連",
+      "正確：由九千牛頓增量除零點三毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4126",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4126,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "木材指接短樣試驗用「未跨接縫木段的伸長」和「跨接縫標距的伸長」各報一欄。能否直接把前者稱為接點局部變形？",
+    "options": [
+      "不能；因此只許保留跨接縫量測，不保留木段",
+      "可以；兩個感測的名義位置皆在同一試件",
+      "可以；兩欄同樣用毫米，不需要考察量測範圍",
+      "不能，未跨縫未量相對運動"
+    ],
+    "answer": 3,
+    "solution": "未跨接縫的木段量測提供該段在給定載入下的變形，但其兩測點沒有分在接面的兩側。跨界面的相對位移則是另一組幾何位置，需要各自的參考點與方向。兩筆可用來檢查力路或建立對照，不能因同單位而互相取代。",
+    "explanation": "未跨接縫的木段量測提供該段在給定載入下的變形，但其兩測點沒有分在接面的兩側。跨界面的相對位移則是另一組幾何位置，需要各自的參考點與方向。兩筆可用來檢查力路或建立對照，不能因同單位而互相取代。",
+    "optionExplanations": [
+      "木段原始量仍可作獨立背景資料",
+      "同一樣本仍可測兩個不同的物理問題",
+      "相同單位同時能描述很多種位移",
+      "正確：決定可否描述接點的關鍵是量測是否真正跨它"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4127",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4127,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "兩個指接區沿同一軸拉力串接，題假設兩接區不相互影響且相對伸長分別 0.12、0.18 mm。木段本身的變形另由校正排除。這兩個循序接區相對伸長的合量為何？",
+    "options": [
+      "0.06 mm",
+      "0.15 mm",
+      "0.30 mm",
+      "0.18 mm"
+    ],
+    "answer": 2,
+    "solution": "在同一長度方向串接的兩段，其相對位置變化可依次加到總變形。題設兩件都伸長，沒有方向抵銷，故零點一二加零點一八得到零點三。若只報平均或差值，就不是整條標距跨越兩個局部接區所包括的變動。",
+    "explanation": "在同一長度方向串接的兩段，其相對位置變化可依次加到總變形。題設兩件都伸長，沒有方向抵銷，故零點一二加零點一八得到零點三。若只報平均或差值，就不是整條標距跨越兩個局部接區所包括的變動。",
+    "optionExplanations": [
+      "將兩個同向伸長相減",
+      "採兩個讀值的平均而非總效果",
+      "正確：題定串接區段同方向合計兩伸長",
+      "只保存較長一段的伸長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4128",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4128,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "假想三個指接測試的同長量測平均位移甲 0.2、乙 0.3、丙 0.4 mm。報研究者把三個依次標成「一個指接試件的三次連續量測」。已知三個是獨立試體，如何更正？",
+    "options": [
+      "三次都是指接資料，故可合併成任一單件曲線",
+      "改為三件獨立試樣的對照，不用作同一件時程",
+      "只保留最大值即可證明同一試件讀到了其餘值",
+      "只要位移數值遞增，即可叫同件連續時序"
+    ],
+    "answer": 1,
+    "solution": "試件對照比較的是不同樣本在各自邊界下取得的資訊，不是同件從較早時刻逐步變到較晚的過程。位移大小可排序，但排序並不帶來任何原本沒有的時間關係。原資料應保留個別試件識別與測試條件，避免錯創一條不存在的連續曲線。",
+    "explanation": "試件對照比較的是不同樣本在各自邊界下取得的資訊，不是同件從較早時刻逐步變到較晚的過程。位移大小可排序，但排序並不帶來任何原本沒有的時間關係。原資料應保留個別試件識別與測試條件，避免錯創一條不存在的連續曲線。",
+    "optionExplanations": [
+      "相同類型不等於同一實驗狀態",
+      "正確：不同試體觀測不能充作一件的時間記錄",
+      "單一極值不會重建不存在的時序",
+      "數字遞增不保證來自同一物品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4129",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4129,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "研究者報「指接試樣的最大載力與無接頭試樣接近」，可以因此直接稱其所有局部伸長一致嗎？",
+    "options": [
+      "可以，只要拉伸方向同一即可",
+      "不可以，最大力量和各處變形是不同觀測",
+      "可以，力最高時可唯一決定任意位置的位移",
+      "不可以，所以最大力量應一律移出報表"
+    ],
+    "answer": 1,
+    "solution": "整體最大力僅在一個荷載點提供峰值資訊，不會告訴讀者兩組其它時刻或各接縫附近的變形。若欲比較局部伸長，要保留指定位置、測長及相同加載狀態的直接資料。最大載力仍可報告，只不應將它當成整個位移分布。",
+    "explanation": "整體最大力僅在一個荷載點提供峰值資訊，不會告訴讀者兩組其它時刻或各接縫附近的變形。若欲比較局部伸長，要保留指定位置、測長及相同加載狀態的直接資料。最大載力仍可報告，只不應將它當成整個位移分布。",
+    "optionExplanations": [
+      "同方向不能排除變形量及位置差異",
+      "正確：峰值比較不會取代對應的局部量測",
+      "同總力可由不同材料和接點變形形成",
+      "仍可如實報已有的峰值觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4130",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4130,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜局部標距及拉伸比較",
+    "question": "一個假想指接試片的伸長紀錄有一筆 +0.32 mm，另一支對照件在同一力級為 +0.24 mm。若以控制件伸長為分母，指接件的伸長相對增加多少？",
+    "options": [
+      "8.0%",
+      "約 33.3%",
+      "約 133.3%",
+      "25.0%"
+    ],
+    "answer": 1,
+    "solution": "首先計兩件的毫米差為零點零八，再將這個差除以控制件給定的零點二四。所得三分之一約為百分之三十三點三。若誤用指接件末讀當分母會得到百分之二十五；若不扣掉共同基準則是在計相對總量，而非增加幅度。",
+    "explanation": "首先計兩件的毫米差為零點零八，再將這個差除以控制件給定的零點二四。所得三分之一約為百分之三十三點三。若誤用指接件末讀當分母會得到百分之二十五；若不扣掉共同基準則是在計相對總量，而非增加幅度。",
+    "optionExplanations": [
+      "把毫米差裸數移成百分數",
+      "正確：按控制件的起始比較分母求增量比",
+      "這是含原值的總比，不是相對增加",
+      "將分母改用指接件位移了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4131",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4131,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "實驗以木種甲、乙分組，另有齒形一、二。資料只有甲木種的齒形一與乙木種的齒形二。若要研判「齒形可獨立造成多少差異」，現有資料如何？",
+    "options": [
+      "兩變因混雜，須同木種對照",
+      "將較高者的數據全歸因齒形，木種不重要",
+      "只需將結果以相同兆帕表示就能排除木種差",
+      "現有兩組已可分開估兩個變因，不用另試"
+    ],
+    "answer": 0,
+    "solution": "這兩組同時更動了木種與指齒幾何。即使量到數值有差異，也無法單由這個兩組設計分離差異各有多少是材料、又有多少由幾何等條件造成。若要專查齒形，至少需要在同一木種及其他可比條件下比較不同形狀。",
+    "explanation": "這兩組同時更動了木種與指齒幾何。即使量到數值有差異，也無法單由這個兩組設計分離差異各有多少是材料、又有多少由幾何等條件造成。若要專查齒形，至少需要在同一木種及其他可比條件下比較不同形狀。",
+    "optionExplanations": [
+      "正確：需要對照試驗讓材料等變因不會同時變動",
+      "先選結果較大的一組不能識別因果",
+      "統一單位不會控制材料與試體差異",
+      "兩個組合不同不等於足以識別各獨立效應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4132",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4132,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "假想同批木料做指接三件，對應控制組也是三件。最高觀測拉力平均依序為 18 與 24 kN。若在報表定義「兩組平均保留比例」為指接平均除控制平均，並問其限制，何者？",
+    "options": [
+      "133%，因控制結果比較大",
+      "25%，可當每件的相同絕對減量",
+      "75%，因此每一個指接試件都保留剛好四分之三",
+      "75%，但它不是每個試件自身的保留率"
+    ],
+    "answer": 3,
+    "solution": "兩個組平均的比用十八除二十四，正好為零點七五。這一個比值採的分子分母都是摘要數字，並未對每件與其各自控制樣本配對。即使團體平均有某種比例，也不能逕稱每件比值完全一樣，更不能跨越本試驗的條件。",
+    "explanation": "兩個組平均的比用十八除二十四，正好為零點七五。這一個比值採的分子分母都是摘要數字，並未對每件與其各自控制樣本配對。即使團體平均有某種比例，也不能逕稱每件比值完全一樣，更不能跨越本試驗的條件。",
+    "optionExplanations": [
+      "將指定分子和分母顛倒",
+      "這是相對減少份額，不是保留比",
+      "將組合摘要誤述成每件都一樣",
+      "正確：正確取組平均比並說明未取得個別配對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4133",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4133,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "硬木指接原始試驗在特定木種、幾何及膠合材料下有結果。欲解釋新試件但其木種不同，何種引用更妥當？",
+    "options": [
+      "不能引用任何與新試件不完全一樣的觀察",
+      "過往試驗供參考，另核新件",
+      "同名指接便可直接使用先前的各力值",
+      "外觀相似就可說明兩次所得應完全一致"
+    ],
+    "answer": 1,
+    "solution": "原研究可顯示某一木種和幾何在已記錄條件下的機械反應。若新試體木種或其他變因不同，這一資料不會自動成為新件的實測值，但仍可作類比和機制討論。適合的報告應列哪些條件相同、哪些要另外驗證。",
+    "explanation": "原研究可顯示某一木種和幾何在已記錄條件下的機械反應。若新試體木種或其他變因不同，這一資料不會自動成為新件的實測值，但仍可作類比和機制討論。適合的報告應列哪些條件相同、哪些要另外驗證。",
+    "optionExplanations": [
+      "先前資料可使用於背景，但需限定用途",
+      "正確：保留在來源試驗及機制可支持的範圍",
+      "同一接頭類型不能證明所有材料數值相同",
+      "外觀近似不等同材料或受力邊界等價"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4134",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4134,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "有一份木指接資料只提供試片拉伸力，另一份還提供截面用作名義拉應力的參考面積。若兩份都說低載點讀 12 kN，能否直接確認兩者名義應力一致？",
+    "options": [
+      "不能，須核對參考截面",
+      "可以，同載力已足夠得到相同名義應力",
+      "可以，只要知道兩件都使用相同試驗機",
+      "不能，因名義應力完全不使用作用力"
+    ],
+    "answer": 0,
+    "solution": "名義拉應力由作用力除以指定的初始面積來定義。兩試體力量相同時，如果參考面積不等，應力也會不等。形狀、投影或有效截面取法都要確認，不能用相同試驗機或同名試件推定兩報的分母一致，也不需否定力量的量測。",
+    "explanation": "名義拉應力由作用力除以指定的初始面積來定義。兩試體力量相同時，如果參考面積不等，應力也會不等。形狀、投影或有效截面取法都要確認，不能用相同試驗機或同名試件推定兩報的分母一致，也不需否定力量的量測。",
+    "optionExplanations": [
+      "正確：同分子仍必須查清楚正規化分母",
+      "若面積不同，同力可對應不同應力",
+      "試驗機與報表面積是不同前提",
+      "力和面積兩個數字都進入換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4135",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4135,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "假想兩個指接試驗在名義拉應力相同時，甲初始參考截面 110 mm²，乙 132 mm²。應力選點為 50 MPa。兩件力值差且方向何者？",
+    "options": [
+      "甲比乙多 1.10 kN",
+      "乙比甲多 0.22 kN",
+      "乙比甲多 1.10 kN",
+      "兩者相同，因名義應力相同"
+    ],
+    "answer": 2,
+    "solution": "同應力時，受力總量等於該應力乘各自參考面積。面積的差是二十二平方毫米，乘以五十牛頓每平方毫米是一千一百牛頓。換成千牛頓後乙比甲多一點一。這是指定試驗讀點的面積換算，不代表材料能承受的一般上限。",
+    "explanation": "同應力時，受力總量等於該應力乘各自參考面積。面積的差是二十二平方毫米，乘以五十牛頓每平方毫米是一千一百牛頓。換成千牛頓後乙比甲多一點一。這是指定試驗讀點的面積換算，不代表材料能承受的一般上限。",
+    "optionExplanations": [
+      "面積較大者在同應力時需更大力量",
+      "將面積差與壓力單位換算縮小一個倍率",
+      "正確：應力乘截面差可得到力量差",
+      "同應力但使用不同分母就不必同力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4136",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4136,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "一篇木指接研究列「較大的破壞荷重」和「初始斜率較小」。這兩種報表結果能同時成立嗎？",
+    "options": [
+      "能；初段剛度和最高荷重是曲線的不同特徵",
+      "不能；最高荷重等於從原點到任一點的斜率",
+      "不能；初始比值略小就證明最高荷重也一定小",
+      "能；但應將兩種數值都改稱最高應力"
+    ],
+    "answer": 0,
+    "solution": "曲線的初始斜率描述起始階段的力變化相對位移，而最高荷重只是縱軸的最大觀測值。不同形狀的曲線可能開頭較平但其後走到較高荷重，二者並無矛盾。報告應各自說明量綱、取值位置及試件情境。",
+    "explanation": "曲線的初始斜率描述起始階段的力變化相對位移，而最高荷重只是縱軸的最大觀測值。不同形狀的曲線可能開頭較平但其後走到較高荷重，二者並無矛盾。報告應各自說明量綱、取值位置及試件情境。",
+    "optionExplanations": [
+      "正確：不同曲線特徵不必具有同一組間排序",
+      "斜率需要力量除位移，非單一力量",
+      "初始表現不唯一決定最高讀點",
+      "兩個原有物理定義都應保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4137",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4137,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "同一木指接模型取三個替代試組的對照斜率為 18、20、22 kN/mm；另一模型只報 20 kN/mm。若比較資訊完整度，哪個聲明正確？",
+    "options": [
+      "兩組代表值可同為二十，但只有第一組給出所觀測的樣本散布",
+      "兩組可互換成完全相同的三筆原始資料",
+      "第一組較高，因有一件曾達二十二",
+      "第二組穩定程度確定較高，因只報同一個值"
+    ],
+    "answer": 0,
+    "solution": "第一組三個值的平均為二十，最大減最小的觀測差為四。第二模型也報二十，但沒有完整樣本或散布，便不能判斷它是否真的較一致，也不能把第一組的三筆原始數據複製給它。報表應分開代表量、筆數與是否已觀測到邊界差。",
+    "explanation": "第一組三個值的平均為二十，最大減最小的觀測差為四。第二模型也報二十，但沒有完整樣本或散布，便不能判斷它是否真的較一致，也不能把第一組的三筆原始數據複製給它。報表應分開代表量、筆數與是否已觀測到邊界差。",
+    "optionExplanations": [
+      "正確：同代表值不會補出第二組的散布資訊",
+      "原始樣本層級不同，不可互填",
+      "最大讀值不等於代表中心值",
+      "沒報散布不是已證實散布較小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4138",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4138,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木材端部指接拉伸試驗｜樣本對照及實驗證據",
+    "question": "指接試驗比較兩組前，有一組的夾具較鬆弛、但研究未補不同夾具的記錄。何種做法最合宜？",
+    "options": [
+      "把原始量測都改至最接近的值後再報告",
+      "看到同一力級便可把任何差都當作木材性質變化",
+      "保留受測組件和夾具條件的差，勿全歸為指齒變形",
+      "只要用相同木材，夾具變化可一律忽略"
+    ],
+    "answer": 2,
+    "solution": "夾具及試件之間的相對移動可出現在整體讀值中，和木材本身或指接局部的伸縮不同。如果裝置條件不一致，不能單用整體位移差確定接面差異。應查獨立量測或對照校正；目前原始紀錄可保存但須說明其比較限制。",
+    "explanation": "夾具及試件之間的相對移動可出現在整體讀值中，和木材本身或指接局部的伸縮不同。如果裝置條件不一致，不能單用整體位移差確定接面差異。應查獨立量測或對照校正；目前原始紀錄可保存但須說明其比較限制。",
+    "optionExplanations": [
+      "不應修改已知原始數據讓差別消失",
+      "相同力級不足以排除其他影響",
+      "正確：夾具邊界並非可由木材種類自動控制",
+      "同材也可有不同座合或參考運動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forests 作者原始室內試驗：櫸木與橡木端部指接的拉伸反應",
+        "url": "https://doi.org/10.3390/f17040474"
+      },
+      {
+        "title": "Construction and Building Materials 原始試驗：足尺膠合橡木梁的彎曲反應",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061816311011"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
