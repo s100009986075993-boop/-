@@ -3811,5 +3811,3817 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4608",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4608,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：薄櫃門留肉篩選",
+    "question": "樣板實心門板 18 mm，原核准木作剖面要求盲槽底以下至少留 5 mm。只依 DFHH-R 的名義埋入深度，且另不允許加深，選型哪項有效？",
+    "options": [
+      "R80 可列候選；R50 先排除",
+      "兩款都可，最深也不超過 18 mm",
+      "兩款都不行，都超過 13 mm",
+      "R50 可列候選；R80 先排除"
+    ],
+    "answer": 3,
+    "solution": "門板厚度先減設計要求的後側保留量，給出最多十三毫米的名義加工深度。五十款標十二點二毫米，有初篩空間；八十款十四點二毫米則超過。此是特定專案的尺寸核對，並未替產品訂立通用最小門厚或驗證材料夠強。",
+    "explanation": "門板厚度先減設計要求的後側保留量，給出最多十三毫米的名義加工深度。五十款標十二點二毫米，有初篩空間；八十款十四點二毫米則超過。此是特定專案的尺寸核對，並未替產品訂立通用最小門厚或驗證材料夠強。",
+    "optionExplanations": [
+      "把兩種深度的初篩結論顛倒",
+      "漏扣須保有的後側板材",
+      "十二點二毫米並沒有超過上限",
+      "正確：兩個名義深度分處十三毫米上限兩側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4609",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4609,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：孔距與外廓不同",
+    "question": "選用 HH-AS2，表列長 120 mm、孔距 100 mm。工程以前者當成兩螺位中心距先打孔。施工前應修正為何？",
+    "options": [
+      "先讓孔距採兩數的平均 110 mm",
+      "兩數相加作孔距，才可容納完整拉手",
+      "孔距保留 120 mm，100 mm 作成品外廓",
+      "孔距 100 mm；外廓 120 mm"
+    ],
+    "answer": 3,
+    "solution": "型錄將拉手外輪廓和固定點中心距分開，前者影響與門邊及其他構件的距離，後者控制備孔和螺件能否對位。將外長拿來當打孔資料會造成二十毫米的整體孔距偏差。加工前應回到型號圖，還要核對開槽不由中心距反推。",
+    "explanation": "型錄將拉手外輪廓和固定點中心距分開，前者影響與門邊及其他構件的距離，後者控制備孔和螺件能否對位。將外長拿來當打孔資料會造成二十毫米的整體孔距偏差。加工前應回到型號圖，還要核對開槽不由中心距反推。",
+    "optionExplanations": [
+      "平均值沒有原廠孔位依據",
+      "兩數相加不代表任何真實孔位",
+      "把型錄兩種尺度的用途對調",
+      "正確：保留外廓及備孔兩個不同基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4610",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4610,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：凹款不等於完全齊平",
+    "question": "櫃門滑動重疊區只剩 2.4 mm 可用出面空間。選用 DFHH-R50，型錄表列 H 2.8 mm，本案核准剖面確認 H 是成品未再沉面時的正面突出。如何初判？",
+    "options": [
+      "凹款名稱證明正面外伸為零，直接通過",
+      "以 12.2 mm 埋入深度代替正面突出查驗",
+      "剩 0.4 mm 正淨距，因為 2.8 大於 2.4",
+      "凸出超可用 0.4 mm，未證可通過重疊區"
+    ],
+    "answer": 3,
+    "solution": "嵌入式表示拉手一部分容納在門板凹處，不等於所有正面飾唇一定與成品完全平。題設已確認型錄高度在此剖面對應所用的出面尺寸，二點八比可用間隙二點四大零點四。應先重新審查剖面及實際門扇的通過路徑，不能靠商品名稱放行。",
+    "explanation": "嵌入式表示拉手一部分容納在門板凹處，不等於所有正面飾唇一定與成品完全平。題設已確認型錄高度在此剖面對應所用的出面尺寸，二點八比可用間隙二點四大零點四。應先重新審查剖面及實際門扇的通過路徑，不能靠商品名稱放行。",
+    "optionExplanations": [
+      "嵌入稱呼不能證明露面尺寸為零",
+      "背面埋入尺寸與正面突出方向相反",
+      "代數方向應是空間不足",
+      "正確：量的是與鄰扇相撞相關的凸出高度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4611",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4611,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：選色不選材質",
+    "question": "DFHH-R60 有 Satin 與 Coated/Black。承商在材料表說黑款屬另一種金屬，因而沿用不同基材。原表怎麼判？",
+    "options": [
+      "兩款皆列未處理鋼，不須紀錄表面差異",
+      "本體均為 SUS304，飾面分列",
+      "黑色款改列鋁合金，因不鏽鋼不能做黑色",
+      "霧面款改列鋅合金，因不是鏡亮表面"
+    ],
+    "answer": 1,
+    "solution": "原廠分開列出兩款同樣的基材分類和不同表面處理，因此黑色不構成變更為另一種合金的理由。驗收應將基材、表面及貨號分開核對，尤其同一案若有不同顏色指定，不能把外觀差異擴大成材料證明或把它完全忽略。",
+    "explanation": "原廠分開列出兩款同樣的基材分類和不同表面處理，因此黑色不構成變更為另一種合金的理由。驗收應將基材、表面及貨號分開核對，尤其同一案若有不同顏色指定，不能把外觀差異擴大成材料證明或把它完全忽略。",
+    "optionExplanations": [
+      "漏列原廠已明示的基材及表面差別",
+      "正確：完整反映兩款實際列名",
+      "由黑色外觀推錯基材",
+      "霧面程度不能推論是鋅材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4612",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4612,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：基材界面附件分類",
+    "question": "HH-WD 同款樣板供木門及薄板門兩區。品管只拿木門用 M4×10 螺件，宣告兩區都齊套。怎麼覆核？",
+    "options": [
+      "把兩區都改用薄板架，不查木門安裝方式",
+      "薄板另核專用支架 HH-W-B 及附件",
+      "木門螺件同螺紋就視薄板支架已齊全",
+      "只比拉手飾面，取消背面配件驗收"
+    ],
+    "answer": 1,
+    "solution": "原廠資料有分木門用螺件，也另列薄板使用的支架及其供附螺件。相同螺紋不能證明具有同一個背部接合零件。施工清冊應按每種櫃門基材配套，讓現場先認清支架與螺件的供貨範圍，再覆核已核准剖面。",
+    "explanation": "原廠資料有分木門用螺件，也另列薄板使用的支架及其供附螺件。相同螺紋不能證明具有同一個背部接合零件。施工清冊應按每種櫃門基材配套，讓現場先認清支架與螺件的供貨範圍，再覆核已核准剖面。",
+    "optionExplanations": [
+      "未經核對不可反向把薄板件套木門",
+      "正確：同時查薄板轉接件及各自配套",
+      "同一螺徑無法證明有指定支架",
+      "正面飾面不能驗證背面裝配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4613",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4613,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：握唇可用方向",
+    "question": "一只 HH-WD 裝在可從拉手兩側抓取的滑門樣板上，補封板一側蓋住其中一片握唇。依原廠產品特性，哪一項宜列入驗收？",
+    "options": [
+      "只核拉手外圈顏色，握唇是否可及不需查",
+      "遮掉一片握唇即可更確保雙向都能抓",
+      "兩側握唇只是標記專用面，不作抓取使用",
+      "兩側握唇都按核准樣板留出手指可及界面"
+    ],
+    "answer": 3,
+    "solution": "原廠說明雙側唇緣是為改善手指抓取。本案又明定要從兩側接近，新增封板即可能使其中一側原本應有的功能喪失。應在已塗面及裝配完成的樣板上實際核對是否伸得到，而非只憑中心位置和外表是否整齊判斷可用。",
+    "explanation": "原廠說明雙側唇緣是為改善手指抓取。本案又明定要從兩側接近，新增封板即可能使其中一側原本應有的功能喪失。應在已塗面及裝配完成的樣板上實際核對是否伸得到，而非只憑中心位置和外表是否整齊判斷可用。",
+    "optionExplanations": [
+      "配色合格不證明可實際握取",
+      "遮擋一側反而與雙向可及相反",
+      "與原廠明示用途不符",
+      "正確：對應產品實際用途及雙向需求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4614",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4614,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：更換外廓餘長",
+    "question": "DFHH-KS170SH 表列外長 168 mm，原完工位在相同中心的可見凹位外廓有 172 mm。只看水平外長並置中，兩側各剩多少？",
+    "options": [
+      "各 8 mm",
+      "各 2 mm",
+      "各 4 mm",
+      "各 6 mm"
+    ],
+    "answer": 1,
+    "solution": "先用可見外廓凹位長一百七十二減拉手外長一百六十八，長向總差為四毫米。題目指定中心重合，兩側各得到二毫米；這不代表螺位、槽深和圓角都會相容，還需另比其剖面。不可拿型錄一百五十毫米孔距來計算可見外廓留隙。",
+    "explanation": "先用可見外廓凹位長一百七十二減拉手外長一百六十八，長向總差為四毫米。題目指定中心重合，兩側各得到二毫米；這不代表螺位、槽深和圓角都會相容，還需另比其剖面。不可拿型錄一百五十毫米孔距來計算可見外廓留隙。",
+    "optionExplanations": [
+      "兩側共十六毫米超過可用空間",
+      "正確：把外廓總差均分到兩端",
+      "把總餘長當每端的餘長",
+      "與所給兩個外廓之差不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-KS170",
+        "url": "https://global.sugatsune.com/global/en/arch/products/115898_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4615",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4615,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：鋅壓鑄表面觀感",
+    "question": "HH-DN-40WB 外露面與另一件銀灰拉手看近似，材料表想把兩件都寫成不鏽鋼。按 HH-DN-40WB 示範品資料如何更正？",
+    "options": [
+      "只有塗成黑色者才須記錄基材型號",
+      "銀灰外觀必為不鏽鋼，本體可不查",
+      "本體按鋅壓鑄登錄，表面處理另記",
+      "有壓鑄字樣就一律註成鑄鋁"
+    ],
+    "answer": 2,
+    "solution": "原廠產品說明指出小型嵌入拉手本體為鋅壓鑄。表層的顏色與反光不代表本體合金，若只靠肉眼辨認，容易把兩個外表近似但材料不同的成品算成相同。送審仍應維持產品身份、本體資料與表面樣本各自清楚。",
+    "explanation": "原廠產品說明指出小型嵌入拉手本體為鋅壓鑄。表層的顏色與反光不代表本體合金，若只靠肉眼辨認，容易把兩個外表近似但材料不同的成品算成相同。送審仍應維持產品身份、本體資料與表面樣本各自清楚。",
+    "optionExplanations": [
+      "基材要求不因顏色改變",
+      "銀灰可出現在多種基材與表面",
+      "正確：按產品資料而非外觀實質認定",
+      "壓鑄工法不指定只有鋁一種金屬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-DN-40WB",
+        "url": "https://www.sugatsune.com/recessed-pull-hh-dn-40wb/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4616",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4616,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：舊孔孔距重用",
+    "question": "舊櫃面兩螺位中心距 96 mm，不得新增孔。報價改 HH-AS2，聲稱其兩孔可直接重用。先查結論？",
+    "options": [
+      "不宜直接放行，其孔距為 100 mm，名義孔距差 4 mm",
+      "可直接用，因其標示外長 120 mm 大於 96 mm",
+      "不宜使用，因型錄中所有家具拉手同為 150 mm 孔距",
+      "可直接用，因其外凸高度約 1.8 mm"
+    ],
+    "answer": 0,
+    "solution": "已完成櫃面若要重用原孔，關鍵是新產品兩個固定點的中心距，不是面蓋能不能覆住舊孔。舊孔九十六毫米與新產品一百毫米差四毫米；在題目禁止擴孔的前提下，沒有文件證明即可直接互換。即使另一型號剛好同孔距，也仍須另查凹槽和接合。",
+    "explanation": "已完成櫃面若要重用原孔，關鍵是新產品兩個固定點的中心距，不是面蓋能不能覆住舊孔。舊孔九十六毫米與新產品一百毫米差四毫米；在題目禁止擴孔的前提下，沒有文件證明即可直接互換。即使另一型號剛好同孔距，也仍須另查凹槽和接合。",
+    "optionExplanations": [
+      "正確：用兩個孔距比較且遵守不開新孔",
+      "外長大不代表固定點會重合",
+      "原廠列此件為一百毫米不是一百五十",
+      "外伸高度與打孔中心是兩個方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4617",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4617,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：單手操作樣板邊隙",
+    "question": "型材埋入深度與加工圖都符合，但層板鄰牆收口後手指從平行門面的方向伸入會先撞牆。哪個驗收結論最適切？",
+    "options": [
+      "已能嵌入就可放行，不必測使用空間",
+      "把牆面與拉手顏色做一致，便能恢復握取",
+      "按實際手指伸入方向重做操作試驗",
+      "只以拉手本體重量低作為手指可伸入證據"
+    ],
+    "answer": 2,
+    "solution": "拉手凹槽能嵌入門板，只是零件與基材接口通過。實際抓取還要手指到得了凹部並留下足夠的進出途徑；鄰牆可在門閉合後造成障礙。宜以完成面的樣板匹配核准的操作姿態，不應以背槽深度或外觀評分當作所有使用條件。",
+    "explanation": "拉手凹槽能嵌入門板，只是零件與基材接口通過。實際抓取還要手指到得了凹部並留下足夠的進出途徑；鄰牆可在門閉合後造成障礙。宜以完成面的樣板匹配核准的操作姿態，不應以背槽深度或外觀評分當作所有使用條件。",
+    "optionExplanations": [
+      "忽略拉手本來的使用功能",
+      "配色不影響手能否碰撞牆面",
+      "正確：分清背槽尺寸與實際手部路徑",
+      "零件重量不是手指所需空間的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4618",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4618,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：夾薄板墊片不可任意移位",
+    "question": "薄板配支架的核准試件，現場為掩飾外面凹痕將背支架挪偏，雖仍能鎖上單顆螺件，中央拉手歪向。最先要核實什麼？",
+    "options": [
+      "凡能鎖入一顆就代表整件已定位",
+      "核對背支架定位與兩個連接點的對齊",
+      "只測正面水平，避開背支架實際位置",
+      "用較大的裝飾面蓋遮住偏斜，再判支架安裝完成"
+    ],
+    "answer": 1,
+    "solution": "背支架在薄板試件的作用與拉手固定點的位置關係有關，一顆螺件先旋入並不能證明其他位置也已吻合。若實件偏向，應先回到配套的工作位置核查整個背面接合，再用外觀驗收作補充。不能以外蓋遮住偏斜取代兩處的實際對位。",
+    "explanation": "背支架在薄板試件的作用與拉手固定點的位置關係有關，一顆螺件先旋入並不能證明其他位置也已吻合。若實件偏向，應先回到配套的工作位置核查整個背面接合，再用外觀驗收作補充。不能以外蓋遮住偏斜取代兩處的實際對位。",
+    "optionExplanations": [
+      "一顆入牙不證明整套對正",
+      "正確：同時查試件偏移及連接幾何",
+      "正面水平不能確認背架已找位",
+      "增大面蓋不會將偏掉的背架移回"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4619",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4619,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：背開孔的榫件介面",
+    "question": "從舊圖抄料時將 HH-AS2 與 HH-D 的固定形式都登成 Female Screw。按原廠資料哪項更改合理？",
+    "options": [
+      "兩款都改 Male Screw，因都是嵌入式",
+      "是否為公母件可按表面光澤決定，不用核型號",
+      "只把 HH-D 改 Male Screw，維持 HH-AS2 為 Female Screw",
+      "將 HH-AS2 改記 Male Screw；HH-D 保留 Female Screw"
+    ],
+    "answer": 3,
+    "solution": "嵌入式描述拉手在門板上的容納方式，不表示款與款之間的連接端部必有相同公母形式。原廠將兩款安裝分類分開列出，應回到實物完整料號和圖面核驗背面，不能以外觀相近或「都在板裏」來推斷是否可重用原螺接。",
+    "explanation": "嵌入式描述拉手在門板上的容納方式，不表示款與款之間的連接端部必有相同公母形式。原廠將兩款安裝分類分開列出，應回到實物完整料號和圖面核驗背面，不能以外觀相近或「都在板裏」來推斷是否可重用原螺接。",
+    "optionExplanations": [
+      "同嵌入型不代表螺接公母相同",
+      "表面光澤不顯示背部螺接方式",
+      "將兩款實際分類顛倒",
+      "正確：兩個項目依原廠對應分類更正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4620",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4620,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：拉手遮蓋面試片",
+    "question": "拉手翼緣遮得住試板上舊槽，但用手一拉，能見一端插入件在槽內晃動。哪項驗收更妥？",
+    "options": [
+      "用同色筆遮住鬆動位置即完成固定",
+      "外圈把縫遮住即可放行，不需看槽內",
+      "翼緣遮蓋及嵌件定位應列為兩項",
+      "應將面蓋磨薄，任何晃動自然會消失"
+    ],
+    "answer": 2,
+    "solution": "嵌入件的正面翼緣可以掩住加工邊，但不會自動確保背部受限制、固定點正確或內部貼合。已有可重現的晃動，要按加工圖與核准樣板找出是空量、固定點或其他接合問題，再做確認。不能拿可見縫已蓋好代替真實握拉驗收。",
+    "explanation": "嵌入件的正面翼緣可以掩住加工邊，但不會自動確保背部受限制、固定點正確或內部貼合。已有可重現的晃動，要按加工圖與核准樣板找出是空量、固定點或其他接合問題，再做確認。不能拿可見縫已蓋好代替真實握拉驗收。",
+    "optionExplanations": [
+      "標色與固定狀態是兩件事",
+      "看不到加工縫不代表不會晃動",
+      "正確：不把遮蓋功能與內部定位混淆",
+      "減薄面板不一定接觸失效的位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4621",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4621,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：同名更新料號追溯",
+    "question": "舊導購表寫 DFHH-KS170S，但目前新包裝載 DFHH-KS170SH，原廠欄標註前者為舊料名。如何收貨而不誤判兩件？",
+    "options": [
+      "只認舊料號，其餘均視為不同系列拒收",
+      "留存新舊料號對照，並與新版剖面和實品核對",
+      "看到尾字相近一律當成完全等同，圖面免查",
+      "把貨號刪掉只留長度，同長款任意混放"
+    ],
+    "answer": 1,
+    "solution": "供應者更名可能保留原用途，但不能只看尾字相像就省略核對。該頁明示新舊名稱關係，可先記入物料追溯，再按最新資料驗高度、深度及安裝介面。若舊樣仍在，也可核對實物，避免把外觀近似的其他系列誤當這次名稱更新。",
+    "explanation": "供應者更名可能保留原用途，但不能只看尾字相像就省略核對。該頁明示新舊名稱關係，可先記入物料追溯，再按最新資料驗高度、深度及安裝介面。若舊樣仍在，也可核對實物，避免把外觀近似的其他系列誤當這次名稱更新。",
+    "optionExplanations": [
+      "忽略原廠明示的舊料名對應",
+      "正確：用原廠關聯和可實測介面共同追溯",
+      "只比尾碼不是技術相容依據",
+      "同長產品也可能背接不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-KS170",
+        "url": "https://global.sugatsune.com/global/en/arch/products/115898_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4622",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4622,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：改前背漆影響",
+    "question": "樣板槽先經試裝通過，重新做門面漆後底部積料，拉手外緣坐高。怎麼避免以強鎖令它看似齊平？",
+    "options": [
+      "將凸出的金屬面磨低，保持原積漆不理",
+      "加長螺件以硬把拉手往下拉，略過槽底",
+      "檢查槽底積漆與貼合面，再依樣板重驗",
+      "只核側邊色差，正面的坐高不影響安裝"
+    ],
+    "answer": 2,
+    "solution": "既有試裝成功證明上漆前幾何曾配合，而改工序後新增膜厚或局部積料可能改變座面。應比較表面整理前後同一截面的靠實情形，再依核准做法處理，不能靠更大拉力扭曲配件或調磨可見面。要分開辨認塗裝、加工和背接件三種變因。",
+    "explanation": "既有試裝成功證明上漆前幾何曾配合，而改工序後新增膜厚或局部積料可能改變座面。應比較表面整理前後同一截面的靠實情形，再依核准做法處理，不能靠更大拉力扭曲配件或調磨可見面。要分開辨認塗裝、加工和背接件三種變因。",
+    "optionExplanations": [
+      "磨金屬外露面未恢復凹座深度",
+      "強拉會遮蔽變因並可能損壞配件",
+      "正確：從已知變更處查真正坐高來源",
+      "色差不能描述板面與座面是否貼合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4623",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4623,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：圓槽角半徑干涉",
+    "question": "凹槽的直線長寬量測均達標，但嵌入拉手背殼在四個轉角先碰，外露翼未靠面。現場應優先加哪項測量？",
+    "options": [
+      "改量兩固定點孔距來代替槽角試配",
+      "將翼緣磨薄以減少背殼外角相碰",
+      "只重測直線長寬，兩者合格即可敲入",
+      "逐角核對槽內半徑與本體外角的疊合"
+    ],
+    "answer": 3,
+    "solution": "槽的最大長寬只能描述投影外框，無法顯示圓角切去多少可用角隅。若本體先卡在四角，應量槽與殼體的角部幾何，以試件相合再核對座面；不宜以撞擊強推，也不可調小可見翼緣去處理實際位於凹槽角隅的相碰。",
+    "explanation": "槽的最大長寬只能描述投影外框，無法顯示圓角切去多少可用角隅。若本體先卡在四角，應量槽與殼體的角部幾何，以試件相合再核對座面；不宜以撞擊強推，也不可調小可見翼緣去處理實際位於凹槽角隅的相碰。",
+    "optionExplanations": [
+      "孔距在別處，無法描述角部",
+      "可見翼厚不會改背殼圓角",
+      "重複量外框仍缺少轉角幾何",
+      "正確：直接查碰觸的局部邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4624",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4624,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：深度的進料公差帶",
+    "question": "樣板允收盲槽深 12.2 至 12.6 mm，四點實測 12.3、12.6、12.8、12.1 mm，規定每點皆須符合。如何報告？",
+    "options": [
+      "4 點均符合，因平均深度落在帶內",
+      "3 點符合，等於上限的不算",
+      "1 點符合，只能接受大於下限而小於上限",
+      "2 點符合，另有過深、過淺各一"
+    ],
+    "answer": 3,
+    "solution": "採逐點查驗時，十二點三在帶內，十二點六等於上限也合格；十二點八超過上限，十二點一又小於下限。把兩個越界方向平均起來會暫時得到看似正常的數字，卻隱藏槽底真正的不均。應保留個別位置和原始讀數，以查驗加工。",
+    "explanation": "採逐點查驗時，十二點三在帶內，十二點六等於上限也合格；十二點八超過上限，十二點一又小於下限。把兩個越界方向平均起來會暫時得到看似正常的數字，卻隱藏槽底真正的不均。應保留個別位置和原始讀數，以查驗加工。",
+    "optionExplanations": [
+      "平均不代表每個加工點都在帶內",
+      "排除等於上限後也不能算三點",
+      "題設並未將端點排除",
+      "正確：上下界含等於且兩種超差各一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4625",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4625,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：下料模板左右孔識別",
+    "question": "木作圖批准用透明疊板：模板孔 100 mm 中距、模板中心線必須與成品拉手中心重合。放樣後發現兩孔各自皆向右偏 3 mm，而中距仍 100 mm。如何記錄？",
+    "options": [
+      "中距合格；整組孔向右平移 3 mm",
+      "中距不合格；應增加 6 mm",
+      "中距不合格；原組已縮短 3 mm",
+      "中距合格且中心線必然合格"
+    ],
+    "answer": 0,
+    "solution": "中距是兩孔坐標的差，兩孔同方向移動三毫米，互相間距不會改變；但孔組中心也向右移三毫米，沒有符合與拉手中心重合的要求。模板驗收需各自檢驗內部孔距和相對成品基準的位置，不能只憑一項數值放行。",
+    "explanation": "中距是兩孔坐標的差，兩孔同方向移動三毫米，互相間距不會改變；但孔組中心也向右移三毫米，沒有符合與拉手中心重合的要求。模板驗收需各自檢驗內部孔距和相對成品基準的位置，不能只憑一項數值放行。",
+    "optionExplanations": [
+      "正確：辨識中距和組件定位各合不合格",
+      "同方向偏移不會令孔距增加",
+      "平移不會把組別縮短",
+      "中距正確仍可整組平移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4626",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4626,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：並列滑板閉合終點",
+    "question": "同一門組有前後兩扇，關門終點皆沒有擦痕；開到中間重疊位置時卻有一道新痕在鄰扇，深度只在拉手的高度。哪種檢驗最具針對性？",
+    "options": [
+      "只在壓住拉手時測門扇總厚，略過中途位置",
+      "按拉手包裝說明為凹式便不須實測",
+      "重走兩門的完整行程，確認重疊段有無干涉",
+      "只再測一次闔起終點，無痕即可核可"
+    ],
+    "answer": 2,
+    "solution": "終點無碰撞只覆蓋了一個相對位置。兩扇滑動後可能在中途變成平行重疊，才讓突出緣跨進對側門面包絡。應按實際開合行程與拉手所在截面追查，並記錄哪個位置再現，不以商品稱為嵌入件免除動態檢查。",
+    "explanation": "終點無碰撞只覆蓋了一個相對位置。兩扇滑動後可能在中途變成平行重疊，才讓突出緣跨進對側門面包絡。應按實際開合行程與拉手所在截面追查，並記錄哪個位置再現，不以商品稱為嵌入件免除動態檢查。",
+    "optionExplanations": [
+      "壓住配件不能代表正常使用姿態",
+      "名稱不是實際運動淨距證據",
+      "正確：直接針對痕跡高度和重疊路徑",
+      "原本已知終點正常，重測不能捕捉中段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4627",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4627,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：封邊側切線基準",
+    "question": "工程要在已完成的櫃門兩側裝拉手，圖面尺寸是從完成封邊向內量 35 mm。左原板裸邊加 2 mm 封邊，右原板裸邊加 1 mm 封邊。未封邊前兩側皆從各自裸邊向內標 35 mm。完封邊後實際標距為何？",
+    "options": [
+      "左 37、右 36 mm",
+      "左右皆 35 mm",
+      "左 36、右 37 mm",
+      "左 33、右 34 mm"
+    ],
+    "answer": 0,
+    "solution": "封邊向原板外側增加長度，完成邊會比原裸邊再向外。在同一門扇基準保留原記號時，從新邊量到該點的距離，等於原三十五毫米加各邊封條厚度。若專案控制的是完成面尺寸，就不能由同樣裸板標線推論兩邊實際位置都合格。",
+    "explanation": "封邊向原板外側增加長度，完成邊會比原裸邊再向外。在同一門扇基準保留原記號時，從新邊量到該點的距離，等於原三十五毫米加各邊封條厚度。若專案控制的是完成面尺寸，就不能由同樣裸板標線推論兩邊實際位置都合格。",
+    "optionExplanations": [
+      "正確：正確將外加的封邊量由兩側各自加回",
+      "漏計各邊不同的封邊厚",
+      "兩側的增加量對錯邊",
+      "把新增外側厚度誤當向內減量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4628",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4628,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：工具接近空間",
+    "question": "某件嵌入拉手以推出抽屜後才能從背面鎖件，現場附件改成固定式內隔板，遮到背端螺絲。可見外翼已入位，交接時應補查什麼？",
+    "options": [
+      "試用工具確認背面仍可拆裝及維護",
+      "將內隔板和抽面視為同尺寸構造，不必區分",
+      "外翼就位便等於背面可操作，免查隔板",
+      "把螺接方式填成正面免拆，無須實物證明"
+    ],
+    "answer": 0,
+    "solution": "固定動作可能在組裝過程可做，但完成後增設隔板可能阻擋原安裝方向。若設計要求拆換或緊固，應確認工具能實際進到接合點，並按核准組裝次序驗證。正面看起來配合，不能證明背面維護包絡足夠，兩種界面應分別留記錄。",
+    "explanation": "固定動作可能在組裝過程可做，但完成後增設隔板可能阻擋原安裝方向。若設計要求拆換或緊固，應確認工具能實際進到接合點，並按核准組裝次序驗證。正面看起來配合，不能證明背面維護包絡足夠，兩種界面應分別留記錄。",
+    "optionExplanations": [
+      "正確：檢查新的實際背面工作與維護空間",
+      "同尺寸並不決定作業面的位置",
+      "把外觀驗收當成工具可達證據",
+      "安裝方式不能在無產品證據下改寫"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4629",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4629,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：樣板自背槽貼合",
+    "question": "金屬嵌入件在沒有鎖螺件時自己可置入，按一端另一端立起；換試板沒有此現象。首輪應怎麼查？",
+    "options": [
+      "加緊拉手螺件製止翹動，無須找支點",
+      "將新舊試板型號貼紙互換即可算過",
+      "檢查槽底平整度與本體接觸位置",
+      "因能置入就判通過，不記翹動"
+    ],
+    "answer": 2,
+    "solution": "交叉試板能幫助區分問題主要來自板槽或零件自身。只有原試槽按壓會蹺動，優先查看槽底是否有局部高點、異物或幾何差異，確認時不以螺件壓住當作原本就平。若硬鎖令位置看似固定，仍沒有解釋實際接觸是否可靠。",
+    "explanation": "交叉試板能幫助區分問題主要來自板槽或零件自身。只有原試槽按壓會蹺動，優先查看槽底是否有局部高點、異物或幾何差異，確認時不以螺件壓住當作原本就平。若硬鎖令位置看似固定，仍沒有解釋實際接觸是否可靠。",
+    "optionExplanations": [
+      "壓緊會把待找的支點問題隱藏",
+      "改標籤不能改善任何接觸點",
+      "正確：從已用交叉試板得出的最相關介面排查",
+      "能放入不等於底座全貼合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4630",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4630,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：現場備品同色識別",
+    "question": "同一批備品中 HH-AS2 和 HH-D 都被放入未標箱，外觀均為銀灰。若要復原清冊而不破壞件，適當順序？",
+    "options": [
+      "先裝一件入舊孔，裝得進即把整批列為同款",
+      "先比對料號與安裝尺寸，再核固定型式",
+      "先按顏色分類，再用顏色證明孔距一致",
+      "以實品重量最重一件推定全部貨號"
+    ],
+    "answer": 1,
+    "solution": "原廠對兩種拉手有不同識別資料，外長和孔距也非同一數值。先把有標籤的資料與實物查對，再比較安裝面和背部介面，可避免將外觀類似物品混裝。以初步能進孔的結果推廣到整批，既漏掉另外幾個幾何面，也不具可追溯性。",
+    "explanation": "原廠對兩種拉手有不同識別資料，外長和孔距也非同一數值。先把有標籤的資料與實物查對，再比較安裝面和背部介面，可避免將外觀類似物品混裝。以初步能進孔的結果推廣到整批，既漏掉另外幾個幾何面，也不具可追溯性。",
+    "optionExplanations": [
+      "單件試孔不代表整批零件相同",
+      "正確：具備實際型號和幾何兩類比對法",
+      "相近表色不能決定實際孔距",
+      "重量不足以分辨正式產品身份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4631",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4631,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：開口從哪一面取量",
+    "question": "槽口兩面有斜切，工程要從成品正面放入嵌件。工班拿背面最大的洞口尺寸當作正向通過保證。正確的樣板判讀？",
+    "options": [
+      "有較大的背面洞口，必保可從正面裝入",
+      "把兩端開口的平均值作可裝入保證",
+      "依插入方向測最窄截面，再查就位",
+      "只查正面顏色，開口止口方向無須核對"
+    ],
+    "answer": 2,
+    "solution": "兩側有倒角或收口時，入口與槽底的有效尺寸未必相同。由正面送入的五金，必須通過真正遇到的最窄斷面，並在預定座面靠實。最大的背面洞口和平均值不能說明沿路每個位置都可放入，試件應依核准裝配方向檢查。",
+    "explanation": "兩側有倒角或收口時，入口與槽底的有效尺寸未必相同。由正面送入的五金，必須通過真正遇到的最窄斷面，並在預定座面靠實。最大的背面洞口和平均值不能說明沿路每個位置都可放入，試件應依核准裝配方向檢查。",
+    "optionExplanations": [
+      "背面最大值不是正面通過依據",
+      "平均無法測出局部縮口",
+      "正確：同時符合路徑與工作座面的查核",
+      "外觀顏色與幾何通過條件不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4632",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4632,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：雙孔中心和可見外長不等偏",
+    "question": "HH-AS2 表列孔距 100 mm、外長 120 mm；核准樣品經實測兩孔組與外長中心重合。兩固定點中的偏左一孔自門片同一基準為 55 mm。問左翼最外端的理論坐標？",
+    "options": [
+      "45 mm",
+      "35 mm",
+      "65 mm",
+      "5 mm"
+    ],
+    "answer": 0,
+    "solution": "孔組以五十五毫米為左端，中心在其右方五十毫米即一百零五毫米。外長半寬六十毫米，再從中心向左扣六十，得四十五毫米。孔位和外緣並不相同；題設先證兩中心重合才可作此換算，若偏心產品則必須依自己的原廠座標。",
+    "explanation": "孔組以五十五毫米為左端，中心在其右方五十毫米即一百零五毫米。外長半寬六十毫米，再從中心向左扣六十，得四十五毫米。孔位和外緣並不相同；題設先證兩中心重合才可作此換算，若偏心產品則必須依自己的原廠座標。",
+    "optionExplanations": [
+      "正確：逐步從孔位到中心再到外緣",
+      "多扣了雙側的總外長差",
+      "方向相反而把左緣算到孔右側",
+      "將半孔距當成外緣外伸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-AS2",
+        "url": "https://global.sugatsune.com/global/en/arch/products/21707_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4633",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4633,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：抽樣單與成品身份",
+    "question": "檢驗員拿首件實木拉手安裝板照片套用到同房後補的一扇薄板門，而薄板用附件已改。哪一紀錄最有效？",
+    "options": [
+      "依門板材料分別記錄，薄板附件另列變更",
+      "同一房間用一份實木樣板驗收全數",
+      "房內顏色相同即推定兩門均用木件",
+      "只重拍面板正面，不延伸記入附件更動"
+    ],
+    "answer": 0,
+    "solution": "原廠的木門與薄板安裝界面分成不同的附件條件，後補的門如果基材及附件改了，就不能完全沿用舊首件驗收。應分開立一筆變更和實際使用資料，再按薄板版本核實外觀和配合，避免只有正面照片而內部做法已經不同。",
+    "explanation": "原廠的木門與薄板安裝界面分成不同的附件條件，後補的門如果基材及附件改了，就不能完全沿用舊首件驗收。應分開立一筆變更和實際使用資料，再按薄板版本核實外觀和配合，避免只有正面照片而內部做法已經不同。",
+    "optionExplanations": [
+      "正確：變更資料可追溯至實際不同的界面",
+      "同一房間不代表所有基材完全相同",
+      "相同色澤不能識別薄板或木件",
+      "正面相片不能回溯背面的組件變更"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune HH-WD 雙側握唇",
+        "url": "https://global.sugatsune.com/uk/en/arch/products/118822_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4634",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4634,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：直面門框與鎖點辨別",
+    "question": "老櫃門裝了一件嵌入式抓握件，標籤稱其 Finger Grip。移交表把它列成會主動固定門扇終點的部件。如何更正？",
+    "options": [
+      "列為抓握配件，門扇端位另查核准圖",
+      "當成調整門片水平的支承件來操作",
+      "當成滑軌的一部分，免查原始軌件",
+      "當成自動關閉件，只因手指不會突出門面"
+    ],
+    "answer": 0,
+    "solution": "原廠資料把這類產品列為供使用者抓握的拉手，嵌入式的外觀並未讓它具備門扇端位控制能力。應在移交表分清抓拉部件和既有櫃體其他五金的用途；若使用時發現櫃門不能停在設計位置，也不能用更換同色拉手宣告端位功能已修復。",
+    "explanation": "原廠資料把這類產品列為供使用者抓握的拉手，嵌入式的外觀並未讓它具備門扇端位控制能力。應在移交表分清抓拉部件和既有櫃體其他五金的用途；若使用時發現櫃門不能停在設計位置，也不能用更換同色拉手宣告端位功能已修復。",
+    "optionExplanations": [
+      "正確：準確描述其抓握作用和功能界線",
+      "抓握件不是承重調平五金",
+      "拉手與滑軌是不同組件",
+      "不凸出並不代表具自動關閉功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4635",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4635,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具嵌入式拉手：既有螺孔附近爆邊",
+    "question": "一小片飾面在舊背孔旁脫落；新拉手翼緣就位後會蓋住，但孔口附近的飾層還有延伸剝離。驗收怎麼記？",
+    "options": [
+      "把泡漆色差擦掉後即可不留損傷記錄",
+      "分開記錄舊損傷及覆蓋，再核孔周修復需求",
+      "前面遮住污漬即可註為基材修補已完成",
+      "看到翼緣貼實表示所有不可見舊層已復原"
+    ],
+    "answer": 1,
+    "solution": "外觀遮擋只會改變看得到的範圍，不能回復已脫落的飾層或阻止孔周的後續剝離。應在覆蓋前留下原狀與延伸範圍，根據批准的維修細部判斷是否先處理。若已遮住，再用完工照片說基材健康，缺少能支持該結論的證據。",
+    "explanation": "外觀遮擋只會改變看得到的範圍，不能回復已脫落的飾層或阻止孔周的後續剝離。應在覆蓋前留下原狀與延伸範圍，根據批准的維修細部判斷是否先處理。若已遮住，再用完工照片說基材健康，缺少能支持該結論的證據。",
+    "optionExplanations": [
+      "清除色差不處理孔邊剝落",
+      "正確：保留被遮住前的真實缺失和各自驗收界線",
+      "遮住並非修補",
+      "翼緣貼實不能證明下方舊層已復原"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Sugatsune DFHH-R 木面嵌入拉手",
+        "url": "https://global.sugatsune.com/global/en/arch/products/116085_a"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3536",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3536,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／方法原理",
+    "question": "未入住樣屋在供暖季以電暖器與循環扇維持較均勻室溫，連日記錄熱投入、內外溫差及日射。這項整棟加熱試驗最直接想估計什麼？",
+    "options": [
+      "按標準使用時段推估的年度暖房費用",
+      "整屋熱損失係數",
+      "外牆表面在夜間的輻射率",
+      "外窗葉片及玻璃的個別熱貫流率"
+    ],
+    "answer": 1,
+    "solution": "熱損失係數描述在測試邊界與條件下，內外溫差每增加一度所增加的總熱損失功率。試驗使用的是整體能量投入，不會自然分離外牆、窗及通風個別項目，也不是全年住戶用能。",
+    "explanation": "熱損失係數描述在測試邊界與條件下，內外溫差每增加一度所增加的總熱損失功率。試驗使用的是整體能量投入，不會自然分離外牆、窗及通風個別項目，也不是全年住戶用能。",
+    "optionExplanations": [
+      "費用還需要氣候、使用時段及能源價格",
+      "正確：對應加熱功率與溫差的關係",
+      "沒有量測表面光譜或放射特性",
+      "整棟總量不能辨識各窗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3537",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3537,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／試驗邊界",
+    "question": "以住宅外部為熱平衡邊界，外窗關閉，沒有機械新風，但建築仍有背景滲風。如何解讀由加熱試驗求得的整屋係數？",
+    "options": [
+      "等於同一住宅在加壓氣密試驗壓差下的換氣率",
+      "關窗後只計牆窗的構造傳熱，滲風一律排除",
+      "可由單一整屋係數直接算出每處熱橋",
+      "含構造傳熱及背景滲風"
+    ],
+    "answer": 3,
+    "solution": "加熱器補足通過圍護構造的熱流，也補足伴隨自然滲風離開試驗邊界的顯熱。關閉外窗不等同空氣路徑完全封閉，沒有另行量測或建模時，不能單靠整屋係數分出兩項。",
+    "explanation": "加熱器補足通過圍護構造的熱流，也補足伴隨自然滲風離開試驗邊界的顯熱。關閉外窗不等同空氣路徑完全封閉，沒有另行量測或建模時，不能單靠整屋係數分出兩項。",
+    "optionExplanations": [
+      "氣密試驗與熱損失的量綱和工況不同",
+      "關窗沒有排除滲風",
+      "整體量無法單獨辨識熱橋",
+      "正確：熱投入同時補償傳熱與滲風"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3538",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3538,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／日射平衡",
+    "question": "樣屋在一個近穩態時段耗用 0.96 kW 電熱，已另估計淨日射得熱 0.24 kW。內外溫差 12 K，忽略儲熱及其他熱源。整屋係數為多少？",
+    "options": [
+      "60 W/K",
+      "80 W/K",
+      "100 W/K",
+      "120 W/K"
+    ],
+    "answer": 2,
+    "solution": "電熱與入室日射都在補償向外的總熱損失，因此先將九百六十瓦與兩百四十瓦相加，再除以十二開爾文，得到每開爾文一百瓦。忽略日射會把試驗時段的熱損失估得偏低。",
+    "explanation": "電熱與入室日射都在補償向外的總熱損失，因此先將九百六十瓦與兩百四十瓦相加，再除以十二開爾文，得到每開爾文一百瓦。忽略日射會把試驗時段的熱損失估得偏低。",
+    "optionExplanations": [
+      "把入室日射從電熱扣掉",
+      "僅計入電熱，漏掉日射",
+      "正確：以總補入的 1,200 W 除以 12 K",
+      "未按本題的總得熱與溫差換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3539",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3539,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／資料換算",
+    "question": "陰天測試日記錄空間加熱用電 33.6 kWh，取完整 24 小時的室內外平均溫差 14 K。題設忽略儲熱與其他得失，整屋係數為多少？",
+    "options": [
+      "240 W/K",
+      "140 W/K",
+      "2,400 W/K",
+      "100 W/K"
+    ],
+    "answer": 3,
+    "solution": "電表記錄的是一整天的能量，不是瞬時功率。三十三點六千瓦時除以二十四小時得到平均一千四百瓦，再除以十四開爾文，才是可與不同測試日比較的熱損失係數。",
+    "explanation": "電表記錄的是一整天的能量，不是瞬時功率。三十三點六千瓦時除以二十四小時得到平均一千四百瓦，再除以十四開爾文，才是可與不同測試日比較的熱損失係數。",
+    "optionExplanations": [
+      "未正確使用完整二十四小時",
+      "並非以平均功率一千四百瓦除以十四開爾文",
+      "直接用日能量除溫差，時間單位仍未消去",
+      "正確：先將日能量化為平均功率，再除以溫差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3540",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3540,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／輔助設備熱量",
+    "question": "假設兩台室內循環扇的電功率在控制邊界內最終都成為熱，且各自另接電表。若加熱器功率記錄未包含風扇，資料怎麼處理？",
+    "options": [
+      "風扇功率計入一次",
+      "風扇只改變空氣流向，不計電功率",
+      "將風扇電功率折算為新增日射面積",
+      "將風扇的功率自加熱器功率相減"
+    ],
+    "answer": 0,
+    "solution": "熱平衡須納入實際在邊界內轉為熱的電能。循環扇雖以混合空氣為主要目的，其電耗在題設條件下仍是附加熱投入，應與加熱器分表加總一次，不能遺漏或重複。",
+    "explanation": "熱平衡須納入實際在邊界內轉為熱的電能。循環扇雖以混合空氣為主要目的，其電耗在題設條件下仍是附加熱投入，應與加熱器分表加總一次，不能遺漏或重複。",
+    "optionExplanations": [
+      "正確：風扇耗電在題設下是另一項室內得熱",
+      "混合作用不代表沒有熱投入",
+      "設備電熱不能轉作日射變數",
+      "風扇供熱並非邊界外的熱損失"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3541",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3541,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／熱質量初始段",
+    "question": "晚上啟動加熱器後，室內空氣很快到設定值，但厚重牆地板的表面溫度仍持續升高。哪種資料處置最能避免混淆？",
+    "options": [
+      "保留原始記錄，另註升溫段並避開估算",
+      "用額定電熱功率替代逐時量測",
+      "只用最初一小時估算長期係數",
+      "空氣到設定值就採全部首日資料"
+    ],
+    "answer": 0,
+    "solution": "空氣達設定值不能證明構造已無淨儲熱。初始升溫期間，部分輸入熱量進入牆與地板的熱容量，若全列為對外熱損失，會使整棟係數混入試驗起始狀態。",
+    "explanation": "空氣達設定值不能證明構造已無淨儲熱。初始升溫期間，部分輸入熱量進入牆與地板的熱容量，若全列為對外熱損失，會使整棟係數混入試驗起始狀態。",
+    "optionExplanations": [
+      "正確：標記過渡狀態並選擇較穩定資料",
+      "額定功率不會消除蓄熱混淆",
+      "最初一小時更可能受升溫影響",
+      "忽略構造內部仍在蓄熱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3542",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3542,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／單位與面積",
+    "question": "整棟加熱試驗得到 162 W/K，按報告指定以 108 m² 樓地板面積正規化。應如何表達？",
+    "options": [
+      "0.67 m²·K/W，單一屋面熱阻",
+      "1.50 W/(m²·K)，以樓地板面積正規化的整體值",
+      "1.50 W/(m²·K)，每一面外牆的平均 U 值",
+      "162 W/(m²·K)，建築外牆設計 U 值"
+    ],
+    "answer": 1,
+    "solution": "以指定的樓地板面積作分母，便於比較使用相同面積定義的資料；一百六十二除以一百零八是一點五。這個整體比值含多條熱流路徑，不能因單位相同便當成構件熱貫流率。",
+    "explanation": "以指定的樓地板面積作分母，便於比較使用相同面積定義的資料；一百六十二除以一百零八是一點五。這個整體比值含多條熱流路徑，不能因單位相同便當成構件熱貫流率。",
+    "optionExplanations": [
+      "取倒數不會得到單一屋面熱阻",
+      "正確：162÷108，並保留分母定義",
+      "沒有把整體熱損分解到外牆",
+      "尚未依指定面積正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3543",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3543,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／外氣溫度佈點",
+    "question": "樣屋外氣感測器固定在受午後日照的深色金屬面上，讀值顯著高於附近經遮陽通風量測的氣溫。最恰當的調整是什麼？",
+    "options": [
+      "改用通風遮陽測點",
+      "讓探頭更貼緊外牆以降低波動",
+      "沿用現有外探頭並取消日射資料",
+      "先用白天最高讀值取代所有日均值"
+    ],
+    "answer": 0,
+    "solution": "此處所需的是代表性室外空氣溫度。探頭受日射與金屬面傳熱會混入局部表面效應，造成室內外溫差誤差；在有風道且遮陽的情況重新佈點，才有可供核對的氣溫記錄。",
+    "explanation": "此處所需的是代表性室外空氣溫度。探頭受日射與金屬面傳熱會混入局部表面效應，造成室內外溫差誤差；在有風道且遮陽的情況重新佈點，才有可供核對的氣溫記錄。",
+    "optionExplanations": [
+      "正確：減少輻射和接觸傳熱對氣溫的干擾",
+      "更貼近外牆會增強接觸影響",
+      "取消日射量測不能修正溫差",
+      "用極值替代日均值會使配對失真"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3544",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3544,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／室內空間分布",
+    "question": "兩層樣屋的上層比下層暖很多，報告只採靠近電暖器的上層單點室溫。應先修正哪一部分？",
+    "options": [
+      "將無法代表的溫差直接歸為滲風",
+      "保留最高溫作為整棟試驗溫度",
+      "把外氣溫度也選成最高讀值",
+      "檢查各層溫度與空氣混合，建立代表性室溫"
+    ],
+    "answer": 3,
+    "solution": "整棟係數估計的溫差必須代表測試邊界內的室溫狀態。若上下層分布很不均勻，應增設代表性的室內測點並改善混合；強行以靠近電暖器的高讀值代替全棟，分母就有偏差。",
+    "explanation": "整棟係數估計的溫差必須代表測試邊界內的室溫狀態。若上下層分布很不均勻，應增設代表性的室內測點並改善混合；強行以靠近電暖器的高讀值代替全棟，分母就有偏差。",
+    "optionExplanations": [
+      "空間溫差不是滲透熱損的獨立測量",
+      "最高點不能代表各層",
+      "室外也取極值並不修正分布",
+      "正確：核對多點空間分布與測試狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3545",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3545,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／毗鄰戶邊界",
+    "question": "以公寓單戶為測試範圍，鄰戶在測試週間歇供暖，其室溫有時低於受測戶。報告為何不能只用戶外氣溫解釋全部輸入？",
+    "options": [
+      "只要各戶門關上，共牆即不傳熱",
+      "有共牆就沒有外窗熱損",
+      "共牆及樓板可能另與鄰戶交換熱",
+      "鄰戶供暖只會改變日射角度"
+    ],
+    "answer": 2,
+    "solution": "受測戶的部分界面不是面向戶外，而是面向溫度獨立變動的鄰接空間。熱可經共牆和樓板跨越分析邊界；須量測或合理估計該路徑，再在模型與報告註記假設。",
+    "explanation": "受測戶的部分界面不是面向戶外，而是面向溫度獨立變動的鄰接空間。熱可經共牆和樓板跨越分析邊界；須量測或合理估計該路徑，再在模型與報告註記假設。",
+    "optionExplanations": [
+      "門關不會使固體界面絕熱",
+      "戶外熱流與共牆熱流可同時存在",
+      "正確：隔間的另一側溫度不必等於外氣",
+      "鄰戶室溫主要改變熱傳邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3546",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3546,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／比較條件",
+    "question": "同一棟房子改善窗縫前後各測一週，第二週大幅少風。想研究係數變化是否能歸因於修補，最適當做法是什麼？",
+    "options": [
+      "比對風況並註明歸因限制",
+      "直接把全部差值列為窗縫修補成效",
+      "以修補前的窗面積除兩組係數",
+      "只依冷暖氣帳單決定哪次更可靠"
+    ],
+    "answer": 0,
+    "solution": "整棟熱損失係數可包含風況改變所造成的背景滲風差異。若改善前後天候不同，不能把變化全歸因於修補；應檢查氣候及操作一致性，必要時透過可比條件重測。",
+    "explanation": "整棟熱損失係數可包含風況改變所造成的背景滲風差異。若改善前後天候不同，不能把變化全歸因於修補；應檢查氣候及操作一致性，必要時透過可比條件重測。",
+    "optionExplanations": [
+      "正確：保留風致滲透與修補效果混雜的可能",
+      "直接歸因超過現有證據",
+      "窗面積不是背景滲風的校正量",
+      "日常帳單也受占用等因素影響"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3547",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3547,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／日射參數",
+    "question": "整棟回歸模型使用日射強度乘上一個以 m² 表示的參數作為日射得熱項。對這個『等效日射面積』的解讀何者恰當？",
+    "options": [
+      "等於所有窗框外徑圍出的總面積",
+      "它是樓板的熱容量",
+      "它是對選定量測基準的等效得熱係數",
+      "等於屋頂的水平投影面積"
+    ],
+    "answer": 2,
+    "solution": "這個參數將所選輻照度度量換算成模型中的等效得熱，會反映玻璃傳輸與遮蔽等綜合影響。用的是平方公尺量綱，但不是用尺量出來的窗框面積，也不是可跨不同模型無條件套用的常數。",
+    "explanation": "這個參數將所選輻照度度量換算成模型中的等效得熱，會反映玻璃傳輸與遮蔽等綜合影響。用的是平方公尺量綱，但不是用尺量出來的窗框面積，也不是可跨不同模型無條件套用的常數。",
+    "optionExplanations": [
+      "窗框幾何不等於實際等效得熱",
+      "熱容量不是平方公尺",
+      "正確：面積量綱來自輻照度轉換為功率",
+      "與屋頂投影未必相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3548",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3548,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／回歸可辨識性",
+    "question": "樣屋的觀測日幾乎呈現『高室內外溫差必定伴隨高日射』，擬同時從這些日資料估計熱損失係數及等效日射面積。主要風險為何？",
+    "options": [
+      "兩個係數可能難以分辨",
+      "帶入兩個解釋量就必然有唯一精確解",
+      "資料只要採日均值就不存在混淆",
+      "溫差與日射的單位不同，所以不能一起回歸"
+    ],
+    "answer": 0,
+    "solution": "溫差與日射兩個輸入如果大致一起變動，調高某一係數同時變動另一係數，可能仍對舊資料給出相近的估計。這使兩種物理貢獻難以分離，宜改取變動型態更豐富的有效資料。",
+    "explanation": "溫差與日射兩個輸入如果大致一起變動，調高某一係數同時變動另一係數，可能仍對舊資料給出相近的估計。這使兩種物理貢獻難以分離，宜改取變動型態更豐富的有效資料。",
+    "optionExplanations": [
+      "正確：共線性會使個別係數估計不穩定",
+      "能做擬合不等於係數可可靠辨識",
+      "日平均不會自動解除共變",
+      "不同量綱可由各自係數轉成瓦特"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3549",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3549,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／分時同步",
+    "question": "更換電表後才發現，電表的日結時間比天氣與室溫記錄早六小時。想由日資料做熱平衡回歸，應優先怎麼辦？",
+    "options": [
+      "用日最高溫取代不對齊的日溫差",
+      "將各資料回到共同時區與同一日界線重新彙整",
+      "只把用電欄改成 kW 而不修時間",
+      "將兩個已不同時界的日平均直接配對"
+    ],
+    "answer": 1,
+    "solution": "能量分子與天候解釋量必須對應同一時間窗。若日結錯位，可把當日晚間的暖房負荷配對到隔日天氣，即使數量單位都正確，回歸仍可能產生系統偏誤。",
+    "explanation": "能量分子與天候解釋量必須對應同一時間窗。若日結錯位，可把當日晚間的暖房負荷配對到隔日天氣，即使數量單位都正確，回歸仍可能產生系統偏誤。",
+    "optionExplanations": [
+      "極值不能對應整日熱平衡",
+      "正確：先對時再按同樣時間窗統計",
+      "單位換算不會改變錯位",
+      "直接依日名配合會造成窗錯位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3550",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3550,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／量測方法對照",
+    "question": "一位同學認為加壓氣密試驗量到的 50 Pa 換氣率，就是整屋加熱試驗的熱損失係數。應如何更正？",
+    "options": [
+      "兩者直接用相同數字，只換量綱",
+      "只要氣密試驗合格，整屋熱損就是零",
+      "前者描述指定壓差下的漏風，後者是測試下的總熱損失",
+      "前者包括整棟牆窗傳熱，後者只測漏風"
+    ],
+    "answer": 2,
+    "solution": "加壓試驗透過風機建立指定壓差，描述流量與壓差條件；整棟加熱從能量平衡估算每度溫差的瓦特損失。其間有物理關聯，但需額外模型才能將氣密資料換算為自然滲透的熱影響。",
+    "explanation": "加壓試驗透過風機建立指定壓差，描述流量與壓差條件；整棟加熱從能量平衡估算每度溫差的瓦特損失。其間有物理關聯，但需額外模型才能將氣密資料換算為自然滲透的熱影響。",
+    "optionExplanations": [
+      "不能只改單位而不換算機制",
+      "即使很氣密，仍有圍護構造傳熱",
+      "正確：兩個試驗的物理量與邊界不同",
+      "加壓不測構造傳熱，整屋含多個途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3551",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3551,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／分段耐候重測",
+    "question": "一棟高保溫住宅的陰天電熱負荷已不大；晴天日射得熱修正量卻和估算的全屋總損失接近。怎麼解讀？",
+    "options": [
+      "把可見光照度直接代替日射功率即可",
+      "係數會較依賴日射修正，應做敏感度分析",
+      "日射比例大能保證係數更精準",
+      "只以晴天資料推估，無須管修正"
+    ],
+    "answer": 1,
+    "solution": "日射是推算總熱損失的一項來源，當它所占比例大時，日射量測或模型的小誤差便可能明顯改變係數。應查看對不同修正假設的敏感性，並比較較低日射干擾的有效時段。",
+    "explanation": "日射是推算總熱損失的一項來源，當它所占比例大時，日射量測或模型的小誤差便可能明顯改變係數。應查看對不同修正假設的敏感性，並比較較低日射干擾的有效時段。",
+    "optionExplanations": [
+      "照度是視覺量，不直接等於得熱",
+      "正確：修正量大時相關誤差可能影響估值",
+      "日射大不保證相對誤差較小",
+      "不處理晴天得熱會引入偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jack 等｜整棟加熱試驗的重複性實驗",
+        "url": "https://doi.org/10.1080/09613218.2017.1299523"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3552",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3552,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／系統熱量邊界",
+    "question": "改用住宅既有熱泵供暖做整棟加熱測試。若量測只有熱泵電表，能否把讀值當作向受測空間交付的熱量？",
+    "options": [
+      "以設定溫度減室外溫度可取代熱交付量",
+      "可以，熱泵耗電與供熱永遠相同",
+      "只要把電表乘供暖時數就等於熱輸出",
+      "不能，應量測或有依據地估算實際交付熱量"
+    ],
+    "answer": 3,
+    "solution": "熱泵耗電用來搬運熱能，與供暖端實際交付的熱量不是同一數字，兩者的比值還會隨工作狀態改變。既有系統做試驗時，須界定熱量量測點及是否存在測試邊界外的分配損失。",
+    "explanation": "熱泵耗電用來搬運熱能，與供暖端實際交付的熱量不是同一數字，兩者的比值還會隨工作狀態改變。既有系統做試驗時，須界定熱量量測點及是否存在測試邊界外的分配損失。",
+    "optionExplanations": [
+      "溫差是模型另一項輸入，不能代替熱量",
+      "搬運熱能使輸入電與交付熱不同",
+      "乘時數只可將功率換成能量",
+      "正確：須獨立建立供熱量與試驗邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Farmer、Johnston 與 Miles-Shenton｜以既有暖房設備執行整棟試驗",
+        "url": "https://salford-repository.worktribe.com/output/1365258/obtaining-the-heat-loss-coefficient-of-a-dwelling-using-its-heating-system-integrated-coheating"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3553",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3553,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／多日比較",
+    "question": "在題設乾燥無日射且忽略儲熱的兩日資料中，平均投入依序 900、1,500 W，平均溫差為 8、12 K。審查意見哪項適當？",
+    "options": [
+      "兩日均為 120 W/K，可確認逐日一致",
+      "兩日分別是 112.5、125 W/K，先查工況或量測差異",
+      "兩日分別是 75、187.5 W/K，差異全是外牆熱橋",
+      "兩日均為 600 W/K，因投入差 600 W"
+    ],
+    "answer": 1,
+    "solution": "將每一日功率除以同日溫差，首日是每度一百一十二點五瓦，次日是一百二十五瓦。兩天的分項比值不同，可成為檢查工況及量測的線索，不能只由這兩組數字確定造成差異的單一物理原因。",
+    "explanation": "將每一日功率除以同日溫差，首日是每度一百一十二點五瓦，次日是一百二十五瓦。兩天的分項比值不同，可成為檢查工況及量測的線索，不能只由這兩組數字確定造成差異的單一物理原因。",
+    "optionExplanations": [
+      "把合計比值誤作兩日的個別比值",
+      "正確：逐日分別相除並查原因",
+      "跨日配對且無法確定差異都來自熱橋",
+      "功率差仍是瓦，並非每度瓦特"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3554",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3554,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／相鄰狀態符號",
+    "question": "受測戶的共牆在一段穩態資料中從較暖鄰戶傳入 180 W，另有室內電熱 900 W，無日射。若先估當時通過戶外相關路徑的總失熱，是多少？",
+    "options": [
+      "180 W",
+      "720 W",
+      "900 W",
+      "1,080 W"
+    ],
+    "answer": 3,
+    "solution": "將受測戶視為一個控制體，共牆在這一時段是熱源而不是損失面。題設無儲熱與日射，向外的失熱要由室內電熱和相鄰戶傳來的熱共同補足，兩項相加即可得到該時段的總失熱。",
+    "explanation": "將受測戶視為一個控制體，共牆在這一時段是熱源而不是損失面。題設無儲熱與日射，向外的失熱要由室內電熱和相鄰戶傳來的熱共同補足，兩項相加即可得到該時段的總失熱。",
+    "optionExplanations": [
+      "只計鄰戶熱而漏掉室內電熱",
+      "把熱流方向誤判為由受測戶流出",
+      "漏掉鄰戶熱輸入",
+      "正確：以 900 W 加傳入的 180 W"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Leeds Beckett University｜整棟加熱試驗法（2013 年 6 月）",
+        "url": "https://www.leedsbeckett.ac.uk/-/media/files/research/leeds-sustainability-institute/coheating-method-for-whole-house-heat-loss/lsi_cebe_coheating_test_method_june2013.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3555",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3555,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "整棟加熱試驗與熱損失／測試與入住性能",
+    "question": "新建樣屋試驗得出整體熱損失係數，團隊要把它用在入住後估算。哪一句最適合放進報告？",
+    "options": [
+      "它已具體量到所有房間的舒適度",
+      "它可以單獨證明所有牆窗構造符合設計",
+      "可作模型輸入，另列入住條件",
+      "它已經代表入住後每年的電力總消耗"
+    ],
+    "answer": 2,
+    "solution": "受控加熱試驗辨認的是整體熱損失和溫差的關係，並沒有直接觀察入住後水電設備、設定、作息及其他內部熱源。用於模擬時應保留試驗邊界與不確定度，不應宣稱已量得全年耗能或構件等級。",
+    "explanation": "受控加熱試驗辨認的是整體熱損失和溫差的關係，並沒有直接觀察入住後水電設備、設定、作息及其他內部熱源。用於模擬時應保留試驗邊界與不確定度，不應宣稱已量得全年耗能或構件等級。",
+    "optionExplanations": [
+      "舒適度還需不同變數與人員評估",
+      "總體估值無法單獨證明每個構件",
+      "正確：模型可以用但要另輸入使用與系統變數",
+      "尚無全年室內使用及效率資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Jack 等｜整棟加熱試驗的重複性實驗",
+        "url": "https://doi.org/10.1080/09613218.2017.1299523"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4526",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4526,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜附設設施法定分類",
+    "question": "臺中市住宅案在外牆增設一片供建築整體造型與遮陽節能使用的牆板，不是雙層牆，亦不供人停留。依第三條明列類型，最直接屬於何者？",
+    "options": [
+      "附維護設施之雙層植生牆體",
+      "造型遮陽牆板",
+      "複層式露臺",
+      "垂直綠化設施"
+    ],
+    "answer": 1,
+    "solution": "第三條的造型遮陽牆板直接描述增加整體造型或提供遮陽節能的牆板，並不要求它成為可供使用的陽臺。題設沒有雙層牆壁和相關維護設施，也不是供住戶集會及綠化的有頂蓋戶外平臺，所以應按牆板本身的功能分類。",
+    "explanation": "第三條的造型遮陽牆板直接描述增加整體造型或提供遮陽節能的牆板，並不要求它成為可供使用的陽臺。題設沒有雙層牆壁和相關維護設施，也不是供住戶集會及綠化的有頂蓋戶外平臺，所以應按牆板本身的功能分類。",
+    "optionExplanations": [
+      "雙層植生牆體另有雙層牆與維護設施特徵。",
+      "正確：題設符合列舉的造型或遮陽節能用途。",
+      "複層式露臺是有頂蓋的戶外平臺。",
+      "垂直綠化設施是供休憩、綠化、景觀的陽臺設施。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 3 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4527",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4527,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜單層垂直綠化上限",
+    "question": "臺中市九層建築某樓層樓地板面積 450 平方公尺，依第四條第一項計算，上述一層垂直綠化設施合計面積不得逾多少？",
+    "options": [
+      "18 平方公尺",
+      "45 平方公尺",
+      "36 平方公尺",
+      "72 平方公尺"
+    ],
+    "answer": 2,
+    "solution": "第四條以各層樓地板面積分別控制該層垂直綠化設施總面積，比例上限百分之八。四百五十乘百分之八得三十六平方公尺。九層建築符合規模基準，但各層不可借用其他樓層配額，也不能將全棟樓地板面積拿來算這一層上限。",
+    "explanation": "第四條以各層樓地板面積分別控制該層垂直綠化設施總面積，比例上限百分之八。四百五十乘百分之八得三十六平方公尺。九層建築符合規模基準，但各層不可借用其他樓層配額，也不能將全棟樓地板面積拿來算這一層上限。",
+    "optionExplanations": [
+      "只相當於百分之四。",
+      "相當於百分之十，超過規定。",
+      "正確：四百五十乘百分之八為三十六。",
+      "相當百分之十六，把額度放大一倍。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4528",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4528,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜建築單元與臨接居室",
+    "question": "臺中市垂直綠化設施所在一戶的專有部分為 80 平方公尺，臨接居室深度 2.9 公尺，其他條件無疑義。依第四條第一項第一款，何者正確？",
+    "options": [
+      "面積達標，臨接居室深度未達三公尺，故不符",
+      "兩項皆達標，因居室深度至少二點五公尺",
+      "以臨接兩間居室的平均深度計算即可自動通過",
+      "專有部分恰八十不算達標，但居室深度已達標"
+    ],
+    "answer": 0,
+    "solution": "第四條第一項第一款同時控制建築單元專有部分面積八十平方公尺以上、臨接居室深度不得小於三公尺。面積八十已達門檻，二點九公尺居室則未達，不能套用同條另一款的空間直徑二點五公尺或其他居室補足。",
+    "explanation": "第四條第一項第一款同時控制建築單元專有部分面積八十平方公尺以上、臨接居室深度不得小於三公尺。面積八十已達門檻，二點九公尺居室則未達，不能套用同條另一款的空間直徑二點五公尺或其他居室補足。",
+    "optionExplanations": [
+      "正確：兩種量測分別檢查，深度不足。",
+      "把垂直綠化空間直徑當成居室深度。",
+      "條文未規定以兩個居室深度平均抵補。",
+      "八十以上含等於；居室門檻為三公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4529",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4529,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜併陽臺突出深度",
+    "question": "臺中市垂直綠化設施與一般陽臺併同設計，自外牆中心線起深 4.6 公尺，無委員會審議通過紀錄。依第四條第一項第二款，何者正確？",
+    "options": [
+      "應從地界量而非外牆中心線，所以不用比對四公尺",
+      "4.6 公尺在設施直徑足夠時可不受深度限制",
+      "4.6 公尺未超過一律適用的五公尺上限",
+      "4.6 公尺超過未經審議的併陽臺四公尺上限"
+    ],
+    "answer": 3,
+    "solution": "第四條一般垂直綠化設施自外牆中心線起深度不逾三公尺，與一般陽臺併同時不逾四公尺。都審或建照預審委員會審議通過才有五公尺上限的條件。題設為四點六且未取得審議，其併設深度仍不符合一般上限。",
+    "explanation": "第四條一般垂直綠化設施自外牆中心線起深度不逾三公尺，與一般陽臺併同時不逾四公尺。都審或建照預審委員會審議通過才有五公尺上限的條件。題設為四點六且未取得審議，其併設深度仍不符合一般上限。",
+    "optionExplanations": [
+      "條文明定自外牆中心線起計。",
+      "直徑和深度是不同限制。",
+      "五公尺並非所有情況一律適用。",
+      "正確：未有審議例外，以四公尺判斷。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4530",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4530,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜周長臨接與空間淨寬",
+    "question": "臺中市一座垂直綠化設施周長 24 公尺，其中共 11 公尺臨接至少三公尺的淨空間，沒有第六條例外。單看第四條第一項第四款，結果如何？",
+    "options": [
+      "不符，至少須有十二公尺臨接",
+      "符合，只要臨接淨空間寬度夠，周長不受限",
+      "不符，條文要求全部周長均臨接",
+      "符合，臨接六公尺就已達"
+    ],
+    "answer": 0,
+    "solution": "第四條第一項第四款檢查的是設施周長一半以上是否臨接至少三公尺淨空間。二十四除二為十二公尺，題設符合淨空寬的臨接周長只有十一，少一公尺。這不是下一款檢查面向特定通路的四分之一門檻。",
+    "explanation": "第四條第一項第四款檢查的是設施周長一半以上是否臨接至少三公尺淨空間。二十四除二為十二公尺，題設符合淨空寬的臨接周長只有十一，少一公尺。這不是下一款檢查面向特定通路的四分之一門檻。",
+    "optionExplanations": [
+      "正確：一半是十二公尺，十一未達。",
+      "淨空間寬與臨接長度都要符合。",
+      "規定是一半以上，非全部。",
+      "六公尺等於四分之一，不是本款。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4531",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4531,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜通路寬及法定空地補足",
+    "question": "臺中市垂直綠化設施周長 28 公尺，其中正好 7 公尺連續面向 5 公尺寬私設通路；可用相接且具相同淨空的法定空地 1 公尺補足。依第四條第一項第五款，這兩項尺度是否達標？",
+    "options": [
+      "不達標，不得利用法定空地補足通路寬度",
+      "達標，連續面向四分之一且合計補足六公尺",
+      "不達標，面向長度至少須十四公尺",
+      "達標，但理由是私設通路不受六公尺要求"
+    ],
+    "answer": 1,
+    "solution": "第四條第五款同時看連續面向長度至少占周長四分之一及所面對的通路等達六公尺；不足部分得以法定空地補足。二十八除四為七，題設已連續達長度；五加一為六，因此兩個尺度都達標，但不表示其他綠化限制亦符合。",
+    "explanation": "第四條第五款同時看連續面向長度至少占周長四分之一及所面對的通路等達六公尺；不足部分得以法定空地補足。二十八除四為七，題設已連續達長度；五加一為六，因此兩個尺度都達標，但不表示其他綠化限制亦符合。",
+    "optionExplanations": [
+      "條文明許以法定空地補足。",
+      "正確：七公尺及合計六公尺均達題問門檻。",
+      "十四是另一款的二分之一概念。",
+      "私設通路仍在六公尺條件的列舉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4532",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4532,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜最高層是否必設頂蓋",
+    "question": "臺中市垂直綠化設施設在建築各層，設計者希望最上層維持無頂蓋。依第四條末項，僅看是否可不設頂蓋，何者正確？",
+    "options": [
+      "最上層必須設頂蓋，否則一律只能作一般屋頂",
+      "只有最低層設施得不設頂蓋",
+      "最上層垂直綠化設施得不設置頂蓋",
+      "最上層得免頂蓋，其他幾何和綠化限制亦一律免除"
+    ],
+    "answer": 2,
+    "solution": "第四條末項針對最上層垂直綠化設施給予不設置頂蓋的選項，這是特定元件的例外，不是對垂直綠化整套規定的全面免除。規模、面積、臨接周長和其他條件仍須各依適用條文判斷，不能由無頂蓋就任意改變用途。",
+    "explanation": "第四條末項針對最上層垂直綠化設施給予不設置頂蓋的選項，這是特定元件的例外，不是對垂直綠化整套規定的全面免除。規模、面積、臨接周長和其他條件仍須各依適用條文判斷，不能由無頂蓋就任意改變用途。",
+    "optionExplanations": [
+      "與末項允許的安排不符。",
+      "條文說最上層而非最低層。",
+      "正確：末項直接允許最上層不設頂蓋。",
+      "免頂蓋不等於免其他條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 4 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4533",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4533,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜併陽臺降板尺度",
+    "question": "臺中市垂直綠化設施併同一般陽臺設計，已分別標繪陽臺範圍。第五條第二項對綠化面積的計算、降板及環樑處理，何者正確？",
+    "options": [
+      "扣除一般陽臺及環樑，降板直徑只需半公尺",
+      "扣除一般陽臺範圍，留直徑至少一公尺的降板，環樑不得扣除",
+      "不扣一般陽臺，降板只需一公尺周長",
+      "可用一般陽臺面積充當降板，且環樑一定要扣除"
+    ],
+    "answer": 1,
+    "solution": "第五條第二項處理併同一般陽臺設計的特別計算，先排除一般陽臺範圍，並留設直徑一公尺以上降板面積，且不得扣除結構所需環樑。它不是在背一般綠化面積扣環樑的原則，而是確認兩類設施併設時的特別條件。",
+    "explanation": "第五條第二項處理併同一般陽臺設計的特別計算，先排除一般陽臺範圍，並留設直徑一公尺以上降板面積，且不得扣除結構所需環樑。它不是在背一般綠化面積扣環樑的原則，而是確認兩類設施併設時的特別條件。",
+    "optionExplanations": [
+      "本款禁止扣環樑，且半公尺直徑不足。",
+      "正確：三個限制均符合第五條第二項。",
+      "一般陽臺應扣除，並使用直徑而非周長。",
+      "一般陽臺區與降板面積角色不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 5 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4534",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4534,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜必要水平外露樑例外",
+    "question": "臺中市垂直綠化設施緊鄰一支結構必要的水平外露樑。只就第六條對第四條第一項第四款周長臨接淨空限制的例外，何者正確？",
+    "options": [
+      "只要是水平樑，不論是否結構必要都免規定",
+      "必要水平外露樑明列於該例外，並非任何裝飾樑都適用",
+      "水平外露樑不在例外，只有相鄰車道可免",
+      "該例外使垂直綠化設施的周長與樓層高度一律免審"
+    ],
+    "answer": 1,
+    "solution": "第六條為第四條第一項第四款的臨接淨空限制設了列舉例外，當中有結構必要的水平外露樑。其例外是特定限制及特定樑的條件，不會延伸成所有裝飾性樑皆可以不受限制，更不會替代垂直綠化其他高度、面積或配植規定。",
+    "explanation": "第六條為第四條第一項第四款的臨接淨空限制設了列舉例外，當中有結構必要的水平外露樑。其例外是特定限制及特定樑的條件，不會延伸成所有裝飾性樑皆可以不受限制，更不會替代垂直綠化其他高度、面積或配植規定。",
+    "optionExplanations": [
+      "漏了結構必要條件。",
+      "正確：正確辨別結構必要及水平外露兩項。",
+      "第六條第二款明列該類樑。",
+      "免除的對象只限第四條所指特定限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 6 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4535",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4535,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜上方構造面積歸類",
+    "question": "臺中市垂直綠化設施上方併設符合第七條的一般陽臺。該上方陽臺構造的面積應如何計入？",
+    "options": [
+      "上方構造按屋頂面積計，與一般陽臺無關",
+      "同時列入一般陽臺及每層垂直綠化面積合計",
+      "與下方綠化設施疊為一體，故應全部列入每層綠化面積合計",
+      "以一般陽臺計面積，不列入每層垂直綠化設施面積合計"
+    ],
+    "answer": 3,
+    "solution": "第七條前段因配置及淨高度要求而將垂直綠化設施與上方構造物視為一個設施檢討，後段另指定上方構造物以一般陽臺計面積，且不納入第四條每層垂直綠化面積之和。空間條件的合併檢討與面積帳的分類不是一回事。",
+    "explanation": "第七條前段因配置及淨高度要求而將垂直綠化設施與上方構造物視為一個設施檢討，後段另指定上方構造物以一般陽臺計面積，且不納入第四條每層垂直綠化面積之和。空間條件的合併檢討與面積帳的分類不是一回事。",
+    "optionExplanations": [
+      "條文指出一般陽臺計面積，非屋頂。",
+      "末段明示不列每層垂直綠化面積和。",
+      "把合併檢討誤當兩者面積全部計入。",
+      "正確：上方構造物有明文面積分類。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 7 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4536",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4536,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜雙層遮陽牆立面總長",
+    "question": "臺中市某向立面長 42 公尺，採 19 公尺雙層遮陽牆體，並有同向另 8 公尺其他裝飾物，無第八條審議例外。僅看兩者合計長度，何者正確？",
+    "options": [
+      "只計雙層牆十九公尺，未超過上限",
+      "二十七公尺不超過上限二十八公尺",
+      "裝飾物八公尺為唯一應計，雙層牆不計",
+      "二十七公尺超過上限二十五點二公尺"
+    ],
+    "answer": 3,
+    "solution": "第八條第一項第三款將雙層遮陽牆體與其他裝飾物合計限制在該向立面長度五分之三。四十二乘五分之三是二十五點二，十九加八是二十七，故超限；這項立面長度控制與同款另外規定的透空率並非同一個量。",
+    "explanation": "第八條第一項第三款將雙層遮陽牆體與其他裝飾物合計限制在該向立面長度五分之三。四十二乘五分之三是二十五點二，十九加八是二十七，故超限；這項立面長度控制與同款另外規定的透空率並非同一個量。",
+    "optionExplanations": [
+      "不能將同向裝飾物剔除。",
+      "二十八是四十二的三分之二。",
+      "雙層遮陽牆體是本款合計對象之一。",
+      "正確：合計二十七高於二十五點二。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4537",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4537,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜外緣植生牆面積與地界",
+    "question": "臺中市一般陽臺外緣植生牆深 48 公分、不設維護設施，距地界 0.9 公尺且只占該正面 40%。就第八條第一項第四款及第三項，能否依這組規定不計入陽臺面積？",
+    "options": [
+      "能，深度和占用正面比例合格即可",
+      "不能，距地界未達一公尺",
+      "不能，因植生牆體深度只能小於四十公分",
+      "能，地界退距只依有無維護設施判斷"
+    ],
+    "answer": 1,
+    "solution": "第八條第一項第四款對一般陽臺外緣的此類植生牆同時檢查深度、維護設施、地界距離與正面占用比例；第三項的面積不計以符合第四款為前提。案例深度與占比雖合格，九十公分的地界距離不足一公尺，因而不能援用。",
+    "explanation": "第八條第一項第四款對一般陽臺外緣的此類植生牆同時檢查深度、維護設施、地界距離與正面占用比例；第三項的面積不計以符合第四款為前提。案例深度與占比雖合格，九十公分的地界距離不足一公尺，因而不能援用。",
+    "optionExplanations": [
+      "合格兩項不取代地界距離。",
+      "正確：地界距離一公尺以上未達。",
+      "法律門檻是五十公分以下。",
+      "有無維護設施不是地界距離的替代條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4538",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4538,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜審議免除的明定範圍",
+    "question": "臺中市雙層遮陽牆體經都審委員會審議通過。僅依第八條第二項的文字，何者仍不能用該項豁免？",
+    "options": [
+      "突出外牆面不得逾二公尺",
+      "第三款的立面與維護設施透空率",
+      "第三款的遮陽牆及裝飾物合計比例",
+      "第二款的構造及維護設施輕量化"
+    ],
+    "answer": 0,
+    "solution": "第八條第二項將審議通過後可不受限制的規定明定在前項第二款、第三款。外牆面突出不得超過二公尺則規定於第一款，不是列舉的豁免對象。委員會審議通過要按條文授權範圍解讀，不能因此視為免整條所有限制。",
+    "explanation": "第八條第二項將審議通過後可不受限制的規定明定在前項第二款、第三款。外牆面突出不得超過二公尺則規定於第一款，不是列舉的豁免對象。委員會審議通過要按條文授權範圍解讀，不能因此視為免整條所有限制。",
+    "optionExplanations": [
+      "正確：第一款的外牆突出限制不在豁免範圍。",
+      "透空率列於第三款，屬明示範圍。",
+      "立面合計比例也列在第三款。",
+      "第二款恰屬明示得免的項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 8 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4539",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4539,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜複層式露臺權屬",
+    "question": "臺中市某七層公寓大廈案將符合設施幾何的複層式露臺在圖上標註為頂層一戶專有部分。依第九條首段，何者正確？",
+    "options": [
+      "應列為公寓大廈共用部分，不得照題設標為一戶專有",
+      "可列給頂樓住戶專有，只需由其維護",
+      "依上層高度列成各鄰戶分別專有",
+      "只需分為專有面積與公設各半即可"
+    ],
+    "answer": 0,
+    "solution": "第九條先限制複層式露臺設在規模六層以上建築，再要求列為公寓大廈共用部分。題設七層已達規模，卻不能把所有權分類改為供特定一戶專有；出入方便或由某住戶代為維護，不會消除共用部分的規定。",
+    "explanation": "第九條先限制複層式露臺設在規模六層以上建築，再要求列為公寓大廈共用部分。題設七層已達規模，卻不能把所有權分類改為供特定一戶專有；出入方便或由某住戶代為維護，不會消除共用部分的規定。",
+    "optionExplanations": [
+      "正確：共用性直接明列於第九條。",
+      "個別維護無法改變法定共用分類。",
+      "樓層或鄰戶位置不能改變本點共用性。",
+      "條文未設專有共用各半選項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4540",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4540,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜正面淨距的臨路例外",
+    "question": "臺中市某複層式露臺正面外緣臨接題設確認寬度恰為 6 公尺的道路。只就第九條第一款所規定正面退縮例外，下列何者正確？",
+    "options": [
+      "道路寬須嚴格大於六公尺，恰六不適用",
+      "正面可適用臨接至少六公尺道路的免退縮例外",
+      "正面臨路例外可同時消除側面所有淨距要求",
+      "只有臨基地內通路可適用，臨接道路一概不得免縮"
+    ],
+    "answer": 1,
+    "solution": "第九條第一款原則要求複層式露臺正面外緣與其他構造物及地界具六公尺淨距，但臨接六公尺以上道路、所列通路或永久性空地得免退縮。恰六公尺符合以上；本條第一款的正面例外不同於第二款的側面檢核。",
+    "explanation": "第九條第一款原則要求複層式露臺正面外緣與其他構造物及地界具六公尺淨距，但臨接六公尺以上道路、所列通路或永久性空地得免退縮。恰六公尺符合以上；本條第一款的正面例外不同於第二款的側面檢核。",
+    "optionExplanations": [
+      "錯把以上讀為嚴格超過。",
+      "正確：道路是列舉，六公尺以上含六。",
+      "只適用相應正面退縮，不會取消側面規定。",
+      "道路同樣在列舉之中。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4541",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4541,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜露臺高度與尺度比",
+    "question": "臺中市複層式露臺淨高 9 公尺，外牆開口深度 10 公尺，題設數值已按結構過樑排除規則處理。只看第九條第三款，這組數據合格嗎？",
+    "options": [
+      "合格，以十公尺除九公尺大於一作準",
+      "不合格，複層式露臺最少淨高必須十二公尺",
+      "不合格，淨高雖達八公尺，但高深比只有 0.9",
+      "合格，淨高超過八公尺便不用比高深"
+    ],
+    "answer": 2,
+    "solution": "第九條第三款同時要求淨高度八公尺以上與高度除以外牆開口深度至少為一。題設的九公尺通過絕對高度，但九除以十只有零點九；必須把高度置分子，不能以深度除高度，更不能只核對八公尺即認定。",
+    "explanation": "第九條第三款同時要求淨高度八公尺以上與高度除以外牆開口深度至少為一。題設的九公尺通過絕對高度，但九除以十只有零點九；必須把高度置分子，不能以深度除高度，更不能只核對八公尺即認定。",
+    "optionExplanations": [
+      "分子分母顛倒。",
+      "法定最低淨高為八公尺。",
+      "正確：兩標準須兼具，比例不合。",
+      "漏掉高深比要求。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4542",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4542,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜四公尺淨空不得置花臺",
+    "question": "臺中市複層式露臺的平面圖可畫出一個直徑四公尺的圓，但該圓內放有固定花臺，其餘空間另有綠化。依第九條第五款，何者正確？",
+    "options": [
+      "不符，供檢核的四公尺淨空內不得設花臺",
+      "不符，因淨空直徑必須至少六公尺",
+      "符合，量到四公尺就能忽略圓內花臺",
+      "符合，花臺可抵替淨空面積的一半"
+    ],
+    "answer": 0,
+    "solution": "第九條第五款不只要求淨空間有至少四公尺直徑，也不准在該淨空內放置花臺與雙層植生牆體。題設僅把四公尺圓畫出來，實際範圍有花臺，所以不符合；別將其他位置的綠化率或正面六公尺淨距混作同一項目。",
+    "explanation": "第九條第五款不只要求淨空間有至少四公尺直徑，也不准在該淨空內放置花臺與雙層植生牆體。題設僅把四公尺圓畫出來，實際範圍有花臺，所以不符合；別將其他位置的綠化率或正面六公尺淨距混作同一項目。",
+    "optionExplanations": [
+      "正確：花臺在淨空範圍內是明文禁止。",
+      "本款四公尺與第一款六公尺是不同尺度。",
+      "只有幾何外框不等於內部淨空。",
+      "不存在可以花臺抵替一半的規定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4543",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4543,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜露臺連通及順平",
+    "question": "臺中市複層式露臺已符合面積及淨高等條件，擬設一段帶高差的連通走道。依第九條第七款，哪項是連通系統明示要求？",
+    "options": [
+      "只要連到昇降機，連通走道可不管高差",
+      "可由花臺邊緣跨越，無須另留順平通路",
+      "配置普通樓梯即足，不須再考量昇降機間",
+      "連通一處昇降機間及無障礙樓梯，通路順平"
+    ],
+    "answer": 3,
+    "solution": "第九條第一項第七款從露臺可達性出發，明定要連通一處昇降機間及無障礙樓梯，而且連接通路須順平。已有適當設施尺度或綠化配置並不取代通路的完整性，亦不能因有一部昇降機就忽視另一連通對象和通路高差。",
+    "explanation": "第九條第一項第七款從露臺可達性出發，明定要連通一處昇降機間及無障礙樓梯，而且連接通路須順平。已有適當設施尺度或綠化配置並不取代通路的完整性，亦不能因有一部昇降機就忽視另一連通對象和通路高差。",
+    "optionExplanations": [
+      "缺樓梯且忽視順平要求。",
+      "花臺邊緣不是法定順平通路。",
+      "普通樓梯與所指定的無障礙樓梯不同。",
+      "正確：兩個連通對象及通路順平皆符合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 9 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4544",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4544,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜露臺設於地面層",
+    "question": "臺中市一宜居建築把複層式露臺設在地面層。僅就第十條第二項的例外，哪種面積明示得免計？",
+    "options": [
+      "全棟建築面積及容積樓地板面積",
+      "僅法定空地面積",
+      "地面以上所有露臺的登記面積",
+      "容積樓地板面積"
+    ],
+    "answer": 3,
+    "solution": "第十條第二項先規定露臺下方為地面者依核定使用類組並依建築技術規則計算建築面積和容積樓地板面積，再對把複層式露臺設於地面層的情況明示容積樓地板面積可免計。本題不把單一面積類別的例外擴張為建築面積或登記。",
+    "explanation": "第十條第二項先規定露臺下方為地面者依核定使用類組並依建築技術規則計算建築面積和容積樓地板面積，再對把複層式露臺設於地面層的情況明示容積樓地板面積可免計。本題不把單一面積類別的例外擴張為建築面積或登記。",
+    "optionExplanations": [
+      "額外免建築面積未明列。",
+      "法定空地不是該但書指出的面積。",
+      "位置與登記對象都超過條文。",
+      "正確：但書明確僅指容積樓地板面積。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 10 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4545",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4545,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜側院翼牆突出限制",
+    "question": "臺中市合規案想在後側院設造型遮陽牆板翼牆，自外牆牆心線突出 2.4 公尺，題設都市計畫沒有另定。只看第十一條第一項第二款何者正確？",
+    "options": [
+      "符合，只須距地界一公尺，突出深度不受限",
+      "符合，一般造型遮陽牆板不得逾三公尺即可",
+      "不符，所有造型遮陽牆板均不得突出超過一公尺",
+      "不符，側院翼牆不得突出逾二公尺"
+    ],
+    "answer": 3,
+    "solution": "第十一條第一項第一款是造型遮陽牆板一般突出三公尺上限，第二款另就前後側院翼牆訂明自外牆牆心線或柱心線不逾二公尺，都市計畫另有規定才從其規定。題設專問側院且沒有另定，故二點四公尺不符合。",
+    "explanation": "第十一條第一項第一款是造型遮陽牆板一般突出三公尺上限，第二款另就前後側院翼牆訂明自外牆牆心線或柱心線不逾二公尺，都市計畫另有規定才從其規定。題設專問側院且沒有另定，故二點四公尺不符合。",
+    "optionExplanations": [
+      "地界一公尺是不同類型的要件。",
+      "一般規定不能取代側院翼牆特定上限。",
+      "不存在所有遮陽牆板一公尺上限。",
+      "正確：適用第二款二公尺，不是第一款三公尺。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 11 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4546",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4546,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜包含風力的專業簽證",
+    "question": "臺中市某案設垂直綠化設施與雙層遮陽牆體，已將設施納入結構設計。依第十二條第二項，另須提交哪類簽證？",
+    "options": [
+      "造園廠商以植栽生長狀況出具的安全承諾書",
+      "以原建物防水保固文件取代設施安全簽證",
+      "結構或土木技師出具、包含風力安全的結構安全簽證",
+      "僅有外牆材料透空比例的產品審查證明"
+    ],
+    "answer": 2,
+    "solution": "第十二條第一項要求設施納入建物結構設計，第二項再對垂直綠化、雙層遮陽牆及植生牆要求結構或土木技師出具含風力安全的結構安全簽證。把設施畫進圖說是第一步，不能用植栽驗收、產品透空率或防水保固來替代專業文件。",
+    "explanation": "第十二條第一項要求設施納入建物結構設計，第二項再對垂直綠化、雙層遮陽牆及植生牆要求結構或土木技師出具含風力安全的結構安全簽證。把設施畫進圖說是第一步，不能用植栽驗收、產品透空率或防水保固來替代專業文件。",
+    "optionExplanations": [
+      "施工廠商證明不是指定專業簽證。",
+      "防水履約與本款結構安全責任有別。",
+      "正確：專業身分與風力安全範圍都吻合。",
+      "透空率資料不能取代結構與風力安全證明。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 12 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4547",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4547,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜兩面積門檻和建照時點",
+    "question": "臺中市宜居建築案的基地面積恰 1500 平方公尺，適用本辦法的免計容積樓地板恰 1000 平方公尺。依第十三條，是否要求在申請建造執照前經委員會審議通過？",
+    "options": [
+      "不須，兩項面積應相加後再對照四千平方公尺",
+      "不須，兩項都要嚴格超過門檻才算達標",
+      "須，兩項都已達門檻，應先經都審或預審通過",
+      "須，但應等建照申請已受理以後才第一次提審"
+    ],
+    "answer": 2,
+    "solution": "第十三條用「且」連接建築基地達一千五百平方公尺以上及適用免計面積達一千平方公尺以上；恰等於兩個數值都符合門檻，故申請建造執照前須經都市設計審議或建造執照預審委員會審議通過。這是兩個不同面積不能合計。",
+    "explanation": "第十三條用「且」連接建築基地達一千五百平方公尺以上及適用免計面積達一千平方公尺以上；恰等於兩個數值都符合門檻，故申請建造執照前須經都市設計審議或建造執照預審委員會審議通過。這是兩個不同面積不能合計。",
+    "optionExplanations": [
+      "法文分別計算兩門檻，沒有四千合計標準。",
+      "條文是「達……以上」而非「超過」。",
+      "正確：達門檻包含相等，且應先取得審議通過。",
+      "審議在申請建照之前。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 13 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4548",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4548,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜建照檢附維護計畫",
+    "question": "臺中市宜居建築起造人想等竣工後才補上設施維護文件，建造執照先以建築與綠化圖送審。依第十四條何者符合適用條件？",
+    "options": [
+      "僅需在管委會接管後送第一次管理表，不必申請時提出",
+      "應於首次換承造人時檢附，沒有變更者免附",
+      "申請建造執照時就須附管理維護執行計畫，載明設施項目及維護",
+      "協力廠商於竣工後提供保固書，即可取代申請時的計畫"
+    ],
+    "answer": 2,
+    "solution": "第十四條在建造執照申請階段就要求起造人同時送管理維護執行計畫，並寫明各項設施、管理及維護事項，才得適用辦法。這項計畫與日後的工程保固、管委會接管文件及年度查核報表分屬不同時間與功能，不能相互取代。",
+    "explanation": "第十四條在建造執照申請階段就要求起造人同時送管理維護執行計畫，並寫明各項設施、管理及維護事項，才得適用辦法。這項計畫與日後的工程保固、管委會接管文件及年度查核報表分屬不同時間與功能，不能相互取代。",
+    "optionExplanations": [
+      "年度維護表不同於首次申請時的執行計畫。",
+      "條文未設更換承造人作為觸發時點。",
+      "正確：正確的送件時點、申請人及文件內容。",
+      "竣工時才出具的保固不是申請階段的執行計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 14 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4549",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4549,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜公寓大廈規約及點交",
+    "question": "臺中市一宜居建築公寓大廈剛成立管理委員會，前由起造人管理。依第十五條，哪一組文件處理正確？",
+    "options": [
+      "維管及使用方式納入規約，執行計畫應列移交項目交管委會",
+      "只要有大樓公告即可，相關執行計畫由起造人長期保留",
+      "管委會自行購置新設備後才接手執行計畫",
+      "只交竣工圖，不必在規約或移交文件明列宜居設施事項"
+    ],
+    "answer": 0,
+    "solution": "第十五條要求公寓大廈宜居設施的維護管理及使用方式納入規約，且在依法移交時，起造人須將執行計畫列為項目並交管理委員會或管理負責人接管。規約解決共同使用安排，點交則交接具體維管工作，兩者是不同義務。",
+    "explanation": "第十五條要求公寓大廈宜居設施的維護管理及使用方式納入規約，且在依法移交時，起造人須將執行計畫列為項目並交管理委員會或管理負責人接管。規約解決共同使用安排，點交則交接具體維管工作，兩者是不同義務。",
+    "optionExplanations": [
+      "正確：規約納入及計畫移交都符合。",
+      "張貼公告不能取代規約，執行計畫亦須移交。",
+      "條文不以管委會購置設備為移交前提。",
+      "竣工圖不能代替規約與維管計畫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 15 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4550",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4550,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜非公寓大廈出租移交",
+    "question": "臺中市某非屬公寓大廈的宜居建築由所有權人出租後，承租人將負責日常使用。依第十六條，原所有人對執行計畫有何義務？",
+    "options": [
+      "出租時由承租人重寫計畫，舊計畫不能移交",
+      "只有出售時才列入，出租完全不用",
+      "出租時也須將執行計畫列入移交項目",
+      "出租時只送租約到都發局備查即可"
+    ],
+    "answer": 2,
+    "solution": "第十六條就非屬公寓大廈的宜居建築，將出售、贈與引起的移轉及出租明列為應把執行計畫納入移交的情境。出租雖無所有權讓與，承租人的使用仍與設施運作有關，因此不能把出租排除或改用租約代替執行計畫。",
+    "explanation": "第十六條就非屬公寓大廈的宜居建築，將出售、贈與引起的移轉及出租明列為應把執行計畫納入移交的情境。出租雖無所有權讓與，承租人的使用仍與設施運作有關，因此不能把出租排除或改用租約代替執行計畫。",
+    "optionExplanations": [
+      "本條要求移交既有計畫，而非重寫後免移交。",
+      "只限出售的說法不符列舉。",
+      "正確：出租並列在必須辦理計畫移交的情形。",
+      "租約報備不能取代移交。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 16 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4551",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4551,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜年度維護回報及後果",
+    "question": "臺中市宜居建築管理負責人未回報年度管理維護情形。依第十八條，正常回報時點及未主動回報的預定處理何者正確？",
+    "options": [
+      "每年年底送管委會即可；未回報當然撤銷使用執照",
+      "每年六月三十日前由營造廠向建設局口頭回報；未回報免追蹤",
+      "每二年才報都發局；未回報者一定不得再次取得任何補助",
+      "每年六月三十日前填維護表報都發局；未回報者加強抽查"
+    ],
+    "answer": 3,
+    "solution": "第十八條指定相關所有人、使用人、管委會或管理負責人，按年度於六月三十日前填表向都發局回報。主動按時回報有優先納入補助的可能，未主動或無回報則加強抽查。條文沒有以漏報立即撤銷使用執照或永久失去補助。",
+    "explanation": "第十八條指定相關所有人、使用人、管委會或管理負責人，按年度於六月三十日前填表向都發局回報。主動按時回報有優先納入補助的可能，未主動或無回報則加強抽查。條文沒有以漏報立即撤銷使用執照或永久失去補助。",
+    "optionExplanations": [
+      "日期、對象及當然撤照均不符。",
+      "不是營造廠口頭報建設局，且未報有抽查措施。",
+      "不是每二年，也無永久排除補助。",
+      "正確：送件期限、受理機關及缺報處理都正確。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 18 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4552",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4552,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜回饋與首次可退比例",
+    "question": "臺中市某社區在領使照前繳回饋金 100 萬元。於取照滿二年且經開業建築師查核簽證與原設計相符，依第二十一條，第一次得申請退還多少？",
+    "options": [
+      "40 萬元",
+      "15 萬元",
+      "25 萬元",
+      "60 萬元"
+    ],
+    "answer": 1,
+    "solution": "第二十一條以回饋金的百分之六十作為管理維護保證金，首次退還是保證金的百分之二十五而非回饋總額直接乘四分之一。題設一百萬元乘百分之六十為六十萬元，再乘百分之二十五為十五萬元，且兩年及簽證條件均已滿足。",
+    "explanation": "第二十一條以回饋金的百分之六十作為管理維護保證金，首次退還是保證金的百分之二十五而非回饋總額直接乘四分之一。題設一百萬元乘百分之六十為六十萬元，再乘百分之二十五為十五萬元，且兩年及簽證條件均已滿足。",
+    "optionExplanations": [
+      "它是回饋金中非保證金部分。",
+      "正確：以六十萬保證金作基數，首次退四分之一。",
+      "把回饋金總額當成首次退款的基數。",
+      "保證金總額不是一次退完的金額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 21 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4553",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4553,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市宜居建築｜後續退款查核週期",
+    "question": "臺中市社區已在取得使用執照滿二年時完成第一次保證金退還。依第二十一條第三項，後續退還的週期與程序何者正確？",
+    "options": [
+      "其後每滿二年，經查核簽證後可再申請，直到保證金全部退還",
+      "只要每年維護表已繳，剩餘保證金每月自動退還",
+      "下個年度六月底自動退餘額，無須專業簽證",
+      "再滿二年即全數自動退回，不必重新申請"
+    ],
+    "answer": 0,
+    "solution": "第二十一條把保證金作為後續維護之用，第一次須在取得使用執照滿二年後經查核簽證，之後同樣是每滿二年經查核後再申請，分次至全額退還。年度維護通報與這個分次退款程序不同，不會替代開業建築師查核或改為自動退費。",
+    "explanation": "第二十一條把保證金作為後續維護之用，第一次須在取得使用執照滿二年後經查核簽證，之後同樣是每滿二年經查核後再申請，分次至全額退還。年度維護通報與這個分次退款程序不同，不會替代開業建築師查核或改為自動退費。",
+    "optionExplanations": [
+      "正確：每滿二年、查核簽證及申請三項均符合。",
+      "年度表不是分次退款簽證，且沒有每月規定。",
+      "六月回報與分次退款是兩種流程。",
+      "不能全額一次自動退還，仍須審查申請。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市鼓勵宜居建築設施設置及回饋辦法；110 年 8 月 5 日府授法規字第 1100194738 號令修正發布，依第 22 條及地方制度法第 32 條，自 110 年 8 月 7 日生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市鼓勵宜居建築設施設置及回饋辦法第 21 條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003620"
+      },
+      {
+        "title": "臺中市政府公報：府授法規字第 1100194738 號令",
+        "url": "https://www.secretariat.taichung.gov.tw/media/700226/110%E5%B9%B4%E7%A7%8B%E5%AD%97%E7%AC%AC%E4%B8%89%E6%9C%9F.pdf#page=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3875",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3875,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "假想斜接試件的法向接觸只分在兩平行接觸帶，其法向合力為 4、6 kN，距沿接面參考起點 20、60 mm。用一道等效法向力保留兩力總和及對起點的力矩，作用線位置為何？",
+    "options": [
+      "44 mm",
+      "80 mm",
+      "40 mm",
+      "30 mm"
+    ],
+    "answer": 0,
+    "solution": "兩接觸帶的法線方向相同，總法向量是十千牛頓。對參考點的矩為四乘二十與六乘六十相加，共四百四十千牛頓毫米。要同時保存這兩項合量，單力位置須用矩除以力，得四十四毫米，比等權平均更靠近六千牛頓一帶。",
+    "explanation": "兩接觸帶的法線方向相同，總法向量是十千牛頓。對參考點的矩為四乘二十與六乘六十相加，共四百四十千牛頓毫米。要同時保存這兩項合量，單力位置須用矩除以力，得四十四毫米，比等權平均更靠近六千牛頓一帶。",
+    "optionExplanations": [
+      "正確：用帶有大小權重的作用線位置保留力矩",
+      "將兩位置不加權合計，不是等效位置",
+      "只取兩位置的幾何中點，忽略受力差",
+      "位置離較大接觸力太遠，不等於給定總矩除合力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3876",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3876,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "假想木斜接面局部回放資料中，切面從狀態一到二的相對移動為沿面 +0.20 mm、法向 −0.10 mm；同時兩個與之共軛的力保持 +5、+2 kN。這段外力淨作功多少？",
+    "options": [
+      "1.2 J",
+      "−0.2 J",
+      "0.8 J",
+      "1.0 J"
+    ],
+    "answer": 2,
+    "solution": "力與各自同向位移增量的乘積是對應分量的作功。沿面貢獻為五乘零點二即一焦耳，法向力乘負零點一給負零點二焦耳，兩者相加為正零點八。這是單段的外力淨作功，不是封閉循環的淨耗散或材料參數。",
+    "explanation": "力與各自同向位移增量的乘積是對應分量的作功。沿面貢獻為五乘零點二即一焦耳，法向力乘負零點一給負零點二焦耳，兩者相加為正零點八。這是單段的外力淨作功，不是封閉循環的淨耗散或材料參數。",
+    "optionExplanations": [
+      "把有號的法向負功取絕對值了",
+      "只計法向而漏掉沿面貢獻",
+      "正確：方向正交，各自取同軸乘積再有號相加",
+      "只計沿面而漏掉法向貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3877",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3877,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "假想斜接面的法向推力 6 kN，接觸有效區面積 3,000 mm²；同時另有沿面剪力 12 kN。若只報名義法向壓應力，應得何數？",
+    "options": [
+      "6 MPa",
+      "2 MPa",
+      "4 MPa",
+      "0.002 MPa"
+    ],
+    "answer": 1,
+    "solution": "名義法向壓力的分子只用垂直於指定斜面的六千牛頓。除面積三千平方毫米便是兩兆帕；平行面力量用於剪力資料，不應和法向分量相加。這個平均值也未描述不同位置的實際壓力起伏。",
+    "explanation": "名義法向壓力的分子只用垂直於指定斜面的六千牛頓。除面積三千平方毫米便是兩兆帕；平行面力量用於剪力資料，不應和法向分量相加。這個平均值也未描述不同位置的實際壓力起伏。",
+    "optionExplanations": [
+      "將法向與切向力的幅值直接加在一起",
+      "正確：以法向分量除有效接觸區",
+      "誤用平行接面的剪力分量",
+      "未轉換千牛頓為牛頓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3878",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3878,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "同一支木斜接梁上用平行梁長的應變計讀變形。能否把這筆讀值直接稱作沿斜面滑移？",
+    "options": [
+      "不能，方向、物理量及參考點均不同",
+      "能，改把微應變寫成毫米即可",
+      "能，只要兩筆資料都在接面附近",
+      "不能，因任何接面的移動都觀測不到"
+    ],
+    "answer": 0,
+    "solution": "沿梁的應變表示感測標距相對長度的變化；滑移則是接面兩側沿彼此對應方向的相對線位移。位置靠近並不使二者量綱或方向自動一致。若要觀測滑移，可保留兩側的定位及局部座標，並標明對應的相對位移定義。",
+    "explanation": "沿梁的應變表示感測標距相對長度的變化；滑移則是接面兩側沿彼此對應方向的相對線位移。位置靠近並不使二者量綱或方向自動一致。若要觀測滑移，可保留兩側的定位及局部座標，並標明對應的相對位移定義。",
+    "optionExplanations": [
+      "正確：應變不可直接代替跨面的相對位移",
+      "改單位不會產生缺少的標距或相對資訊",
+      "空間鄰近仍是不同量測",
+      "有共用基準與方位的量測可描述滑移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3879",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3879,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "同一假想木斜接試件在一報表量到整體相對位移向量有沿接面 +0.4 mm、法向 +0.3 mm。若只是計這兩分量合成的長度，得到多少？",
+    "options": [
+      "0.5 mm",
+      "0.4 mm",
+      "0.7 mm",
+      "0.1 mm"
+    ],
+    "answer": 0,
+    "solution": "沿面與垂直面分量的幾何關係是正交。相對位移向量的大小由零點四的平方加零點三的平方再開根號得零點五毫米。這個合長與沿面的滑移分量不一樣，也不能單獨說明接面目前是開合或錯動哪一種主導。",
+    "explanation": "沿面與垂直面分量的幾何關係是正交。相對位移向量的大小由零點四的平方加零點三的平方再開根號得零點五毫米。這個合長與沿面的滑移分量不一樣，也不能單獨說明接面目前是開合或錯動哪一種主導。",
+    "optionExplanations": [
+      "正確：兩個正交讀值各平方後求向量長度",
+      "只留下平行接面的一個分量",
+      "把正交分量當成同一方向相加",
+      "兩分量未在同一有號直線上，不能直接相減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3880",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3880,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "假想斜接梁的跨面位移差，在局部「開縫為正、靠攏為負」的法向座標中由 −0.10 變為 +0.20 mm。該法向讀值增加量是多少？",
+    "options": [
+      "−0.30 mm",
+      "+0.30 mm",
+      "+0.20 mm",
+      "+0.10 mm"
+    ],
+    "answer": 1,
+    "solution": "同一有號座標下要用後讀值減前讀值，雖然前點為負，仍應保留其符號。因此正零點二減負零點一等於正零點三毫米。最終開縫讀值正零點二是某一時刻的狀態，不應取代跨過零點的整段變動。",
+    "explanation": "同一有號座標下要用後讀值減前讀值，雖然前點為負，仍應保留其符號。因此正零點二減負零點一等於正零點三毫米。最終開縫讀值正零點二是某一時刻的狀態，不應取代跨過零點的整段變動。",
+    "optionExplanations": [
+      "顛倒取得變動的先後順序",
+      "正確：帶號差必須跨越負到正的範圍",
+      "只有末讀數，沒有扣初始位置",
+      "將兩筆的絕對大小相減，漏掉跨越零點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3881",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3881,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "理想木梁兩半段斜接的試驗設計，以「開縫為正」報接面法向位移。研究助理後來將鏡頭改成另一方向，正向定義也變了。哪項最重要？",
+    "options": [
+      "只調整圖片色階就能比較兩個座標上的數字",
+      "先建立局部向量正向對應，再比較有號讀值",
+      "取兩份所有位移的大小即保留了開與合",
+      "保持舊有讀值符號，就可無條件當新座標結果"
+    ],
+    "answer": 1,
+    "solution": "有號的法向數值依對接面兩側的順序及所用坐標正向而定。鏡頭改變不會改變已發生的物理運動，但可能改變其投影及數字記法。先把兩組資料換到一致的接面正向，才可比對開啟、貼合與相對方向。",
+    "explanation": "有號的法向數值依對接面兩側的順序及所用坐標正向而定。鏡頭改變不會改變已發生的物理運動，但可能改變其投影及數字記法。先把兩組資料換到一致的接面正向，才可比對開啟、貼合與相對方向。",
+    "optionExplanations": [
+      "色階不能決定物理坐標",
+      "正確：比對前先使局部幾何基準一致",
+      "絕對值會失去開合方向",
+      "既然定義已改，符號不保證仍相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3882",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3882,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜接觸面力路與位移分解",
+    "question": "假想木斜接試件有兩處互不重疊接觸區，第一處面積 400 mm²，平均壓應力 4 MPa；第二處面積 800 mm²，平均壓應力 2 MPa。若兩處法線同向，法向合力是多少？",
+    "options": [
+      "3.6 kN",
+      "7.2 kN",
+      "3.2 kN",
+      "2.4 kN"
+    ],
+    "answer": 2,
+    "solution": "應依兩處各自的受力面積計算力，四兆帕乘四百平方毫米為一千六百牛頓，二乘八百也為一千六百。兩處受壓方向相同，力量和為三點二千牛頓。若先把壓力數字等權平均再乘兩處面積，便會錯給兩個不同大小的區域相同權重。",
+    "explanation": "應依兩處各自的受力面積計算力，四兆帕乘四百平方毫米為一千六百牛頓，二乘八百也為一千六百。兩處受壓方向相同，力量和為三點二千牛頓。若先把壓力數字等權平均再乘兩處面積，便會錯給兩個不同大小的區域相同權重。",
+    "optionExplanations": [
+      "以未配面積權重的壓力平均高估合力",
+      "將兩個應力幅值直接加總套到全部面積",
+      "正確：各區分別乘自身面積再加法向力",
+      "只取低值應力乘全部區域"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3883",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3883,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "木斜接梁的力學模型將接縫表示為一個有柔度的轉動接點。哪一項與理想連續不斷開梁的差異最直接？",
+    "options": [
+      "轉動接點使兩梁段都不能旋轉",
+      "接縫兩側的梁段轉角可以不相同",
+      "所謂不連續指梁兩端的外力必不相等",
+      "接點一存在就會使兩段質量各減半"
+    ],
+    "answer": 1,
+    "solution": "轉動接點以相對轉角作為接面柔度的一個觀測量。若接面不是完全剛性，同一時刻緊鄰其左右的梁段可能有不同轉角。連續梁的理想相容條件未包含這個局部跳變，然而局部轉角差也不直接改寫兩整段的質量或整體平衡。",
+    "explanation": "轉動接點以相對轉角作為接面柔度的一個觀測量。若接面不是完全剛性，同一時刻緊鄰其左右的梁段可能有不同轉角。連續梁的理想相容條件未包含這個局部跳變，然而局部轉角差也不直接改寫兩整段的質量或整體平衡。",
+    "optionExplanations": [
+      "有柔度而非禁止轉動",
+      "正確：相對轉角正是此種局部接點的定義量",
+      "外力平衡與接面相對轉角應分開",
+      "加接點的簡化沒有給出質量比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3884",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3884,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "教學斜接梁兩側量得同時轉角，左 +3 mrad、右 +8 mrad。若定義「轉角跳躍」為右轉角減左轉角，得到什麼？",
+    "options": [
+      "+11 mrad",
+      "+8 mrad",
+      "−5 mrad",
+      "+5 mrad"
+    ],
+    "answer": 3,
+    "solution": "在相同量角坐標下，兩個數都為正表示這兩段可一起轉動。題目欲看局部相對量，依左右規則作差八減三等於正五毫弧度。用右側單一絕對角度不能扣除整根梁已經有的共同轉動，兩量相加也不是跨接縫的跳躍。",
+    "explanation": "在相同量角坐標下，兩個數都為正表示這兩段可一起轉動。題目欲看局部相對量，依左右規則作差八減三等於正五毫弧度。用右側單一絕對角度不能扣除整根梁已經有的共同轉動，兩量相加也不是跨接縫的跳躍。",
+    "optionExplanations": [
+      "將共同轉動重複計入",
+      "只保留右梁段的單獨轉角",
+      "採反向的左減右，翻轉符號",
+      "正確：依右減左獲得局部差值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3885",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3885,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "假想木斜接梁接點的所受矩為 2.4 kN·m，兩側相對轉角 12 mrad。若以此點相對零點取轉動割線剛度，為何？",
+    "options": [
+      "200 kN·m/rad",
+      "5.0 kN·m/rad",
+      "28.8 kN·m/rad",
+      "0.20 kN·m/rad"
+    ],
+    "answer": 0,
+    "solution": "轉動的割線剛度取此點矩量除從零點算的相對角度。十二毫弧度即零點零一二弧度，二點四除以零點零一二是兩百。此聯立只計該點斜率，不保證在另一轉角、荷載循環或不同接縫中同樣得到此數。",
+    "explanation": "轉動的割線剛度取此點矩量除從零點算的相對角度。十二毫弧度即零點零一二弧度，二點四除以零點零一二是兩百。此聯立只計該點斜率，不保證在另一轉角、荷載循環或不同接縫中同樣得到此數。",
+    "optionExplanations": [
+      "正確：分母換成弧度以配合指定的單位",
+      "使用了倒數或其他不對應的基準",
+      "把矩和角度相乘，變為另外物理量",
+      "用毫弧度裸數相除卻標成每弧度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3886",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3886,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "模型將木斜接梁與連續控制梁以同一外載對照。把接面附近兩段梁段的轉角都加上一個無變形的共同小轉動，哪個量不改變？",
+    "options": [
+      "接面兩側對地面轉角的較大者",
+      "任一側對固定地面的絕對轉角",
+      "接面兩側的相對轉角",
+      "接面兩側的角度代數和"
+    ],
+    "answer": 2,
+    "solution": "共同轉動就像兩個相對同一座標的數字同加一個常數。取兩側角度之差時，這個常數完全抵銷，所以接點相對轉角仍相同。相對固定地面所測的角度和其和則會和基準的剛體運動一起變，不能用來代替局部跳角。",
+    "explanation": "共同轉動就像兩個相對同一座標的數字同加一個常數。取兩側角度之差時，這個常數完全抵銷，所以接點相對轉角仍相同。相對固定地面所測的角度和其和則會和基準的剛體運動一起變，不能用來代替局部跳角。",
+    "optionExplanations": [
+      "比較兩員中的較大值仍保留整體運動",
+      "絕對角度會多共同轉動",
+      "正確：兩側共同的轉動從差值中消去",
+      "兩個角度相加會納入兩次共同轉動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3887",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3887,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "假想斜接梁上下各有對應測點，兩點垂直間距 180 mm。兩側梁段可視為剛體，橫向跨縫間隙增量上端 +0.42 mm、下端 +0.06 mm。以小角度近似，不計共同平移，兩梁段相對角變化幅值為何？",
+    "options": [
+      "1 mrad",
+      "4 mrad",
+      "2 mrad",
+      "2.67 mrad"
+    ],
+    "answer": 2,
+    "solution": "上、下兩點共有的相對平移會在差值中相消，留下由段與段轉動造成的位移梯度。零點四二減零點零六得零點三六毫米。以它除兩量點之間的全距一百八十毫米，為零點零零二弧度，換成二毫弧度。",
+    "explanation": "上、下兩點共有的相對平移會在差值中相消，留下由段與段轉動造成的位移梯度。零點四二減零點零六得零點三六毫米。以它除兩量點之間的全距一百八十毫米，為零點零零二弧度，換成二毫弧度。",
+    "optionExplanations": [
+      "把差值再除二但仍用全間距",
+      "誤用半測距卻保留完整變化差",
+      "正確：使用兩讀值的差與其完整測距",
+      "兩端讀值相加未能扣除共同平移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3888",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3888,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "某斜接木梁在同一次實驗中，面內角度改變和沿接面滑移數字都存在。要說「接縫只有轉動」，什麼條件尚缺？",
+    "options": [
+      "先將角度和滑移都改寫成相同數值",
+      "角度較早出現即可省去平移資料",
+      "將兩個有不同單位的量直接作差",
+      "對應的相對平移量足以忽略或小於已界定量測範圍"
+    ],
+    "answer": 3,
+    "solution": "接縫局部運動可同時有相對平移和相對轉角，兩者是不同自由度，不能只由一個角度數字較顯眼便判定另一項不存在。若研究使用只有轉動的理想模型，應交代能忽略滑移的資料依據或適用範圍，並保留可量測精度。",
+    "explanation": "接縫局部運動可同時有相對平移和相對轉角，兩者是不同自由度，不能只由一個角度數字較顯眼便判定另一項不存在。若研究使用只有轉動的理想模型，應交代能忽略滑移的資料依據或適用範圍，並保留可量測精度。",
+    "optionExplanations": [
+      "改報數字不能移除物理自由度",
+      "先後順序不能排除後來運動",
+      "有不同量綱的數值不是可以直接相減",
+      "正確：只有在獨立平移資料支持時才能作簡化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3889",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3889,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "假想斜接木梁兩條相反方向的軸向合力形成力偶，兩力均為 8 kN，作用線垂距 0.12 m。在只保留這一組力偶的模型中，轉矩幅值是多少？",
+    "options": [
+      "0 kN·m",
+      "1.92 kN·m",
+      "0.96 kN·m",
+      "0.48 kN·m"
+    ],
+    "answer": 2,
+    "solution": "兩力方向相反時合力向量為零，但兩作用線有垂直距離，對參考點的力矩同向。可用單一力大小乘兩作用線完整間距計算，八乘零點一二得到零點九六千牛頓公尺。用兩個力的幅值和乘完整距離會重複計矩。",
+    "explanation": "兩力方向相反時合力向量為零，但兩作用線有垂直距離，對參考點的力矩同向。可用單一力大小乘兩作用線完整間距計算，八乘零點一二得到零點九六千牛頓公尺。用兩個力的幅值和乘完整距離會重複計矩。",
+    "optionExplanations": [
+      "零合力不等於零合矩",
+      "把兩力量的絕對值都乘了完整距離",
+      "正確：力偶矩以單一道力乘完整間距",
+      "只使用兩力線到中點的一半距離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3890",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3890,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜轉角相容及局部模型",
+    "question": "假想有兩個木斜接梁接縫沿同一道受彎路徑串列，每接點都受 1.0 kN·m，線性轉動剛度依序 100、200 kN·m/rad。若只能疊加兩接點的相對轉角，合計多少？",
+    "options": [
+      "30 mrad",
+      "15 mrad",
+      "5 mrad",
+      "3.33 mrad"
+    ],
+    "answer": 1,
+    "solution": "串聯的兩個接點有相同通過力矩，各自的相對轉角須用該矩除其剛度。第一點為一除一百等於十毫弧度，第二點一除兩百等於五毫弧度。二者相加得到十五，不應直接把兩剛度相加後再用整體力矩去除。",
+    "explanation": "串聯的兩個接點有相同通過力矩，各自的相對轉角須用該矩除其剛度。第一點為一除一百等於十毫弧度，第二點一除兩百等於五毫弧度。二者相加得到十五，不應直接把兩剛度相加後再用整體力矩去除。",
+    "optionExplanations": [
+      "超出兩接點依題定各別變形的合量",
+      "正確：先求每接點的角度增量，再加兩者",
+      "只計較硬的第二接點",
+      "錯把串列的兩接點模式視為並列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3891",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3891,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "假想木斜接梁及連續控制梁在相同荷載下的跨中撓度各為 8 與 5 mm。若兩者均以原點割線定義剛度，斜接梁的值是控制梁的幾倍？",
+    "options": [
+      "0.625",
+      "0.375",
+      "1.000",
+      "1.600"
+    ],
+    "answer": 0,
+    "solution": "力相同時，力除位移的剛度會隨位移取反比。接梁撓度八毫米較大，故與控制梁之比應為五除八，得到零點六二五。如果問的是柔度才會以八除五。這只是題設的同載點，不宣告任何成品固定比率。",
+    "explanation": "力相同時，力除位移的剛度會隨位移取反比。接梁撓度八毫米較大，故與控制梁之比應為五除八，得到零點六二五。如果問的是柔度才會以八除五。這只是題設的同載點，不宣告任何成品固定比率。",
+    "optionExplanations": [
+      "正確：相同力量消去後留下位移反比",
+      "此為依控制值表示的削減比例而非剩餘倍數",
+      "同力下撓度不同不會有同割線",
+      "將柔度比例誤當剛度比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3892",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3892,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "一支理想斜接梁的連續段已由獨立模型估定跨中位移 2.2 mm、可量支承移動 0.4 mm、實測總位移 3.5 mm。題設三項同向可相加並只剩接面貢獻未知，接面估計值如何？",
+    "options": [
+      "0.9 mm",
+      "1.3 mm",
+      "6.1 mm",
+      "1.7 mm"
+    ],
+    "answer": 0,
+    "solution": "題目明說總位移由連續段、支承以及接面三部分組成。取實測三點五毫米扣掉原長段模型的兩點二和直接量到的支承零點四，得零點九。這是依模型推得而非接縫直接實測；實際比較時仍要交代兩項扣除的可靠度。",
+    "explanation": "題目明說總位移由連續段、支承以及接面三部分組成。取實測三點五毫米扣掉原長段模型的兩點二和直接量到的支承零點四，得零點九。這是依模型推得而非接縫直接實測；實際比較時仍要交代兩項扣除的可靠度。",
+    "optionExplanations": [
+      "正確：從總量扣模型中已辨識的另兩部分",
+      "漏扣所量到的支承平移",
+      "把已有的變位項全數加到總位移",
+      "將支承動作當成要再加入總撓度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3893",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3893,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "一個木斜接梁試驗研究，控制梁來自不同材種、幾何相同。兩者曲線有落差，可以只歸因於有無斜接嗎？",
+    "options": [
+      "可以；因接縫的影響必大過所有材種差異",
+      "可以；兩者梁幾何相同已完全控制材性",
+      "不行；所以任何該組原始實驗數據都不能引用",
+      "不行；木材性質亦改變，須另有同材控制"
+    ],
+    "answer": 3,
+    "solution": "同時改變接縫有無與材種，曲線大小差便可能來自兩者，無法用這組比較把各來源的影響分開。宜保留原資料與已知限制，若欲建立因果解讀再尋找同材、同幾何及相同載入的控制梁，而不是改寫原有的量測結果。",
+    "explanation": "同時改變接縫有無與材種，曲線大小差便可能來自兩者，無法用這組比較把各來源的影響分開。宜保留原資料與已知限制，若欲建立因果解讀再尋找同材、同幾何及相同載入的控制梁，而不是改寫原有的量測結果。",
+    "optionExplanations": [
+      "沒有定量或對照實驗支持此推論",
+      "幾何一致不會控制材料屬性",
+      "限制因果不等於整份觀測無用",
+      "正確：比較條件同時變化使原因不能唯一辨認"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3894",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3894,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "一個原始斜接試驗只保留跨中載力與撓度的總曲線，哪種其他量不能由該資料直接充作實測？",
+    "options": [
+      "同次記錄的最大載力量值",
+      "指定兩點間的力位移斜率",
+      "載力與量測位置的撓度點",
+      "每一接面上沿長度的局部剪力分配"
+    ],
+    "answer": 3,
+    "solution": "整體曲線可讀出所施力量以及相對應測點的變位，也能從可用點計算割線斜率。它通常沒有足夠資訊，直接辨認哪一個面或接縫區的局部力分配。即使分析模型得出一個分布，也應分開標示模型推估和曲線中確實量到的量。",
+    "explanation": "整體曲線可讀出所施力量以及相對應測點的變位，也能從可用點計算割線斜率。它通常沒有足夠資訊，直接辨認哪一個面或接縫區的局部力分配。即使分析模型得出一個分布，也應分開標示模型推估和曲線中確實量到的量。",
+    "optionExplanations": [
+      "原紀錄內的最大讀點可直接辨認",
+      "兩點斜率可依明確定義從數據算出",
+      "這就是原始曲線兩軸所提供的資訊",
+      "正確：局部空間量不能從整體曲線直接取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3895",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3895,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "假想連續木梁的某載入點撓度為 3.2 mm。木斜接梁的實測撓度以方法甲讀出 4.5 mm、方法乙讀出 4.7 mm；兩者基準都正確且指定將兩法等權平均。問較連續梁多出的撓度平均值與兩法差。",
+    "options": [
+      "4.6 mm，差 0.2 mm",
+      "1.4 mm，差 0.2 mm",
+      "1.4 mm，差 0.4 mm",
+      "1.2 mm，差 0.2 mm"
+    ],
+    "answer": 1,
+    "solution": "兩種方法對斜接梁的位移等權平均得四點六毫米，扣掉控制梁同一點的三點二，平均多一點四。方法差則由四點七扣四點五得零點二毫米。兩統計量用途不同，方法間差不會因扣掉相同的控制值而改變。",
+    "explanation": "兩種方法對斜接梁的位移等權平均得四點六毫米，扣掉控制梁同一點的三點二，平均多一點四。方法差則由四點七扣四點五得零點二毫米。兩統計量用途不同，方法間差不會因扣掉相同的控制值而改變。",
+    "optionExplanations": [
+      "四點六是斜接梁平均，尚未扣控制",
+      "正確：同時保留相對控制多出的量與方法間差量",
+      "誤把兩量的差加倍",
+      "錯扣比較基準，不能回復實測平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3896",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3896,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "斜接木梁比對對照試驗採四點與三點兩種加載，若要在圖上比較接縫實際受到的轉矩，何項不能只用外加總力相同就抹去？",
+    "options": [
+      "照片以橫版或直版截取",
+      "兩件試驗日是哪一個星期",
+      "儀器名稱長度是否一樣",
+      "支座、加載位置及接縫沿跨的相對坐標"
+    ],
+    "answer": 3,
+    "solution": "同一總外力施加在不同點位，即使跨長相同，各段的彎矩分布仍可能不同。接縫位置相對力點與支座會決定它位在何種內力區域。因此報表要有真正的配置尺寸及接縫位置，才可用自由體計算比較，不宜只憑總施力數字。",
+    "explanation": "同一總外力施加在不同點位，即使跨長相同，各段的彎矩分布仍可能不同。接縫位置相對力點與支座會決定它位在何種內力區域。因此報表要有真正的配置尺寸及接縫位置，才可用自由體計算比較，不宜只憑總施力數字。",
+    "optionExplanations": [
+      "照片版面方向不是施力幾何",
+      "日曆日期不進入所問的靜力平衡",
+      "儀器名稱不決定力矩",
+      "正確：彎矩力臂及截面位置皆受試驗配置控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3897",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3897,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "甲、乙木斜接梁測試固定同荷重，只有甲有兩側角度計；乙僅錄取靠接面一側角度。若要比較兩件相對轉角處理，何項正確？",
+    "options": [
+      "甲兩數可取代乙的未測同側資料",
+      "可把乙的單值乘二當作真正的跳角",
+      "只要兩件共用荷重，乙的未測角度必為零",
+      "乙缺另一側或可信轉角參考，不能把單值當差值"
+    ],
+    "answer": 3,
+    "solution": "相對轉角為同一時點與坐標下兩側梁段轉角之差。乙少一側的讀值，就不能從單一數字確定相對轉動，除非有證明該側角度是已知值的可信條件。相同荷重不會使兩試片局部反應自動相等，資料缺口應如實標註。",
+    "explanation": "相對轉角為同一時點與坐標下兩側梁段轉角之差。乙少一側的讀值，就不能從單一數字確定相對轉動，除非有證明該側角度是已知值的可信條件。相同荷重不會使兩試片局部反應自動相等，資料缺口應如實標註。",
+    "optionExplanations": [
+      "不同試件的原始資料不能直接移植",
+      "同側數字倍增不能重建缺失的另一側",
+      "同外力不足以定義局部轉角為零",
+      "正確：差量需要兩個有可比定義的值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3898",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3898,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木梁斜接續受彎試驗｜控制梁與試驗證據",
+    "question": "一篇原始木斜接試驗以特定木材及接面幾何報剛度與相對位移。想評論另一個不同斜面和尺寸的構件，應如何引用？",
+    "options": [
+      "以兩構形照片近似取代力位移試驗紀錄",
+      "只要名稱同為斜接，尺寸差異就不重要",
+      "用來源支持機制，但要另外核對新構形的證據",
+      "將來源試件報表全數複製為新構件的實測"
+    ],
+    "answer": 2,
+    "solution": "試驗研究可呈現某種斜接形式在指定構件和荷重下所見的反應，但改變斜面形狀或尺寸也可能改變力路和變形。引用時應區分既有案例提供的原理解釋，以及新構件仍須由其獨立測試或其他證據支持的數值。",
+    "explanation": "試驗研究可呈現某種斜接形式在指定構件和荷重下所見的反應，但改變斜面形狀或尺寸也可能改變力路和變形。引用時應區分既有案例提供的原理解釋，以及新構件仍須由其獨立測試或其他證據支持的數值。",
+    "optionExplanations": [
+      "影像相似不是反力與位移資料",
+      "同一接合分類不會固定試件各個尺寸",
+      "正確：限定來源條件後可使用研究機制",
+      "原始讀值與各對應試件不可跨材料代填"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Construction and Building Materials 作者原始試驗：木梁直接續與斜接續的彎曲反應",
+        "url": "https://doi.org/10.1016/j.conbuildmat.2021.124670"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
