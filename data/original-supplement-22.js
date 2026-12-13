@@ -3779,5 +3779,3801 @@ if (typeof originalBank !== "undefined" && originalBank.length === 16041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4496",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4496,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：條長和紙卡高",
+    "question": "VKF Renzel DBR 詢價資料有「1250 mm、39 mm」兩數。層板需一整條沿邊連續，而紙卡要垂直讀取。如何將兩數填入檢驗表？",
+    "options": [
+      "1250 是水平條長，39 是紙卡插入高度",
+      "1250 是紙卡插入高度，39 是水平條長",
+      "1250 是水平層板深，39 是背膠黏寬",
+      "1250 是單張紙卡寬，39 是棚板厚度"
+    ],
+    "answer": 0,
+    "solution": "層板沿邊要連續覆蓋，核對的是整支型材的水平長度；卡片如要適配槽口，核對的是可插入的紙卡高度。原廠把定尺與插入高度分作欄位，不應誤將三十九毫米登成板厚或背膠寬，也不可從型材定尺推出單張紙卡必須同長。",
+    "explanation": "層板沿邊要連續覆蓋，核對的是整支型材的水平長度；卡片如要適配槽口，核對的是可插入的紙卡高度。原廠把定尺與插入高度分作欄位，不應誤將三十九毫米登成板厚或背膠寬，也不可從型材定尺推出單張紙卡必須同長。",
+    "optionExplanations": [
+      "正確：正確區分縱長及卡片高度兩種尺度",
+      "將兩個數字所指的方向對調",
+      "板深和膠寬皆不是題示規格",
+      "規格未把定尺列為單張卡寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 批量標價條",
+        "url": "https://www.vkf-renzel.com/shelf-edge-strip-dbr-self-adhesive-unit-100-pieces-39-mm-transparent-1250-mm-20-0007-7195.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4497",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4497,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：玻璃背托授權厚度",
+    "question": "GLSR 背托要試夾在三片完成層板，三片夾接處厚度分別為 4、8、11 mm。先只按原廠厚度相容性篩選，哪個樣板可續作？",
+    "options": [
+      "4 mm 樣板",
+      "11 mm 樣板",
+      "8 mm 樣板",
+      "三片均可續作"
+    ],
+    "answer": 2,
+    "solution": "這款背托列出的相容夾接處厚度範圍為五至十毫米。八毫米在區間內，而四毫米過薄、十一毫米過厚。此項只完成型式篩選，工地仍應檢查實際緣形與套件外觀，不可把較薄件勉強掛住或較厚件正在卡入視為原廠已許可。",
+    "explanation": "這款背托列出的相容夾接處厚度範圍為五至十毫米。八毫米在區間內，而四毫米過薄、十一毫米過厚。此項只完成型式篩選，工地仍應檢查實際緣形與套件外觀，不可把較薄件勉強掛住或較厚件正在卡入視為原廠已許可。",
+    "optionExplanations": [
+      "小於五毫米下限",
+      "超過十毫米上限",
+      "正確：落在文件所列範圍內",
+      "有兩片明確不在可選範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel GLSR 背托型材",
+        "url": "https://www.vkf-renzel.com/backing-profile-glsr-20-0134-11.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4498",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4498,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：玻璃款兩界面",
+    "question": "同一樣板用 GLSR 配黏貼式紙卡型材，有人提議把兩個介面都填成直接膠黏玻璃。按原廠系統，怎麼畫部件剖面？",
+    "options": [
+      "型材黏在背托正面，背托在板邊扣接",
+      "紙卡型材與背托都各自直接膠黏玻璃",
+      "背托黏在板面，紙卡型材穿釘固定",
+      "型材黏在玻璃背面，背托夾住紙卡"
+    ],
+    "answer": 0,
+    "solution": "這個構造的背托與層板以相容厚度的夾接維持位置，供紙卡插入的條材則黏在背托的外側正面。兩個互相接觸的介面需要不同查驗，不能因都在玻璃板邊就把每個接頭都畫成直接黏玻璃，也不應讓紙卡取代背托給予夾持。",
+    "explanation": "這個構造的背托與層板以相容厚度的夾接維持位置，供紙卡插入的條材則黏在背托的外側正面。兩個互相接觸的介面需要不同查驗，不能因都在玻璃板邊就把每個接頭都畫成直接黏玻璃，也不應讓紙卡取代背托給予夾持。",
+    "optionExplanations": [
+      "正確：兩種接頭各自對應到正確介面",
+      "忽視背托作為供條材貼附的中間件",
+      "無原廠穿釘式介面的依據",
+      "黏貼面以及夾持對象錯置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel GLSR 背托型材",
+        "url": "https://www.vkf-renzel.com/backing-profile-glsr-20-0134-11.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4499",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4499,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：局部掀動取物",
+    "question": "上層標價條靜止時向下靠近下一層商品口，顧客取物需把標牌暫時讓開；既有方案不允許拆下整條。原廠 CGS-DF 對應哪個功能？",
+    "options": [
+      "把條材整條拆下，再由顧客手持閱讀",
+      "用取下紙卡代替移開牌面本體的位置",
+      "加長向下固定的牌面覆蓋下層開口",
+      "利用可向上掀的牌面讓出下層取用空間"
+    ],
+    "answer": 3,
+    "solution": "原廠標示這款具可向上翻動的接頭，目的就在空間緊湊時仍能讓下層商品正常取用。評估時應驗證牌面掀起的實際路徑，以及掀開後商品是否可碰取；紙卡抽出並未改變固定牌面的位置，不能替代此處扇動功能。",
+    "explanation": "原廠標示這款具可向上翻動的接頭，目的就在空間緊湊時仍能讓下層商品正常取用。評估時應驗證牌面掀起的實際路徑，以及掀開後商品是否可碰取；紙卡抽出並未改變固定牌面的位置，不能替代此處扇動功能。",
+    "optionExplanations": [
+      "違反不能整條拆取的現場條件",
+      "抽紙不會移走承載紙卡的牌面",
+      "加長向下部位反而擴大遮擋",
+      "正確：保留條材且符合指定能暫時讓開的功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display CGS-DF 掀式標價條",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/cgs-df/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4500",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4500,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：雙價卡槽安排",
+    "question": "TE 39 + DBD 39 雙槽條要同時呈現商品名稱與常態價格，兩張卡必須各自抽出更換。看料單時應確認什麼？",
+    "options": [
+      "兩張卡各有一個實際槽位，不依同槽重疊",
+      "以兩條背膠代替第二個插槽供另一標籤使用",
+      "使用高一倍的單槽即可保證兩張卡獨立抽取",
+      "兩張卡都放單槽，底卡由正面完全遮住"
+    ],
+    "answer": 0,
+    "solution": "原廠的雙槽產品把兩個插入口整合在一個標籤型材，讓兩個資訊載體能分開就位。驗收應在實樣中各放紙卡，檢查取換其中一張是否仍保留另一張。增加背膠數量或放大單槽高度都不是建立第二個獨立插入口的證據。",
+    "explanation": "原廠的雙槽產品把兩個插入口整合在一個標籤型材，讓兩個資訊載體能分開就位。驗收應在實樣中各放紙卡，檢查取換其中一張是否仍保留另一張。增加背膠數量或放大單槽高度都不是建立第二個獨立插入口的證據。",
+    "optionExplanations": [
+      "正確：逐槽試放才能確認獨立換卡",
+      "背膠是裝配介面不是紙卡槽",
+      "槽高與可獨立抽取的槽數不同",
+      "同槽重疊既遮資訊又未功能分區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel TE 39 + DBD 39 雙槽條",
+        "url": "https://www.vkf-renzel.com/te-39-dbd-39-shelf-edge-strips-6348.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4501",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4501,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：可視角與櫃型",
+    "question": "HL LST 樣板頁面列兩家層板的角度。工程要求一個可選讀取角至少 40°，只能依文件列值先選一款查實樣。何者適合？",
+    "options": [
+      "Linde，表有約 30° 位置而滿足要求",
+      "Tegometall，表有約 45° 位置",
+      "兩者都列有 45° 位置，可不分櫃型",
+      "兩者都只能到 25°，應剔除兩款"
+    ],
+    "answer": 1,
+    "solution": "這款標籤條有兩個裝配位置，而實得角度隨層板型式不同。資料中前一款約二十五與四十五度，後一款約十與三十度；依至少四十度的篩選只有前一款高角位置達到。數字是約值，正式核准仍應用實樣確認安裝及閱讀。",
+    "explanation": "這款標籤條有兩個裝配位置，而實得角度隨層板型式不同。資料中前一款約二十五與四十五度，後一款約十與三十度；依至少四十度的篩選只有前一款高角位置達到。數字是約值，正式核准仍應用實樣確認安裝及閱讀。",
+    "optionExplanations": [
+      "三十度仍低於要求角度",
+      "正確：表列高角約四十五度超過篩選線",
+      "將前款角度套用到後款",
+      "前款明列另一高角位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display LST 角度型材",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/lst/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4502",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4502,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：背托再黏表面",
+    "question": "GLSR 背托正面試貼樣有粉塵和手摸油印，尚未上標價條。哪項檢驗流程符合原廠要點？",
+    "options": [
+      "先確認接觸面無塵無油，再檢查整幅貼合",
+      "將型材中段用力貼住，兩端接觸留待使用後",
+      "保留粉塵當成可拆隔離層，直接照原樣貼",
+      "僅擦紙卡外面，不檢查背托的實際黏貼面"
+    ],
+    "answer": 0,
+    "solution": "原廠要求背托與標價條接觸表面清潔，並強調整幅施壓，不能只讓其中一小段看似接住。粉塵油污若留在接觸區，會讓貼附結果摻入可避免的干擾。施工前先見證真實介面狀況，後續才有基準辨識貼合不均是否出在表面或位置。",
+    "explanation": "原廠要求背托與標價條接觸表面清潔，並強調整幅施壓，不能只讓其中一小段看似接住。粉塵油污若留在接觸區，會讓貼附結果摻入可避免的干擾。施工前先見證真實介面狀況，後續才有基準辨識貼合不均是否出在表面或位置。",
+    "optionExplanations": [
+      "正確：直接確認實際黏接面和完整貼合",
+      "局部加壓不能替代整幅貼合",
+      "污染物不是已核可的隔離層",
+      "清個紙卡無法改善背托黏貼面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel GLSR 背托型材",
+        "url": "https://www.vkf-renzel.com/backing-profile-glsr-20-0134-11.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4503",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4503,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：盒裝不拆採購",
+    "question": "VKF DBR 貨號以每箱 100 支交貨不拆。計畫裝 182 片棚、每片各一支，備品為實裝 12% 進位。至少訂幾箱？",
+    "options": [
+      "3 箱",
+      "5 箱",
+      "2 箱",
+      "4 箱"
+    ],
+    "answer": 0,
+    "solution": "備品以一百八十二乘百分之十二等於二十一點八四支，進位後應備二十二支。加入實裝所需共二百零四支，而兩箱只有二百支，所以至少要三箱。先把備料算進總支數，再按包裝進位，才能與核准的實裝和備品兩項需求都一致。",
+    "explanation": "備品以一百八十二乘百分之十二等於二十一點八四支，進位後應備二十二支。加入實裝所需共二百零四支，而兩箱只有二百支，所以至少要三箱。先把備料算進總支數，再按包裝進位，才能與核准的實裝和備品兩項需求都一致。",
+    "optionExplanations": [
+      "正確：三箱涵蓋從實裝與備品算出的總需求",
+      "多於能涵蓋需求的最小箱數",
+      "兩箱比最低需求少四支",
+      "雖能供料但不是最少整箱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 批量標價條",
+        "url": "https://www.vkf-renzel.com/shelf-edge-strip-dbr-self-adhesive-unit-100-pieces-39-mm-transparent-1250-mm-20-0007-7195.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4504",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4504,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：基座磁帶真值",
+    "question": "採購指定 VKF DBR 透明 39 mm 泡棉帶款，但工班說透明面藏有磁帶即可改磁附。型錄標「without magnetic tape」。驗收怎麼判？",
+    "options": [
+      "照卡高三十九即可替代固定件核對",
+      "泡棉有厚度即代表附有磁帶",
+      "看層板是鋼製就當本條附有磁帶",
+      "仍按泡棉背膠款驗，不能列作磁附款"
+    ],
+    "answer": 3,
+    "solution": "品名已區分標價條的泡棉背膠和有無磁帶兩種條件。可黏貼到某些金屬表面並不代表條材背面配有磁性材料。所選品項明列未附磁帶，若現場要求不用黏帶而用磁性吸附，就應另查正確品項，而非只看外觀或層板基材改變驗收。",
+    "explanation": "品名已區分標價條的泡棉背膠和有無磁帶兩種條件。可黏貼到某些金屬表面並不代表條材背面配有磁性材料。所選品項明列未附磁帶，若現場要求不用黏帶而用磁性吸附，就應另查正確品項，而非只看外觀或層板基材改變驗收。",
+    "optionExplanations": [
+      "卡高對應槽口而非固定介面",
+      "泡棉厚度與磁性不是同一規格",
+      "基板材質不能證明條材有磁帶",
+      "正確：符合所選貨號的背膠及無磁帶條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 泡棉背帶款",
+        "url": "https://www.vkf-renzel.com/dbr-shelf-edge-strip-with-grip-edge-39-mm-transparent-foam-adhesive-12mm-without-magnetic-tape-20-0008-27.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4505",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4505,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：中介背托拱翹",
+    "question": "GLSR 樣板裝完後，只有黏貼的標價條中段翹起，背托在同一段仍貼著原玻璃邊。要判別是上層脫離還是背托夾口失效，應先做什麼？",
+    "options": [
+      "先更換背托為同色，再略過條材背膠檢查",
+      "只量玻璃中央厚度，據此判兩個介面均失效",
+      "在翹處分別沿兩條界面查哪一道有分離",
+      "只拍整體正面，依光澤判定膠條從玻璃脫離"
+    ],
+    "answer": 2,
+    "solution": "複合構造有條材至背托的黏接面與背托至板緣的夾接面。兩處不一定同時失效，外面看見的翹起也不必然來自玻璃夾口。應保留樣板並各自查這兩道界面所見的空縫或位移，之後依證據對應修正，不必先將狀況正常的構件一律更換。",
+    "explanation": "複合構造有條材至背托的黏接面與背托至板緣的夾接面。兩處不一定同時失效，外面看見的翹起也不必然來自玻璃夾口。應保留樣板並各自查這兩道界面所見的空縫或位移，之後依證據對應修正，不必先將狀況正常的構件一律更換。",
+    "optionExplanations": [
+      "顏色與兩處實際接觸狀況無關",
+      "中央板厚不能分辨已出現的兩界面分離",
+      "正確：可直接識別是哪個介面有空縫",
+      "光澤不能定位背托或條材本身的翹起"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel GLSR 背托型材",
+        "url": "https://www.vkf-renzel.com/backing-profile-glsr-20-0134-11.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4506",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4506,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：層板開孔排列",
+    "question": "某排層架有 1250 mm 單條標價條，左右端各須退 4 mm 不能遮住兩端的調整孔。供給的兩孔內側淨長 1256 mm。標價條兩端退距能同時達標嗎？",
+    "options": [
+      "不能，原條長比可用長多 8 mm",
+      "可剛好，兩側各 3 mm 已等於要求退距",
+      "不能，允許條長最多 1248 mm，原條長多 2 mm",
+      "可以，兩端各可退 6 mm，原條長不用裁"
+    ],
+    "answer": 2,
+    "solution": "兩端的調整孔內邊才是可選用長度的基準。從一千二百五十六毫米扣兩端各四毫米，允許最大長度為一千二百四十八，原條因此多兩毫米。若等中排置現有原條只得各留三毫米，整條短於兩孔間距仍不足以符合兩端退位。",
+    "explanation": "兩端的調整孔內邊才是可選用長度的基準。從一千二百五十六毫米扣兩端各四毫米，允許最大長度為一千二百四十八，原條因此多兩毫米。若等中排置現有原條只得各留三毫米，整條短於兩孔間距仍不足以符合兩端退位。",
+    "optionExplanations": [
+      "八毫米是退距和，不是扣除後的短缺量",
+      "三毫米未達四毫米要求",
+      "正確：確實扣除兩端獨立的退量",
+      "六毫米是原條與兩孔距離的合計差，不是單邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 批量標價條",
+        "url": "https://www.vkf-renzel.com/shelf-edge-strip-dbr-self-adhesive-unit-100-pieces-39-mm-transparent-1250-mm-20-0007-7195.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4507",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4507,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：翻動與紙卡停留",
+    "question": "CGS-DF 樣板能正常向上掀，但每次操作後紙卡整張從槽口掉出。應把缺失歸到哪一項驗收？",
+    "options": [
+      "只讓供貨商重查背帶顏色，便可處理掉卡",
+      "應判掀式結構不可用，改用任何硬牌面即可",
+      "可動功能已通過，掉卡不需另查",
+      "翻動通過不等於夾卡通過，應另查卡尺寸和槽口適配"
+    ],
+    "answer": 3,
+    "solution": "可掀是為了提供下層商品的取用路徑，而插槽應使紙卡在預期的動作中保持適配，兩者不是一個單一結果。當框仍可正常翻動時，先檢查所用卡高和入口是否配合，必要時也記錄卡片掉出的時刻。不能由掀得動推斷資訊一定完整保留。",
+    "explanation": "可掀是為了提供下層商品的取用路徑，而插槽應使紙卡在預期的動作中保持適配，兩者不是一個單一結果。當框仍可正常翻動時，先檢查所用卡高和入口是否配合，必要時也記錄卡片掉出的時刻。不能由掀得動推斷資訊一定完整保留。",
+    "optionExplanations": [
+      "背帶色不說明標籤如何留在槽內",
+      "更換固定牌面未必改善卡片槽口選配",
+      "明知掉卡仍漏掉基本使用功能",
+      "正確：正確拆成牌面動作及卡片保持兩項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display CGS-DF 掀式標價條",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/cgs-df/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4508",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4508,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：同名異廠料號追溯",
+    "question": "工程料單把 HL Display DBR 和 VKF Renzel DBR 只寫成一個 DBR，收貨時包裝有兩家商標、同樣卡高。哪種審查能避免錯料？",
+    "options": [
+      "只列 DBR 與共同卡高，所有條材混用",
+      "依紙卡品牌排序，不追溯條材料號",
+      "分列製造商、完整貨號、裝配形式及定尺",
+      "只留透明外觀的照片，去掉製造商名稱"
+    ],
+    "answer": 2,
+    "solution": "相同的系列簡稱不保證不同製造商的截面、膠帶和定尺都相同。收貨應用完整的產品身份回對簽准樣品，以及實際需要的固定界面。卡高相同僅代表一個比對項目，不可把它當成兩家產品已完成全項的等同性審查。",
+    "explanation": "相同的系列簡稱不保證不同製造商的截面、膠帶和定尺都相同。收貨應用完整的產品身份回對簽准樣品，以及實際需要的固定界面。卡高相同僅代表一個比對項目，不可把它當成兩家產品已完成全項的等同性審查。",
+    "optionExplanations": [
+      "系列簡稱與卡高不足以保證裝配",
+      "紙卡的來源不是條材產品身份",
+      "正確：保留足以識別和比較配置的資料",
+      "透明照片無法追溯料號或背帶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display DBR 英國型錄",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/dbr/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4509",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4509,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：高度配對與層板系列",
+    "question": "HL SU 39 標價條可容納現有 39 mm 紙卡，但新家具層板沒有 Slimline Ultra 的對接型式。館方不能改動層板。如何評估？",
+    "options": [
+      "紙卡高度相符但裝配不明，須另選相容條材或由原廠核對",
+      "只要紙卡高度相同即可判斷型材能裝上",
+      "將紙卡高度改為 26 mm，即可改變層板背接方式",
+      "把 Slimline Ultra 當紙卡系列，層板不用核對"
+    ],
+    "answer": 0,
+    "solution": "原廠把紙卡尺寸與用於特定層板系統的裝配形式分列。卡的高度能順利插入，不表示整條型材可扣附到另一種層板。既有家具不能改動，應確認背部介面或重新送合適產品，不應靠裁小紙卡來改變條材與基座的裝配。",
+    "explanation": "原廠把紙卡尺寸與用於特定層板系統的裝配形式分列。卡的高度能順利插入，不表示整條型材可扣附到另一種層板。既有家具不能改動，應確認背部介面或重新送合適產品，不應靠裁小紙卡來改變條材與基座的裝配。",
+    "optionExplanations": [
+      "正確：將資料插入面及架體固定介面分開核對",
+      "卡高相同只能證明一種配合",
+      "更動紙卡不會改變型材背部幾何",
+      "產品名指原廠安裝系列非單獨紙卡品牌"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display SU Slimline Ultra",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/su/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4510",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4510,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：讀角調整幅度",
+    "question": "同一批 LST 在 Linde 層板上試兩種原廠角度。讀數各為約 10°、30°，有人以為兩位置相加就是調整幅度。按表列值兩態差多少？",
+    "options": [
+      "約 40°",
+      "約 10°",
+      "約 20°",
+      "約 30°"
+    ],
+    "answer": 2,
+    "solution": "同一層板兩個位置相對基準的角度分別約十度與三十度，調整幅度是終始方向的差，不是把各自對基準的角加起來。因此兩態差約二十度。這兩個角是文件約值，不應用此差值主張每一片既有層架都可調到固定的施工精度。",
+    "explanation": "同一層板兩個位置相對基準的角度分別約十度與三十度，調整幅度是終始方向的差，不是把各自對基準的角加起來。因此兩態差約二十度。這兩個角是文件約值，不應用此差值主張每一片既有層架都可調到固定的施工精度。",
+    "optionExplanations": [
+      "把兩個角度誤相加",
+      "取到其中一個位置而非兩者差",
+      "正確：用高低兩態之差求變化量",
+      "將較大的單一讀角當成幅度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display LST 角度型材",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/lst/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4511",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4511,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：泡棉帶搭接展開",
+    "question": "VKF DBR 型號背膠名義寬 12 mm，固定面只能使用一條 17 mm 高的平直區，設計要求膠帶上下各避開圓角 3 mm。只按剖面寬算可否完整放入？",
+    "options": [
+      "不可；必須少 6 mm 才能完整放入",
+      "可；避角後有 14 mm，餘 2 mm",
+      "可；平直區 17 mm 大於 12 mm",
+      "不可；避角後只有 11 mm，少 1 mm"
+    ],
+    "answer": 3,
+    "solution": "兩處圓角退量是設計條件，必須先從整條平直區扣上下各三毫米，剩下十一毫米。指定型號的黏帶寬十二毫米，所以無法兼顧兩邊不越界；僅比較十七與十二會忽略兩個禁止黏貼的區帶。處理前先重查部件剖面或按批准方案改型。",
+    "explanation": "兩處圓角退量是設計條件，必須先從整條平直區扣上下各三毫米，剩下十一毫米。指定型號的黏帶寬十二毫米，所以無法兼顧兩邊不越界；僅比較十七與十二會忽略兩個禁止黏貼的區帶。處理前先重查部件剖面或按批准方案改型。",
+    "optionExplanations": [
+      "六毫米是兩處退量合計而非帶寬超量",
+      "漏扣一邊退量",
+      "整段平直區未必全可供貼",
+      "正確：在同一高度基準扣除上下退量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 泡棉背帶款",
+        "url": "https://www.vkf-renzel.com/dbr-shelf-edge-strip-with-grip-edge-39-mm-transparent-foam-adhesive-12mm-without-magnetic-tape-20-0008-27.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4512",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4512,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：牌面局部反坡層",
+    "question": "HL LST 的各整片條料都能達到已批准的讀取角，但一片長層板右端價位文字仍呈現扭斜，左端正常。樣板下一項觀察應是什麼？",
+    "options": [
+      "以左端合格角度代表同一支條的每一處",
+      "量遠端櫃深來決定當前牌面是否扭曲",
+      "把整片更換為較大卡高，視作全部消除扭斜",
+      "沿條長分站量牌面與板緣，查局部扭曲或未入位"
+    ],
+    "answer": 3,
+    "solution": "產品提供不同的可選角度，但裝到層板後是否沿全長均勻仍須實查。兩端讀取表現不同，應分站查牌面相對於同一層板的姿態並確認是否局部沒有進到相同位置。更高紙卡不會直接修正牌面扭曲，也不能用其中一點的讀數代表整條。",
+    "explanation": "產品提供不同的可選角度，但裝到層板後是否沿全長均勻仍須實查。兩端讀取表現不同，應分站查牌面相對於同一層板的姿態並確認是否局部沒有進到相同位置。更高紙卡不會直接修正牌面扭曲，也不能用其中一點的讀數代表整條。",
+    "optionExplanations": [
+      "同條有局部扭曲時不可只取合格端",
+      "不相鄰的櫃深不提供此局部角度",
+      "卡高屬紙件配合而非扭曲消除",
+      "正確：量測位置貼合所見局部問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display LST 角度型材",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/lst/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4513",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4513,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：短尾與端面剪齊",
+    "question": "現場兩支定尺標價條在中線交接，價籤要跨縫且更換不咬紙。樣板正面看齊，但手推空白測試片時到了中縫便卡住。建議先查哪一項？",
+    "options": [
+      "僅測層板總寬，不量兩條的槽口交接",
+      "交換兩張價籤的位置，用顏色判定通過",
+      "核對兩段槽口高度、端面毛邊及錯台",
+      "只對齊條材印字色，留縫作正常"
+    ],
+    "answer": 2,
+    "solution": "標價條正面外緣的連續感不保證紙卡實際行進槽相連。題設卡片只在中縫受阻，應以滑動所在的槽口為基準，檢查內緣錯台與端面毛邊，再用同一測試片驗證。即使型材長度和外觀顏色正確，也不能省略對接縫處的實際使用確認。",
+    "explanation": "標價條正面外緣的連續感不保證紙卡實際行進槽相連。題設卡片只在中縫受阻，應以滑動所在的槽口為基準，檢查內緣錯台與端面毛邊，再用同一測試片驗證。即使型材長度和外觀顏色正確，也不能省略對接縫處的實際使用確認。",
+    "optionExplanations": [
+      "架寬與局部兩槽對齊是不同測項",
+      "改換卡的位置不能辨認槽口問題",
+      "正確：查驗直接影響紙卡通過的幾何",
+      "印字色與縫內突出關係不大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 批量標價條",
+        "url": "https://www.vkf-renzel.com/shelf-edge-strip-dbr-self-adhesive-unit-100-pieces-39-mm-transparent-1250-mm-20-0007-7195.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4514",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4514,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：黏帶路徑送審",
+    "question": "HL 英國 DBR 黏貼型剖面圖把背膠畫在條材下緣，採購頁的標準描述為頂部。收貨要怎麼處理這項不一致？",
+    "options": [
+      "只核卡高，背膠實際位置不影響裝飾條安裝",
+      "以實物和選定貨號剖面確認黏帶位置後再放行",
+      "將全部倒裝，以便讓任何背膠回到圖上",
+      "現場切除原背帶後改貼紙卡，不須比對圖樣"
+    ],
+    "answer": 1,
+    "solution": "選用貨號在產品家族中的黏帶形式與位置，會決定黏到層板的哪一段。描述與送審剖面不一致，應先鎖定實際款號、比對實樣，再核對施工時的接觸面；不能用整件倒裝來掩蓋矛盾，倒置還可能影響牌面和插槽正常朝向。",
+    "explanation": "選用貨號在產品家族中的黏帶形式與位置，會決定黏到層板的哪一段。描述與送審剖面不一致，應先鎖定實際款號、比對實樣，再核對施工時的接觸面；不能用整件倒裝來掩蓋矛盾，倒置還可能影響牌面和插槽正常朝向。",
+    "optionExplanations": [
+      "紙卡高度不能說明背膠在哪個部位",
+      "正確：以可追溯型號和實樣確認真實裝配界面",
+      "倒裝將未經審核地改變槽口方向",
+      "移除原介面並不是釐清圖面矛盾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display DBR 英國型錄",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/dbr/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4515",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4515,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：同外廓異固定後綴",
+    "question": "同為 HL 英國 DBR 透明、105 mm 寬、26 mm 卡高，要求磁帶形式而非 TP9。原廠表內應挑哪個對應？",
+    "options": [
+      "300102，TP9",
+      "301959，TP9",
+      "301480，TP9",
+      "300100，TM12"
+    ],
+    "answer": 3,
+    "solution": "型錄的尺寸與顏色相同並不表示固定件相同；這兩項一百零五毫米透明件分列磁帶與貼帶。本題已確定要磁帶形式，便要再核對固定欄，而不能只根據家族名或條材尺寸放行。另外磁帶的適用接觸面也要用原廠資料和實樣核對。",
+    "explanation": "型錄的尺寸與顏色相同並不表示固定件相同；這兩項一百零五毫米透明件分列磁帶與貼帶。本題已確定要磁帶形式，便要再核對固定欄，而不能只根據家族名或條材尺寸放行。另外磁帶的適用接觸面也要用原廠資料和實樣核對。",
+    "optionExplanations": [
+      "雖同外廓卻是一般貼帶",
+      "不是所要求的磁帶且寬八十毫米",
+      "五十毫米版本與指定寬及磁帶均不合",
+      "正確：同時滿足型錄幾何顏色及磁帶形式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display DBR 英國型錄",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/dbr/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4516",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4516,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：兩槽高度互不借用",
+    "question": "圖面於雙槽條註 39 + 39 mm。有一張高 72 mm 的完整紙卡，宣稱總高度 78 mm 足以單張插入。如何判讀？",
+    "options": [
+      "應將 39 + 39 解作有兩種條材寬度可互換",
+      "雙槽各有 39 mm 高，不等於一個 78 mm 通槽",
+      "可沿同一連續槽插入，因為總和大於 72 mm",
+      "只要紙片放正，兩槽可無條件合成一槽"
+    ],
+    "answer": 1,
+    "solution": "相加寫法表示兩個各自獨立的插槽，不是取消中間界面後得到的一個較高插口。一張完整紙卡超過任一槽高，不能用兩個獨立標示相加證明能裝。若必須保留單張，應找有對應單槽高度的型號，再用原尺寸紙卡實驗。",
+    "explanation": "相加寫法表示兩個各自獨立的插槽，不是取消中間界面後得到的一個較高插口。一張完整紙卡超過任一槽高，不能用兩個獨立標示相加證明能裝。若必須保留單張，應找有對應單槽高度的型號，再用原尺寸紙卡實驗。",
+    "optionExplanations": [
+      "原表列的是插入高度而非兩種寬度",
+      "正確：逐槽判斷而不把尺寸加成一個連通開口",
+      "隱含不存在的單一連續槽",
+      "原廠未說兩槽可合併"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel TE 39 + DBD 39 雙槽條",
+        "url": "https://www.vkf-renzel.com/te-39-dbd-39-shelf-edge-strips-6348.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4517",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4517,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：同高近碼的色寬",
+    "question": "依 HL Display LS 型錄，本案選 39 mm 紙卡，要求型材白色且水平寬 1235 mm。四個候選哪一項符合？",
+    "options": [
+      "308365，白，1235 × 39 mm",
+      "868550，灰，1238 × 39 mm",
+      "310094，白，1238 × 26 mm",
+      "337982，白，1188 × 39 mm"
+    ],
+    "answer": 0,
+    "solution": "料單同時指定紙卡高、條材橫寬及顏色，必須三欄均對上同一筆型錄資料。白色且同高產品仍可能短一段；看似接近的灰色款即使只差三毫米仍未符合指定。逐一從確定的料號回查可以避免把不同列的條件拼在一起當成有該產品。",
+    "explanation": "料單同時指定紙卡高、條材橫寬及顏色，必須三欄均對上同一筆型錄資料。白色且同高產品仍可能短一段；看似接近的灰色款即使只差三毫米仍未符合指定。逐一從確定的料號回查可以避免把不同列的條件拼在一起當成有該產品。",
+    "optionExplanations": [
+      "正確：該筆同時符合白色、寬與插高",
+      "顏色和長度皆不同",
+      "除寬度不同，紙卡高度也不符",
+      "顏色和插高符合但長度不對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display LS 型錄",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/ls/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4518",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4518,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：長標籤跨縫排位",
+    "question": "兩條型材中縫在距層板左端 620 mm 處。紙卡寬 74 mm、中心在 604 mm；詳圖要求紙卡不得跨中縫，也不能壓在縫線上。中心向左移，若現場只用整毫米定位，至少要移多少？",
+    "options": [
+      "21 mm",
+      "22 mm",
+      "16 mm",
+      "37 mm"
+    ],
+    "answer": 1,
+    "solution": "未移動時紙卡右端到六百四十一毫米，比中縫多二十一毫米。只左移二十一毫米會讓右端碰在中縫，仍違反不得壓線的條件；以整毫米記錄時，要再多移一毫米，至少二十二毫米。基準是紙卡右緣而不是卡中心能否落在中縫左側。",
+    "explanation": "未移動時紙卡右端到六百四十一毫米，比中縫多二十一毫米。只左移二十一毫米會讓右端碰在中縫，仍違反不得壓線的條件；以整毫米記錄時，要再多移一毫米，至少二十二毫米。基準是紙卡右緣而不是卡中心能否落在中縫左側。",
+    "optionExplanations": [
+      "只移到縫線上並未滿足不壓縫",
+      "正確：右緣一律要小於六百二十毫米",
+      "只取紙卡中心與縫的距離",
+      "半張卡寬是算邊緣用，非最少移量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel DBR 批量標價條",
+        "url": "https://www.vkf-renzel.com/shelf-edge-strip-dbr-self-adhesive-unit-100-pieces-39-mm-transparent-1250-mm-20-0007-7195.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4519",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4519,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：近端掀角避碰",
+    "question": "CGS-DF 安裝後靜止牌面沒有遮住上層設備；操作時往上掀才碰局部燈罩，牌面因此開不到商品所需位置。哪項判定正確？",
+    "options": [
+      "只要燈罩在牌面外廓之外就可忽略掀動",
+      "應以掀動全程檢查干涉，不能用靜止淨空當作通過",
+      "靜止無碰即通過，不須看開啟過程",
+      "以拆掉紙卡作為下層已可取用的驗證"
+    ],
+    "answer": 1,
+    "solution": "此型材靠掀動讓開取用區，驗收就應驗證從常態到需要開度的整條路徑。閉合時不碰沒有說明轉動時牌面也能通過，燈罩在某一角度仍可能侵入。不能把取走紙卡與牌面可旋開混為一談，應留存干涉位置及是否能完成取物。",
+    "explanation": "此型材靠掀動讓開取用區，驗收就應驗證從常態到需要開度的整條路徑。閉合時不碰沒有說明轉動時牌面也能通過，燈罩在某一角度仍可能侵入。不能把取走紙卡與牌面可旋開混為一談，應留存干涉位置及是否能完成取物。",
+    "optionExplanations": [
+      "靜止外廓不代表轉動包絡",
+      "正確：以實際功能路徑查現場障礙",
+      "不能驗證開動時是否有效",
+      "紙卡消失不改變承載牌面遮擋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display CGS-DF 掀式標價條",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/cgs-df/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4520",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4520,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：背托長度分攤",
+    "question": "GLSR 背托正面貼標價條，樣板每側刻意留等量背托作端部辨識，背托長 1002 mm、牌面長 980 mm。若均分，兩端各露多少？",
+    "options": [
+      "22 mm",
+      "12 mm",
+      "10 mm",
+      "11 mm"
+    ],
+    "answer": 3,
+    "solution": "先看背托在牌面同一長向上的剩餘量。同中心安裝時一千零二毫米減九百八十毫米剩二十二毫米，依兩端等露規定平分，所以每端十一毫米。若兩長度量測基準不同或有端蓋，應先改用同一基準再算，本題未設定額外構件量。",
+    "explanation": "先看背托在牌面同一長向上的剩餘量。同中心安裝時一千零二毫米減九百八十毫米剩二十二毫米，依兩端等露規定平分，所以每端十一毫米。若兩長度量測基準不同或有端蓋，應先改用同一基準再算，本題未設定額外構件量。",
+    "optionExplanations": [
+      "把兩端合計量當作每端量",
+      "兩端合計二十四毫米超出餘量",
+      "不符合二十二毫米平分的結果",
+      "正確：先求餘量，再依中心對位均分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel GLSR 背托型材",
+        "url": "https://www.vkf-renzel.com/backing-profile-glsr-20-0134-11.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4521",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4521,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：摳邊可用性",
+    "question": "TE + DBD 雙槽牌面外側有掀開用摳邊，包裝件已裝上，但端部飾條壓住整個摳邊。應如何驗收？",
+    "options": [
+      "以摳邊被遮住為合格，因牌面更完整",
+      "把摳邊切除，之後換卡時直接拆整個層架",
+      "保留摳邊可觸及，試換紙卡而不拆裝型材",
+      "滿貼透明保護膜跨過摳邊，使其永遠不可翻開"
+    ],
+    "answer": 2,
+    "solution": "原廠列明握持邊用以方便更換標籤，其功能須在完成收口後仍存在。若飾條或保護材料擋住它，應把通過狀態改為可觸及、可開並能完成換卡，不能只憑器件本身有這段造型就判為可維護，也不宜以拆除固定家具替代原本簡單的取換。",
+    "explanation": "原廠列明握持邊用以方便更換標籤，其功能須在完成收口後仍存在。若飾條或保護材料擋住它，應把通過狀態改為可觸及、可開並能完成換卡，不能只憑器件本身有這段造型就判為可維護，也不宜以拆除固定家具替代原本簡單的取換。",
+    "optionExplanations": [
+      "外觀連續不是可換卡的證據",
+      "拆層架超出常態換標籤作業",
+      "正確：同時查可及性與更換動作",
+      "永久封住與握持用途相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "VKF Renzel TE 39 + DBD 39 雙槽條",
+        "url": "https://www.vkf-renzel.com/te-39-dbd-39-shelf-edge-strips-6348.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4522",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4522,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：轉角局部對接",
+    "question": "左右兩段貨架在外角形成轉折，清冊擬用連續剛性條材沿兩段各自 500 mm 的直線一體供貨。舊樣標價面已確認不能彎。哪種施工釐清較恰當？",
+    "options": [
+      "改用同卡高產品即可推定可在角部自由扭折",
+      "把兩段直線及角部節點分別放樣，再依可用接頭或分段確定",
+      "直接加總為 1000 mm 一支裝妥，即使產品不能彎",
+      "只補標水平總長，不用確認角部轉向與槽口"
+    ],
+    "answer": 1,
+    "solution": "長度合計只有用料估算意義，不能證明一支不彎的條材可跨兩個不共線的貼合面。角部另外涉及牌面方向及槽口是否能正常操作。宜按兩段真實直線和轉折位置先畫樣板，按已批准的接頭或分段方式出料，不可利用外形長度取代角部構造。",
+    "explanation": "長度合計只有用料估算意義，不能證明一支不彎的條材可跨兩個不共線的貼合面。角部另外涉及牌面方向及槽口是否能正常操作。宜按兩段真實直線和轉折位置先畫樣板，按已批准的接頭或分段方式出料，不可利用外形長度取代角部構造。",
+    "optionExplanations": [
+      "相同卡高不能證明彎折能力",
+      "正確：直接處理不共線與角部操作的兩項限制",
+      "單一總長沒有讓剛性件改方向",
+      "總長資料不足以說明局部轉角裝配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display DBR 英國型錄",
+        "url": "https://www.hl-display.com/uk/catalogue/price-communication/datastrips-for-paper-labels/dbr/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-4523",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 4523,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "層板標價條：不覆蓋維護標記",
+    "question": "新型材按紙卡高度和架體接口試裝都符合，但落位遮住原架體的專案資產碼；後續巡檢須可讀原碼，不得改動舊層板。怎麼完成樣板驗收？",
+    "options": [
+      "將舊資產碼內容抄到不共用的臨時紙卡即可宣告保留原碼",
+      "把標價與舊資產碼的可讀區分開，重新核定條材位置或分段",
+      "標價條尺寸合格即可覆蓋舊碼，不須記錄",
+      "用新增價格籤的商品代碼取代資產碼"
+    ],
+    "answer": 1,
+    "solution": "紙卡能插入、條材能裝上只完成部件相容性，與留在舊板的維護識別仍需另外協調。在題目不准改動層板且要直接讀原碼的前提下，應調整新裝飾條的落點或分段並做一次成品可讀驗證，不可因兩件資訊都叫標籤就認定可以替換。",
+    "explanation": "紙卡能插入、條材能裝上只完成部件相容性，與留在舊板的維護識別仍需另外協調。在題目不准改動層板且要直接讀原碼的前提下，應調整新裝飾條的落點或分段並做一次成品可讀驗證，不可因兩件資訊都叫標籤就認定可以替換。",
+    "optionExplanations": [
+      "抄錄無法等同保留原碼可讀",
+      "正確：保留兩類資訊所需的可讀位置",
+      "已裝合格不會免除維護需求",
+      "商品和設施的識別碼不是同一資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "HL Display SU Slimline Ultra",
+        "url": "https://www.hl-display.com/catalogue/price-communication/datastrips-for-paper-labels/su/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3456",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3456,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/能量路徑",
+    "question": "兩片不透光屋面樣品在同樣日照下具有相同的純太陽反射率，其中一片會向室外發出受日照激發的螢光。在沒有其他光學輸出時，為何它的日照致熱量較小？",
+    "options": [
+      "屋板內部不再發生熱傳導",
+      "室外空氣把入射光全數轉為顯熱",
+      "部分吸收的光能以螢光逸出",
+      "螢光發生前所有光能都已反射"
+    ],
+    "answer": 2,
+    "solution": "純反射和螢光是兩條不同的能量路徑。純反射使部分輻射不被吸收；螢光則讓已吸收的部分能量以光重新離開樣品。因此，在相同日照且無透射時，有螢光逸出的樣品留作日照致熱的份額比只看純反射推估的更小，並非材料不再傳熱。",
+    "explanation": "純反射和螢光是兩條不同的能量路徑。純反射使部分輻射不被吸收；螢光則讓已吸收的部分能量以光重新離開樣品。因此，在相同日照且無透射時，有螢光逸出的樣品留作日照致熱的份額比只看純反射推估的更小，並非材料不再傳熱。",
+    "optionExplanations": [
+      "屋面仍依其構造進行熱傳導。",
+      "空氣顯熱不是所比較的光學能量路徑。",
+      "正確：區分被反射與吸收後重新逸出的光能。",
+      "有螢光正表示有部分入射光被吸收。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3457",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3457,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/總拒熱份額",
+    "question": "以同一入射能量為基準，某試片純太陽反射率為 0.46，另有 0.12 以螢光向外逸出。其有效太陽反射率為何？",
+    "options": [
+      "0.88",
+      "0.34",
+      "0.58",
+      "0.46"
+    ],
+    "answer": 2,
+    "solution": "以入射日照當分母，有效太陽反射率是純反射份額和向外逸出的螢光份額相加。本題兩者都是無因次比例且基準一致，相加後為零點五八。此數值代表未留作日照致熱的入射份額，不是屋面熱紅外放射率，也不是吸收後逸出效率。",
+    "explanation": "以入射日照當分母，有效太陽反射率是純反射份額和向外逸出的螢光份額相加。本題兩者都是無因次比例且基準一致，相加後為零點五八。此數值代表未留作日照致熱的入射份額，不是屋面熱紅外放射率，也不是吸收後逸出效率。",
+    "optionExplanations": [
+      "這是用一減去螢光份額。",
+      "這是兩個拒熱份額相減。",
+      "正確：反射與逸出螢光合計為此值。",
+      "只計入了純反射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3458",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3458,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/螢光通量",
+    "question": "日照為 900 W/m²，試片有效太陽反射率 0.73、純太陽反射率 0.55。兩者採同一試驗光譜及入射基準，試片向外逸出的螢光功率面密度為何？",
+    "options": [
+      "657 W/m²",
+      "495 W/m²",
+      "243 W/m²",
+      "162 W/m²"
+    ],
+    "answer": 3,
+    "solution": "有效太陽反射率與純太陽反射率的差值零點一八，是逸出螢光占全部入射太陽功率的比例。乘以每平方公尺九百瓦，得到每平方公尺一百六十二瓦。若將有效太陽反射率整體乘日照，則把純反射的貢獻也算入，不能單獨代表螢光。",
+    "explanation": "有效太陽反射率與純太陽反射率的差值零點一八，是逸出螢光占全部入射太陽功率的比例。乘以每平方公尺九百瓦，得到每平方公尺一百六十二瓦。若將有效太陽反射率整體乘日照，則把純反射的貢獻也算入，不能單獨代表螢光。",
+    "optionExplanations": [
+      "是純反射與螢光的合計。",
+      "是純反射功率。",
+      "是日照有效致熱功率，並非螢光。",
+      "正確：用兩反射指標之差乘入射功率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3459",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3459,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/吸收基準",
+    "question": "一塊不透光樣品反射了入射日照的 40%，剩餘才被吸收；被吸收的太陽能中有 20% 以螢光逸出。有效太陽反射率為何？",
+    "options": [
+      "0.80",
+      "0.48",
+      "0.52",
+      "0.60"
+    ],
+    "answer": 2,
+    "solution": "吸收份額是全部入射能量的六成，題示螢光率兩成的分母是吸收能量，所以向外逸出螢光占入射量的百分之十二。把百分之十二加回百分之四十純反射才得百分之五十二。不能直接把兩種具有不同分母的百分比相加。",
+    "explanation": "吸收份額是全部入射能量的六成，題示螢光率兩成的分母是吸收能量，所以向外逸出螢光占入射量的百分之十二。把百分之十二加回百分之四十純反射才得百分之五十二。不能直接把兩種具有不同分母的百分比相加。",
+    "optionExplanations": [
+      "這是吸收能量中未以螢光逸出的比例。",
+      "這是最後留下來的致熱份額。",
+      "正確：先統一分母再相加。",
+      "直接加總混用了分母。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3460",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3460,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/反射量測",
+    "question": "屋面試片的光譜報告刻意只納入入射波長處的反射訊號，並已排除其他波段的螢光。審閱日照致熱性能時，這份報告欠缺哪項資訊？",
+    "options": [
+      "室內照度均勻度指標",
+      "純反射光對入射光的比值",
+      "螢光逸出的能量貢獻",
+      "屋面排水坡度對頻譜的修正"
+    ],
+    "answer": 2,
+    "solution": "報告所描述的量測得到的是純反射資訊。螢光會在不同波長出現，若量測刻意將這一訊號排除，就不能把所得純太陽反射率當成已納入螢光的有效太陽反射率。要比較受照升溫，需另量螢光或以具可比邊界的熱試驗估計。",
+    "explanation": "報告所描述的量測得到的是純反射資訊。螢光會在不同波長出現，若量測刻意將這一訊號排除，就不能把所得純太陽反射率當成已納入螢光的有效太陽反射率。要比較受照升溫，需另量螢光或以具可比邊界的熱試驗估計。",
+    "optionExplanations": [
+      "照度均勻度不能補回能量通道。",
+      "純反射正是這份報告已有的資訊。",
+      "正確：有波長轉換的逸出功率被報告排除。",
+      "排水坡度不等於缺掉的能量通道。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3461",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3461,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/光譜依賴",
+    "question": "同一屋面材料在實驗光源下有顯著光致螢光。若換成入射總功率相同但缺少它主要激發波段的光源，何者合理？",
+    "options": [
+      "螢光量一定相同",
+      "螢光量可能降低",
+      "螢光量等同純反射光",
+      "螢光量只取決於導熱"
+    ],
+    "answer": 1,
+    "solution": "兩個光源的總輻照度一樣，不代表功率分配在相同波段。顏料必須吸收能激發它的光才能產生螢光；若減少那些波段，螢光通量有可能降低。因此試驗報告宜說明光譜條件，不能僅靠總輻照度就外推材料在其他光源的表現。",
+    "explanation": "兩個光源的總輻照度一樣，不代表功率分配在相同波段。顏料必須吸收能激發它的光才能產生螢光；若減少那些波段，螢光通量有可能降低。因此試驗報告宜說明光譜條件，不能僅靠總輻照度就外推材料在其他光源的表現。",
+    "optionExplanations": [
+      "相同總量不保證相同激發。",
+      "正確：發光受激發波段的可用能量影響。",
+      "受激光和純反射機制不同。",
+      "導熱不決定光譜激發是否發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3462",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3462,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/可見色判讀",
+    "question": "設計師只拿到兩款磚紅屋面色板，兩者在室內看起來幾乎同色。若想判斷哪款在日照下留下較少太陽增熱，哪項資料最直接？",
+    "options": [
+      "同一手機拍照所得的紅色色票值",
+      "兩樣品的有效太陽反射率及試驗條件",
+      "試片在可見波段之一點的透光率",
+      "出廠紙箱的色號與表面色差限值"
+    ],
+    "answer": 1,
+    "solution": "室內所見顏色反映可見光的特定條件，不足以描述整個日照光譜，亦不能排除近紅外反射或受光螢光的差異。可比條件下的有效太陽反射率同時計入反射及螢光逸出，才能直接比較入射日照留下的熱份額。",
+    "explanation": "室內所見顏色反映可見光的特定條件，不足以描述整個日照光譜，亦不能排除近紅外反射或受光螢光的差異。可比條件下的有效太陽反射率同時計入反射及螢光逸出，才能直接比較入射日照留下的熱份額。",
+    "optionExplanations": [
+      "手機顏色不能計入完整光能。",
+      "正確：是在可比日照下比較拒熱份額所需的數據。",
+      "單一可見波長不足，且題目不是比較透光。",
+      "色差限值只管控視覺外觀。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3463",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3463,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/發射機制",
+    "question": "材料表列出屋面塗層在日照激發下的螢光峰與熱紅外放射率。兩欄為何不應合併成一個同義指標？",
+    "options": [
+      "螢光與熱放射同屬熱傳導",
+      "在日照下表面不發出熱紅外",
+      "兩欄都只描述材料可見顏色",
+      "發光取決於激發，熱放射與表面溫度相關"
+    ],
+    "answer": 3,
+    "solution": "螢光的能量來自照射並被吸收的光，放出的光譜也跟材料的發光特性有關。熱紅外放射則是物體在其溫度下的熱輻射，受熱放射率調節，沒有日照仍可發生。兩欄有不同的物理意義，在屋面能量平衡各自有角色。",
+    "explanation": "螢光的能量來自照射並被吸收的光，放出的光譜也跟材料的發光特性有關。熱紅外放射則是物體在其溫度下的熱輻射，受熱放射率調節，沒有日照仍可發生。兩欄有不同的物理意義，在屋面能量平衡各自有角色。",
+    "optionExplanations": [
+      "兩者都是輻射現象而非固體傳導。",
+      "受日照試片也能持續熱放射。",
+      "熱紅外不由可見色單獨決定。",
+      "正確：對應不同出射機制，不能互相替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3464",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3464,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/致熱上限反推",
+    "question": "一塊不透光屋面試片的純太陽反射率為 0.55。測試輻照度 800 W/m²，要求試片留下的太陽熱最多為 240 W/m²。向外螢光至少要占入射日照的多少？",
+    "options": [
+      "0.25",
+      "0.30",
+      "0.70",
+      "0.15"
+    ],
+    "answer": 3,
+    "solution": "上限每平方公尺二百四十瓦相當於入射八百瓦的百分之三十，故純反射與螢光合計至少要排出入射功率的百分之七十。再扣純反射原有的百分之五十五，得到螢光逸出至少須占入射功率的百分之十五。",
+    "explanation": "上限每平方公尺二百四十瓦相當於入射八百瓦的百分之三十，故純反射與螢光合計至少要排出入射功率的百分之七十。再扣純反射原有的百分之五十五，得到螢光逸出至少須占入射功率的百分之十五。",
+    "optionExplanations": [
+      "不符合兩項份額的差。",
+      "這是淨留熱份額上限。",
+      "這是反射和螢光合計下限。",
+      "正確：是總拒熱目標扣除已知純反射的差額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3465",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3465,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/溫升實驗可比性",
+    "question": "兩樣品同時曝曬，其中一片後方靠著會把熱帶走的金屬架，另一片隔熱良好。低溫一片可否據此判為螢光較強？",
+    "options": [
+      "不能，但改用紙本色票便可代替",
+      "不能，背面熱交換條件不同",
+      "可以，金屬架會消除長波熱交換",
+      "可以，同時曝曬即可排除一切誤差"
+    ],
+    "answer": 1,
+    "solution": "受照表面溫度同時反映日照能量與各條熱流路徑。金屬架導走的熱可能讓表面較冷，即便沒有較強螢光；同時曝曬只能控制部分外部條件。要用溫升推估有效太陽反射率，需要控制或校正裝設方式、熱交換和對照試片性質。",
+    "explanation": "受照表面溫度同時反映日照能量與各條熱流路徑。金屬架導走的熱可能讓表面較冷，即便沒有較強螢光；同時曝曬只能控制部分外部條件。要用溫升推估有效太陽反射率，需要控制或校正裝設方式、熱交換和對照試片性質。",
+    "optionExplanations": [
+      "色票不能量化任何相關的熱通量。",
+      "正確：背面導熱是影響溫升的另一個變因。",
+      "金屬支承不能讓長波交換消失。",
+      "同時曝曬不能消除架面導熱差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3466",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3466,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/光量子與能量",
+    "question": "假設單一激發光子波長 500 nm，一個成功逸出的螢光光子波長 700 nm。比較每顆光子的能量，出射約為激發光子的多少？",
+    "options": [
+      "50.0%",
+      "100.0%",
+      "140.0%",
+      "71.4%"
+    ],
+    "answer": 3,
+    "solution": "單顆光子能量與波長成反比，出射與激發的能量比是激發波長除以出射波長，即五百除以七百，約為百分之七十一點四。因此即使在這個簡化例中每顆吸收光子都對應一顆逸出光子，能量比仍不必與光子數效率相同。",
+    "explanation": "單顆光子能量與波長成反比，出射與激發的能量比是激發波長除以出射波長，即五百除以七百，約為百分之七十一點四。因此即使在這個簡化例中每顆吸收光子都對應一顆逸出光子，能量比仍不必與光子數效率相同。",
+    "optionExplanations": [
+      "不是這組波長的反比。",
+      "一對一光子數不意味能量相等。",
+      "直接用出射波長除以入射波長方向顛倒。",
+      "正確：用較短的激發波長除以較長的出射波長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3467",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3467,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/量子效率試算",
+    "question": "對理想化試片假設只吸收 540 nm 光子；每吸收 100 顆，逸出 75 顆 720 nm 螢光光子。螢光逸出能量約占被吸收能量多少？",
+    "options": [
+      "56.25%",
+      "100.00%",
+      "25.00%",
+      "75.00%"
+    ],
+    "answer": 0,
+    "solution": "先由逸出與吸收光子數求出零點七五，再用兩波長換算每一顆出射光子所帶能量比，即五百四十除以七百二十，也等於零點七五。兩倍率相乘得百分之五十六點二五。此處是以吸收能量為分母，不是有效太陽反射率。",
+    "explanation": "先由逸出與吸收光子數求出零點七五，再用兩波長換算每一顆出射光子所帶能量比，即五百四十除以七百二十，也等於零點七五。兩倍率相乘得百分之五十六點二五。此處是以吸收能量為分母，不是有效太陽反射率。",
+    "optionExplanations": [
+      "正確：同時計入光子數與單顆能量。",
+      "不符合題示光子數及波長。",
+      "是未對應逸出光子的數量份額。",
+      "漏算出射較長波長造成的光子能量差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3468",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3468,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/不透光假設",
+    "question": "將原先針對不透光屋面試片的受照能量式搬到半透明構件。若公式只扣除反射及外逸螢光，還須另列哪一項才不會把穿過樣品的入射太陽光算成試片熱？",
+    "options": [
+      "試片上方風速的平均值",
+      "透過試片的太陽光功率",
+      "環境相對濕度的百分比",
+      "試片面向室內的色溫"
+    ],
+    "answer": 1,
+    "solution": "對不透光試片，純反射與螢光之外的入射太陽份額可按題設歸入致熱。半透明試片另有太陽光穿透構件的路徑，必須把透射單列；它可能在下方空間造成增熱，但不是在此試片內被吸收的功率，兩個觀察範圍不能混算。",
+    "explanation": "對不透光試片，純反射與螢光之外的入射太陽份額可按題設歸入致熱。半透明試片另有太陽光穿透構件的路徑，必須把透射單列；它可能在下方空間造成增熱，但不是在此試片內被吸收的功率，兩個觀察範圍不能混算。",
+    "optionExplanations": [
+      "風速影響對流，而非此處遺漏的光能透射。",
+      "正確：另列透射可閉合光學能量收支。",
+      "相對濕度未表示日照穿透功率。",
+      "色溫無法量化穿過試片的能量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3469",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3469,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/底材與發光驗證",
+    "question": "一種試片是在白色底材上覆透明螢光面層，採購案想改成深色底材且沿用原報告。同樣面層厚度時，何種處理最合理？",
+    "options": [
+      "對擬採底材與面層組合重新量測",
+      "直接沿用複合試片的數值",
+      "只求深色底材的可見光明度",
+      "把面層與底材的反射率直接相加"
+    ],
+    "answer": 0,
+    "solution": "底材會影響穿過面層的激發光與向底面發出的螢光能否再向外出射，也會影響整體反射。改變底材並不是只改一個與光能無關的構件，應測實際組合，才能確認原報告的有效太陽反射率是否仍適用。",
+    "explanation": "底材會影響穿過面層的激發光與向底面發出的螢光能否再向外出射，也會影響整體反射。改變底材並不是只改一個與光能無關的構件，應測實際組合，才能確認原報告的有效太陽反射率是否仍適用。",
+    "optionExplanations": [
+      "正確：確認改後整套構造的光學輸出。",
+      "原數值屬於被測的層材組合。",
+      "單點可見光觀察不能表徵複合能量收支。",
+      "多層有吸收與往返輸送，不能以簡單相加代替。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3470",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3470,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/歸零條件",
+    "question": "建物夜間沒有能激發試片的任何入射光，且沒有可以察覺的餘輝。夜間屋面熱平衡應如何處理白天的日照螢光項？",
+    "options": [
+      "把白天峰值當固定夜間冷量",
+      "去除所有向天空輻射項",
+      "以室內設定溫度直接換算螢光",
+      "夜間不計日照激發螢光，仍保留長波項"
+    ],
+    "answer": 3,
+    "solution": "本題已排除夜間激發光及餘輝，因此白天由太陽能驅動的螢光不能直接搬進夜間平衡。然而材料仍會以其夜間表面溫度與放射率向外進行長波熱輻射，跟是否產生螢光是兩回事，不可一併刪除。",
+    "explanation": "本題已排除夜間激發光及餘輝，因此白天由太陽能驅動的螢光不能直接搬進夜間平衡。然而材料仍會以其夜間表面溫度與放射率向外進行長波熱輻射，跟是否產生螢光是兩回事，不可一併刪除。",
+    "optionExplanations": [
+      "夜間沒有題設所需的光能輸入。",
+      "夜間長波交換仍可能存在。",
+      "室內溫度不構成螢光激發功率。",
+      "正確：日照螢光與熱放射應分列。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3471",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3471,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/出射方向與收光",
+    "question": "一片試片正上方的窄角度感測器顯示螢光峰值很強。另一片的螢光峰值略低，但出射角分布未知。能否只靠這兩條光譜比較全部逸出螢光功率？",
+    "options": [
+      "可把正上方峰值直接乘受照面積",
+      "可將最高的峰值乘相同的光速",
+      "不能，還需整體出射角與波段能量",
+      "不能，須將純反射一律加倍"
+    ],
+    "answer": 2,
+    "solution": "單一方向的光譜只反映感測器視野內的訊號；要比較離開表面的總光功率，尚須掌握出射角分布及輻射波段的能量，或用能蒐集適當角度範圍且經校準的量測方法。單一峰值既不等於全波段，也不等於所有出射方向的合計。",
+    "explanation": "單一方向的光譜只反映感測器視野內的訊號；要比較離開表面的總光功率，尚須掌握出射角分布及輻射波段的能量，或用能蒐集適當角度範圍且經校準的量測方法。單一峰值既不等於全波段，也不等於所有出射方向的合計。",
+    "optionExplanations": [
+      "只乘面積仍未補入角度和波長範圍。",
+      "光速無法將未量到的方向與波段補回。",
+      "正確：指出單方向單峰與總出射功率的差異。",
+      "純反射倍增不是角度或光譜校正。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3472",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3472,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/純反射與有效排序",
+    "question": "甲屋面純反射率 0.62，沒有螢光；乙屋面純反射率 0.57，向外螢光占入射日照 0.09。兩者皆不透光且以同樣日照比較，何者正確？",
+    "options": [
+      "甲日照致熱份額較低",
+      "乙日照致熱份額較低",
+      "兩者日照致熱份額相等",
+      "無法由份額比較日照致熱"
+    ],
+    "answer": 1,
+    "solution": "甲的有效太陽反射率等於純反射率零點六二，乙則把零點五七加零點零九，成為零點六六。因此同日照下乙留作致熱的比例小四個百分點。可比較的是題設的太陽致熱量，若要比較實際溫度還需查各自熱交換條件。",
+    "explanation": "甲的有效太陽反射率等於純反射率零點六二，乙則把零點五七加零點零九，成為零點六六。因此同日照下乙留作致熱的比例小四個百分點。可比較的是題設的太陽致熱量，若要比較實際溫度還需查各自熱交換條件。",
+    "optionExplanations": [
+      "這只看純反射而漏算乙的螢光。",
+      "正確：有效太陽反射率較高，致熱份額較小。",
+      "兩者有效拒熱比例差零點零四。",
+      "題設已給足比較光學份額所需資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3473",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3473,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/性能驗證邊界",
+    "question": "原型的初始有效太陽反射率達設計目標。若設計書希望支持使用後仍有效，哪項補充最直接？",
+    "options": [
+      "核對相同屋面系統曝曬後的有效反射率",
+      "只確認屋面防水保固年限",
+      "把初始反射率當作使用期不變的常數",
+      "比較新樣品的幾張室內照片"
+    ],
+    "answer": 0,
+    "solution": "螢光屋面初始值僅代表送測狀態。使用中積灰或材料風化可影響激發、反射和逸出光路，原型的初始讀值不能替代使用後的證據。應對同樣的系統考察曝曬後性能，並交代試件及量測條件是否可比。",
+    "explanation": "螢光屋面初始值僅代表送測狀態。使用中積灰或材料風化可影響激發、反射和逸出光路，原型的初始讀值不能替代使用後的證據。應對同樣的系統考察曝曬後性能，並交代試件及量測條件是否可比。",
+    "optionExplanations": [
+      "正確：以相同指標檢測更接近使用後的狀態。",
+      "防水保固未承諾光學維持。",
+      "假定不變不是耐久性證據。",
+      "室內照片不能量化日照拒熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "實務",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3474",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3474,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/由試片到空調",
+    "question": "室外配對曝曬結果顯示，螢光塗層使試片白天較涼。若要估算套用到既有建物的年度空調節電量，還需要什麼？",
+    "options": [
+      "屋面構造、在地天氣及空調負荷模型",
+      "將最大試片降溫直接當成節電百分比",
+      "只把試片面積放大成屋頂面積",
+      "以屋面使用年限直接折算節電"
+    ],
+    "answer": 0,
+    "solution": "配對測試只支持給定條件下試片的表面溫度表現。建物年度用電還取決於屋面傳熱、天氣、室內設定、運轉時間及系統效率。應把適用構造與氣候條件帶入熱負荷及設備模型，或以建物層級量測驗證預估。",
+    "explanation": "配對測試只支持給定條件下試片的表面溫度表現。建物年度用電還取決於屋面傳熱、天氣、室內設定、運轉時間及系統效率。應把適用構造與氣候條件帶入熱負荷及設備模型，或以建物層級量測驗證預估。",
+    "optionExplanations": [
+      "正確：補足由表面熱平衡到設備耗電的推估條件。",
+      "表溫是溫差，不是使用電力比例。",
+      "放大面積仍未建立屋面至空調的熱流。",
+      "年限不能給出耗電變化。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-3475",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 3475,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "螢光冷屋面/術語與量測界面",
+    "question": "某塗料資料已列出按日照熱平衡換算的有效太陽反射率。評估者輸入這個值後，還在同一日照收支另扣螢光功率。此作法錯在哪裡？",
+    "options": [
+      "把逸出螢光的效益計入兩次",
+      "未把螢光當成額外入射光",
+      "把日照當成夜間輻射使用",
+      "忘記把純反射功率當作透射"
+    ],
+    "answer": 0,
+    "solution": "有效太陽反射率已依定義包含純反射與螢光兩個向外項。若建模已用它扣掉全部光學拒熱，就不應再扣同一次量測所對應的螢光。另一種一致的處理是使用純反射率，再另外建模螢光逸出，兩套表達只能擇一。",
+    "explanation": "有效太陽反射率已依定義包含純反射與螢光兩個向外項。若建模已用它扣掉全部光學拒熱，就不應再扣同一次量測所對應的螢光。另一種一致的處理是使用純反射率，再另外建模螢光逸出，兩套表達只能擇一。",
+    "optionExplanations": [
+      "正確：兩項都扣除同一筆螢光能量。",
+      "向外逸出的螢光不是新增入射。",
+      "問題發生在白天的能量重複扣除。",
+      "反射和穿過構件的透射不是同一件事。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Berdahl 等（2016），日照下螢光冷卻試驗：紅寶石案例，原始論文 §§1–2、4–6、8",
+        "url": "https://www.osti.gov/servlets/purl/1398444#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4414",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4414,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜主管機關與管理機關",
+    "question": "臺中市某機關經管一處公有宿舍。依宿舍管理要點，哪一項能正確區分要點主管機關與該棟宿舍管理機關？",
+    "options": [
+      "原建築設計機關為主管機關，實際入住人為管理機關",
+      "每處宿舍經管機關自己就是主管機關，秘書處不擔任該角色",
+      "臺中市政府都發局為主管機關，駐地區公所為管理機關",
+      "臺中市政府秘書處為主管機關，經管該宿舍的機關為管理機關"
+    ],
+    "answer": 3,
+    "solution": "第二點的主管機關是臺中市政府秘書處；各該經管公有宿舍的市府機關則負責個別宿舍管理。考題應先辨別制度主管與日常管理兩種身分，宿舍的所在地、原設計監造機關或借用人身分皆不足以取代這項分工。",
+    "explanation": "第二點的主管機關是臺中市政府秘書處；各該經管公有宿舍的市府機關則負責個別宿舍管理。考題應先辨別制度主管與日常管理兩種身分，宿舍的所在地、原設計監造機關或借用人身分皆不足以取代這項分工。",
+    "optionExplanations": [
+      "設計工作與入住行為不會取得制度主管或經管身分。",
+      "混同制度主管和各宿舍的管理機關。",
+      "都市發展與行政區位置不是本要點的指定分工。",
+      "正確：指定主管及單棟經管角色均符合要點第二點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 2 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4415",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4415,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜借入機關判定",
+    "question": "臺中市甲機關有宿舍需求但其自有宿舍已無法調配，向乙管理機關取得一戶借用；乙仍是原管理機關。依要點第三點，下列何者為借入機關？",
+    "options": [
+      "入住的甲機關人員",
+      "甲機關",
+      "主管機關秘書處",
+      "乙機關"
+    ],
+    "answer": 1,
+    "solution": "要點第三點所稱借入機關，是宿舍有需求、不能由自己調配，因而向另一管理機關借用宿舍的機關。題設中甲是提出跨機關借用的一方，乙為房舍原管理機關，個人雖可能入住，但不是此一機關間關係中的借入機關。",
+    "explanation": "要點第三點所稱借入機關，是宿舍有需求、不能由自己調配，因而向另一管理機關借用宿舍的機關。題設中甲是提出跨機關借用的一方，乙為房舍原管理機關，個人雖可能入住，但不是此一機關間關係中的借入機關。",
+    "optionExplanations": [
+      "自然人借用與機關間借入是不同角色。",
+      "正確：甲有需求且不能自行調配，向乙借用。",
+      "秘書處作制度主管不等於本案借用方。",
+      "乙是被借用的宿舍原管理機關。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 3 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4416",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4416,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜非編制人員與單身宿舍",
+    "question": "臺中市某機關為業務需要進用一位非編制內人員，其因服務偏遠地區且非留住任所宿舍無法執行職務，亦無家人隨居。依要點第四點所列種類，哪類宿舍納入該員這種身分與情境？",
+    "options": [
+      "供編制內隨任家屬人員的職務宿舍",
+      "單身宿舍",
+      "任本職期間供一級機關首長的首長宿舍",
+      "按舊制依法暫時續住的眷屬宿舍"
+    ],
+    "answer": 1,
+    "solution": "單身宿舍定義並未把所有非編制內人員排除，因國家政策或業務需要進用者在符合留住執行職務之情形時，也屬條文明列對象。職務宿舍另限編制內且有條文所指家人隨居，不能把兩種配住制度混作一般租屋。",
+    "explanation": "單身宿舍定義並未把所有非編制內人員排除，因國家政策或業務需要進用者在符合留住執行職務之情形時，也屬條文明列對象。職務宿舍另限編制內且有條文所指家人隨居，不能把兩種配住制度混作一般租屋。",
+    "optionExplanations": [
+      "職務宿舍的編制及隨居條件不同。",
+      "正確：身分及因勤務須留宿的事實符合第四點第二款。",
+      "題設未任市府所定首長職務。",
+      "不是事務管理規則修正前既有續住制度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4417",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4417,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜職務宿舍父母隨居",
+    "question": "臺中市編制內人員因輪調赴外地任職，父親將隨同居住於任所，並已符合題設其他職務宿舍申請條件。依第四點，何者正確？",
+    "options": [
+      "父母隨居可納入職務宿舍定義",
+      "父母隨居只屬單身宿舍的分類情形",
+      "須另有配偶同行，父母不能單獨符合隨居類型",
+      "父母同行直接適用舊制眷屬宿舍，不適用職務宿舍"
+    ],
+    "answer": 0,
+    "solution": "第四點第三款不只列配偶及未成年子女，父母也列於職務宿舍容許隨居任所的家人範圍。題設人員為編制內、因職期輪調且另有父親隨居，就本點分類不因未帶配偶而排除；這跟事務管理規則修正前的眷屬宿舍不同。",
+    "explanation": "第四點第三款不只列配偶及未成年子女，父母也列於職務宿舍容許隨居任所的家人範圍。題設人員為編制內、因職期輪調且另有父親隨居，就本點分類不因未帶配偶而排除；這跟事務管理規則修正前的眷屬宿舍不同。",
+    "optionExplanations": [
+      "正確：父母是職務宿舍隨居名單所列。",
+      "單身宿舍不以父母隨居作此分類。",
+      "列舉家人是替代情形，不要求同時有配偶。",
+      "眷屬宿舍是舊制存續類別，不由親屬同行自動產生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 4 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4418",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4418,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜機關租賃建置界線",
+    "question": "臺中市某機關想直接向私人承租兩戶，分別新作單身宿舍與職務宿舍。依宿舍管理要點第五點，何者正確？",
+    "options": [
+      "兩類均可租賃，只要核定設置用途",
+      "職務得承租，單身不得承租；兩類免主管機關審查",
+      "單身得承租，職務不得承租；兩類均自行核定",
+      "這兩類均不得以租賃房地方式建置；新設仍須送主管機關核定"
+    ],
+    "answer": 3,
+    "solution": "第五點一方面禁止機關以租賃房地建置單身或職務宿舍，另一方面又規定新設兩類應送主管機關核定。核定要求不是禁止事項的豁免；首長宿舍在其他點有特別規定，也不能把其例外套給這兩類宿舍。",
+    "explanation": "第五點一方面禁止機關以租賃房地建置單身或職務宿舍，另一方面又規定新設兩類應送主管機關核定。核定要求不是禁止事項的豁免；首長宿舍在其他點有特別規定，也不能把其例外套給這兩類宿舍。",
+    "optionExplanations": [
+      "主管核定不是解除租賃禁令的事由。",
+      "職務宿舍同樣不得承租建置，亦未免送核。",
+      "單身宿舍同樣不得承租建置，且應送核。",
+      "正確：同時反映禁止租賃建置及新設核定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 5 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4419",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4419,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜既有宿舍改類",
+    "question": "臺中市某管理機關整理既有宿舍房舍，想把部分原登為單身宿舍的房間改為職務宿舍。只就要點第六點對既有宿舍種類設定的變更，何者正確？",
+    "options": [
+      "以最後一次借用的家庭構成直接取代既有種類",
+      "依房屋實況判定，未經管理機關首長核定不得擅改",
+      "只要改寫門牌和財產卡，便已完成種類變更",
+      "由現任借用人集體同意即可重訂種類"
+    ],
+    "answer": 1,
+    "solution": "管理機關須依面積、質料、環境和設備等實況明確設定宿舍種類。既有設定要變更時，未經管理機關首長核定不得擅改，不能只靠帳冊、標示或入住者狀況自行改稱。本題問的是第六點的管理流程，不是第五點的新設核定。",
+    "explanation": "管理機關須依面積、質料、環境和設備等實況明確設定宿舍種類。既有設定要變更時，未經管理機關首長核定不得擅改，不能只靠帳冊、標示或入住者狀況自行改稱。本題問的是第六點的管理流程，不是第五點的新設核定。",
+    "optionExplanations": [
+      "實際借用情況本身不能使公有資產分類自動變更。",
+      "正確：既有種類須有實況基礎及管理機關首長核定。",
+      "文件標示修訂不能取代法定核定。",
+      "住戶不是有權核定宿舍類別的機關首長。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 6 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4420",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4420,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜首長宿舍調配次序",
+    "question": "臺中市新任一級機關首長有宿舍需求；該機關自有公有宿舍無法調配，但其他管理機關有可供借用的首長宿舍。依要點第七點，應優先考慮何種方式？",
+    "options": [
+      "改以租賃方式設置職務宿舍替代首長宿舍",
+      "向其他管理機關申請移撥或借用",
+      "先專案報准在外租屋，再確認公有宿舍供給",
+      "以首長的名義請其他住戶直接協議轉借"
+    ],
+    "answer": 1,
+    "solution": "要點第七點採公有資源優先：原機關先行調配所管公有宿舍，不能調配時可申請他機關移撥或借用。沒有前述可用宿舍才有專案報市府核准自行租賃的途徑；因此不能因自己庫存不足就跳過現成的跨機關房源。",
+    "explanation": "要點第七點採公有資源優先：原機關先行調配所管公有宿舍，不能調配時可申請他機關移撥或借用。沒有前述可用宿舍才有專案報市府核准自行租賃的途徑；因此不能因自己庫存不足就跳過現成的跨機關房源。",
+    "optionExplanations": [
+      "職務宿舍種類不同，且另受租賃建置禁止。",
+      "正確：本機關無房、其他機關可供是跨機關調配情形。",
+      "可用公有首長宿舍尚未排除，不能先走租賃例外。",
+      "應循機關間程序，不能由借用人私下轉借。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4421",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4421,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜雙機關借用公證",
+    "question": "臺中市甲機關向乙管理機關借用一戶首長宿舍，政府機關間即將簽借用契約。僅就第七點第三項這份機關間契約的公證費，由誰負擔？",
+    "options": [
+      "制度主管機關秘書處",
+      "作為原管理機關的乙機關",
+      "實際入住的首長本人",
+      "作為借入機關的甲機關"
+    ],
+    "answer": 3,
+    "solution": "第七點第三項處理的是借入機關與原管理機關間的首長宿舍借用契約，公證是必要程序，費用由借入機關負擔。這與首長自然人向管理機關訂立個人借用契約不是同一份契約，不能把不同關係的費用負擔混在一起。",
+    "explanation": "第七點第三項處理的是借入機關與原管理機關間的首長宿舍借用契約，公證是必要程序，費用由借入機關負擔。這與首長自然人向管理機關訂立個人借用契約不是同一份契約，不能把不同關係的費用負擔混在一起。",
+    "optionExplanations": [
+      "秘書處身為主管不代表負擔跨機關的公證費。",
+      "乙在這份機關間契約是出借方。",
+      "入住者非機關間借用契約的費用負擔方。",
+      "正確：機關間借用契約由借入機關負擔公證費。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4422",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4422,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜宿舍跨機關移撥",
+    "question": "臺中市兩個機關已連續辦理一戶宿舍的機關間借用恰滿三年，並擬研議改成移撥。依要點第七點末項，何者正確？",
+    "options": [
+      "借用一律不得改為移撥，只能逐年延長借用",
+      "恰滿三年即生移撥效力，無須另行辦理",
+      "期間已達門檻，得辦理移撥，但不會自動移撥",
+      "借用須超過三年才可移撥，恰滿三年仍不符"
+    ],
+    "answer": 2,
+    "solution": "第七點末項使用借用期間三年以上作為可辦理宿舍移撥的門檻，包含恰滿三年的情形。條文使用得辦理，表示具有移撥途徑但仍須辦理，不是借期屆滿即自動變更管理關係，也不是只能以原借用方式繼續。",
+    "explanation": "第七點末項使用借用期間三年以上作為可辦理宿舍移撥的門檻，包含恰滿三年的情形。條文使用得辦理，表示具有移撥途徑但仍須辦理，不是借期屆滿即自動變更管理關係，也不是只能以原借用方式繼續。",
+    "optionExplanations": [
+      "條文明設滿三年後得辦移撥的制度。",
+      "將可辦程序誤解為自動生效。",
+      "正確：三年以上包含三年，且規定是得辦理。",
+      "把以上誤讀成超過。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 7 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4423",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4423,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜首次裝潢限額",
+    "question": "臺中市新任首長首次借用宿舍，題設可認列計算面積 84 平方公尺。僅依宿舍管理要點第八點的每平方公尺上限，該案一次性裝潢費最多可編列多少？",
+    "options": [
+      "新臺幣 42 萬元",
+      "新臺幣 40 萬元",
+      "新臺幣 84 萬元",
+      "新臺幣 50 萬 4000 元"
+    ],
+    "answer": 0,
+    "solution": "第八點以新任職首長首次借用或租賃為前提，規定一次性裝潢費每平方公尺最高五千元。題示面積八十四平方公尺，乘以五千元等於四十二萬元；這是該項單價換算的理論上限，不代表預算會全額核定或其他費用也算入。",
+    "explanation": "第八點以新任職首長首次借用或租賃為前提，規定一次性裝潢費每平方公尺最高五千元。題示面積八十四平方公尺，乘以五千元等於四十二萬元；這是該項單價換算的理論上限，不代表預算會全額核定或其他費用也算入。",
+    "optionExplanations": [
+      "正確：八十四乘五千等於四十二萬元。",
+      "若四十萬元未超限，但不是題問的最高額。",
+      "相當用一萬元單價，為規定的兩倍。",
+      "用六千元單價計算，非條定上限。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4424",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4424,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜四年內重裝限制",
+    "question": "臺中市首長借用宿舍才使用兩年，現場僅有色調偏好差異而無重大性損壞。依要點第八點，下列對重新裝潢的判斷何者最精確？",
+    "options": [
+      "首長得以個人偏好為由免除四年內使用限制",
+      "使用四年內任何情況均絕對不得重新裝潢",
+      "使用四年內非重大性損壞，不宜重新裝潢",
+      "重新裝潢只須不超首次單價上限，不必看使用期間"
+    ],
+    "answer": 2,
+    "solution": "第八點把首次借用或租賃時的一次性裝潢費限額，與持續使用期間的重作判斷分開。對借用宿舍在四年內沒有重大性損壞者，法文字眼為不宜重新裝潢，不是無例外的禁令，也不會因符合首次單價就可略過判斷。",
+    "explanation": "第八點把首次借用或租賃時的一次性裝潢費限額，與持續使用期間的重作判斷分開。對借用宿舍在四年內沒有重大性損壞者，法文字眼為不宜重新裝潢，不是無例外的禁令，也不會因符合首次單價就可略過判斷。",
+    "optionExplanations": [
+      "使用者偏好不能等同重大性損壞。",
+      "錯把不宜且有條件的規定變成絕對禁止。",
+      "正確：期間與損壞條件皆吻合，且語氣為不宜。",
+      "首次單價機制不會替代重作條件。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4425",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4425,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜首長家具更新",
+    "question": "臺中市首長任內借用宿舍家具使用三年，檢查發現桌面損壞，但有修復可能。依要點第八點，能否以桌面有損壞為理由重新購置該桌？",
+    "options": [
+      "可以；四年內家具一旦損壞便不必先評估修復",
+      "可以；四年內家具與室內裝潢均依偏好決定",
+      "不可；四年內須損壞且不能修復才可重新購置",
+      "不可；四年內即使已不能修復仍禁止重新購置"
+    ],
+    "answer": 2,
+    "solution": "第八點把房屋裝潢與家具重購的限制分開，不得將家具修復判斷套成裝潢的重大性損壞。借用家具使用四年內，條文以損壞且不能修復作為重新購置的例外。案例雖有損壞但尚可修，不能僅以表面有損作為重購理由。",
+    "explanation": "第八點把房屋裝潢與家具重購的限制分開，不得將家具修復判斷套成裝潢的重大性損壞。借用家具使用四年內，條文以損壞且不能修復作為重新購置的例外。案例雖有損壞但尚可修，不能僅以表面有損作為重購理由。",
+    "optionExplanations": [
+      "僅有損壞不足，還須不能修復。",
+      "家具另有明文管理要求，不由偏好取代。",
+      "正確：三年且可修復，未達重購例外。",
+      "若確已不能修復，存在條文明示的例外。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4426",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4426,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜借用後次年預算",
+    "question": "臺中市甲機關由乙管理機關借入首長宿舍，借用在會計年度中生效且延續至次年度。只依第八點，次年度該宿舍建物修繕維護的預算應由誰編列？",
+    "options": [
+      "借入的甲機關",
+      "由入住首長個人",
+      "由秘書處統籌列支",
+      "仍由原管理乙機關"
+    ],
+    "answer": 0,
+    "solution": "第八點針對年度內移撥或借用有預算銜接規則，當年得循原管理機關已編預算；到了次年度則應由撥入或借入機關編列相關費用。此題的修繕維護屬第八點列舉範圍，又明示次年度，不能沿用當年度的預算作法。",
+    "explanation": "第八點針對年度內移撥或借用有預算銜接規則，當年得循原管理機關已編預算；到了次年度則應由撥入或借入機關編列相關費用。此題的修繕維護屬第八點列舉範圍，又明示次年度，不能沿用當年度的預算作法。",
+    "optionExplanations": [
+      "正確：甲是次年度須編列相關費用的借入機關。",
+      "建物修繕維護並非首長個人消耗費。",
+      "要點沒有改成主管機關一律統籌。",
+      "把當年度可採作法延伸到次年度。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 8 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4427",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4427,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜職務宿舍費用分層",
+    "question": "臺中市一戶職務宿舍同時有公共設施檢查支出及借用人房內正常用水電費，題設無特別法令另定。下列預算和支出分配何者正確？",
+    "options": [
+      "公共檢查由借用人負擔，水電由管理機關編預算",
+      "兩者都由管理機關編預算，借用人不必負擔",
+      "公共檢查由管理機關編預算，水電由借用人負擔",
+      "兩者都由借用人負擔，管理機關僅負責驗證收據"
+    ],
+    "answer": 2,
+    "solution": "第十點把單身及職務宿舍的資產性維護與經常使用費用分開。保險、公共設施檢查、建物修繕等由管理機關編列；無其他法令另定時，水電及瓦斯等經常性消耗由借用人自行負擔。是否由同一宿舍發生，不能取代按費用性質分類。",
+    "explanation": "第十點把單身及職務宿舍的資產性維護與經常使用費用分開。保險、公共設施檢查、建物修繕等由管理機關編列；無其他法令另定時，水電及瓦斯等經常性消耗由借用人自行負擔。是否由同一宿舍發生，不能取代按費用性質分類。",
+    "optionExplanations": [
+      "兩類費用責任恰好顛倒。",
+      "管理機關的資產管理預算不包括應自行負擔的消耗費。",
+      "正確：公共設施檢查及水電各適用不同的負擔方。",
+      "公共設施檢查不是借用人自行支付項目。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 10 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4428",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4428,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜住宿公約制定",
+    "question": "臺中市職務宿舍將由不同處室同仁共住，承辦人要先完成住宿公約。依要點第十一點，何者符合制定主體及所列公約內容？",
+    "options": [
+      "設計監造人訂定，內容僅需要施工保固條款",
+      "秘書處逐棟訂定，內容只處理房租及電話費",
+      "入住人自治會訂定，管理機關不得規範公物維護",
+      "管理機關訂定，納入維持公共秩序及愛護公有財產"
+    ],
+    "answer": 3,
+    "solution": "要點第十一點將單身及職務宿舍公約的制定責任交由管理機關，並列公共衛生、公共安全、公共秩序及公有財產愛護等基本事項。公約是共用空間的行政管理，不是住戶自行選擇採用的約定，也不同於原工程的契約或保固規定。",
+    "explanation": "要點第十一點將單身及職務宿舍公約的制定責任交由管理機關，並列公共衛生、公共安全、公共秩序及公有財產愛護等基本事項。公約是共用空間的行政管理，不是住戶自行選擇採用的約定，也不同於原工程的契約或保固規定。",
+    "optionExplanations": [
+      "施工保固和住宿公約用途、主體均不同。",
+      "主管機關不必按此條逐棟制定，費目也不是列舉重點。",
+      "入住人自治不能取代管理機關責任。",
+      "正確：法定主體及公約項目均符合第十一點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4429",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4429,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜公約勸導後處理",
+    "question": "臺中市公有職務宿舍借用人不遵守宿舍公約，管理機關已勸導但無效。依第十一點的公約違反程序，下一步何者適當？",
+    "options": [
+      "由同住者投票解除借用契約，日後仍可向原機關重借",
+      "只能通知借用人定期受訓，無權依本規定終止借用",
+      "簽請管理機關首長終止，且不得再向原管理機關借用",
+      "由管理員自行撤銷核定，不必報機關首長且須容許再借"
+    ],
+    "answer": 2,
+    "solution": "第十一點專門處理未遵守宿舍公約的情況，設有管理機關勸導及無效後簽請管理機關首長終止的次序。對該借用人，條文並限制其不得再向原管理機關申請；它未把作出終止的權限交由住戶或一般管理員。",
+    "explanation": "第十一點專門處理未遵守宿舍公約的情況，設有管理機關勸導及無效後簽請管理機關首長終止的次序。對該借用人，條文並限制其不得再向原管理機關申請；它未把作出終止的權限交由住戶或一般管理員。",
+    "optionExplanations": [
+      "住戶投票不是終止的法定程序。",
+      "勸導無效後明有終止借用契約之途徑。",
+      "正確：符合勸導無效後的簽請程序及再借限制。",
+      "要簽請機關首長，且有不得再向原機關申請的限制。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 11 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4430",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4430,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜必要家具配置",
+    "question": "臺中市某單身宿舍借用人要求管理機關依其喜好添購特定展示櫃，機關正在編造宿舍必備設備清單。依要點第十八點，下列何者正確？",
+    "options": [
+      "管理機關視經費配置基本生活必要設施，借用人不得指定添置",
+      "由管理機關統一添置全部借用人指定項目，不必區分是否必要",
+      "由借用人指定特定商品後，主管機關應依清單核定配備",
+      "由借用人逐項指定配置，管理機關仍應全額編列預算"
+    ],
+    "answer": 0,
+    "solution": "第十八點第一項以基本生活所需要的設備及家具為設置範圍，並由管理機關視經費狀況安排。借用人不得指定添置，個人想增加展示櫃不是法定的設備編列義務。這個問題發生在入住配置階段，與搬離後原借物資的點交不同。",
+    "explanation": "第十八點第一項以基本生活所需要的設備及家具為設置範圍，並由管理機關視經費狀況安排。借用人不得指定添置，個人想增加展示櫃不是法定的設備編列義務。這個問題發生在入住配置階段，與搬離後原借物資的點交不同。",
+    "optionExplanations": [
+      "正確：配置由管理機關依必要性及經費評估。",
+      "基本生活必要性仍是範圍限制。",
+      "法文不授權以借用人指定清單作為主管機關核定流程。",
+      "條文沒有借用人指定權或全額預算義務。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 18 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4431",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4431,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜同時送件抽籤與核定",
+    "question": "臺中市同一管理機關有一處單身宿舍空出，兩名資格相同的申請人於同一時間送件。依第十三點，哪個排序及決定方式正確？",
+    "options": [
+      "以抽籤決定順序，再簽報管理機關首長核定",
+      "按職等排序，再由借入機關通知原管理機關",
+      "按年資排序，再由庶務承辦人直接決定",
+      "按年度薪俸排序，再由宿舍住戶會議核定"
+    ],
+    "answer": 0,
+    "solution": "第十三點第一項第一款規定通常依申請單送件時間排序，遇同時送件則改以抽籤決定，並須簽報管理機關首長核定。抽籤用於解決排序同時，不是核定程序本身；年資及職等也不構成同時送件時順序的法定取代方式。",
+    "explanation": "第十三點第一項第一款規定通常依申請單送件時間排序，遇同時送件則改以抽籤決定，並須簽報管理機關首長核定。抽籤用於解決排序同時，不是核定程序本身；年資及職等也不構成同時送件時順序的法定取代方式。",
+    "optionExplanations": [
+      "正確：抽籤及管理機關首長核定皆吻合。",
+      "職等不是同時送件排序基準。",
+      "年資與承辦人單獨決定皆非所定程序。",
+      "薪俸或住戶會議都不是該款程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4432",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4432,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜變動後重新申借",
+    "question": "臺中市某人已借用職務宿舍，後因眷口增加想調整至另一戶，仍有依法可隨居家屬。依第十三點，程序上何者正確？",
+    "options": [
+      "以眷口變動申請調整時，應重行辦理借用手續",
+      "眷口變動後可直接以原借用契約搬至新戶",
+      "只要相鄰借用人同意，雙方可互換並通知機關",
+      "有家屬增加便取得新戶，無須重新報請管理機關"
+    ],
+    "answer": 0,
+    "solution": "第十三點第一項第二款把職級、年資、眷口變動造成的調整申請明確列為應重新辦理借用手續的情形。原契約規範原借用宿舍，不因條件變動便延伸到不同標的；即使屬於值得考慮的理由，也不等於可私下調換或直接搬入。",
+    "explanation": "第十三點第一項第二款把職級、年資、眷口變動造成的調整申請明確列為應重新辦理借用手續的情形。原契約規範原借用宿舍，不因條件變動便延伸到不同標的；即使屬於值得考慮的理由，也不等於可私下調換或直接搬入。",
+    "optionExplanations": [
+      "正確：眷口增加是變動理由，但仍須重辦。",
+      "原契約不能當成新戶核借依據。",
+      "私下互換並未完成規定程序。",
+      "有變動不等於取得空間，仍須辦手續。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 13 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4433",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4433,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜核借後未依限遷入",
+    "question": "臺中市某單身宿舍申請人收到已核借通知，無特殊原因，且在規定的十五日內沒有遷入，只說想先保留房間。依第十四點何者正確？",
+    "options": [
+      "未遷入只須繳交公證費，核借自然展延",
+      "未依限遷入視為放棄借用",
+      "已核借便可持續保留房間三個月",
+      "十五日不開始起算，須以借用人自行決定搬家日為準"
+    ],
+    "answer": 1,
+    "solution": "第十四點第一項將借用通知作為辦理契約、公證及遷入的程序起點，無特殊原因時應於接獲日起十五日內完成；未依限遷入以放棄論。核借和確立借用並非同一時點，先保留或等到方便搬家並不能自行展延。",
+    "explanation": "第十四點第一項將借用通知作為辦理契約、公證及遷入的程序起點，無特殊原因時應於接獲日起十五日內完成；未依限遷入以放棄論。核借和確立借用並非同一時點，先保留或等到方便搬家並不能自行展延。",
+    "optionExplanations": [
+      "公證費不是延展遷入期限的方式。",
+      "正確：題設無特殊原因且逾限，適用放棄效果。",
+      "沒有核借後三個月保留制度。",
+      "起點為接獲通知，不由個人搬家安排決定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 14 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4434",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4434,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜退休與免職遷出",
+    "question": "臺中市甲、乙分別借用職務宿舍及單身宿舍，甲退休、乙受免職處分，題設無其他法律特別規定。依第十五點，兩人應各於多久內遷出？",
+    "options": [
+      "甲一個月、乙二個月",
+      "甲三個月、乙二個月",
+      "甲二個月、乙三個月",
+      "甲二個月、乙一個月"
+    ],
+    "answer": 3,
+    "solution": "第十五點第一項依離開職務的原因設定不同的遷出期間，退休屬於二個月一組，受免職處分則是一個月一組。三個月另是借用人在職死亡時由遺族遷出的規定，不能以宿舍種類或將免職視為一般離職而混用。",
+    "explanation": "第十五點第一項依離開職務的原因設定不同的遷出期間，退休屬於二個月一組，受免職處分則是一個月一組。三個月另是借用人在職死亡時由遺族遷出的規定，不能以宿舍種類或將免職視為一般離職而混用。",
+    "optionExplanations": [
+      "退休與免職兩項期間對調。",
+      "三個月的遺族遷出情形不適用退休。",
+      "三個月不適用免職。",
+      "正確：退休二個月，免職一個月。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 15 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4435",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4435,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜局部出租與契約處置",
+    "question": "臺中市公有宿舍借用人仍在該棟居住，但管理機關已查明其把其中一間臥室出租。依宿舍管理要點第十六點，何者正確？",
+    "options": [
+      "只出租部分而自行住在其他房間，不影響原契約",
+      "僅需對分租部分改收使用費，原契約維持有效",
+      "出租部分須經室友同意，但管理機關不得終止契約",
+      "部分出租同受禁止，管理機關應終止契約並責令搬遷"
+    ],
+    "answer": 3,
+    "solution": "第十六點不只要求實際居住，同時禁止宿舍全部或一部出租等使用。即使借用人繼續住其餘房間，已查明局部出租仍屬違反，管理機關應即終止借用契約與責令搬遷，且借用人不得再向原管理機關申請借用。",
+    "explanation": "第十六點不只要求實際居住，同時禁止宿舍全部或一部出租等使用。即使借用人繼續住其餘房間，已查明局部出租仍屬違反，管理機關應即終止借用契約與責令搬遷，且借用人不得再向原管理機關申請借用。",
+    "optionExplanations": [
+      "自行實住不能抵銷部分出租。",
+      "改收費用不是條文規定的處理方式。",
+      "室友並無權同意改變宿舍使用限制。",
+      "正確：部分出租本身就受禁止，查明後依法處置。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 16 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4436",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4436,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜公共設施開闢收回",
+    "question": "臺中市某戶公有宿舍借用人沒有違反契約，但房舍確定因公共設施開闢而需拆除。依第十七點，管理機關與借用人的程序關係為何？",
+    "options": [
+      "只有房舍先毀損到不能住，才能要求配合搬遷",
+      "只要借用人無過失，就不得考量契約終止",
+      "管理機關得終止借用，借用人應配合搬遷",
+      "須先調高宿舍使用費，借用人不繳才可收回"
+    ],
+    "answer": 2,
+    "solution": "第十七點設定基於宿舍本身狀況、用途或公共設施需要而收回的機制，並不以借用人違約為必要。題設因公共設施開闢需要拆除，屬所列事由，管理機關得終止契約，借用人應配合搬遷；這與出租違規的處置基礎不同。",
+    "explanation": "第十七點設定基於宿舍本身狀況、用途或公共設施需要而收回的機制，並不以借用人違約為必要。題設因公共設施開闢需要拆除，屬所列事由，管理機關得終止契約，借用人應配合搬遷；這與出租違規的處置基礎不同。",
+    "optionExplanations": [
+      "不堪居住只是並列事由之一。",
+      "此點不以借用人有過失為前提。",
+      "正確：拆除需用公設，是明列的可終止事由。",
+      "沒有先調高費用才能收回的程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 17 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4437",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4437,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜搬離房舍設備點交",
+    "question": "臺中市職務宿舍借用人搬離時，準備只還鑰匙，不清點原借家具及設備。依第十八點，何者最符合應辦事項？",
+    "options": [
+      "自行拍照留存即視同與管理機關辦理點交",
+      "通知管理機關，宿舍、設備、家具均應點交",
+      "把借用家具留室內，由下一任自行盤點即可",
+      "只交還屋門鑰匙，不必核對借用清冊"
+    ],
+    "answer": 1,
+    "solution": "第十八點要求借用人搬離時通知管理機關，並對房舍本體、設備及家具完整點交；如有短缺或故意毀損應依規定賠償。還鑰匙或留存照片可以是輔助手續，但不會把原借設備清冊的交還責任移給下一位借用人。",
+    "explanation": "第十八點要求借用人搬離時通知管理機關，並對房舍本體、設備及家具完整點交；如有短缺或故意毀損應依規定賠償。還鑰匙或留存照片可以是輔助手續，但不會把原借設備清冊的交還責任移給下一位借用人。",
+    "optionExplanations": [
+      "單方照片不是辦理點交本身。",
+      "正確：含通知及三類借用標的點交。",
+      "清點責任不能移轉給下一位入住人。",
+      "只有鑰匙不能證明房舍設備與家具交還。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 18 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4438",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4438,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜一般修繕提報",
+    "question": "臺中市單身宿舍借用人發現廚櫃門損壞需要公費一般修繕，情形不急，也不打算自費。依第二十一點，應如何辦理？",
+    "options": [
+      "填宿舍修繕申請單送管理機關核辦，依申請先後排序",
+      "由借用人自行先下單，再依個人年資排序核銷",
+      "按職級交主管機關優先核辦，無須填寫修繕單",
+      "填自費修繕申請，等機關首長核定後自行委託"
+    ],
+    "answer": 0,
+    "solution": "第二十一點規定各機關定期檢查修繕，借用人遇到一般修繕，須用宿舍修繕申請單送管理機關核辦，修繕先後依申請順序決定。題設排除了緊急處置及借用人自費，因此不能使用緊急程序或自費申請單替代。",
+    "explanation": "第二十一點規定各機關定期檢查修繕，借用人遇到一般修繕，須用宿舍修繕申請單送管理機關核辦，修繕先後依申請順序決定。題設排除了緊急處置及借用人自費，因此不能使用緊急程序或自費申請單替代。",
+    "optionExplanations": [
+      "正確：申請單、受理單位與順序都符合第二十一點。",
+      "先自行下單及按年資排序均不是本程序。",
+      "職級不影響條文所寫的申請先後次序。",
+      "題設不使用自費修繕。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 21 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4439",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4439,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜天災損壞緊急處置",
+    "question": "臺中市多戶公有宿舍中的一戶因地震遭受損壞，機關正在安排緊急處置，而非辦理一般家電報修。只依第二十二點，何者負責？",
+    "options": [
+      "由借用人自行處置，管理機關只能事後登記",
+      "依一般修繕申請先後排定，不得緊急處置",
+      "由下一任借用人處置，現任只須交還鑰匙",
+      "由該戶宿舍的管理機關予以緊急處置"
+    ],
+    "answer": 3,
+    "solution": "第二十二點列出宿舍因天災、事變或其他不可抗力受損時的權責，由管理機關進行緊急處置。它不是用第二十一點一般修繕依申請先後排序的案件，也未將機關此項責任改成住戶或下一位借用人自行負擔。",
+    "explanation": "第二十二點列出宿舍因天災、事變或其他不可抗力受損時的權責，由管理機關進行緊急處置。它不是用第二十一點一般修繕依申請先後排序的案件，也未將機關此項責任改成住戶或下一位借用人自行負擔。",
+    "optionExplanations": [
+      "不能由借用人自行取代機關緊急處置。",
+      "一般申請順序不能排除本點明定的緊急工作。",
+      "下一任借用人無此權責。",
+      "正確：地震屬題設天災，緊急處置為管理機關責任。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 22 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4440",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4440,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜自費修繕增設物歸屬",
+    "question": "臺中市某宿舍借用人依規核准自費修繕並增設固定工作物，遷出時想帶走或要求市府補償，無題設其他契約安排。依第二十三點第二項，何者正確？",
+    "options": [
+      "由借用人帶走，只需將缺口回復原狀",
+      "增設物歸管理機關，不得自行拆除或要求補償",
+      "增設物歸管理機關，但須依估價付還補償",
+      "管理機關可擇拆除或補償，借用人仍保有所有權"
+    ],
+    "answer": 1,
+    "solution": "要點第二十三點把自費修繕時的申請核定與搬離時增設工作物歸屬分成兩項。即使支出由借用人支付且修繕經核定，遷出時增設工作物依規定歸管理機關，借用人不得拆除或要求補償。不可把新購的可移動私人物品與題設工作物混同。",
+    "explanation": "要點第二十三點把自費修繕時的申請核定與搬離時增設工作物歸屬分成兩項。即使支出由借用人支付且修繕經核定，遷出時增設工作物依規定歸管理機關，借用人不得拆除或要求補償。不可把新購的可移動私人物品與題設工作物混同。",
+    "optionExplanations": [
+      "自費不會保留擅自拆除權。",
+      "正確：工作物歸屬、禁止拆除及不得請求補償皆符合。",
+      "要點沒有管理機關應估價補償的機制。",
+      "由借用人繼續保有所有權不符本點。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 23 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-4441",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 4441,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中市公有宿舍管理｜年度宿舍檢核備查",
+    "question": "臺中市某管理機關已完成年度宿舍檢核，涵蓋契約、公有家具標準、檢修與表冊。依第二十五點，下列後續程序何者正確？",
+    "options": [
+      "僅連續兩年出現缺失者，才須提報主管機關核准",
+      "檢核結果送各借用人投票複核，無須向主管機關陳報",
+      "檢核結果陳報主管機關備查，必要時主管機關得再檢核",
+      "年度結果只由機關自行留存，主管機關不得再檢核"
+    ],
+    "answer": 2,
+    "solution": "第二十五點要求管理機關將年度檢核結果陳報主管機關備查，並保留主管機關在必要時再對管理機關檢核的權限，也得依結果辦理獎懲。備查是明定的年度程序，不因結果無缺失或已歸檔而省略，也不是送請住戶共同核准。",
+    "explanation": "第二十五點要求管理機關將年度檢核結果陳報主管機關備查，並保留主管機關在必要時再對管理機關檢核的權限，也得依結果辦理獎懲。備查是明定的年度程序，不因結果無缺失或已歸檔而省略，也不是送請住戶共同核准。",
+    "optionExplanations": [
+      "沒有連續兩年缺失門檻，也不是報核准。",
+      "住戶投票無法替代行政陳報。",
+      "正確：正常年度陳報和必要時再檢核均有明文。",
+      "不得只留存，也不能排除主管機關檢核權。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "臺中市政府宿舍管理要點；112 年 4 月 18 日府授秘總字第 1120100657 號函修正之現行版。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府宿舍管理要點第 25 點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL000396"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3779",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3779,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "假想填層小模型厚 0.60 m，均勻發泡玻璃粒料的夯前平均體積單位重為 3.5 kN/m³。若只算該模型自重、每單位水平投影面積的荷重為何？",
+    "options": [
+      "3.5 kPa",
+      "2.1 kPa",
+      "5.8 kPa",
+      "0.21 kPa"
+    ],
+    "answer": 1,
+    "solution": "每平方米所對應的填層體積等於一平方米乘零點六公尺，因此將單位重乘層厚即可得到每平方米二點一千牛頓，也就是二點一千帕。這只代表題目均質理想填層的自重分量，沒有再加上其他上部物件或承壓構造的作用。",
+    "explanation": "每平方米所對應的填層體積等於一平方米乘零點六公尺，因此將單位重乘層厚即可得到每平方米二點一千牛頓，也就是二點一千帕。這只代表題目均質理想填層的自重分量，沒有再加上其他上部物件或承壓構造的作用。",
+    "optionExplanations": [
+      "僅抄體積單位重而未乘厚度",
+      "正確：單位重乘指定厚度換成面荷重",
+      "將層厚置於分母，物理量不同",
+      "小數點放錯，層厚已用公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3780",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3780,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "假想模型的上部填層僅換材料而不改厚度，厚 0.75 m，原礦物粒料單位重 18 kN/m³、比較用發泡玻璃粒料 4 kN/m³。只算上層替換的面自重差。",
+    "options": [
+      "減少 3.0 kPa",
+      "減少 13.5 kPa",
+      "減少 10.5 kPa",
+      "增加 16.5 kPa"
+    ],
+    "answer": 2,
+    "solution": "固定厚度時，每平方米自重的變化為單位重差乘該厚度。兩材名義體積單位重差十四千牛頓每立方公尺，乘零點七五公尺是十點五千帕，以較輕者替代所以向下自重減少。數字不代表整個基座荷重皆按同一比例變化。",
+    "explanation": "固定厚度時，每平方米自重的變化為單位重差乘該厚度。兩材名義體積單位重差十四千牛頓每立方公尺，乘零點七五公尺是十點五千帕，以較輕者替代所以向下自重減少。數字不代表整個基座荷重皆按同一比例變化。",
+    "optionExplanations": [
+      "是新上層面荷重全值，非差額",
+      "是原上層面荷重全值，未扣新填層",
+      "正確：先算單位重落差，再換成面自重差",
+      "替換前後不在同時作用，不能加總"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3781",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3781,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "假想填層模型的平面有前後兩個等面積測區；前段厚 0.50 m，後段 0.90 m。填層給定同一單位重 4 kN/m³。只算整個平面平均的自重面荷重為何？",
+    "options": [
+      "5.6 kPa",
+      "3.6 kPa",
+      "2.8 kPa",
+      "2.0 kPa"
+    ],
+    "answer": 2,
+    "solution": "前後兩區以各自厚度先算每平方米自重，前區二千帕，後區三點六千帕。因兩區面積相同，算全平面平均須用兩數各半，得二點八。若只取較厚位置，會把局部面荷重誤報為整個模型的平均。",
+    "explanation": "前後兩區以各自厚度先算每平方米自重，前區二千帕，後區三點六千帕。因兩區面積相同，算全平面平均須用兩數各半，得二點八。若只取較厚位置，會把局部面荷重誤報為整個模型的平均。",
+    "optionExplanations": [
+      "將兩區面荷重相加卻沒按總平面積正規化",
+      "只取較厚分區的局部面荷重",
+      "正確：相同面積下使用兩位置荷重的等權平均",
+      "只取較薄分區的局部面荷重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3782",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3782,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "一個假想平面中間需保留無填料空洞。平面總面積 10 m²，其中 2 m² 未放填料；其餘面積均勻鋪同一層且每平方米自重 3 kPa。求該填料總自重與對總平面的平均面荷重。",
+    "options": [
+      "30 kN、3.0 kPa",
+      "24 kN、3.0 kPa",
+      "6 kN、0.6 kPa",
+      "24 kN、2.4 kPa"
+    ],
+    "answer": 3,
+    "solution": "有填料部分面積為十減二等於八平方公尺，乘三千帕得總自重二十四千牛頓。把它均攤到十平方公尺的題設總平面，平均才是二點四千帕。若分母改成八，得到的只是有填料區面荷重，不會計入中間所在的零荷重。",
+    "explanation": "有填料部分面積為十減二等於八平方公尺，乘三千帕得總自重二十四千牛頓。把它均攤到十平方公尺的題設總平面，平均才是二點四千帕。若分母改成八，得到的只是有填料區面荷重，不會計入中間所在的零荷重。",
+    "optionExplanations": [
+      "誤把無填料範圍也算成有自重",
+      "總力正確，但仍使用有填料區為平均分母",
+      "錯把空洞面積作為實際有填料區",
+      "正確：總力按受荷範圍，平均按指定總平面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3783",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3783,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "假想剛性容器中的兩層材料由上到下厚 0.25、0.40 m，給定單位重依序 16 與 4 kN/m³。只問加上均布表面外荷重 2 kPa 後，量測面設在兩層交界時的垂直平均應力。",
+    "options": [
+      "6.0 kPa",
+      "4.0 kPa",
+      "2.0 kPa",
+      "7.6 kPa"
+    ],
+    "answer": 0,
+    "solution": "不考慮側面分擔時，應在所問交界面水平切過模型，只保留上方自由體。上面二千帕是表面荷重，上層的自重是十六乘零點二五等於四千帕，相加為六。下層位於量測切面下方，其一點六千帕不應加到該切面。",
+    "explanation": "不考慮側面分擔時，應在所問交界面水平切過模型，只保留上方自由體。上面二千帕是表面荷重，上層的自重是十六乘零點二五等於四千帕，相加為六。下層位於量測切面下方，其一點六千帕不應加到該切面。",
+    "optionExplanations": [
+      "正確：只取切面以上的自重與表面荷重",
+      "只計上層自重，遺漏表面荷重",
+      "只計表面荷重，漏掉上層自重",
+      "將切面下方的回填層也加進去"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3784",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3784,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "某教學模型中填料單位重 γ 已知，填料表面有均勻加載 q。有人把模型頂面下 z 深處的應力直接寫成 γ/z。這個運算首先存在什麼問題？",
+    "options": [
+      "除深度表示把自重平均到平面，是正確換算",
+      "單位錯誤，填料自重應乘 z 才成面力",
+      "若深度量為公尺則 γ/z 沒有單位",
+      "公式已是面力，只因外荷重沒有加上"
+    ],
+    "answer": 1,
+    "solution": "單位重的形式是力量除體積，只有乘上深度這個長度才會變為力量除面積。除以深度則會得到力量除長度四次方，不具有所問的垂直應力量綱。此題除自重外還有表面荷重，但不能用外荷重來補救一個量綱不正確的自重項。",
+    "explanation": "單位重的形式是力量除體積，只有乘上深度這個長度才會變為力量除面積。除以深度則會得到力量除長度四次方，不具有所問的垂直應力量綱。此題除自重外還有表面荷重，但不能用外荷重來補救一個量綱不正確的自重項。",
+    "optionExplanations": [
+      "除深度不會回到面力維度",
+      "正確：確認面重的長度維度須乘而非除",
+      "公尺是長度單位，與單位重除法不會消成無因次",
+      "表面荷重漏列之外，自重項本身單位也錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3785",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3785,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "粒料層已知垂直自重面荷重較小，是否能單憑這個數字推定其側限短縮一定比另一材料小？",
+    "options": [
+      "可以，每平方米自重較小就必然壓縮量較小",
+      "不能，含自重的外力和變形關係需分別查證",
+      "不能，因填層荷重和變形完全沒有關聯",
+      "可以，因密度和抗壓斜率對任何粒料關係相同"
+    ],
+    "answer": 1,
+    "solution": "層重是施加在支承上的力量之一，而多少載入引致多少縮短還取決於剛度、顆粒接觸及側面拘束等因素。相同載入或較輕的數字不能自行提供另一個材料的壓縮曲線。仍要分析載入如何傳入和對應的變形，不能說兩者完全沒有關係。",
+    "explanation": "層重是施加在支承上的力量之一，而多少載入引致多少縮短還取決於剛度、顆粒接觸及側面拘束等因素。相同載入或較輕的數字不能自行提供另一個材料的壓縮曲線。仍要分析載入如何傳入和對應的變形，不能說兩者完全沒有關係。",
+    "optionExplanations": [
+      "僅以質量比不能排除材料較柔",
+      "正確：分開施載大小與材料系統位移反應",
+      "外力和變形可相關，只是非單靠荷重值決定",
+      "沒有適用所有粒料的單位重和斜率關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3786",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3786,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜填層自重與切面作用",
+    "question": "填料小模型報出每立方公尺的單位重，另一份圖列每平方米所承受的面荷重。要把前者換算到後者，題目所需的關鍵量為何？",
+    "options": [
+      "該位置承重等效填層厚度",
+      "試樣標籤用了幾位數",
+      "試樣最大顆粒直徑",
+      "容器外表面的顏色"
+    ],
+    "answer": 0,
+    "solution": "體積單位重以每立方公尺表示，轉為每平方米所受自重須找出該面積上所對應的體積。均勻層中可乘相應的垂直厚度，不是以外粒尺寸代替填層厚度。若不同分區的高度有變化，也要依各自填料厚度及範圍計算。",
+    "explanation": "體積單位重以每立方公尺表示，轉為每平方米所受自重須找出該面積上所對應的體積。均勻層中可乘相應的垂直厚度，不是以外粒尺寸代替填層厚度。若不同分區的高度有變化，也要依各自填料厚度及範圍計算。",
+    "optionExplanations": [
+      "正確：厚度將單位面積對應到填料體積",
+      "標籤長度不是題中面積與體積的關係",
+      "顆粒大小不是整體負荷的積層高度",
+      "顏色不具有這個幾何換算的物理意義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3787",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3787,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "假想受側限的發泡玻璃粒料試樣初始層高 80 mm，在相應載重下高度減少 2 mm。只算整層相對軸向縮短的絕對比率。",
+    "options": [
+      "25%",
+      "2.5%",
+      "2.0%",
+      "0.25%"
+    ],
+    "answer": 1,
+    "solution": "整層平均工程應變是高度變化相對原本高度的比。本題縮短量二毫米、原層高八十毫米，兩者相除是零點零二五，即百分之二點五。若改選壓縮為負，可另加負號；題目要的則是縮短的絕對比例而非有號分量。",
+    "explanation": "整層平均工程應變是高度變化相對原本高度的比。本題縮短量二毫米、原層高八十毫米，兩者相除是零點零二五，即百分之二點五。若改選壓縮為負，可另加負號；題目要的則是縮短的絕對比例而非有號分量。",
+    "optionExplanations": [
+      "放大一個數量級，不符合短縮量",
+      "正確：使用原層高為分母，把無因次比換算百分比",
+      "只把二毫米數值擅改成百分比",
+      "換算時小數點少移了一位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3788",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3788,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "假想相同剛性容器的兩段粒料高度 40 mm 與 60 mm，在一軸側限制載重後各縮短 1.2、1.8 mm。整體層高的平均相對縮短為何？",
+    "options": [
+      "6.0%",
+      "2.5%",
+      "1.5%",
+      "3.0%"
+    ],
+    "answer": 3,
+    "solution": "兩段在同一軸向串放，所以總縮短量是兩段各自縮短的相加，也就是三毫米；總原長為一百毫米。整層工程比例因此為百分之三。不能把已作各段長度正規化的百分比直接相加，也不能除去一半當成兩件各自的位移平均。",
+    "explanation": "兩段在同一軸向串放，所以總縮短量是兩段各自縮短的相加，也就是三毫米；總原長為一百毫米。整層工程比例因此為百分之三。不能把已作各段長度正規化的百分比直接相加，也不能除去一半當成兩件各自的位移平均。",
+    "optionExplanations": [
+      "直接把兩段的百分比當作可相加的位移",
+      "與題給的兩個縮短量及總高度不符",
+      "將兩個縮短量先平均再除全長，少了一半",
+      "正確：三毫米除一百毫米的完整初始層高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3789",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3789,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "一組發泡玻璃粒料做容器側限壓縮；另一組在周邊可自由展開時做壓縮。若報告比較兩組斜率，最應先說清什麼？",
+    "options": [
+      "相同的加載字樣即可保證側向變形一樣",
+      "側向變形是否受拘束、初始堆積及讀值定義",
+      "只要是壓縮曲線，斜率都等同單粒材性",
+      "容器照片角度是否相同"
+    ],
+    "answer": 1,
+    "solution": "側限制是一項外部邊界，會影響整堆顆粒能否向側面移動、排列變動及所量高度變化。裝填初態又可能不同，因此兩組斜率不宜單當成固體玻璃相同材料參數，也不能靠同一種試驗名稱省略實際拘束方式與讀值範圍。",
+    "explanation": "側限制是一項外部邊界，會影響整堆顆粒能否向側面移動、排列變動及所量高度變化。裝填初態又可能不同，因此兩組斜率不宜單當成固體玻璃相同材料參數，也不能靠同一種試驗名稱省略實際拘束方式與讀值範圍。",
+    "optionExplanations": [
+      "壓縮加載名稱不會決定側向條件",
+      "正確：比對邊界及堆料狀態才能解讀不同斜率",
+      "整堆反應和單粒材料性質是不同層級",
+      "拍照角度不是此處的試驗邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3790",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3790,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "假想剛性容器將發泡玻璃粒料的水平截面固定為 0.20 m²。層高由 0.30 降為 0.27 m。只算整體堆積體積減少量，為何？",
+    "options": [
+      "0.030 m³",
+      "0.060 m³",
+      "0.006 m³",
+      "0.054 m³"
+    ],
+    "answer": 2,
+    "solution": "在側壁不動且平面積固定的簡化模型，堆料空間的體積差就是底面積乘高度減少。高度差為零點零三公尺，乘零點二平方公尺得到零點零零六立方公尺。這不是單一玻璃顆粒自身的體積變化，不能從中直接分辨顆粒重排。",
+    "explanation": "在側壁不動且平面積固定的簡化模型，堆料空間的體積差就是底面積乘高度減少。高度差為零點零三公尺，乘零點二平方公尺得到零點零零六立方公尺。這不是單一玻璃顆粒自身的體積變化，不能從中直接分辨顆粒重排。",
+    "optionExplanations": [
+      "直接將高度差標成了體積",
+      "是初始整個容器內的堆料體積",
+      "正確：底面固定時用面積乘所減高度",
+      "是最後狀態的堆料體積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3791",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3791,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "發泡玻璃粒料受側限壓縮的比較點在應力 20 與 50 kPa，整層壓縮應變為 0.005 與 0.015。若依兩點差定義題設的區間壓縮斜率，為何？",
+    "options": [
+      "3.33 MPa",
+      "5.0 MPa",
+      "3.0 MPa",
+      "4.0 MPa"
+    ],
+    "answer": 2,
+    "solution": "所問是兩讀點之間的斜率，用應力差三十千帕除應變差零點零一，得到三千千帕或三兆帕。曲線起點若與兩點不同，把前一或後一點與原點連線都沒有算到指定區間。這是此堆料及側限條件的表觀量。",
+    "explanation": "所問是兩讀點之間的斜率，用應力差三十千帕除應變差零點零一，得到三千千帕或三兆帕。曲線起點若與兩點不同，把前一或後一點與原點連線都沒有算到指定區間。這是此堆料及側限條件的表觀量。",
+    "optionExplanations": [
+      "用後讀點除後應變，成為原點割線",
+      "末應力直接除區間應變差，錯拿分子",
+      "正確：使用同一區間的兩個差再換單位",
+      "用前讀點除前應變，未計後讀點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3792",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3792,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "教學容器粒料卸載前縮短 7 mm、卸至指定基準力後剩 3 mm、稍後仍在基準力留 2 mm。若只問卸載那一次的瞬間回復，不含後續變化，答案為何？",
+    "options": [
+      "4 mm",
+      "5 mm",
+      "3 mm",
+      "2 mm"
+    ],
+    "answer": 0,
+    "solution": "瞬間回復需要使用卸載前和卸至基準力後兩個緊鄰的觀測。七毫米減三毫米得到四毫米。稍晚從三減到二的那一段有額外一毫米回復，但題目不將其列入瞬間量，也不能以稍晚殘留讀值當作原本瞬間回復。",
+    "explanation": "瞬間回復需要使用卸載前和卸至基準力後兩個緊鄰的觀測。七毫米減三毫米得到四毫米。稍晚從三減到二的那一段有額外一毫米回復，但題目不將其列入瞬間量，也不能以稍晚殘留讀值當作原本瞬間回復。",
+    "optionExplanations": [
+      "正確：扣除卸載緊接後的剩餘量",
+      "包括了稍晚才出現的回復",
+      "是卸載後的剩餘位移，不是變動",
+      "這是較晚時刻的殘留量而非回復"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3793",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3793,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "剛性盒中的發泡玻璃粒料受壓時，裝置位移 3.0 mm，獨立隔離測得上下夾具合計移動 0.7 mm。若只有夾具與粒床串接變位，粒床的相對壓縮量多少？",
+    "options": [
+      "2.3 mm",
+      "3.0 mm",
+      "3.7 mm",
+      "0.7 mm"
+    ],
+    "answer": 0,
+    "solution": "總位移含裝置端部移動及粒床壓縮兩部分，題目已給其他來源可忽略。直接將量到的三毫米扣掉兩夾具合計零點七，剩下二點三毫米。這種用較小觀測區域校正的作法依賴題設同方向的位移相加，而不是兩個不同物理量相減。",
+    "explanation": "總位移含裝置端部移動及粒床壓縮兩部分，題目已給其他來源可忽略。直接將量到的三毫米扣掉兩夾具合計零點七，剩下二點三毫米。這種用較小觀測區域校正的作法依賴題設同方向的位移相加，而不是兩個不同物理量相減。",
+    "optionExplanations": [
+      "正確：總位移減去已包含的端部裝置變位",
+      "未從全系統位移提取粒床部分",
+      "把裝置變位又重複加一次",
+      "只呈現夾具端合計的變動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3794",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3794,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜側限壓縮與觀測",
+    "question": "發泡玻璃粒料側限曲線初段較平，但另一深度沒有影像或載後粒徑紀錄。只依曲線是否足以認定「某處的顆粒破碎造成全部變形」？",
+    "options": [
+      "足夠；整體力資料可逆推出每一顆粒的動作",
+      "不足；所以整條原始曲線都不能引用",
+      "足夠；曲線平就表示壓盤下每顆同時破碎",
+      "不足；同一曲線可能包含不同顆粒層級行為"
+    ],
+    "answer": 3,
+    "solution": "整體荷載位移可能受到顆粒重新排列、接觸變形和其他內部作用的共同影響。若沒有局部影像、粒徑變化或其他獨立觀測，不能由一條總曲線確定哪一位置發生了什麼。原始曲線仍可描述整個試體的可觀測反應。",
+    "explanation": "整體荷載位移可能受到顆粒重新排列、接觸變形和其他內部作用的共同影響。若沒有局部影像、粒徑變化或其他獨立觀測，不能由一條總曲線確定哪一位置發生了什麼。原始曲線仍可描述整個試體的可觀測反應。",
+    "optionExplanations": [
+      "多種局部組合可有相近整體反應",
+      "保留證據限度不是否定可直接量到的曲線",
+      "整體初段斜率不能證明所有單粒的行為",
+      "正確：原始資料支持整體反應但不唯一定位原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3795",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3795,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "假想發泡玻璃粒料直接剪力盒的水平名義面積為 0.025 m²，穩定法向力為 2.0 kN、在某讀點的剪力 1.0 kN。若兩者用同一面積正規化，法向與剪應力各為何？",
+    "options": [
+      "40 kPa、80 kPa",
+      "80 kPa、120 kPa",
+      "80 kPa、40 kPa",
+      "2 kPa、1 kPa"
+    ],
+    "answer": 2,
+    "solution": "法向與剪力是作用方向不同的兩個量，題目要求各自除以同一個名義剪切面積。把兩千牛頓和一千牛頓分別除以零點零二五平方公尺，得到八十與四十千帕。不可先把兩分力相加或將力的數字直接視作應力。",
+    "explanation": "法向與剪力是作用方向不同的兩個量，題目要求各自除以同一個名義剪切面積。把兩千牛頓和一千牛頓分別除以零點零二五平方公尺，得到八十與四十千帕。不可先把兩分力相加或將力的數字直接視作應力。",
+    "optionExplanations": [
+      "將法向與剪力對應順序顛倒",
+      "第二個數錯取合力大小的加總",
+      "正確：依各自方向的力除相同面積",
+      "尚未對名義面積做正規化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3796",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3796,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "在發泡玻璃粒料的假想剪盒圖上，兩點各為法向應力 40、80 kPa，對應指定水平位移下的剪應力 20、35 kPa。兩點的剪應力增量除法向應力增量為何？",
+    "options": [
+      "0.375",
+      "0.4375",
+      "2.667",
+      "0.500"
+    ],
+    "answer": 0,
+    "solution": "兩點相減後法向應力增加四十千帕，剪應力增加十五千帕。題要的是後者除前者，所得零點三七五且單位相消。這只是指定剪切位移及試驗條件下的比較斜率，未假定曲線經過原點，也沒有自動決定任何實際案例的容許剪力。",
+    "explanation": "兩點相減後法向應力增加四十千帕，剪應力增加十五千帕。題要的是後者除前者，所得零點三七五且單位相消。這只是指定剪切位移及試驗條件下的比較斜率，未假定曲線經過原點，也沒有自動決定任何實際案例的容許剪力。",
+    "optionExplanations": [
+      "正確：以十五除四十表示兩點的增量關係",
+      "只從末點連到原點，非題定區間",
+      "把兩個增量相除的分子與分母反置",
+      "只從前點連到原點，沒有使用第二點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3797",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3797,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "假想剪盒在施加固定法向力 4 kN 下，水平移動使兩盒重疊面積由 0.020 變為 0.016 m²。若僅依重疊面積定義這次平均法向應力，末值為何？",
+    "options": [
+      "320 kPa",
+      "200 kPa",
+      "50 kPa",
+      "250 kPa"
+    ],
+    "answer": 3,
+    "solution": "力值雖不變，在當下名義正應力的換算中仍要使用題指定的兩盒重疊面積。以四千牛頓除零點零一六平方公尺得到兩百五十千帕。初始面積所算為兩百千帕，末狀態需反映面積變小而非假定固定應力。",
+    "explanation": "力值雖不變，在當下名義正應力的換算中仍要使用題指定的兩盒重疊面積。以四千牛頓除零點零一六平方公尺得到兩百五十千帕。初始面積所算為兩百千帕，末狀態需反映面積變小而非假定固定應力。",
+    "optionExplanations": [
+      "將兩面積變化關係換算錯誤",
+      "仍把起始面積當分母",
+      "是末與初的應力差，不是末值",
+      "正確：取末重疊面積而不是起始面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3798",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3798,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "兩組發泡玻璃粒料直剪試驗甲用 40 kPa 的名義法向應力、乙用 80 kPa，乙的剪力曲線較高。哪種解讀不會超出資料？",
+    "options": [
+      "較高曲線足以證明乙的材料比甲更強",
+      "比較曲線時若單位相同便毋須再記法向條件",
+      "可報觀測差，但若要歸因材料須另控制法向應力",
+      "直接以其中一條曲線取代另一條的實測值"
+    ],
+    "answer": 2,
+    "solution": "粒料剪切時接觸力與配置可能隨法向載重改變。兩個試驗的法向應力不同，就不能由曲線高低把全部差異歸給顆粒材性。適當比較需要保留初始堆料狀態、法向條件及剪切位移，未具備條件時只能報觀察到的差異。",
+    "explanation": "粒料剪切時接觸力與配置可能隨法向載重改變。兩個試驗的法向應力不同，就不能由曲線高低把全部差異歸給顆粒材性。適當比較需要保留初始堆料狀態、法向條件及剪切位移，未具備條件時只能報觀察到的差異。",
+    "optionExplanations": [
+      "曲線高低也可能與原法向載重不同有關",
+      "相同單位不能取代實際力學條件",
+      "正確：有不同法向邊界時因果尚未分離",
+      "更換原始曲線會讓資料無法追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3799",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3799,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "假想剪盒水平移動同時，粒床在法向力穩定時垂直厚度由 35.0 增至 35.6 mm。若只就量測時點的垂直變位作描述，哪個推論合理？",
+    "options": [
+      "厚度增加代表每顆粒自己都膨脹同樣百分比",
+      "粒床受法向力必變薄，這筆變位應自動改負號",
+      "垂直厚度改變數值就是同時的水平位移",
+      "該盒粒床厚度增加 0.6 mm，但機制還需其他資料"
+    ],
+    "answer": 3,
+    "solution": "厚度差由後值三十五點六減前值三十五，因此正向增加零點六毫米。粒床整體厚度變動可能和顆粒重排或接觸狀態有關，但未量單顆粒就不能說粒粒膨脹。也要區分厚度方向與剪盒所施加的水平方向。",
+    "explanation": "厚度差由後值三十五點六減前值三十五，因此正向增加零點六毫米。粒床整體厚度變動可能和顆粒重排或接觸狀態有關，但未量單顆粒就不能說粒粒膨脹。也要區分厚度方向與剪盒所施加的水平方向。",
+    "optionExplanations": [
+      "粒床厚度不同於個別顆粒自身尺寸變化",
+      "固定法向力不能先排除整層增厚讀值",
+      "正交方向的兩個量不能用同一數字代替",
+      "正確：保留垂直觀測且不武斷指定微觀因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3800",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3800,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "同一批粒料的假想直剪試驗中，兩個剪位移 1 mm 和 3 mm 時，剪力分別為 0.4 與 1.4 kN，盒的名義面積仍依 0.020 m²。剪應力增加多少？",
+    "options": [
+      "1 kPa",
+      "50 kPa",
+      "70 kPa",
+      "20 kPa"
+    ],
+    "answer": 1,
+    "solution": "兩點剪應力用同一個題設面積，因此可用兩讀點的剪力差一千牛頓直接除以零點零二平方公尺，得五十千帕。這是從一毫米到三毫米的應力增幅，和第二點的剪應力七十千帕不是同一量，也不同於位移增幅。",
+    "explanation": "兩點剪應力用同一個題設面積，因此可用兩讀點的剪力差一千牛頓直接除以零點零二平方公尺，得五十千帕。這是從一毫米到三毫米的應力增幅，和第二點的剪應力七十千帕不是同一量，也不同於位移增幅。",
+    "optionExplanations": [
+      "把剪力差直接寫成應力差",
+      "正確：以剪力差控制差值分子並除共同面積",
+      "是末讀點的剪應力絕對量",
+      "是第一點的剪應力而非變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3801",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3801,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "來源以指定試驗盒及粒料狀態量到發泡玻璃粒料剪力曲線。欲把這條曲線直接當成不同試驗盒及粒料批次的結果，何者合理？",
+    "options": [
+      "案例可說明行為，但不能冒稱為另一套條件的實測",
+      "只要試驗盒材質一樣就可忽略其大小及裝填情況",
+      "同樣是發泡玻璃故剪力數值各處必相同",
+      "直接保存曲線最大值即可涵蓋所有新條件"
+    ],
+    "answer": 0,
+    "solution": "原始曲線只描述那個試件及裝置的實測。若換盒面積、粒料起始狀態或載入力，曲線未必相同；採用時應說明哪些條件相符，哪些需補足。即使有相似的機制，也不能用來源案例的完整數據當成不同試體的量測結論。",
+    "explanation": "原始曲線只描述那個試件及裝置的實測。若換盒面積、粒料起始狀態或載入力，曲線未必相同；採用時應說明哪些條件相符，哪些需補足。即使有相似的機制，也不能用來源案例的完整數據當成不同試體的量測結論。",
+    "optionExplanations": [
+      "正確：分開相似機制與確定實測證據",
+      "裝置材質不決定尺寸和初始狀態",
+      "名稱相同不能代替樣本和邊界資料",
+      "峰值不足以概括不同試驗條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-3802",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 3802,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "發泡玻璃粒料力學試驗｜直接剪切與量測條件",
+    "question": "剪盒的兩組假想試驗在相同位移時的剪力都是 0.9 kN、名義面積相同。若甲的法向力 1.8 kN、乙 3.0 kN，兩組剪力與法向力之比各為何？",
+    "options": [
+      "甲乙皆 0.90",
+      "甲 0.30、乙 0.50",
+      "甲乙皆 0.50",
+      "甲 0.50、乙 0.30"
+    ],
+    "answer": 3,
+    "solution": "在這個指定讀點，剪力與法向力的比依各自讀值相除。甲以零點九除一點八得零點五，乙以零點九除三得零點三。即使兩件的剪力或名義剪應力相同，也不能掩蓋它們不同的法向載入。這比值並不是宣布土壤所有狀態的係數。",
+    "explanation": "在這個指定讀點，剪力與法向力的比依各自讀值相除。甲以零點九除一點八得零點五，乙以零點九除三得零點三。即使兩件的剪力或名義剪應力相同，也不能掩蓋它們不同的法向載入。這比值並不是宣布土壤所有狀態的係數。",
+    "optionExplanations": [
+      "只看剪力數值而未計比例",
+      "顛倒甲乙的分母",
+      "把甲的法向力套到乙身上",
+      "正確：每件以自己的法向力作分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-13",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Swan 等 ASCE 原始試驗：發泡再生玻璃粒料的輕質填料性質",
+        "url": "https://ascelibrary.org/doi/10.1061/9780784480151.002"
+      },
+      {
+        "title": "作者研究與比較試驗：發泡玻璃粒料之土工性質與應用",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2214391225002922"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
