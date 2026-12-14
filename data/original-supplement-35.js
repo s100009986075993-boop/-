@@ -11099,5 +11099,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 21241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6008",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6008,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：合板型別",
+    "question": "題設採水利署03110，送驗資料只寫普通合板CNS1349，設計使用的是混凝土模板用合板。何種查驗結論正確？",
+    "options": [
+      "補核CNS8057符合資料",
+      "只量標稱厚度就等同產品標準",
+      "兩個編號都只說普通合板故等效",
+      "以同重量換算可不查合板型別"
+    ],
+    "answer": 0,
+    "solution": "章節把普通合板與混凝土模板用合板列為不同類。已知設計指定模板用途時，普通合板文件不能直接替代其對應標準，應先確認送件的產品實際型式。",
+    "explanation": "章節把普通合板與混凝土模板用合板列為不同類。已知設計指定模板用途時，普通合板文件不能直接替代其對應標準，應先確認送件的產品實際型式。",
+    "optionExplanations": [
+      "正確：原章混凝土模板用與普通合板分列",
+      "厚度不能代替整個符合證明",
+      "二標準用途不相同",
+      "重量不足以辨型式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6009",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6009,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：接觸面檢點",
+    "question": "普通木模板一面已鉋光，另一面粗糙，樁位標註使粗糙面對新混凝土。依題設03110普通模板，哪一面必須核對調整？",
+    "options": [
+      "背向成品的外部標籤面",
+      "朝向混凝土的接觸面",
+      "收料時最容易拍照的一面",
+      "活動時面向運輸車的側邊"
+    ],
+    "answer": 1,
+    "solution": "普通模板的表面處理應回到它實際貼著新混凝土的那一面。若背側光滑而實際接面粗糙，不能以外面看似整齊就打勾，還需核對組裝方向和板厚。",
+    "explanation": "普通模板的表面處理應回到它實際貼著新混凝土的那一面。若背側光滑而實際接面粗糙，不能以外面看似整齊就打勾，還需核對組裝方向和板厚。",
+    "optionExplanations": [
+      "外部不是成品接觸位置",
+      "正確：規範指定模鑄接觸面應鉋光",
+      "照片便利性非驗收依據",
+      "運搬方位不同於使用面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6010",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6010,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：舊料使用資格",
+    "question": "既有普通模板已刮淨尚無明顯殘渣，工班希望直接再用。按水利署03110，清理之外還缺哪個關口？",
+    "options": [
+      "只用過一次即自動視為新料",
+      "保留原料場紀錄後可免審",
+      "塗上區別顏色後即可再用",
+      "舊模仍須經監造核可"
+    ],
+    "answer": 3,
+    "solution": "舊模板的外觀清潔和是否可再用分屬兩項。題設規範要求舊料先獲核可且使用前要清除雜物，清得乾淨只能證明一項，不會把舊板轉為免審新品。",
+    "explanation": "舊模板的外觀清潔和是否可再用分屬兩項。題設規範要求舊料先獲核可且使用前要清除雜物，清得乾淨只能證明一項，不會把舊板轉為免審新品。",
+    "optionExplanations": [
+      "使用次數不取消分類",
+      "資料可追溯不等於已核准",
+      "塗色不提供舊料適用依據",
+      "正確：舊料先核可另有清潔要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6011",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6011,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：清水木模錯縫",
+    "question": "題設03110清水木模上的合板面平整，但合板接縫正好與底層模板接縫重合。依該章應查哪種配合？",
+    "options": [
+      "兩道接縫重疊便於日後看線",
+      "合板接縫既密合又與底模板錯開",
+      "將合板縫移到最外暴露角不再密合",
+      "只留底層模板接縫不實作面板"
+    ],
+    "answer": 1,
+    "solution": "清水模的合板面即使單片平整，兩層接縫組合仍需要檢查。規範要求表層接縫密合並錯開底模板縫，不能用看了一個方向即可忽略兩個層面。判讀限於題設工程採用的這一規範。",
+    "explanation": "清水模的合板面即使單片平整，兩層接縫組合仍需要檢查。規範要求表層接縫密合並錯開底模板縫，不能用看了一個方向即可忽略兩個層面。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "重疊正與指引相反",
+      "正確：規範有密合和錯縫兩種要求",
+      "移位不能省掉密合",
+      "題設為加釘合板的木模"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6012",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6012,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：釘牢順序",
+    "question": "清水木模貼面的整片合板在加釘後中央浮起，工班表示最先把兩側釘死才擠壓中段。題設03110建議哪個順序？",
+    "options": [
+      "由任一角跳向對角中間不處理",
+      "先將外周全固後留中央懸空",
+      "由中間開始往兩側釘牢",
+      "只釘在底模板接縫上"
+    ],
+    "answer": 2,
+    "solution": "規範建議由面板中段起逐向兩邊固定，以減少中間起翹。若先鎖住兩側再硬壓中央，板片局部殘留的變形可能轉印在清水成品，應在組模時便核查。",
+    "explanation": "規範建議由面板中段起逐向兩邊固定，以減少中間起翹。若先鎖住兩側再硬壓中央，板片局部殘留的變形可能轉印在清水成品，應在組模時便核查。",
+    "optionExplanations": [
+      "不按工序保持中段",
+      "中央可能被拘束翹起",
+      "正確：能避免中間翹起",
+      "接縫不是唯一固定區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6013",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6013,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：外露釘頭的例外",
+    "question": "清水模板因特殊條件有幾處無法遮蔽釘頭，水利署03110要求外觀處置為何？",
+    "options": [
+      "任其分布以保留工地實感",
+      "只查釘數不管位置是否偏移",
+      "以線定位釘頭並排列整齊",
+      "施作後用其他接縫遮住所有痕跡"
+    ],
+    "answer": 2,
+    "solution": "清水模板原則不露釘頭，如果特別條件無法避免，原文仍要求先打線定位置並整齊排列。例外並非放棄外觀管制，應能由板面看出核准排列依據。判讀限於題設工程採用的這一規範。",
+    "explanation": "清水模板原則不露釘頭，如果特別條件無法避免，原文仍要求先打線定位置並整齊排列。例外並非放棄外觀管制，應能由板面看出核准排列依據。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "未按例外外觀控制",
+      "數量和整齊是不同檢點",
+      "正確：屬原章針對不得不外露的要求",
+      "做法未對上釘頭定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6014",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6014,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：滑動模板查線",
+    "question": "已核准的滑動模板作業，工班計畫只查成品可見色澤，不做工作中線形與高程檢點。依03110哪項應補？",
+    "options": [
+      "把線形與高程另列施工檢點",
+      "量油漆顏色取代所有幾何核查",
+      "用入庫板材號取代現場定位",
+      "最後洗淨外牆便證明坡度"
+    ],
+    "answer": 0,
+    "solution": "滑動模板的移動和成品外觀是兩種不同風險，規範特別提醒線形與高程，並另有養護與表面處理安排。不能只做完工色澤檢查就讓移動後的幾何偏差失去記錄。",
+    "explanation": "滑動模板的移動和成品外觀是兩種不同風險，規範特別提醒線形與高程，並另有養護與表面處理安排。不能只做完工色澤檢查就讓移動後的幾何偏差失去記錄。",
+    "optionExplanations": [
+      "正確：原文特別列此兩項",
+      "顏色和空間幾何不同",
+      "料號非位置座標",
+      "清潔不能證明幾何"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6015",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6015,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：雙階段封模查驗",
+    "question": "題設03110，預埋與清潔都已完成，也取得監造同意封模；封妥後尚未做第二次檢查。可以直接澆置嗎？",
+    "options": [
+      "可以，有清潔紀錄就不用第二次查",
+      "不行，封妥後仍須再查驗核可",
+      "不行，但要等到拆模之後才查",
+      "可以，封前同意已同時核可澆置"
+    ],
+    "answer": 1,
+    "solution": "封模前的檢點能查到內側、預埋和清潔狀態，封妥後則核對模板作為整組的完成狀態。章節兩道都要同意，第一份查驗結果不能直接當作澆置放行。",
+    "explanation": "封模前的檢點能查到內側、預埋和清潔狀態，封妥後則核對模板作為整組的完成狀態。章節兩道都要同意，第一份查驗結果不能直接當作澆置放行。",
+    "optionExplanations": [
+      "前置清潔無法核對封閉狀態",
+      "正確：兩個節點原章分列",
+      "拆模才查已無法防止問題",
+      "把准封模當成准澆置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6016",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6016,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：底部清潔孔",
+    "question": "題設高牆模板內側移除木屑的通道不足，平面樣板只在上緣做一個監看窗。按03110應補核哪個施工配合？",
+    "options": [
+      "柱牆模下部的清潔孔與封閉同意",
+      "正式澆置後才查底部是否有屑",
+      "以頂端監看窗代替底部清潔路徑",
+      "改寫清潔孔為永久通風孔"
+    ],
+    "answer": 0,
+    "solution": "柱牆模下部預留的孔供澆前排除雜物，不等於上端的觀察視窗或成品通風口。施工檢查要看下部能否清潔，並確認在核可後完成封孔。判讀限於題設工程採用的這一規範。",
+    "explanation": "柱牆模下部預留的孔供澆前排除雜物，不等於上端的觀察視窗或成品通風口。施工檢查要看下部能否清潔，並確認在核可後完成封孔。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "正確：章節明列下部清潔及核准封閉",
+      "澆置後已錯過時點",
+      "看得到不代表有底部清理孔",
+      "臨時清潔孔必須依程序封閉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6017",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6017,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：替代界面禁止",
+    "question": "土方開挖面筆直，工班提議直接以它當直立構造物模板，契約無允許且監造未同意。就03110如何判斷？",
+    "options": [
+      "若清潔孔已封就允許取代",
+      "工班有經驗即可免正式核准",
+      "因表面平直便自動允許取代",
+      "不得自行用開挖土面代模"
+    ],
+    "answer": 3,
+    "solution": "開挖面即便整齊，仍是土面而不是已核准模板系統。章節對這種替代列明須有契約規定或監造同意，不能以簡化工序或便於施工為由逕行改變界面。",
+    "explanation": "開挖面即便整齊，仍是土面而不是已核准模板系統。章節對這種替代列明須有契約規定或監造同意，不能以簡化工序或便於施工為由逕行改變界面。",
+    "optionExplanations": [
+      "封孔是另外的模板要求",
+      "經驗不代替契約或同意",
+      "外觀平直不是條款例外",
+      "正確：原章要求有另規定或有效同意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6018",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6018,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：被核准的預拱",
+    "question": "某水平模板依核准圖具有預拱，現場排查人以水平尺不完全水平為由指示立即抹平。何者是較恰當的第一步？",
+    "options": [
+      "以鄰區地坪現有斜度取代設計",
+      "只要未完全水平就必須取消",
+      "先核對預拱基準及設計",
+      "先把尺的斜讀值視為成品超差"
+    ],
+    "answer": 2,
+    "solution": "模板在澆置之前可能按契約圖有意預拱，以因應預期變形。查驗應用該圖的形態與基準，而非把組模暫態一律解讀為成品缺陷或擅自消除預拱。判讀限於題設工程採用的這一規範。",
+    "explanation": "模板在澆置之前可能按契約圖有意預拱，以因應預期變形。查驗應用該圖的形態與基準，而非把組模暫態一律解讀為成品缺陷或擅自消除預拱。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "鄰地坪標高非此構件基準",
+      "違反核准的變形補償意圖",
+      "正確：合法預拱並非組立缺陷",
+      "混淆澆置前模板與成品"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6019",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6019,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：成品裝修相容",
+    "question": "一面混凝土牆拆模後預定塗裝，工場提出已成功脫模的材料，因此不願另核對與後續漆面的相容。依03110應查什麼？",
+    "options": [
+      "只查配件有無固定未查化學影響",
+      "只查模板拆除時不費力",
+      "是否影響後續漆膜變質或黏著",
+      "只核對桶身顏色與規格字型"
+    ],
+    "answer": 2,
+    "solution": "材料有助拆模只完成了界面之一，拆下後仍須支持預計的表面裝修。原章要求所選脫模劑、塗料或養護劑不得使漆膜變質或減弱後續修飾材料的黏著。",
+    "explanation": "材料有助拆模只完成了界面之一，拆下後仍須支持預計的表面裝修。原章要求所選脫模劑、塗料或養護劑不得使漆膜變質或減弱後續修飾材料的黏著。",
+    "optionExplanations": [
+      "該檢點對準飾面而非配件",
+      "容易拆卸不是全部要求",
+      "正確：章節有後續修飾材相容條件",
+      "包裝外觀無法證明相容性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6020",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6020,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：澆中異常持續放行",
+    "question": "按照03110，有經驗工程師全程檢視時發現模板鬆動。班組要求完成剩下的一段才重查。條款所述的下一步為何？",
+    "options": [
+      "增加現場照片即可不中斷續作",
+      "先把剩下混凝土全澆完再記錄",
+      "立即停工，依監造指示",
+      "只由操作人員簽名解除異常"
+    ],
+    "answer": 2,
+    "solution": "安裝檢核通過也不代表過程中不會出現變化。當澆置時晃動或變形已被發現，規範要求先停下並處置，恢復作業要滿足另一個核可節點，不是月底補紀錄。",
+    "explanation": "安裝檢核通過也不代表過程中不會出現變化。當澆置時晃動或變形已被發現，規範要求先停下並處置，恢復作業要滿足另一個核可節點，不是月底補紀錄。",
+    "optionExplanations": [
+      "照片不能替代處置及同意",
+      "續作可能使問題繼續影響",
+      "正確：章節有停工與再核可要求",
+      "施工方紀錄不能替代監造"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6021",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6021,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：附著工作平臺",
+    "question": "臨時工作平臺勘查圖把其框架直接與模板支撐接上，工頭只表示比較省材料。題設03110如何看這種介面？",
+    "options": [
+      "施工構臺不得連接至模板支撐",
+      "只在短暫使用時就可連接",
+      "只要兩者同種鋼材即可連接",
+      "給兩套設備同一編號便可合用"
+    ],
+    "answer": 0,
+    "solution": "施工構臺的用途和模板支撐不同，章節明列不得把它直接接至模板支撐或其他臨時構造。不能為節省零件任意共用，本題不推定替代架設的設計方案。",
+    "explanation": "施工構臺的用途和模板支撐不同，章節明列不得把它直接接至模板支撐或其他臨時構造。不能為節省零件任意共用，本題不推定替代架設的設計方案。",
+    "optionExplanations": [
+      "正確：兩系統需保持規範要求的區分",
+      "使用時間短並非條文例外",
+      "材質相同不能解除限制",
+      "編號不改傳遞路徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6022",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6022,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：臨時通路誤擱",
+    "question": "尚未澆下一區混凝土，工地打算直接把臨時走道擱在已排紮的鋼筋上。依題設03110哪項正確？",
+    "options": [
+      "走道另設獨立支撐",
+      "只減少通行人數即可擱在原處",
+      "通路寬度和過去相同即可放行",
+      "鋼筋排紮完成便自然可以充當通路支承"
+    ],
+    "answer": 0,
+    "solution": "材料運送和人員通行的工作路徑需獨立支撐，不能把尚未完成構件當施工通道的支承基礎。鋼筋位置即使查驗合格，兩項用途的查驗責任仍是分開的。",
+    "explanation": "材料運送和人員通行的工作路徑需獨立支撐，不能把尚未完成構件當施工通道的支承基礎。鋼筋位置即使查驗合格，兩項用途的查驗責任仍是分開的。",
+    "optionExplanations": [
+      "正確：原章明列通路不得直接落筋",
+      "條文不以人數作豁免",
+      "寬度不證明支承介面",
+      "查驗筋位不等於供承載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6023",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6023,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：制式件進場識別",
+    "question": "可調鋼管支柱的一批核准金屬調整配件缺貨，承包商提出拿現場鋼筋代用。按03110應如何判讀？",
+    "options": [
+      "把鋼筋漆相同顏色即可代用",
+      "查回核可的制式配件",
+      "當天用完便可不簽認",
+      "同直徑鋼筋就等效制式配件"
+    ],
+    "answer": 1,
+    "solution": "原章明定可調鋼管支柱用制式金屬配件且不可拿鋼筋替代。來料不足時應回報物料缺失並由核准程序處理，不能用近似直徑即推定同等用途。判讀限於題設工程採用的這一規範。",
+    "explanation": "原章明定可調鋼管支柱用制式金屬配件且不可拿鋼筋替代。來料不足時應回報物料缺失並由核准程序處理，不能用近似直徑即推定同等用途。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "顏色無法代替核准件",
+      "正確：原章明禁以鋼筋替代",
+      "使用短期不解除限制",
+      "直徑相同未證明專用品性能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6024",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6024,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：工作載重限制",
+    "question": "承包商引用03110拆模時間表主張「表上天數已包含後續工作荷重」，擬以此格式簽辦。依表註應怎麼改？",
+    "options": [
+      "明寫表列時間未考慮工作載重",
+      "明寫表列時間已包含全部工作載重",
+      "只看天數，可取消任何現況審查",
+      "把新堆料重量寫零即可當作已驗"
+    ],
+    "answer": 0,
+    "solution": "這張表給的是所列條件下的時間指引，註解明確排除工作載重。不應由已達表列天數推定高處可堆料或支承能力足夠，須保持時程與荷重確認分開。",
+    "explanation": "這張表給的是所列條件下的時間指引，註解明確排除工作載重。不應由已達表列天數推定高處可堆料或支承能力足夠，須保持時程與荷重確認分開。",
+    "optionExplanations": [
+      "正確：表註直接說未考慮",
+      "與表註相反",
+      "時間不能取代其他查驗條件",
+      "書面填零不能代替實際核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6025",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6025,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：緩凝條件時程",
+    "question": "一個採具緩凝效果摻料的構件，原拆模日程直接沿用未緩凝的區段。依03110時間表註哪項是審圖重點？",
+    "options": [
+      "材料變動僅須更換養護顏色記號",
+      "緩凝可當作提早拆模的直接理由",
+      "此材料差異可能須適當延緩時程",
+      "只有模板材質一樣即可沿用"
+    ],
+    "answer": 2,
+    "solution": "表定時刻不能和拌和材料引起的凝結過程分開看。原章說有緩凝效果的摻料應適當延緩，審查資料要表達這種特殊條件，不以原排程圖中的日期當已具備放行依據。",
+    "explanation": "表定時刻不能和拌和材料引起的凝結過程分開看。原章說有緩凝效果的摻料應適當延緩，審查資料要表達這種特殊條件，不以原排程圖中的日期當已具備放行依據。",
+    "optionExplanations": [
+      "色記不能證明硬化已達條件",
+      "和原文方向相反",
+      "正確：表註明列具有緩凝效果者延緩",
+      "模板材同一不能抵銷材料差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6026",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6026,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：冬季條件判讀",
+    "question": "題設採03110拆模表，記錄顯示養護時氣溫十二度，低於表註基準十五度。哪個書面判讀最適當？",
+    "options": [
+      "降三度必然可提早拆模",
+      "依表註檢討延長",
+      "只要場內未下雨就不用查溫度",
+      "十二已超過十五的基準"
+    ],
+    "answer": 1,
+    "solution": "表定時程建立在所列的養護溫度條件，十二度低於十五。原章提醒冬季要酌延，故須按實際條件進一步審認，不自行把差三度換成任意延長或縮短日數。",
+    "explanation": "表定時程建立在所列的養護溫度條件，十二度低於十五。原章提醒冬季要酌延，故須按實際條件進一步審認，不自行把差三度換成任意延長或縮短日數。",
+    "optionExplanations": [
+      "文件並無提早推論",
+      "正確：低於基準且表註有延長提醒",
+      "雨況不能代替溫度",
+      "數值大小顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6027",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6027,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：特殊提早程序",
+    "question": "在符合工程專業評估的前提下，題設承包商遇特殊情形提早拆模；只問依03110表註還要先取得哪個程序確認？",
+    "options": [
+      "等拆完再報業主備查",
+      "由夜班班組口頭同意",
+      "監造工程司同意",
+      "由模板材料供應商代簽"
+    ],
+    "answer": 2,
+    "solution": "這項例外不是所有案件可由施工者自行縮短時間。章節所列特殊情形仍須取得監造同意，才可依題設程序辦理，不能由材料提供者或排班需求代替工程審核。",
+    "explanation": "這項例外不是所有案件可由施工者自行縮短時間。章節所列特殊情形仍須取得監造同意，才可依題設程序辦理，不能由材料提供者或排班需求代替工程審核。",
+    "optionExplanations": [
+      "完工後報告不是事前同意",
+      "施工班自主不足以核可",
+      "正確：表註的正式例外條件",
+      "供應商不具題設角色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6028",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6028,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：開孔內模與外牆模",
+    "question": "製造圖把牆壁開孔內模和整片外側模都填同一狀態就能拆，未區分內框設置。依03110表註，為何需分開列？",
+    "options": [
+      "開孔內模只決定運送箱體尺寸",
+      "內模膨脹可使周邊過度受力",
+      "外側模與開孔模永遠只有一種構造",
+      "內框顏色會自動變成刻度"
+    ],
+    "answer": 1,
+    "solution": "開孔內模被周圍混凝土約束，若材件膨脹可能加大孔邊應力。表註因此特別將它列出，安排應交專業審認；這不表示其餘外側支承可以同步無條件解除。",
+    "explanation": "開孔內模被周圍混凝土約束，若材件膨脹可能加大孔邊應力。表註因此特別將它列出，安排應交專業審認；這不表示其餘外側支承可以同步無條件解除。",
+    "optionExplanations": [
+      "運輸和成形後的限制不同",
+      "正確：符合表註的內模特殊原因",
+      "章節正是另外提醒內模",
+      "色澤不是幾何拘束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6029",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6029,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：預力支撐狀態",
+    "question": "題設場鑄預力構件的面板已具備獨立拆模條件，且仍未施預力。依03110能否僅憑面板的紀錄解除支撐？",
+    "options": [
+      "可以，因兩者同一批由工班驗收",
+      "不能，但支撐應按面板色差決定何時拆",
+      "可以，面板可以先拆表示支撐也可解除",
+      "不能，支撐須待施預力"
+    ],
+    "answer": 3,
+    "solution": "面板拆除與支撐解除的受力角色不同。題設為場鑄預力構件，原章列施預力後方可依施工計畫拆支撐，既有的面板查驗結論不能替代這個節點。判讀限於題設工程採用的這一規範。",
+    "explanation": "面板拆除與支撐解除的受力角色不同。題設為場鑄預力構件，原章列施預力後方可依施工計畫拆支撐，既有的面板查驗結論不能替代這個節點。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "檢查批次不改支撐條件",
+      "色差不能評估支撐移除",
+      "混淆兩種構件功能",
+      "正確：規範將措施另列且有先後"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6030",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6030,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：繫件痕跡修整",
+    "question": "03110某區拆模後有外露金屬繫件。承包商將其修飾表列為「以任意色膠整片覆蓋，保留外露金屬」。依該章該如何改？",
+    "options": [
+      "用更大的五金片遮住原有金屬件",
+      "只把金屬塗成近似顏色即可保留",
+      "以花紋貼紙覆住全部金屬面",
+      "剪除外露件，以指定砂漿填補"
+    ],
+    "answer": 3,
+    "solution": "此處要處理拆模後外露繫件和留下的凹處，原章要求剪除並以相應砂漿填妥、修成類似的模鑄表面。單純改色會保留外露構件，不符合原本修整工序。",
+    "explanation": "此處要處理拆模後外露繫件和留下的凹處，原章要求剪除並以相應砂漿填妥、修成類似的模鑄表面。單純改色會保留外露構件，不符合原本修整工序。",
+    "optionExplanations": [
+      "增加配件不符合移除目的",
+      "變色不是去除金屬",
+      "表面貼紙不是填補",
+      "正確：按原規定去除及修飾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6031",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6031,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：實作模鑄面量測",
+    "question": "題設水利署03110模板用實作模鑄面以面積計量。某工項認可實作接觸面為兩片4×3 m、另兩片2×3 m（無扣除），應計多少？",
+    "options": [
+      "十八平方公尺",
+      "三十六平方公尺",
+      "二十四平方公尺",
+      "七十二立方公尺"
+    ],
+    "answer": 1,
+    "solution": "應對各個實際混凝土接觸面求面積，兩片較大各十二平方公尺，兩片較小各六平方公尺。相加為三十六平方公尺，不能只取平面投影或把立體構材當體積計價。",
+    "explanation": "應對各個實際混凝土接觸面求面積，兩片較大各十二平方公尺，兩片較小各六平方公尺。相加為三十六平方公尺，不能只取平面投影或把立體構材當體積計價。",
+    "optionExplanations": [
+      "兩種各少量一片",
+      "正確：二乘十二加二乘六",
+      "遺漏兩片較小接面",
+      "用錯結果及量綱"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6032",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6032,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：構造單價已含模板",
+    "question": "工程契約已在單項構造物單價明列含模板數量，承包商又按03110在相同構造報一筆模板價。按本章一般怎麼處置？",
+    "options": [
+      "用拆模時間拆分兩張請款單即可",
+      "只要模板板厚不同就須加價",
+      "即使含在構造費仍可重複申報",
+      "同一已含項次不再另外給價"
+    ],
+    "answer": 3,
+    "solution": "題設的關鍵是構造物契約單價是否已含模板，不在收了幾張請款單。章節明定已含者不再另給價，應先核對工程價目避免在同樣範圍重複計收。判讀限於題設工程採用的這一規範。",
+    "explanation": "題設的關鍵是構造物契約單價是否已含模板，不在收了幾張請款單。章節明定已含者不再另給價，應先核對工程價目避免在同樣範圍重複計收。判讀限於題設工程採用的這一規範。",
+    "optionExplanations": [
+      "拆帳不改費用涵蓋",
+      "板厚非題中這個契約例外",
+      "造成同一工作重複給價",
+      "正確：4.2.2已含時不另付"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6033",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6033,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：資料出件層級",
+    "question": "題設工程已由監造認定這一模板作業需要施工圖與計算書。廠商只送未簽認的通用產品圖，哪個差異還需要補正？",
+    "options": [
+      "把未簽的通用圖拍照附在工程日誌即完成",
+      "只蓋供應商公司的圖章可代替專任簽認",
+      "通用圖能看外觀就不需工程核可",
+      "補本案詳細圖並由專任工程人員簽認"
+    ],
+    "answer": 3,
+    "solution": "已指定須送審的案應包含各工作所需的實際材料及詳細尺度並附相應計算資料，再由專任人員簽認送審。產品輸出圖的用途不同，不能用它表示整套工程已核可。",
+    "explanation": "已指定須送審的案應包含各工作所需的實際材料及詳細尺度並附相應計算資料，再由專任人員簽認送審。產品輸出圖的用途不同，不能用它表示整套工程已核可。",
+    "optionExplanations": [
+      "附件不取代應有簽認",
+      "不同身分不可等同",
+      "未對應現場及審查程序",
+      "正確：資料與責任簽認均為題設要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6034",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6034,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：清水模板與材類",
+    "question": "題設採03110，清水混凝土模材送審時有人只寫「清水面必須使用鋼模」。依章節何者宜改？",
+    "options": [
+      "清水面完全不得用金屬模板",
+      "清水只准未鉋光的木料",
+      "清水面板只可標顏色不必標材料",
+      "可依清水表面要求選用列舉模材"
+    ],
+    "answer": 3,
+    "solution": "清水外觀主要是成品要求，不等於只能選鋼材。原章提供木模加釘合板、合板、金屬和玻璃纖維加強塑膠成型等選擇，實際仍需按核准圖與樣板核對。",
+    "explanation": "清水外觀主要是成品要求，不等於只能選鋼材。原章提供木模加釘合板、合板、金屬和玻璃纖維加強塑膠成型等選擇，實際仍需按核准圖與樣板核對。",
+    "optionExplanations": [
+      "鋼模即被列入",
+      "與光滑面或合板要求不符",
+      "模材是送審依據",
+      "正確：原章列合板、鋼模等不同材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6035",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6035,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "場鑄模板品質查驗：堆料狀態誤判",
+    "question": "工場確認模板剛組立完成且尚未澆置，工人擬在板面上集中堆放下一層材料。題設03110安裝後檢查如何判讀？",
+    "options": [
+      "完工組模上不得堆置材料或重物",
+      "沒有澆置時混凝土壓力為零就必然可堆",
+      "組立勾選合格即允許集中暫放",
+      "堆放後拍照即可按原工序放行"
+    ],
+    "answer": 0,
+    "solution": "已裝好的模板只代表設定的施工狀態，不是自由存料的平臺。原章在安裝後檢查另明定不得堆置材料或重物，因此應依現場核准的存放安排分開處理。",
+    "explanation": "已裝好的模板只代表設定的施工狀態，不是自由存料的平臺。原章在安裝後檢查另明定不得堆置材料或重物，因此應依現場核准的存放安排分開處理。",
+    "optionExplanations": [
+      "正確：原章另有堆置限制",
+      "尚未澆置不免除其他載重限制",
+      "品質勾核不代表可任意加載",
+      "紀錄不能變更禁限條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "經濟部水利署第03110章場鑄結構混凝土用模板（113年11月12日修訂）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10470&sms=9191"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4536",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4536,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水預算｜靜壓與操作壓力",
+    "question": "某棟給水入戶處在夜間無人用水時讀得 320 kPa。工程表將這筆讀值直接填成所有器具在同時用水時的末端壓力。應如何判讀？",
+    "options": [
+      "靜壓可直接當作所有器具的餘壓",
+      "尚須檢討流量下的管損及高差",
+      "把各層的夜間讀值平均即可驗收",
+      "末端操作壓力只由供水管徑決定"
+    ],
+    "answer": 1,
+    "solution": "入口無流動的讀值是特定時點的靜壓，並未包含設計流量造成的管壁、管件或設備損失。器具若不在同一高程，還要列高差帶來的靜水壓改變；最後須把換算得到的器具操作壓力與其所需餘壓核對，不能把一個入口讀值套給所有樓層。",
+    "explanation": "入口無流動的讀值是特定時點的靜壓，並未包含設計流量造成的管壁、管件或設備損失。器具若不在同一高程，還要列高差帶來的靜水壓改變；最後須把換算得到的器具操作壓力與其所需餘壓核對，不能把一個入口讀值套給所有樓層。",
+    "optionExplanations": [
+      "把不同位置、不同工況視為相同。",
+      "正確：用水工況和高程都會改變結果。",
+      "平均靜壓無法代表最不利器具。",
+      "壓力不是只有管徑的函數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4537",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4537,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "高差與水頭｜低點靜壓",
+    "question": "常溫水充滿相連管路，兩個關閉的檢查點在同一壓力區，甲比乙高 7 m，管路內水處於靜止狀態。取 9.8 kPa/m，乙的靜壓比甲如何？",
+    "options": [
+      "兩者相同",
+      "高 68.6 kPa",
+      "高 7.0 kPa",
+      "低 68.6 kPa"
+    ],
+    "answer": 1,
+    "solution": "同一靜止的連續水體中，較低處要承受更多上方水柱，表壓較高。題目只需用兩測點的七公尺高差乘每公尺九點八千帕，得六十八點六千帕。無流量使沿管長摩擦損失不列入，但不會因此消除靜水壓的高差效應。",
+    "explanation": "同一靜止的連續水體中，較低處要承受更多上方水柱，表壓較高。題目只需用兩測點的七公尺高差乘每公尺九點八千帕，得六十八點六千帕。無流量使沿管長摩擦損失不列入，但不會因此消除靜水壓的高差效應。",
+    "optionExplanations": [
+      "忽略了垂直水柱差。",
+      "正確：高差乘每公尺換算係數。",
+      "把公尺值直接當千帕。",
+      "方向顛倒，低點不是低壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4538",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4538,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "重力供水｜最低水位",
+    "question": "一座開口水箱最高與最低運轉水面標高分別為 32 m、29 m，某器具標高 17 m。設計流量下從水面到器具入口的總損失 24 kPa，不另計速度頭，取 9.8 kPa/m。最低運轉水位時的器具壓力為何？",
+    "options": [
+      "93.6 kPa",
+      "117.6 kPa",
+      "123.0 kPa",
+      "141.6 kPa"
+    ],
+    "answer": 0,
+    "solution": "用題目指定的最低水面二十九公尺，不採最高蓄滿狀態。器具在十七公尺，能用的幾何高差十二公尺，折為一百一十七點六千帕。流動會消耗二十四千帕，入口剩九十三點六千帕。這才是此設計工況應拿去與器具需求比對的數字。",
+    "explanation": "用題目指定的最低水面二十九公尺，不採最高蓄滿狀態。器具在十七公尺，能用的幾何高差十二公尺，折為一百一十七點六千帕。流動會消耗二十四千帕，入口剩九十三點六千帕。這才是此設計工況應拿去與器具需求比對的數字。",
+    "optionExplanations": [
+      "正確：以最低水面扣除指定管路損失。",
+      "只轉換高差，尚未扣流動損失。",
+      "採到最高水位，會高估低水位結果。",
+      "把阻力錯作壓力增加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4539",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4539,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水預算｜容許路線損失",
+    "question": "最不利器具比入戶壓力測點高 10 m，題定最小可用入口壓力為 280 kPa，器具操作至少需要 110 kPa，水柱壓差每公尺 9.8 kPa。不增壓時，入戶後到器具的流動損失預算最多多少？",
+    "options": [
+      "182 kPa",
+      "72 kPa",
+      "98 kPa",
+      "170 kPa"
+    ],
+    "answer": 1,
+    "solution": "入口壓力必須同時支應高程抬升、管路流動損失和器具最低操作壓力。先保留上升十公尺所需的九十八千帕，再保留器具需求一百一十千帕。在二百八十千帕入口條件下，剩餘七十二千帕可用於管段、設備和配件的損失。",
+    "explanation": "入口壓力必須同時支應高程抬升、管路流動損失和器具最低操作壓力。先保留上升十公尺所需的九十八千帕，再保留器具需求一百一十千帕。在二百八十千帕入口條件下，剩餘七十二千帕可用於管段、設備和配件的損失。",
+    "optionExplanations": [
+      "只扣了高差，仍須保留器具需求。",
+      "正確：從入口扣除高差與器具需求。",
+      "這是高差項，不是所餘的損失預算。",
+      "只保留器具餘壓，漏算高差。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4540",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4540,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水預算｜水表壓損",
+    "question": "一條器具路線在設計流量的流動損失上限為 60 kPa，已估水表 11、濾器 9、逆流防止器 14 kPa，列出的值彼此不重複。其餘直管及管件最多分到多少？",
+    "options": [
+      "46 kPa",
+      "34 kPa",
+      "40 kPa",
+      "26 kPa"
+    ],
+    "answer": 3,
+    "solution": "串聯在這條路線上的水表、濾器及逆流防止器，按同一流量的資料加總為三十四千帕。六十千帕是這條路線的流動損失總上限，因此剩餘二十六千帕可給未列的直管和管件。這一步並沒有更動器具最低壓力或使已列設備損失消失。",
+    "explanation": "串聯在這條路線上的水表、濾器及逆流防止器，按同一流量的資料加總為三十四千帕。六十千帕是這條路線的流動損失總上限，因此剩餘二十六千帕可給未列的直管和管件。這一步並沒有更動器具最低壓力或使已列設備損失消失。",
+    "optionExplanations": [
+      "只扣逆流防止器項。",
+      "是已列三項的支出，不是餘額。",
+      "漏掉一個已列設備。",
+      "正確：總上限減三項已列壓損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4541",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4541,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "最不利器具｜路線比較",
+    "question": "同一入戶點供甲乙兩器具。高差折合壓差、流動損失、最低器具需求，甲分別為 88、22、100 kPa，乙為 68、49、112 kPa。只比較哪條路線決定最小入戶壓力，何者正確？",
+    "options": [
+      "乙，至少117 kPa",
+      "甲，至少210 kPa",
+      "乙，至少229 kPa",
+      "甲，至少110 kPa"
+    ],
+    "answer": 2,
+    "solution": "最不利路徑要從共同起點比較完整的壓力要求。甲把高差、流動損失與器具需要相加為二百一十千帕，乙同樣相加是二百二十九千帕。乙雖標高較低，卻因路線阻力和器具要求較高而更不利，不能只用哪一個器具最高來決定。",
+    "explanation": "最不利路徑要從共同起點比較完整的壓力要求。甲把高差、流動損失與器具需要相加為二百一十千帕，乙同樣相加是二百二十九千帕。乙雖標高較低，卻因路線阻力和器具要求較高而更不利，不能只用哪一個器具最高來決定。",
+    "optionExplanations": [
+      "只算乙路的高差及管損。",
+      "此值是甲的需求，尚不足乙。",
+      "正確：總要求較高的是乙。",
+      "少列甲所需的裝置餘壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4542",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4542,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "重力供水｜高差與損失競合",
+    "question": "同一重力水箱供兩個開啟的器具。甲器具比乙高 2 m，但到甲的管路損失比到乙少 28 kPa。水面相同，取 9.8 kPa/m，不計速度頭差。甲入口壓力與乙相比如何？",
+    "options": [
+      "低 47.6 kPa",
+      "低 8.4 kPa",
+      "高 8.4 kPa",
+      "高 47.6 kPa"
+    ],
+    "answer": 2,
+    "solution": "甲標高較高，這項差異使其壓力比乙少十九點六千帕；但去甲的路線少耗二十八千帕，反而替甲保留較多壓力。把方向一致的兩項相加後，甲比乙高八點四千帕。高程與流動損失可能彼此抵銷，不能總是因樓層較高就判定流動壓力較小。",
+    "explanation": "甲標高較高，這項差異使其壓力比乙少十九點六千帕；但去甲的路線少耗二十八千帕，反而替甲保留較多壓力。把方向一致的兩項相加後，甲比乙高八點四千帕。高程與流動損失可能彼此抵銷，不能總是因樓層較高就判定流動壓力較小。",
+    "optionExplanations": [
+      "誤把兩項都當為甲不利。",
+      "差額正確但方向顛倒。",
+      "正確：少耗的二十八抵去高差十九點六。",
+      "把方向相反的變化作同向相加。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4543",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4543,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "給水預算｜靜止與流動",
+    "question": "兩個等高測點中間只有一個乾淨水表，無閥件調壓、旁路或泵。當小路線滿水且止水時，與正常用水時比較，哪項描述較合乎預算模型？",
+    "options": [
+      "止水時水表會補一筆正的壓力",
+      "兩種工況都應忽略水表壓損",
+      "止水時仍套設計流量水表壓損",
+      "依有無流量核對水表壓損"
+    ],
+    "answer": 3,
+    "solution": "水表的流阻係由水流通過造成，設計流量資料可用於有水流的壓力預算；題設滿水且止水、等高又無調壓元件時，不能保留一筆平常流量才會出現的壓差。反過來說，開啟器具的時候仍應按該工況列水表的實際預估壓損。",
+    "explanation": "水表的流阻係由水流通過造成，設計流量資料可用於有水流的壓力預算；題設滿水且止水、等高又無調壓元件時，不能保留一筆平常流量才會出現的壓差。反過來說，開啟器具的時候仍應按該工況列水表的實際預估壓損。",
+    "optionExplanations": [
+      "水表不是會提供水頭的元件。",
+      "正常流動仍有水表阻力。",
+      "把有流量的壓損套給止水狀態。",
+      "正確：流動損失須配對實際工況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4544",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4544,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "增壓｜壓力缺口",
+    "question": "同一設計工況，某路線的入口最低可用 245 kPa，抬升耗 95 kPa，其他流動損失共 55 kPa，器具須至少 120 kPa。若只以額外增加壓力補足缺口，需至少增加多少？",
+    "options": [
+      "30 kPa",
+      "25 kPa",
+      "95 kPa",
+      "120 kPa"
+    ],
+    "answer": 1,
+    "solution": "先由二百四十五扣掉高程及流動共耗的一百五十千帕，原本末端只有九十五千帕。要達到一百二十千帕，缺口為二十五。這只是題設固定流量與損失下所需的壓力增量，沒有替真實設備選型，也不表示其他樓層的壓力上限已經查驗。",
+    "explanation": "先由二百四十五扣掉高程及流動共耗的一百五十千帕，原本末端只有九十五千帕。要達到一百二十千帕，缺口為二十五。這只是題設固定流量與損失下所需的壓力增量，沒有替真實設備選型，也不表示其他樓層的壓力上限已經查驗。",
+    "optionExplanations": [
+      "不是該路線欠缺的數值。",
+      "正確：把原可用末端壓力補到要求。",
+      "原可用末端壓力，不是缺口。",
+      "這是器具所需壓力全部，不是需加的量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4545",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4545,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "減壓分區｜兩端檢核",
+    "question": "高區供水不足、低區同時出現較高的夜間靜壓。設計人主張只調高共同供水入口壓力即可，不必回查低區。哪一項更適切？",
+    "options": [
+      "應另核低區最高靜壓與分區方案",
+      "高區缺壓一律只用縮管處理",
+      "共同升壓後低區壓力會自動降低",
+      "只檢低區流量，不用管其壓力"
+    ],
+    "answer": 0,
+    "solution": "提高共同壓力可能有助於高區的最低操作壓力，但不能把低區已存在的過高靜壓視為解決，甚至可能再升高。應把高區流動下限與低區靜止上限分開檢查，並依實際系統評估獨立壓力分區或調壓。給水足量與避免過壓是不同檢核。",
+    "explanation": "提高共同壓力可能有助於高區的最低操作壓力，但不能把低區已存在的過高靜壓視為解決，甚至可能再升高。應把高區流動下限與低區靜止上限分開檢查，並依實際系統評估獨立壓力分區或調壓。給水足量與避免過壓是不同檢核。",
+    "optionExplanations": [
+      "正確：上限與下限需分開核對。",
+      "縮管通常增加流動損失而非提供水頭。",
+      "沒有減壓或分區便無此必然結果。",
+      "流量查驗不足以判定過壓。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4546",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4546,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "減壓分區｜能力界線",
+    "question": "某給水支路已有減壓閥。於需求時閥前壓力本就低於希望得到的閥後設定壓力，其他外部增壓設備均未啟用。單靠把設定值調高就可提升到要求嗎？",
+    "options": [
+      "可，閥可在閉合時產生額外水頭",
+      "不可，但調高後各支路必定同壓",
+      "可，調得越高增壓量就越大",
+      "不可，減壓閥本身不提供增壓"
+    ],
+    "answer": 3,
+    "solution": "減壓閥用於限制或調節下游壓力，並非透過外加能量供應額外水頭的機器。當上游在需求工況本已不及目標，下游無法靠提高設定值得到超過上游的壓力。應確認上游可用壓力或其他供應手段；不能推論所有支路的高差和阻力都因此相同。",
+    "explanation": "減壓閥用於限制或調節下游壓力，並非透過外加能量供應額外水頭的機器。當上游在需求工況本已不及目標，下游無法靠提高設定值得到超過上游的壓力。應確認上游可用壓力或其他供應手段；不能推論所有支路的高差和阻力都因此相同。",
+    "optionExplanations": [
+      "減壓閥不是多一級的泵。",
+      "支路壓力差仍由個別路線決定。",
+      "設定值不是可增加的可用水頭。",
+      "正確：上游不足時沒有憑空增壓能力。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4547",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4547,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "管徑判讀｜實際內徑",
+    "question": "兩種材料的給水管名目管徑相同，但資料顯示管壁厚度與實際內徑不同。必須用流量圖查各管的沿程損失時，下列何者是正確的查算前提？",
+    "options": [
+      "用外徑，因水壓在管壁外傳遞",
+      "以共用的名目尺寸當同內徑",
+      "採實際內徑與對應管材資料",
+      "直接比較管材單重，以重者推定低壓損"
+    ],
+    "answer": 2,
+    "solution": "流過的是管內真實流通截面，名目叫法相同不保證內徑相同。不同管材或管級的條件，也可能需要查用合適的流阻曲線，因此應以實際內徑、題設流量及適用資料做評估。以外徑、名目尺寸或質量直接代入，可能錯估流速及摩擦損失。",
+    "explanation": "流過的是管內真實流通截面，名目叫法相同不保證內徑相同。不同管材或管級的條件，也可能需要查用合適的流阻曲線，因此應以實際內徑、題設流量及適用資料做評估。以外徑、名目尺寸或質量直接代入，可能錯估流速及摩擦損失。",
+    "optionExplanations": [
+      "外徑不是水流通過的直徑。",
+      "忽略了題設已知的內部尺寸差。",
+      "正確：實際通流尺寸須與材料資料配對。",
+      "材料重不代表內壁或幾何流阻。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4548",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4548,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "可用壓力｜水頭表的單位",
+    "question": "一個給水計算表以公尺水柱列壓力，水表損失則另給千帕。原有設計工況入口總可用水頭 32 m，立管抬升 9 m，水表損失 19.6 kPa，題定 9.8 kPa/m，無其餘損失。末端水頭多少？",
+    "options": [
+      "3.4 m",
+      "41 m",
+      "23 m",
+      "21 m"
+    ],
+    "answer": 3,
+    "solution": "需要先統一試算表採用的單位。水表的十九點六千帕以每公尺九點八千帕換算，等於消耗兩公尺水頭，不可以把十九點六直接當作公尺扣除。再將入口三十二公尺扣掉高程九公尺和水表兩公尺，題定末端剩二十一公尺水頭。",
+    "explanation": "需要先統一試算表採用的單位。水表的十九點六千帕以每公尺九點八千帕換算，等於消耗兩公尺水頭，不可以把十九點六直接當作公尺扣除。再將入口三十二公尺扣掉高程九公尺和水表兩公尺，題定末端剩二十一公尺水頭。",
+    "optionExplanations": [
+      "把千帕的數字直接扣到公尺。",
+      "把提升高程誤為壓力收益。",
+      "尚沒扣掉水表損失。",
+      "正確：完成水表換算後各扣一次。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4549",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4549,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "供水壓力｜日內變動",
+    "question": "供水單位回覆某日同一入口測點的靜壓最低 240 kPa、最高 390 kPa。題設借用附錄壓力預算方法，不另有已核定供應保證。對供水不足與設備過壓兩種風險，怎麼選起點資料？",
+    "options": [
+      "缺壓查低值，過壓查高值",
+      "兩項都從最低壓力即可驗證",
+      "兩項都從最高壓力作檢核",
+      "兩項從高低靜壓的平均起算"
+    ],
+    "answer": 0,
+    "solution": "缺壓的保守檢查應從偏低的可用供水起算，再扣除該流動工況的高程和損失，並核對現地壓力資料是否足够代表。與之不同，設備承受的最高靜壓宜另以偏高供水工況檢查。拿平均數值會掩蓋兩端的不同風險；題設單日資料本身並非長期保證。",
+    "explanation": "缺壓的保守檢查應從偏低的可用供水起算，再扣除該流動工況的高程和損失，並核對現地壓力資料是否足够代表。與之不同，設備承受的最高靜壓宜另以偏高供水工況檢查。拿平均數值會掩蓋兩端的不同風險；題設單日資料本身並非長期保證。",
+    "optionExplanations": [
+      "正確：依不同風險各選代表不利的邊界。",
+      "最低值不能代表過壓上限。",
+      "最高值會掩蓋缺壓風險。",
+      "平均無法代表高低端工況。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4550",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4550,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "配水分段｜分支局部設備",
+    "question": "某主幹到三通後分甲乙兩路，甲設濾器、乙設軟化器。求甲末端可用壓力的路徑表，已知共同段有一只水表。設備應怎樣列入？",
+    "options": [
+      "列共用水表及乙軟化器",
+      "列水表、濾器和乙軟化器全部",
+      "列共用水表及甲濾器",
+      "只列甲濾器，忽略共用水表"
+    ],
+    "answer": 2,
+    "solution": "從系統起點沿甲路實際流向走到甲器具，依序通過共用水表和甲自己的濾器，並不流經乙支道的軟化器。壓力預算應列這一條路線真正經過的設備。乙器具的流量仍可能影響共用段流量，但不會把乙設備局部壓降本身變成甲的串聯損失。",
+    "explanation": "從系統起點沿甲路實際流向走到甲器具，依序通過共用水表和甲自己的濾器，並不流經乙支道的軟化器。壓力預算應列這一條路線真正經過的設備。乙器具的流量仍可能影響共用段流量，但不會把乙設備局部壓降本身變成甲的串聯損失。",
+    "optionExplanations": [
+      "用乙的專屬設備取代甲的設備。",
+      "把並聯支道設備誤列在甲路。",
+      "正確：是甲路實際經過的兩項。",
+      "把已通過的共同設備漏掉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4551",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4551,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "最不利器具｜管路修改",
+    "question": "兩條設計路徑原需入戶壓力分別為甲 235、乙 218 kPa。工程只優化甲分支使其流動損失減少 25 kPa，乙路及共用段條件不變。變更後的最低入戶壓力由何者定？",
+    "options": [
+      "乙，至少193 kPa",
+      "乙，至少218 kPa",
+      "甲，至少210 kPa",
+      "甲，至少235 kPa"
+    ],
+    "answer": 1,
+    "solution": "改動甲線之後，它需用的總入口壓力由二百三十五降為二百一十千帕。乙線沒有得益，仍需二百一十八。為同時滿足兩條支路，供水入口應採兩條要求的較大者，所以最不利路徑改成乙。局部改善不能不加區別地從每條路都扣同樣壓力。",
+    "explanation": "改動甲線之後，它需用的總入口壓力由二百三十五降為二百一十千帕。乙線沒有得益，仍需二百一十八。為同時滿足兩條支路，供水入口應採兩條要求的較大者，所以最不利路徑改成乙。局部改善不能不加區別地從每條路都扣同樣壓力。",
+    "optionExplanations": [
+      "從未改動的乙也扣掉二十五。",
+      "正確：是變更後較大的完整需求。",
+      "是甲的新值，但不能滿足乙。",
+      "沿用未改善前的甲線預算。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4552",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4552,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "高差與水頭｜下行損失符號",
+    "question": "簡化可用壓力預算中，器具在入口測點下方 5 m，入口壓力為 160 kPa，管路流動損失 34 kPa，忽略速度頭差，水柱壓差每公尺 9.8 kPa。器具入口壓力何值？",
+    "options": [
+      "243 kPa",
+      "77 kPa",
+      "126 kPa",
+      "175 kPa"
+    ],
+    "answer": 3,
+    "solution": "向較低處行進會因靜水高差而多出五乘九點八、共四十九千帕的壓力，但沿途的流動阻力仍耗掉三十四千帕，不會因下行而反向加壓。把兩項分別加減後，從一百六十變成一百七十五。不能把高差和阻力一律寫為同號。",
+    "explanation": "向較低處行進會因靜水高差而多出五乘九點八、共四十九千帕的壓力，但沿途的流動阻力仍耗掉三十四千帕，不會因下行而反向加壓。把兩項分別加減後，從一百六十變成一百七十五。不能把高差和阻力一律寫為同號。",
+    "optionExplanations": [
+      "誤將流動損失一併加到壓力。",
+      "把下降高程也當成耗能項。",
+      "只扣損失，漏掉下降水頭。",
+      "正確：入戶值加下行水頭再扣摩擦。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4553",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4553,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "設備資料｜工況對應",
+    "question": "某濾器型錄只提供 12 和 24 L/min 的壓降資訊。管路題設設計流量為 20 L/min，且題目沒有給線性假設。單憑兩個數字是否可直接算出精確壓降？",
+    "options": [
+      "不能，須查曲線或適用插值",
+      "不可，濾器壓損一律改填零",
+      "可，取低流量壓降即為精確值",
+      "可，用兩筆壓降的算術平均"
+    ],
+    "answer": 0,
+    "solution": "設備壓降與流量的關係可能是曲線，兩筆離散資料本身並未指定兩點間的函數。應求對應型號的曲線或規則，若僅能用插值則應明說其估算假定。這不表示可刪去濾器壓損，也不表示某一個型錄端點一定等於二十公升每分鐘的實際壓降。",
+    "explanation": "設備壓降與流量的關係可能是曲線，兩筆離散資料本身並未指定兩點間的函數。應求對應型號的曲線或規則，若僅能用插值則應明說其估算假定。這不表示可刪去濾器壓損，也不表示某一個型錄端點一定等於二十公升每分鐘的實際壓降。",
+    "optionExplanations": [
+      "正確：只能在資料條件許可時估算，不能稱精確。",
+      "缺少數據不代表沒有流阻。",
+      "把另一工況數值代給設計點。",
+      "平均未配合不同流量位置與曲線。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4554",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4554,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "重力供水｜不相通的分區",
+    "question": "一棟建物兩組重力給水彼此不相通，分別由開口的水箱甲、乙供應。同一樓層兩器具標高相同，測試時都止水。若水箱甲現時水面比乙高 3 m，取 9.8 kPa/m，兩器具的靜壓差為何？",
+    "options": [
+      "乙較高29.4 kPa",
+      "甲較低3.0 kPa",
+      "甲較高29.4 kPa",
+      "零，因器具在同一標高"
+    ],
+    "answer": 2,
+    "solution": "兩器具雖在相同的標高，卻各自接到不同水箱，不能套同一靜止水體的同高等壓。開口水箱的水面是各自壓力基準；甲水柱比乙多三公尺，乘九點八後多二十九點四千帕。題目限定無流，因此不需要把兩條管路的摩擦差一併列入。",
+    "explanation": "兩器具雖在相同的標高，卻各自接到不同水箱，不能套同一靜止水體的同高等壓。開口水箱的水面是各自壓力基準；甲水柱比乙多三公尺，乘九點八後多二十九點四千帕。題目限定無流，因此不需要把兩條管路的摩擦差一併列入。",
+    "optionExplanations": [
+      "水面較高者在同一末端高程反而壓力較高。",
+      "同時弄反方向及錯用量綱。",
+      "正確：比較相同末端標高時，水面差等於水頭差。",
+      "忽略兩套獨立的水面基準。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4555",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4555,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "資料基準｜儀表取壓點",
+    "question": "有流量時，實測壓力取在水表下游，資料表卻把它填在水表上游並再扣一次水表壓降。題目只要從表後測點估末端餘壓。怎樣更正？",
+    "options": [
+      "以表後為起點，不重扣上游水表",
+      "從表後出發仍要再扣一次水表",
+      "保留扣除並再加水表入口靜壓",
+      "直接套用沒有流量時的水表壓差"
+    ],
+    "answer": 0,
+    "solution": "所選壓力起算點已在水表下游，這筆讀值已反映水流先前穿過水表的影響。從此點到末端，只再算量測點後經過的高差和管件、管路損失；若再扣水表一次會低估末端可用壓力。起算位置與設備所處路段須一併標在計算表。",
+    "explanation": "所選壓力起算點已在水表下游，這筆讀值已反映水流先前穿過水表的影響。從此點到末端，只再算量測點後經過的高差和管件、管路損失；若再扣水表一次會低估末端可用壓力。起算位置與設備所處路段須一併標在計算表。",
+    "optionExplanations": [
+      "正確：路線從表後出發不再經過水表。",
+      "會把上游已發生的水表損失再扣一次。",
+      "不需另外混入另一量測基準。",
+      "流動工況不能用止水壓差替代。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "題設簡化給水設計概念及壓力預算；紐約市附錄僅用作方法資料，不當成臺灣設計規定。",
+    "explanationSources": [
+      {
+        "title": "NYC Department of Buildings, 2022 Plumbing Code, Appendix E §§E101–E103：給水壓力預算與配管尺寸參考（非臺灣法規）",
+        "url": "https://www.nyc.gov/assets/buildings/apps/pdf_viewer/viewer.html?file=2022PC_AppendixE_WaterPipingWBwm.pdf&section=conscode_2022"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5926",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5926,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜接線長度與通路寬度",
+    "question": "基地和建築線接連1.85公尺，進入基地後的私設通路寬3.8公尺。限接線條件，何者正確？",
+    "options": [
+      "接線只看是否有交點，無長度要求",
+      "把1.85和3.8相加已過門檻",
+      "接線須達2公尺，不得折抵",
+      "後方通路達3公尺就抵掉接線不足"
+    ],
+    "answer": 2,
+    "solution": "接連建築線的最小長度和基地內私設通路的寬度是兩項不同尺度。題示接線僅一點八五公尺，少零點一五，即使基地內通路夠寬，也不能把內部較寬的區段移作建築線上的連接長度。",
+    "explanation": "接連建築線的最小長度和基地內私設通路的寬度是兩項不同尺度。題示接線僅一點八五公尺，少零點一五，即使基地內通路夠寬，也不能把內部較寬的區段移作建築線上的連接長度。",
+    "optionExplanations": [
+      "明定至少二公尺",
+      "不同位置的尺度不能相加",
+      "正確：依接線尺度單獨核對",
+      "混淆連接長度與路寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5927",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5927,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜通路長度量到哪裡",
+    "question": "同一私設通路連接至兩個正常出入口，沿路自建築線分別量得8和16公尺，總樓地板面積不足1000平方公尺。就最低路寬如何判？",
+    "options": [
+      "採最近8公尺，路寬至少2公尺",
+      "兩段總合24公尺，路寬至少5公尺",
+      "採最遠16公尺，路寬至少3公尺",
+      "取8與16平均為12，但路寬只要2公尺"
+    ],
+    "answer": 2,
+    "solution": "通路長度須由建築線量至最遠一個出入口或共同入口，題示應採十六公尺，不相加也不做平均。十六在十公尺以上未滿二十公尺範圍，且題意排除了大面積六公尺條件，因此最低三公尺。",
+    "explanation": "通路長度須由建築線量至最遠一個出入口或共同入口，題示應採十六公尺，不相加也不做平均。十六在十公尺以上未滿二十公尺範圍，且題意排除了大面積六公尺條件，因此最低三公尺。",
+    "optionExplanations": [
+      "以最近端取代最遠端",
+      "共享路段不能重複計入",
+      "正確：距離起訖與寬度級距均正確",
+      "未依條文量距且寬度也不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5928",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5928,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜樓地板面積合計",
+    "question": "共用私設進出路的兩幢建物各有總樓地板面積520與480平方公尺，通路長14公尺。只就第2條第四款最低寬度？",
+    "options": [
+      "取兩幢面積的平均，按5公尺辦",
+      "個別均不足1000，維持3公尺",
+      "合計恰1000仍視為未達，維持3公尺",
+      "達合計1000平方公尺，最低6公尺"
+    ],
+    "answer": 3,
+    "solution": "第四款不是逐棟各自篩選，而是將基地內以該私設通路進出的建物總樓地板面積加總。五百二十與四百八十之和恰達一千，已達「以上」所包含的界線，因此不可僅用十四公尺長度所對應的通常寬度。",
+    "explanation": "第四款不是逐棟各自篩選，而是將基地內以該私設通路進出的建物總樓地板面積加總。五百二十與四百八十之和恰達一千，已達「以上」所包含的界線，因此不可僅用十四公尺長度所對應的通常寬度。",
+    "optionExplanations": [
+      "法定門檻不是平均",
+      "忽略合計口徑",
+      "把以上錯讀為超過",
+      "正確：達合計界線，以六公尺辦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5929",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5929,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜穿越地面層淨高",
+    "question": "第四款私設通路穿越同一基地建物地面層，所需淨寬、深度均合規，法定騎樓高度3.2公尺。規劃淨高3.1公尺，何項正確？",
+    "options": [
+      "只要深度合適，淨高可不查",
+      "須達法定騎樓高度3.2公尺",
+      "超過3公尺就足，無須再比騎樓高度",
+      "最低3.3公尺，須把兩條標準差額再相加"
+    ],
+    "answer": 1,
+    "solution": "穿越段的淨高有兩個同時成立的下限：不能少於三公尺，也不能低於法定騎樓高度。題示騎樓是三點二，比通用下限嚴格，故應取三點二而非三點一；寬度、深度合格也不會免掉這項淨高檢查。",
+    "explanation": "穿越段的淨高有兩個同時成立的下限：不能少於三公尺，也不能低於法定騎樓高度。題示騎樓是三點二，比通用下限嚴格，故應取三點二而非三點一；寬度、深度合格也不會免掉這項淨高檢查。",
+    "optionExplanations": [
+      "三項尺度各自檢核",
+      "正確：兩個下限取較高者",
+      "漏掉騎樓高度下限",
+      "下限不相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5930",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5930,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜穿越深度",
+    "question": "已適用第四款的私設通路擬穿越同一基地建物一樓，深15.4公尺；淨高、淨寬均達標。就第五款應改何項？",
+    "options": [
+      "縮短穿越深度至15公尺以內",
+      "可穿越任意長，只要其兩端均在同一基地",
+      "將超出的0.4公尺改標為穿越淨高即可",
+      "維持15.4公尺，以足夠淨寬彌補"
+    ],
+    "answer": 0,
+    "solution": "條文雖准許題示私設通路為連通建築線穿越同基地建物的地面層，卻同時限制穿越深度不超過十五公尺。題示十五點四超出零點四；淨寬或淨高合格並不能讓穿越部分不受這個上限。",
+    "explanation": "條文雖准許題示私設通路為連通建築線穿越同基地建物的地面層，卻同時限制穿越深度不超過十五公尺。題示十五點四超出零點四；淨寬或淨高合格並不能讓穿越部分不受這個上限。",
+    "optionExplanations": [
+      "正確：把唯一超過的尺度調回上限",
+      "同基地只是前提之一",
+      "改圖名不會改變實際深度",
+      "不同方向尺度不能抵換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5931",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5931,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜法定空地認列帶",
+    "question": "均寬3公尺的私設通路由建築線量至40公尺，全部位於基地內且無面積重疊。只問第2條之一最多哪一段面積可計入法定空地？",
+    "options": [
+      "起算後35公尺長的105平方公尺",
+      "末端超過35公尺的15平方公尺",
+      "整段40公尺長的120平方公尺",
+      "接連建築線的前2公尺共6平方公尺"
+    ],
+    "answer": 0,
+    "solution": "本條不是判斷車道寬度，而是用從建築線起量不超過三十五公尺的區段來認列法定空地。題目指定寬度均一且無重疊，因此可認長三十五乘寬三，即一百零五平方公尺，餘下五公尺長不依此條計入。",
+    "explanation": "本條不是判斷車道寬度，而是用從建築線起量不超過三十五公尺的區段來認列法定空地。題目指定寬度均一且無重疊，因此可認長三十五乘寬三，即一百零五平方公尺，餘下五公尺長不依此條計入。",
+    "optionExplanations": [
+      "正確：起算段與面積均正確",
+      "把不可計入的末端當作認列帶",
+      "多算了末端五公尺",
+      "兩公尺接線和此處長度無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第2-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=2-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5932",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5932,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜迴車尺度門檻",
+    "question": "有兩條條件相同但各自獨立的單向出口私設通路，長度分別35.0公尺、35.2公尺，兩者寬均6公尺且可通車。問何者觸發第3條之一第一項？",
+    "options": [
+      "只有35.0公尺的通路",
+      "兩條都觸發",
+      "兩條都未觸發",
+      "只有35.2公尺的通路"
+    ],
+    "answer": 3,
+    "solution": "步驟是先確認單向出口，再比較它與三十五公尺的嚴格大小關係。法規寫超過，不含恰為三十五；三十五點二則跨過條件。題目中的兩條通路皆不符合寬度足九公尺或地形不能通車的另外例外。",
+    "explanation": "步驟是先確認單向出口，再比較它與三十五公尺的嚴格大小關係。法規寫超過，不含恰為三十五；三十五點二則跨過條件。題目中的兩條通路皆不符合寬度足九公尺或地形不能通車的另外例外。",
+    "optionExplanations": [
+      "把界線兩側倒置",
+      "恰等不符合",
+      "35.2已跨過要求",
+      "正確：正確套用嚴格超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第3-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=3-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5933",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5933,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜迴車道圓弧截角",
+    "question": "依法設置的通路與迴車道交叉口設圓弧截角。圖面有半徑、弧長與切線長三種尺寸，本條的截角長度應看哪種？",
+    "options": [
+      "看任一圓弧端點的縱座標",
+      "看兩端點之間的弧長",
+      "看圓弧的切線長",
+      "看圓弧的半徑"
+    ],
+    "answer": 2,
+    "solution": "本條允許以圓弧或等腰三角形處理截角，但兩者的長度要按對應的量法。題目用的是圓弧，條文明定以其切線長核對，不可以通常曲線長度、半徑或座標來代替，否則等長圖示所代表的退讓尺度會不一致。",
+    "explanation": "本條允許以圓弧或等腰三角形處理截角，但兩者的長度要按對應的量法。題目用的是圓弧，條文明定以其切線長核對，不可以通常曲線長度、半徑或座標來代替，否則等長圖示所代表的退讓尺度會不一致。",
+    "optionExplanations": [
+      "座標不是幾何截角尺寸",
+      "弧長並非本條指定",
+      "正確：此型式明文用切線長",
+      "半徑不等同切線長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第3-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=3-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5934",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5934,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜迴車道寬度例外",
+    "question": "一單向出口私設通路42公尺長、淨寬正好9公尺且可通車。只依第3條之一第二項哪項正確？",
+    "options": [
+      "可依寬度條件免設迴車道",
+      "因仍可通車，所以不能援寬度例外",
+      "須寬度合格而且確認地形不能通車才可免",
+      "須寬度超過9公尺才可免"
+    ],
+    "answer": 0,
+    "solution": "長度與單向出口先使題示落在一般要求，但條文接著另有寬度或地形兩個替代免設事由。九公尺以上包含九公尺，因此已具寬度一項；可通車只表示不能另外用地形那項，並不取消已符合的寬度事由。",
+    "explanation": "長度與單向出口先使題示落在一般要求，但條文接著另有寬度或地形兩個替代免設事由。九公尺以上包含九公尺，因此已具寬度一項；可通車只表示不能另外用地形那項，並不取消已符合的寬度事由。",
+    "optionExplanations": [
+      "正確：恰九公尺符合含等號條件",
+      "地形條件不是寬度例外的附加項",
+      "兩者是或而不是且",
+      "把以上錯讀成必須超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第3-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=3-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5935",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5935,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜綠帶預定人行用途",
+    "question": "路邊綠帶寬3.5公尺，還沒鋪面，但都市計畫書圖已載明供人行步道。僅就第3條之二退縮要件，何者正確？",
+    "options": [
+      "寬逾三公尺就絕無免退縮事由",
+      "既已是計畫步道，退縮改成二公尺",
+      "必須鋪面後才可能免退縮",
+      "可循書圖已載明的替代事由免退縮"
+    ],
+    "answer": 3,
+    "solution": "整體判斷有寬度觸發和但書並存。路邊綠帶已達寬度，原則要退縮；但已鋪設作步道與都市計畫書圖載明作步道是擇一例外。本題具備後者，因此不能額外要求必須先完成人行鋪面才適用例外。",
+    "explanation": "整體判斷有寬度觸發和但書並存。路邊綠帶已達寬度，原則要退縮；但已鋪設作步道與都市計畫書圖載明作步道是擇一例外。本題具備後者，因此不能額外要求必須先完成人行鋪面才適用例外。",
+    "optionExplanations": [
+      "遺漏但書",
+      "條文沒有二公尺替代級距",
+      "忽略書圖明示用途的例外",
+      "正確：實體鋪面與都市計畫載明可擇一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第3-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=3-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5936",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5936,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜綠帶退縮後列帳",
+    "question": "基地臨寬3.2公尺的道路邊綠帶，無人行步道例外；已從綠帶邊界退足法定距離。只按第3條之二，退縮帶及騎樓如何處理？",
+    "options": [
+      "退縮部分移出基地同時計為道路面積",
+      "退縮部分計建築面積並須加設騎樓",
+      "退縮部分不計法定空地，仍應再設騎樓",
+      "退縮部分計法定空地，退縮後免設騎樓"
+    ],
+    "answer": 3,
+    "solution": "滿足適用的綠帶退縮後，這條本身另外寫明兩項效果：完成退縮後不再設騎樓，退縮土地得列法定空地。這是特定道路邊綠帶的規則，不是把帶狀用地移交為道路，也不是用建築面積表計入已退空的部分。",
+    "explanation": "滿足適用的綠帶退縮後，這條本身另外寫明兩項效果：完成退縮後不再設騎樓，退縮土地得列法定空地。這是特定道路邊綠帶的規則，不是把帶狀用地移交為道路，也不是用建築面積表計入已退空的部分。",
+    "optionExplanations": [
+      "法定空地認列不會轉為道路",
+      "把退縮留空錯列建築面積",
+      "兩個後續效果均與條文相反",
+      "正確：同時保留本條的兩個後續效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第3-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=3-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5937",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5937,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜防洪例外核認",
+    "question": "某基地地面低於當地洪水位，但提出適當防洪排水設施的計畫。依第4條，能否由起造人自行宣布符合例外？",
+    "options": [
+      "可以，只要相鄰基地所有人同意",
+      "可以，只要施工圖寫出防洪二字",
+      "不能，仍須當地主管建築機關認為無礙安全",
+      "不能，任何低於洪水位的基地一概不得建築"
+    ],
+    "answer": 2,
+    "solution": "本條以基地地面在當地洪水位以上為原則，但並未禁止所有較低基地。其例外把適當防洪或高於洪水位的樓層條件與地方主管機關的安全認定連結，私人自認或土地關係人同意均不能取代法定認定。",
+    "explanation": "本條以基地地面在當地洪水位以上為原則，但並未禁止所有較低基地。其例外把適當防洪或高於洪水位的樓層條件與地方主管機關的安全認定連結，私人自認或土地關係人同意均不能取代法定認定。",
+    "optionExplanations": [
+      "鄰地同意不是安全認定",
+      "記載文字不取代核認",
+      "正確：保留機關安全核認的條件",
+      "忽略明列例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5938",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5938,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜自基地地面量閘板",
+    "question": "非山坡地案地下停車汽車坡道於地面開向屋外，無地方另定高度。基地地面標高100.20，板頂101.05公尺。單依第4條之一第一項第一款，何者正確？",
+    "options": [
+      "板頂至少100.90公尺，現已足",
+      "板頂至少101.10公尺",
+      "板頂只需達101.00公尺，現已足",
+      "必以地下停車層完成地板加90公分"
+    ],
+    "answer": 1,
+    "solution": "本款防水板高是由基地地面作為零點，而不是以整數高程或地下層地坪為起點。題設地面一百點二，往上加零點九得一百零一點一；現有板頂一百零一點零五，差零點零五公尺，且已有排除地方另定高度。",
+    "explanation": "本款防水板高是由基地地面作為零點，而不是以整數高程或地下層地坪為起點。題設地面一百點二，往上加零點九得一百零一點一；現有板頂一百零一點零五，差零點零五公尺，且已有排除地方另定高度。",
+    "optionExplanations": [
+      "把100.00誤當基地地面",
+      "正確：基準、設計值及差額相符",
+      "未依題示基準加足九十公分",
+      "起算基準並非地下層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5939",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5939,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜地下窗開口帶",
+    "question": "非山坡地案地下層突出地面的一扇外窗，其窗底高於基地地面0.60公尺，窗頂高1.30公尺。無地方另定高度，只問第4條之一第一項第二款指向何部位？",
+    "options": [
+      "因窗頂超過0.90，整扇都排除",
+      "窗洞位於地面以上0.90公尺以上的部分",
+      "因窗底低於0.90，改按地下地板起量",
+      "窗洞位於地面以上0.90公尺以下的部分"
+    ],
+    "answer": 3,
+    "solution": "地下層窗戶的條款特別處理開口和基地地面以上固定高度帶的交集，不是只看整扇窗的最高點。題目窗洞有一部分落在地面以上零點九以下，法定關注便落在該部分；若另有地方高度規定則另從其規定。",
+    "explanation": "地下層窗戶的條款特別處理開口和基地地面以上固定高度帶的交集，不是只看整扇窗的最高點。題目窗洞有一部分落在地面以上零點九以下，法定關注便落在該部分；若另有地方高度規定則另從其規定。",
+    "optionExplanations": [
+      "部分開口仍在法定高度帶內",
+      "把高低區分倒過來",
+      "不會改以地下地板為零點",
+      "正確：正確以基地地面及九十公分以下定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5940",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5940,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜地方高度前提",
+    "question": "直轄市就適用於本案地下出入口的防水板高度另有明文，與第4條之一第一項通常數值不同。只問高度適用次序？",
+    "options": [
+      "須把中央與地方的數值直接相加",
+      "仍一律只用中央條文所列高度",
+      "由業主選擇兩個數值較低者",
+      "就此高度從地方規定"
+    ],
+    "answer": 3,
+    "solution": "地方高度不是本條之外可以任意忽略的提示，第二項明定直轄市、縣市政府另有規定時從其規定。題目已確認該地方規定適用，因此高度按它處理；但這不表示地方規則同時取代其他未改動的防洪及排水條件。",
+    "explanation": "地方高度不是本條之外可以任意忽略的提示，第二項明定直轄市、縣市政府另有規定時從其規定。題目已確認該地方規定適用，因此高度按它處理；但這不表示地方規則同時取代其他未改動的防洪及排水條件。",
+    "optionExplanations": [
+      "法條沒有把兩種高度相加",
+      "忽略第二項",
+      "沒有由業主任選的規定",
+      "正確：符合本條自訂的適用順序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5941",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5941,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜淹水與梁底",
+    "question": "主管機關指定淹水高度標高2.4公尺、安全高度0.4公尺。高腳屋最低居室地板標高3.1，其水平支撐梁底標高2.7。單就居室地板及梁底高程，如何判？",
+    "options": [
+      "兩者合格，只核地板3.1",
+      "地板達標，梁底未達2.8公尺",
+      "兩者不符，須一律達3.4",
+      "梁底達標，地板須移到梁底以下"
+    ],
+    "answer": 1,
+    "solution": "規則不只要求最低居室樓地板在安全高程以上，也要求其水平支撐梁底一起達到。題示安全高程以淹水高度二點四加零點四為二點八；地板三點一通過，但梁底二點七還不足零點一，不能由上部地板餘裕抵換。",
+    "explanation": "規則不只要求最低居室樓地板在安全高程以上，也要求其水平支撐梁底一起達到。題示安全高程以淹水高度二點四加零點四為二點八；地板三點一通過，但梁底二點七還不足零點一，不能由上部地板餘裕抵換。",
+    "optionExplanations": [
+      "漏掉梁底獨立門檻",
+      "正確：分算2.8並分件判讀",
+      "不能把無關的高度加入",
+      "地板非須位於梁底以下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。101/12/25增訂（台內營字第1010812223號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5942",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5942,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜梯廳淨尺度",
+    "question": "高腳屋最低層下部空間的普通梯廳淨寬2.05公尺、淨深1.90公尺；不涉及緊急昇降機間。限本條第二款，何項正確？",
+    "options": [
+      "只要面積小於4平方公尺就無限邊長",
+      "淨寬超0.05公尺，淨深合格",
+      "淨寬及淨深加總未達4公尺便合格",
+      "淨深必須加到2公尺，淨寬可維持"
+    ],
+    "answer": 1,
+    "solution": "此處是高腳屋下部普通梯廳的個別最大尺寸，不是一般梯廳的最小尺度。條文把兩個淨方向各限制在二公尺內，題示淨深一點九可接受，而淨寬二點零五超過；總面積大小或兩尺寸之和不能代替。",
+    "explanation": "此處是高腳屋下部普通梯廳的個別最大尺寸，不是一般梯廳的最小尺度。條文把兩個淨方向各限制在二公尺內，題示淨深一點九可接受，而淨寬二點零五超過；總面積大小或兩尺寸之和不能代替。",
+    "optionExplanations": [
+      "面積不能代替逐邊尺寸",
+      "正確：正確對照各自的最大值",
+      "不得把兩方向加總",
+      "兩公尺是上限不是下限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。101/12/25增訂（台內營字第1010812223號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5943",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5943,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜抬高層下方使用",
+    "question": "依法採高腳屋的建物，擬將供居室最低樓層下方作為受雨淹時閒置的社區會議室，其他部位均不變。限第一項第二款，何者正確？",
+    "options": [
+      "可用，與停車一樣不必常有人",
+      "可用，只要淹水期間停止開會",
+      "會議室不是列舉用途",
+      "可用，只要私人社區自行管理"
+    ],
+    "answer": 2,
+    "solution": "這條對最低居室樓層以下空間採用途限定，而不是用有無全天使用或能否暫停作判準。停車、坡道等在列舉名單，社區會議室不在其中，不能以定期停止使用、私有管理或其他列舉用途作類比而認列。",
+    "explanation": "這條對最低居室樓層以下空間採用途限定，而不是用有無全天使用或能否暫停作判準。停車、坡道等在列舉名單，社區會議室不在其中，不能以定期停止使用、私有管理或其他列舉用途作類比而認列。",
+    "optionExplanations": [
+      "停車是明列項目不可類推",
+      "停止使用不是新增用途的理由",
+      "正確：限定用途不涵蓋社區會議室",
+      "私人管理不改法定使用範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。101/12/25增訂（台內營字第1010812223號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5944",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5944,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜戶外上行構造面積",
+    "question": "高腳屋基地地面另設通達最低層的戶外樓梯，符合該條末項的事實。單問此戶外樓梯可免計何者？",
+    "options": [
+      "建築面積及容積總樓地板面積",
+      "基地面積及全部樓層層數",
+      "只有建築面積，容積一定要計入",
+      "只有容積，建築面積一定要計入"
+    ],
+    "answer": 0,
+    "solution": "末項針對從基地地面設置並通到最低層的戶外樓梯或坡道，分別明定建築面積及容積總樓地板面積可不計入。要辨認的是此項構造及兩張面積表，不是把整個基地免計，也不是直接以末項判定整棟層數。",
+    "explanation": "末項針對從基地地面設置並通到最低層的戶外樓梯或坡道，分別明定建築面積及容積總樓地板面積可不計入。要辨認的是此項構造及兩張面積表，不是把整個基地免計，也不是直接以末項判定整棟層數。",
+    "optionExplanations": [
+      "正確：兩個免計項目均完整",
+      "不是扣基地或判總層數",
+      "漏掉容積總樓地板面積",
+      "漏掉建築面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。101/12/25增訂（台內營字第1010812223號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-2條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5945",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5945,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜已有合法建物的公式",
+    "question": "都市計畫區內現有合法建物另增建，無任何免設或地方別規。增建建築面積180平方公尺，法定建蔽率60％，基地800平方公尺。最低容量多少？",
+    "options": [
+      "13.5立方公尺",
+      "4.86立方公尺",
+      "8.1立方公尺",
+      "36立方公尺"
+    ],
+    "answer": 0,
+    "solution": "基地已有合法建物時，先以此次增建的建築面積除以法定建蔽率，而不是把全基地直接帶入。題示一百八十除零點六為三百平方公尺，再乘每平方公尺零點零四五立方公尺，得十三點五。",
+    "explanation": "基地已有合法建物時，先以此次增建的建築面積除以法定建蔽率，而不是把全基地直接帶入。題示一百八十除零點六為三百平方公尺，再乘每平方公尺零點零四五立方公尺，得十三點五。",
+    "optionExplanations": [
+      "正確：按既有合法建物途徑正確重算",
+      "錯用乘建蔽率後再折算",
+      "未先除以法定建蔽率",
+      "誤採無其他合法建物的全基地途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。102/01/17增訂（台內營字第1020800100號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5946",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5946,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜免設的基地界線",
+    "question": "同一都市計畫有兩宗無其他合法建物的新建基地，面積分別300及301平方公尺，無其他例外、地方另規。只問第4條之三第一項基地面積例外？",
+    "options": [
+      "只有300平方公尺者符合",
+      "兩者都不屬例外",
+      "只有301平方公尺屬例外",
+      "兩者都屬例外"
+    ],
+    "answer": 0,
+    "solution": "明文以三百平方公尺以下作此特定例外，包括正好三百，不包括三百零一。題幹已把其他例外與地方特殊規則排除，因此只須依兩宗的基地面積判斷，而不能取整到百位或把兩宗基地數量相加。",
+    "explanation": "明文以三百平方公尺以下作此特定例外，包括正好三百，不包括三百零一。題幹已把其他例外與地方特殊規則排除，因此只須依兩宗的基地面積判斷，而不能取整到百位或把兩宗基地數量相加。",
+    "optionExplanations": [
+      "正確：正確區分臨界兩側",
+      "恰為300仍包含在內",
+      "將界限內外對調",
+      "301已越過界限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。102/01/17增訂（台內營字第1020800100號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5947",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5947,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜密閉槽維護",
+    "question": "都市計畫新建案依第4條之三設雨水滯洪槽，採密閉式且重力排放無礙。只問密閉造成的附加要求，應在圖說確認哪一項？",
+    "options": [
+      "取消連到基地外的排水銜接",
+      "把出流水路改為機械泵浦，一律必須",
+      "只設水位刻度即已足",
+      "有泥砂清除設施"
+    ],
+    "answer": 3,
+    "solution": "條文把採密閉式槽的維護需求與能否以重力排放分列。因題意已有重力排放，不能從密閉直接推出必須改機械排放；仍有一個確定適用的附加事項，是要具備足以清除泥砂的設施。",
+    "explanation": "條文把採密閉式槽的維護需求與能否以重力排放分列。因題意已有重力排放，不能從密閉直接推出必須改機械排放；仍有一個確定適用的附加事項，是要具備足以清除泥砂的設施。",
+    "optionExplanations": [
+      "密閉不表示免除排水銜接",
+      "機械排放因不能重力時才進一步要求",
+      "水位標記不會清除泥砂",
+      "正確：密閉槽明列的維護條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。102/01/17增訂（台內營字第1020800100號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5948",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5948,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜合併設計含義",
+    "question": "基地同時規劃保水、雨水貯留利用與第4條之三滯洪設施；圖說提議把兼具滲透功能的部分一起設計。單就第4條之三第一項第四款何項正確？",
+    "options": [
+      "可合併設計，仍須核各要件",
+      "只要合併就自動免除全部滯洪容量",
+      "滲透功能一律禁止，必須完全獨立",
+      "只要畫合併示意，不用留設備空間或查有效容量"
+    ],
+    "answer": 0,
+    "solution": "本款容許滯洪設施設計具滲透功能，亦容許依基地保水或雨水利用的相關規定合併設計。其效果是整合設計方案，不是撤銷個別的適用要件或容量，也不能僅以圖名寫合併就視同符合。",
+    "explanation": "本款容許滯洪設施設計具滲透功能，亦容許依基地保水或雨水利用的相關規定合併設計。其效果是整合設計方案，不是撤銷個別的適用要件或容量，也不能僅以圖名寫合併就視同符合。",
+    "optionExplanations": [
+      "正確：正確區分設計容許與核對責任",
+      "未有自動免容量效果",
+      "條文明許滲透方案",
+      "仍要以實質資料證明符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。102/01/17增訂（台內營字第1020800100號），命令記載自發布日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第4-3條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=4-3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5949",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5949,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜基地雨污均有銜接",
+    "question": "基地設雨水排放設備並接區內公共下水道，工務說明卻完全省略污水設計和接管。只就第5條，有何修正？",
+    "options": [
+      "雨污均不必檢討，建照圖只畫建物外廓",
+      "雨水已有排放，污水可一併視為符合",
+      "按公共下水道條件補污水設計",
+      "只有污水需檢討，雨水設備算選配"
+    ],
+    "answer": 2,
+    "solution": "本條的審查對象不只雨水，也包括污水。題示已完成雨水的設施表達，不能用它推定污水也有適當設備或已與公共下水道銜接；實務逕接方式仍須依適用的系統和其他法規另行確認。",
+    "explanation": "本條的審查對象不只雨水，也包括污水。題示已完成雨水的設施表達，不能用它推定污水也有適當設備或已與公共下水道銜接；實務逕接方式仍須依適用的系統和其他法規另行確認。",
+    "optionExplanations": [
+      "兩種排水都是審查事項",
+      "有雨水設備不能推定污水也達標",
+      "正確：補齊污水而不宣稱雨污須混接",
+      "條文明列雨水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第5條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5950",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5950,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜斷崖水平帶",
+    "question": "斷崖高度7公尺，擬建點在崖下水平距離13.8公尺；主管機關未認地質無礙，也無適當擋土設施。只按第6條，何項正確？",
+    "options": [
+      "垂直高差7即可代替水平距離審查",
+      "14公尺範圍內，題示點不得建築",
+      "只檢查崖上，崖下無限制",
+      "因已超過高度一倍，題示點可建築"
+    ],
+    "answer": 1,
+    "solution": "斷崖條款將高度的二倍投算為水平範圍，並在上下兩側各設限制。題示七公尺的二倍為十四，崖下十三點八仍落在其中，且沒有地質經認定或適當擋土安排，因此本案不能依一般規則在該位置建築。",
+    "explanation": "斷崖條款將高度的二倍投算為水平範圍，並在上下兩側各設限制。題示七公尺的二倍為十四，崖下十三點八仍落在其中，且沒有地質經認定或適當擋土安排，因此本案不能依一般規則在該位置建築。",
+    "optionExplanations": [
+      "高是計算基礎，不是量距方向",
+      "正確：倍數、方向及例外條件均吻合",
+      "限制兩側都適用",
+      "將二倍錯為一倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5951",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5951,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜斷崖地質例外",
+    "question": "建築方案落於斷崖條款通常受限的水平帶內，未另設擋土設施，但當地主管建築機關已就地質正式認定無礙。只問第6條，何項正確？",
+    "options": [
+      "仍絕對禁止，非同時設擋土不可",
+      "主管機關認定地質無礙即屬例外",
+      "例外會一併免除建造執照等其他規定",
+      "只有起造人認定才是有效例外"
+    ],
+    "answer": 1,
+    "solution": "法規列出兩個替代的特殊情形：地質經當地主管機關認為無礙，或有適當的擋土設施。本題已具第一項認定，第二項並非必須疊加；這只是斷崖通常禁建條件的特別處理，不會取消其他建築行政法定要求。",
+    "explanation": "法規列出兩個替代的特殊情形：地質經當地主管機關認為無礙，或有適當的擋土設施。本題已具第一項認定，第二項並非必須疊加；這只是斷崖通常禁建條件的特別處理，不會取消其他建築行政法定要求。",
+    "optionExplanations": [
+      "忽略已符合的地質認定途徑",
+      "正確：條文為替代不是累加",
+      "不能擴到全部建築法規",
+      "主管機關才是該認定主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第6條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=6"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5952",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5952,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜指定牆面線留空認列",
+    "question": "市政府為交通需求依法指定牆面線，基地留出退縮部分40平方公尺。只按第7條，該部分進哪個面積欄？",
+    "options": [
+      "計入建築物的樓地板面積",
+      "計入法定空地",
+      "無條件移作道路用地不再算基地留空",
+      "全部歸列地下層占用面積"
+    ],
+    "answer": 1,
+    "solution": "題目是政府依法指定牆面線所形成的退縮，不是第3條之二綠帶退縮或道路徵收。第7條本身已交代這塊退縮地應列法定空地，因此可在留空計算中反映四十平方公尺，不因此變成樓面或道路用地。",
+    "explanation": "題目是政府依法指定牆面線所形成的退縮，不是第3條之二綠帶退縮或道路徵收。第7條本身已交代這塊退縮地應列法定空地，因此可在留空計算中反映四十平方公尺，不因此變成樓面或道路用地。",
+    "optionExplanations": [
+      "退縮留空不是樓板面積",
+      "正確：法定空地是明文指定欄位",
+      "指定牆面線不是徵收的等義詞",
+      "與地下層樓板無直接對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第7條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=7"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5953",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5953,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "基地設計通則｜巷道改道規則權限",
+    "question": "基地臨接供通行的現有巷道。若要找申請建築原則及現有巷道改道或廢止辦法，依第8條第一項應先定位哪個制定機關？",
+    "options": [
+      "排水主管機關在全國統一公布",
+      "同巷住戶多數表決取代地方辦法",
+      "直轄市或縣市政府",
+      "建築師公會依個案協議制定"
+    ],
+    "answer": 2,
+    "solution": "本條把適用於既有通行巷道的多項制度，包括臨巷建築及巷道改道、廢止，配置給地方政府訂定。案件需要依所在直轄市或縣市的規定查核，不能把建築師公會的建議或住戶之間的表決當成法定辦法。",
+    "explanation": "本條把適用於既有通行巷道的多項制度，包括臨巷建築及巷道改道、廢止，配置給地方政府訂定。案件需要依所在直轄市或縣市的規定查核，不能把建築師公會的建議或住戶之間的表決當成法定辦法。",
+    "optionExplanations": [
+      "排水機關不是此項指定主體",
+      "私人表決不能取代地方辦法",
+      "正確：符合地方制定權限",
+      "專業協議不能制定該項規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14查得之官方現行文字。115/02/23全編最近修正自115/07/01施行，未涉及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第8條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=8"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5075",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5075,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜旋轉共軛",
+    "question": "以力矩和轉角做互功檢查。哪組量是同一位置與同一方向的共軛配對？",
+    "options": [
+      "繞指定軸的力偶、同軸帶符號轉角",
+      "繞指定軸的力偶、同軸平移",
+      "沿指定軸的集中力、同軸轉角",
+      "沿指定軸的集中力、鄰點任意平移"
+    ],
+    "answer": 0,
+    "solution": "互功須將每個廣義力乘上另一工況在相同自由度產生的對應位移。旋轉自由度的量對是繞同一軸的偶矩與轉角，兩者乘積具有能量單位；不能任意拿角度和直線方向的力相乘。",
+    "explanation": "互功須將每個廣義力乘上另一工況在相同自由度產生的對應位移。旋轉自由度的量對是繞同一軸的偶矩與轉角，兩者乘積具有能量單位；不能任意拿角度和直線方向的力相乘。",
+    "optionExplanations": [
+      "正確：同軸旋轉的力與位移共軛",
+      "力偶乘直線位移不是功",
+      "集中力的配對是沿同線位移",
+      "不是所施力自由度的位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5076",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5076,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜力與偶矩交換",
+    "question": "甲在 A 點施加順時針力偶 3 kN·m，量得 B 向上 2 mm。乙在 B 點向上加 6 kN，求乙工況 A 順時針轉角。",
+    "options": [
+      "0.040 rad",
+      "0.400 rad",
+      "0.004 rad",
+      "0.002 rad"
+    ],
+    "answer": 2,
+    "solution": "先將毫米換成公尺，乙力乘甲在乙作用點的位移得到零點零一二千牛公尺。互功相等，所以以這個值除甲工況的偶矩三，求得零點零零四弧度；角度採題設同一旋轉號。",
+    "explanation": "先將毫米換成公尺，乙力乘甲在乙作用點的位移得到零點零一二千牛公尺。互功相等，所以以這個值除甲工況的偶矩三，求得零點零零四弧度；角度採題設同一旋轉號。",
+    "optionExplanations": [
+      "位移換算少了一位小數",
+      "位移換算少了兩位小數",
+      "正確：六乘零點零零二再除三",
+      "這是直線位移公尺數，未進行除矩運算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5077",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5077,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜多力有號加權",
+    "question": "甲在 A、B 各施向上力 2、5 kN；乙使 A、B 沿向上為正位移 3、−4 mm。求甲的載重對乙的總互功。",
+    "options": [
+      "＋26 kN·mm",
+      "−14 kN·mm",
+      "−20 kN·mm",
+      "＋14 kN·mm"
+    ],
+    "answer": 1,
+    "solution": "對甲工況的每個載重都要取乙工況在相同位置與同一方向的位移。兩項功分別是正六與負二十，帶符號加總為負十四。互功可以是負值，各項不能先取絕對值，也不可只留較大的那項。",
+    "explanation": "對甲工況的每個載重都要取乙工況在相同位置與同一方向的位移。兩項功分別是正六與負二十，帶符號加總為負十四。互功可以是負值，各項不能先取絕對值，也不可只留較大的那項。",
+    "optionExplanations": [
+      "先取兩項絕對值才會得二十六",
+      "正確：保留兩個有號乘積再加總",
+      "漏掉 A 點的正六",
+      "把正方向與最終結果顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5078",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5078,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜混合功與正定",
+    "question": "兩工況下的交叉功計得負值。是否與剛度矩陣正定矛盾？",
+    "options": [
+      "矛盾，正定結構只可產生同向位移",
+      "不矛盾，但要將功的符號改為正值才互等",
+      "不矛盾，交叉功不是同一工況的二次型",
+      "矛盾，正定表示每一個矩陣項都正"
+    ],
+    "answer": 2,
+    "solution": "正定約束的是一組非零位移場與它本身相配對的同工況二次型，不要求兩個不同工況的雙線性交叉項取正值。交叉功為負並不破壞互等，但比較甲乙兩個交叉功時仍必須保留同一套正負號。",
+    "explanation": "正定約束的是一組非零位移場與它本身相配對的同工況二次型，不要求兩個不同工況的雙線性交叉項取正值。交叉功為負並不破壞互等，但比較甲乙兩個交叉功時仍必須保留同一套正負號。",
+    "optionExplanations": [
+      "異地位移方向可能與某一荷載反向",
+      "互等比較的是有號量，不能任意更改",
+      "正確：正定的非負性不可直接套用到混合項",
+      "正定矩陣的非對角元素可為負"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5079",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5079,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜量測符號核對",
+    "question": "乙的轉角測量改用逆時針為正，但乙的力偶讀值仍採順時針為正；若直接把兩數相乘，會出現什麼問題？",
+    "options": [
+      "功號正確，因不同儀器可各自採正號",
+      "角度與力偶正號軸不一致，功號翻轉",
+      "結果只需要改單位，不用改號",
+      "相乘後只會多一倍，功號不變"
+    ],
+    "answer": 1,
+    "solution": "選擇任何一套方向當作正號原則上都可行，但同一共軛量對必須使用同一套定義。只翻轉轉角的數值符號而不翻轉偶矩的數值符號，會讓這筆功的正負顛倒；兩者一同翻轉才保持原乘積。",
+    "explanation": "選擇任何一套方向當作正號原則上都可行，但同一共軛量對必須使用同一套定義。只翻轉轉角的數值符號而不翻轉偶矩的數值符號，會讓這筆功的正負顛倒；兩者一同翻轉才保持原乘積。",
+    "optionExplanations": [
+      "儀器不同不免除轉換",
+      "正確：讓同一旋轉軸的兩種方向一致再乘",
+      "方向錯與單位換算是兩回事",
+      "翻號不是倍率加倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5080",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5080,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜柔度轉置",
+    "question": "建立二自由度柔度矩陣，分別在 A、B 施加一單位力。互等原理直接要求哪兩筆相等？",
+    "options": [
+      "A受B力位移與B受A力位移",
+      "A、B 各受本地單位力時，各自本地位移必等",
+      "同一次加載中兩工況最大位移必相等",
+      "同一次加載中 A 與 B 位移必相等"
+    ],
+    "answer": 0,
+    "solution": "矩陣的欄代表載重施加的自由度，列代表觀察位移的自由度。互等將這兩個角色交換，因此對應兩個互換列欄的交叉係數相等；它不規定兩個位置的本地剛度一樣，也不要求同一載重工況的各點位移相同。",
+    "explanation": "矩陣的欄代表載重施加的自由度，列代表觀察位移的自由度。互等將這兩個角色交換，因此對應兩個互換列欄的交叉係數相等；它不規定兩個位置的本地剛度一樣，也不要求同一載重工況的各點位移相同。",
+    "optionExplanations": [
+      "正確：互換兩個自由度的角色",
+      "這是兩個不同對角項",
+      "最大值的位置並非預先固定的共軛座標",
+      "沒有互換載重位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5081",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5081,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜互等作為診斷",
+    "question": "在相同坐標下，甲乙的載重與位移資料顯示互功不合。先能得出的妥當判斷是什麼？",
+    "options": [
+      "以甲數據覆蓋乙數據後即可驗證互等",
+      "將四個量調成絕對值就可證明合格",
+      "立即證明兩工況之一材料已破壞",
+      "回查符號、邊界和線彈性"
+    ],
+    "answer": 3,
+    "solution": "互等可作為模型或試驗資料的交叉核對，但不相等不能單獨指出原因。座標號、力與位移是否配對、支承或接觸是否改變，都需要先查明；這比逕自改數或對材料是否破壞下結論更有依據。",
+    "explanation": "互等可作為模型或試驗資料的交叉核對，但不相等不能單獨指出原因。座標號、力與位移是否配對、支承或接觸是否改變，都需要先查明；這比逕自改數或對材料是否破壞下結論更有依據。",
+    "optionExplanations": [
+      "覆蓋原值不算獨立驗證",
+      "取絕對值可能掩蓋方向錯誤",
+      "互功不等並不能唯一診斷破壞",
+      "正確：辨認可能的錯誤來源再比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5082",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5082,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜恆力段功",
+    "question": "線彈性模型甲與乙在同一支承條件，甲由零等比例加至終值後保持，才加乙。哪個量不是一半乘積？",
+    "options": [
+      "甲恆定力在乙增量位移上所做的功",
+      "甲先從零增至終值時的自功",
+      "線彈性材料在單一比例載重下的終態應變能",
+      "乙從零增至終值的自功"
+    ],
+    "answer": 0,
+    "solution": "先施加的力在第二段保持常量，若作用點又發生額外位移，該段功就是已存在的力乘額外位移。由零等比例增長的載重只在自己的加載段以平均半值計功，兩種積分不能互換。",
+    "explanation": "先施加的力在第二段保持常量，若作用點又發生額外位移，該段功就是已存在的力乘額外位移。由零等比例增長的載重只在自己的加載段以平均半值計功，兩種積分不能互換。",
+    "optionExplanations": [
+      "正確：恆定力乘新增位移不除二",
+      "第一段比例加載的平均力為一半",
+      "單一比例線彈性儲能使用二分之一",
+      "自功的力由零線性增長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5083",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5083,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜線性倍數",
+    "question": "相同線彈性架構中，把乙工況所有外力同乘三，甲不變。甲乙間的帶符號交叉功如何變化？",
+    "options": [
+      "仍互等，兩邊都乘三",
+      "仍互等，但兩邊都乘九",
+      "原本互等會被荷載大小差打破",
+      "一邊乘三，另一邊不變"
+    ],
+    "answer": 0,
+    "solution": "互功等式一邊以甲力乘乙的位移，另一邊以乙力乘甲的位移。線彈性令乙的位移同乙力放大三倍，甲力與甲位移均不變，因此每一邊只有一項乘三。不是同一工況放大的力與位移在同一項相乘。",
+    "explanation": "互功等式一邊以甲力乘乙的位移，另一邊以乙力乘甲的位移。線彈性令乙的位移同乙力放大三倍，甲力與甲位移均不變，因此每一邊只有一項乘三。不是同一工況放大的力與位移在同一項相乘。",
+    "optionExplanations": [
+      "正確：兩邊各含一個乙工況的量",
+      "九倍是同一工況二次項的縮放",
+      "互等並不要求兩工況外力等量",
+      "漏掉乙位移會須同倍放大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5084",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5084,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜正向整組轉換",
+    "question": "若把某軸兩工況的座標取向同時反向，並在各工況依法轉換力與位移數值，總互功會如何？",
+    "options": [
+      "變號，因曾把座標取向反向",
+      "增為兩倍，因有兩工況共同改向",
+      "不變，力和位移同時翻號",
+      "歸零，因兩個新坐標項相消"
+    ],
+    "answer": 2,
+    "solution": "物理功不因人選擇哪個座標方向為正而改變。對反向的自由度，兩個工況有關的力和位移都須反號；同一筆交叉功中的兩因子恰好同時反號，該項乘積不變，其餘項也不受影響。",
+    "explanation": "物理功不因人選擇哪個座標方向為正而改變。對反向的自由度，兩個工況有關的力和位移都須反號；同一筆交叉功中的兩因子恰好同時反號，該項乘積不變，其餘項也不受影響。",
+    "optionExplanations": [
+      "只反轉一個因子才會變號",
+      "反號不會改變量的絕對值",
+      "正確：方向轉換一致使乘積不變",
+      "兩因子相乘而非相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5085",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5085,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜零位移支承",
+    "question": "在兩個受力工況中，A 點均為沒有位移與轉角的理想完全固定端。將 A 支承反力納入外功總和時，該點貢獻如何？",
+    "options": [
+      "為零，該處位移皆受限",
+      "等於兩工況反力相乘",
+      "應以反力除以支承轉角",
+      "非零，只要該處反力大小非零"
+    ],
+    "answer": 0,
+    "solution": "互功包含作用位置與方向都配對的力和位移。理想固定端可有反力及反力矩，但題設兩工況都無平移和轉角，因此在相同自由度上沒有可經歷的位移，其功項為零，而不是反力為零。",
+    "explanation": "互功包含作用位置與方向都配對的力和位移。理想固定端可有反力及反力矩，但題設兩工況都無平移和轉角，因此在相同自由度上沒有可經歷的位移，其功項為零，而不是反力為零。",
+    "optionExplanations": [
+      "正確：固定約束令對應的位移項為零",
+      "兩者都是力而非位移",
+      "固定轉角為零，不能作分母",
+      "有力並不保證力會做功"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5086",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5086,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜不同支承",
+    "question": "乙工況把原本可動支承改成限制平移，仍將甲乙兩套點荷載與位移直接互乘。哪個條件遭破壞？",
+    "options": [
+      "兩工況的作用次序應由右到左",
+      "兩工況須屬相同結構與邊界",
+      "兩工況的最大位移點應相同",
+      "兩工況須使用同一力值"
+    ],
+    "answer": 1,
+    "solution": "即便幾何和材料不變，改變支承約束也會改變容許位移集合及反力作用。簡單互等檢查應比較同一結構算子在不同載重下的反應；跨兩個不同邊界模型，不能將點力和位移直接互換後要求乘積相等。",
+    "explanation": "即便幾何和材料不變，改變支承約束也會改變容許位移集合及反力作用。簡單互等檢查應比較同一結構算子在不同載重下的反應；跨兩個不同邊界模型，不能將點力和位移直接互換後要求乘積相等。",
+    "optionExplanations": [
+      "地理方向不構成互等前提",
+      "正確：邊界改變即非同一模型",
+      "要求的是配對自由度而非最大點",
+      "兩組載重大小本可不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5087",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5087,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜熱應變分離",
+    "question": "在同一具有線彈性剛度的模型中，甲、乙使用相同的固定零位移支承，但兩工況分別有不同的局部溫度變化。只比較點力交叉功作何解讀？",
+    "options": [
+      "不足，因所有溫度變化都使彈性模數必然為零",
+      "足夠，只要兩工況熱伸長方向同向",
+      "足夠，線彈性一律使點力交叉功相同",
+      "不足，溫度本徵應變效應沒有納入"
+    ],
+    "answer": 3,
+    "solution": "線性受力模型可把位移拆成點力造成的部分及自由熱應變造成的部分。互等檢查若要維持單純的點力乘位移，應先以同一溫度基準取對應的力致反應；直接拿含有不同額外來源的總位移不一定得到相等。",
+    "explanation": "線性受力模型可把位移拆成點力造成的部分及自由熱應變造成的部分。互等檢查若要維持單純的點力乘位移，應先以同一溫度基準取對應的力致反應；直接拿含有不同額外來源的總位移不一定得到相等。",
+    "optionExplanations": [
+      "假設明定線彈性，不能宣稱模數消失",
+      "方向相同不代表兩項交叉值相同",
+      "線性不使不同來源的位移自動抵銷",
+      "正確：載入來源不全會改變被比較的量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5088",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5088,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜投影取向",
+    "question": "量到乙工況 A 點總位移，但甲在 A 點施力方向與該位移向量夾角六十度。算甲力對乙位移的功，應怎麼處理位移大小？",
+    "options": [
+      "將位移大小除以二分之一再乘力值",
+      "乘以根號三除以二後再乘力值",
+      "乘以二分之一後再乘力值",
+      "直接用位移向量大小再乘力值"
+    ],
+    "answer": 2,
+    "solution": "力對位移的功是同一位置兩個向量的內積，只有乙位移沿甲力方向的投影參與。六十度的餘弦為二分之一，因此便要先保留這個投影；垂直於甲力方向的位移分量不做這筆功。",
+    "explanation": "力對位移的功是同一位置兩個向量的內積，只有乙位移沿甲力方向的投影參與。六十度的餘弦為二分之一，因此便要先保留這個投影；垂直於甲力方向的位移分量不做這筆功。",
+    "optionExplanations": [
+      "投影應乘餘弦而不是除以餘弦",
+      "這是六十度的正弦",
+      "正確：取六十度餘弦的投影",
+      "只有同向時才可用整個大小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5089",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5089,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜跨試件限制",
+    "question": "兩個獨立試件各有矩陣，甲柔度矩陣和乙柔度矩陣都是對稱。是否可因此保證把甲的一個載重與乙量得的位移混搭，依互等任意交換仍成立？",
+    "options": [
+      "可以，只要把荷載單位化就消除結構差異",
+      "不能，但只因兩個矩陣都必須先轉置一次",
+      "可以，任兩個對稱矩陣都具有相同元素",
+      "不能，對稱性是在各自同一個算子內成立"
+    ],
+    "answer": 3,
+    "solution": "柔度係數的對稱性描述同一試件的兩個自由度互換，不是跨不同試件的對應。兩個試件即使各自滿足互等，其尺寸、邊界或剛度可能不同，因此不能拿一方的交叉係數去代替另一方。",
+    "explanation": "柔度係數的對稱性描述同一試件的兩個自由度互換，不是跨不同試件的對應。兩個試件即使各自滿足互等，其尺寸、邊界或剛度可能不同，因此不能拿一方的交叉係數去代替另一方。",
+    "optionExplanations": [
+      "單位力不消除柔度差異",
+      "各自轉置後仍是原有的兩個不同矩陣",
+      "對稱只限制同一矩陣的列欄交換",
+      "正確：對稱不等於不同算子的值相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5090",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5090,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜能量內積正交",
+    "question": "兩個已完整記錄的工況向量，其交叉功為零，但兩個工況自身的彈性能都大於零。何者可成立？",
+    "options": [
+      "兩個工況的所有位移各處都相同",
+      "兩工況的能量內積可為零",
+      "至少有一組工況沒有外載",
+      "兩組模型必有一個自由機構"
+    ],
+    "answer": 1,
+    "solution": "混合功為零可能代表兩組反應對該能量內積而言是正交的，不要求其中一組沒有載重或位移。自身的彈性能取同一組反應來配對；一組自功為正與兩組交叉功為零並不互相矛盾。",
+    "explanation": "混合功為零可能代表兩組反應對該能量內積而言是正交的，不要求其中一組沒有載重或位移。自身的彈性能取同一組反應來配對；一組自功為正與兩組交叉功為零並不互相矛盾。",
+    "optionExplanations": [
+      "同一非零反應自身會有正二次型",
+      "正確：混合的乘積可零但各自的平方不為零",
+      "至少一方無外載只是使互功為零的特例",
+      "正儲能不提供存在自由機構的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5091",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5091,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜互等不保證正定",
+    "question": "柔度模型有兩個平移自由度，以相同單位表示。已知 f₁₁=4、f₂₂=9，而聲稱 f₁₂=f₂₁=7。雖然對稱，若要求正定，何者正確？",
+    "options": [
+      "不合格，因非對角元素必須是負值",
+      "合格，因互等對稱已足以保證",
+      "不合格，行列式為負",
+      "合格，兩個對角數都為正"
+    ],
+    "answer": 2,
+    "solution": "互等只確認矩陣的對應交叉項相等，不能代替穩定的二次型檢查。二階對稱矩陣還要使行列式為正，題設兩個對角項相乘是三十六，交叉項相乘卻是四十九，兩者相減得到負十三。",
+    "explanation": "互等只確認矩陣的對應交叉項相等，不能代替穩定的二次型檢查。二階對稱矩陣還要使行列式為正，題設兩個對角項相乘是三十六，交叉項相乘卻是四十九，兩者相減得到負十三。",
+    "optionExplanations": [
+      "交叉項可正可負",
+      "對稱只是可能正定的前提之一",
+      "正確：三十六減四十九為負",
+      "正對角值單獨不足以證成正定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5092",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5092,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜零交叉位移",
+    "question": "試驗甲只有 A 點外力，試驗乙在 B、C 有兩筆外力。已知甲工況在 B 點無位移，乙工況在 A 點有位移。比較互功時，乙的 B 點載重項如何處理？",
+    "options": [
+      "它須同乙工況在 C 的位移相乘",
+      "它乘乙工況在 A 的位移，因此一定非零",
+      "它應除以甲工況 A 點位移",
+      "它乘甲工況在 B 的位移，因此該項為零"
+    ],
+    "answer": 3,
+    "solution": "要計算乙載重對甲位移的互功，每筆乙力都取它自身所在位置及方向在甲工況的反應。所以即便乙力在某處非零，甲工況在那個共軛位置的位移若為零，該筆貢獻仍為零，其他位置的項另算。",
+    "explanation": "要計算乙載重對甲位移的互功，每筆乙力都取它自身所在位置及方向在甲工況的反應。所以即便乙力在某處非零，甲工況在那個共軛位置的位移若為零，該筆貢獻仍為零，其他位置的項另算。",
+    "optionExplanations": [
+      "不是取鄰近或另一施力點位移",
+      "換錯兩個工況，也換錯位置",
+      "功是力乘共軛位移而非除",
+      "正確：力與其他工況同位置位移正確配對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5093",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5093,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜對稱矩陣推導",
+    "question": "已知兩工況在同一理想支承系統，由共同剛度 K 表示，且 K 對稱。代數上哪一步是互等的關鍵？",
+    "options": [
+      "將 K 的每個元素先改為絕對值",
+      "利用K對稱交換兩位移向量",
+      "交換向量後必須再將 K 乘二",
+      "將兩工況的位移向量直接逐項設為相等"
+    ],
+    "answer": 1,
+    "solution": "兩個工況的外力由同一剛度矩陣乘各自位移得到。交叉乘積是一個純量，取轉置後可交換兩個位移的次序，若剛度矩陣等於自身轉置，則這個轉置乘積的中間矩陣未改，因而保證兩個功相等。",
+    "explanation": "兩個工況的外力由同一剛度矩陣乘各自位移得到。交叉乘積是一個純量，取轉置後可交換兩個位移的次序，若剛度矩陣等於自身轉置，則這個轉置乘積的中間矩陣未改，因而保證兩個功相等。",
+    "optionExplanations": [
+      "取絕對值改變原有模型",
+      "正確：純量轉置加上剛度對稱性",
+      "純量轉置並沒有係數二",
+      "位移不需相等即可令交叉功相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5094",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5094,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜角度轉弧度",
+    "question": "以一假想轉動彈簧模型處理同一力偶作用下的轉角，報表轉角為 2°、力偶為 4 kN·m。求這對量的乘積（不是比例加載的自功）。",
+    "options": [
+      "約 0.070 kN·m",
+      "約 8.000 kN·m",
+      "約 0.035 kN·m",
+      "約 0.140 kN·m"
+    ],
+    "answer": 3,
+    "solution": "功的旋轉部分以弧度作角位移的無因次尺度。兩度等於三百六十分之二的整圈弧度，也就是約零點零三四九弧度，與四千牛公尺相乘約零點一四。題問的是單純乘積，不是以半值積分的自功。",
+    "explanation": "功的旋轉部分以弧度作角位移的無因次尺度。兩度等於三百六十分之二的整圈弧度，也就是約零點零三四九弧度，與四千牛公尺相乘約零點一四。題問的是單純乘積，不是以半值積分的自功。",
+    "optionExplanations": [
+      "多除了一次二",
+      "直接以度數乘矩而未換算",
+      "只做了角度換算，沒乘力偶",
+      "正確：兩度換弧度乘四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5095",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5095,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜相對運動",
+    "question": "同一梁有一對等大相反的純點力分別位在 A、B；甲在 A 向上施 P、在 B 向下施 P。計算這對力對乙位移的互功時，兩點位移皆取向上為正，應如何表達？",
+    "options": [
+      "P 乘乙的相對位移 vA−vB",
+      "P 乘乙的位移和 vA＋vB",
+      "P 乘兩位移絕對值之和",
+      "P 乘 A、B 兩點的平均位移"
+    ],
+    "answer": 0,
+    "solution": "甲工況的兩筆力在共用向上正號下是一正一負，因此乘乙的各自位移再相加時自然形成相對位移。若乙在兩點只有共同平移，兩項會相消；保留正號即可，不用加絕對值或取平均。",
+    "explanation": "甲工況的兩筆力在共用向上正號下是一正一負，因此乘乙的各自位移再相加時自然形成相對位移。若乙在兩點只有共同平移，兩項會相消；保留正號即可，不用加絕對值或取平均。",
+    "optionExplanations": [
+      "正確：相反方向的力分別乘各自位移",
+      "忽略其中一筆的負向",
+      "絕對值消除位移方向資訊",
+      "平均位移不能保留相對運動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5096",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5096,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜剛度分段",
+    "question": "比較兩彈性梁，依互功推導可用全跨積分 ∫ M₁M₂/(EI) dx。若梁沿長分成不同截面的三段，要怎麼作？",
+    "options": [
+      "先把三段 EI 任意平均後只算一段",
+      "各段乘積先取絕對值再積分",
+      "按每段相應 EI 分段積分後相加",
+      "只取最大剛度段，忽略其他跨"
+    ],
+    "answer": 2,
+    "solution": "互功密度採同一截面上兩個工況的彎矩相乘，再除以該位置的彎曲剛度。在分段剛度下應依位置使用各段的剛度，彎矩乘積也須保持帶符號，因為不同區段的交叉功有可能相互抵銷。",
+    "explanation": "互功密度採同一截面上兩個工況的彎矩相乘，再除以該位置的彎曲剛度。在分段剛度下應依位置使用各段的剛度，彎矩乘積也須保持帶符號，因為不同區段的交叉功有可能相互抵銷。",
+    "optionExplanations": [
+      "算術平均一般不能取代分段權重",
+      "絕對值會破壞有號功的抵銷",
+      "正確：按照局部剛度對全跨積分",
+      "積分範圍包含全梁的相關區段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lecture Notes for Structural Analysis — Principle of Virtual Work and Betti-Maxwell Reciprocity",
+        "url": "https://hgoh.gitlab.io/lectures/strana/strana.pdf#page=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5097",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5097,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜彎曲混合與自功",
+    "question": "老師用兩工況的跨內彎矩檢查互功。若其中一段的甲彎矩為零、乙彎矩非零，且該段在本題只考慮彎曲，其交叉功如何？",
+    "options": [
+      "非零，因乙必在此段儲存彈性能",
+      "取乙的彎矩平方即可代替交叉項",
+      "負值，因只有乙的彎矩存在",
+      "零，但乙的彎曲自功仍可非零"
+    ],
+    "answer": 3,
+    "solution": "線彈性梁的彎曲交叉功密度和同段兩種彎矩的乘積成正比，只要其中一者為零，這一項的交叉貢獻就消失。乙單獨的彎曲應變能依乙彎矩的平方計算，兩類量不能用彼此取代。",
+    "explanation": "線彈性梁的彎曲交叉功密度和同段兩種彎矩的乘積成正比，只要其中一者為零，這一項的交叉貢獻就消失。乙單獨的彎曲應變能依乙彎矩的平方計算，兩類量不能用彼此取代。",
+    "optionExplanations": [
+      "用乙的自功推不出甲乙互功",
+      "以乙彎矩平方替代會改變問題",
+      "非零乘零不會產生負值",
+      "正確：交叉取兩者乘積，自功取同一者平方"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Lecture Notes for Structural Analysis — Principle of Virtual Work and Betti-Maxwell Reciprocity",
+        "url": "https://hgoh.gitlab.io/lectures/strana/strana.pdf#page=42"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5098",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5098,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "結構互等功｜雙偶矩交換",
+    "question": "線性樑架甲只在 B 施單位力偶，乙只在 A 施單位力偶。若甲使 A 轉角為負，而兩偶矩的正向規則分別在固定局部坐標中定義，何者成立？",
+    "options": [
+      "即使都是單位偶矩，也不能交換兩點",
+      "乙的對應轉角同為負且等大",
+      "乙在 B 的轉角必為正且大小相同",
+      "乙在 B 的轉角必等於乙在 A 的轉角"
+    ],
+    "answer": 1,
+    "solution": "兩次的外力都是依各自局部轉角正向定義的單位偶矩。交換施力及反應位置作互等比較時，帶符號的交叉轉角必相同，負號不因把試驗角色對調而改變；各工況在本地的轉角則不受這個等式限制。",
+    "explanation": "兩次的外力都是依各自局部轉角正向定義的單位偶矩。交換施力及反應位置作互等比較時，帶符號的交叉轉角必相同，負號不因把試驗角色對調而改變；各工況在本地的轉角則不受這個等式限制。",
+    "optionExplanations": [
+      "偶矩與轉角也是共軛力位移對",
+      "正確：同方向規則下的兩個互換轉角相同",
+      "將交換工況誤當作翻轉轉角號",
+      "互等限制的是交叉反應而非本地反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NPTEL, Deflection of Structures — Maxwell-Betti Law of Reciprocal Deflections",
+        "url": "https://archive.nptel.ac.in/content/storage2/courses/105101085/Slides/Module-4/Lecture-6/4.6_3.html"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
