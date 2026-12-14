@@ -11115,5 +11115,3801 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5672",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5672,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：基面平整",
+    "question": "桌板底材有低凹的補土接界，小塊桌面油氈乾放時從柔性面可辨識接界。進入上膠前應先處理哪一項？",
+    "options": [
+      "將原底材改用較深色",
+      "將雙面平衡層換成薄紙",
+      "將表面朝向改為縱向",
+      "將基面整平並檢查邊界"
+    ],
+    "answer": 3,
+    "solution": "家具油氈指引要求板件表面平順，局部凹凸不能當作濕膠自動填平的公差。先整平試片，再利用同一斜光角度與手感比較是基面造成的反印，還是材料原有的自然質感。",
+    "explanation": "家具油氈指引要求板件表面平順，局部凹凸不能當作濕膠自動填平的公差。先整平試片，再利用同一斜光角度與手感比較是基面造成的反印，還是材料原有的自然質感。",
+    "optionExplanations": [
+      "深色只能改變色對比",
+      "背面平衡並不填補正面低凹",
+      "換方向不消除底材界線",
+      "正確：先排除實際輪廓變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5673",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5673,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：膠材選擇",
+    "question": "同案兩張櫃面各採未塗裝吸水木質板和不吸水的實芯酚醛板。依 Forbo 2022 指引，哪一組詢問黏著相容性的起點最合理？",
+    "options": [
+      "木板僅能使用接觸膠，酚醛面研磨後改評估同一白膠",
+      "木板可評估白色木工膠，酚醛面研磨後評估接觸膠",
+      "木板可評估白色木工膠，酚醛面原樣使用同一白膠",
+      "兩種底板均先以封閉面處理，再以同一木工膠測試"
+    ],
+    "answer": 1,
+    "solution": "材料是否能吸水影響黏著方案，指引容許普通白色木工膠用於吸水木質板，非吸水實芯酚醛則先以指定細度研磨再評估接觸膠。這只是選型起點，仍需遵守膠廠相容與施作條件。",
+    "explanation": "材料是否能吸水影響黏著方案，指引容許普通白色木工膠用於吸水木質板，非吸水實芯酚醛則先以指定細度研磨再評估接觸膠。這只是選型起點，仍需遵守膠廠相容與施作條件。",
+    "optionExplanations": [
+      "吸水木板不限於接觸膠",
+      "正確：正確對應基面分類",
+      "忽略酚醛面前處理及膠材差異",
+      "統一封閉後已改變吸水條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5674",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5674,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：鋪貼對稱",
+    "question": "一片不受四周櫃框約束的大尺寸可拆桌面，面層已定家具油氈。哪件樣品較能代表 Forbo 所提降低變形風險的優先方案？",
+    "options": [
+      "同款油氈同向且同期覆於兩面",
+      "同款油氈兩面工序分隔數週",
+      "同款油氈正面滿貼底面貼四角",
+      "同款油氈正面順向背面轉直角"
+    ],
+    "answer": 0,
+    "solution": "板心兩側材料的尺寸變化若不同，貼合後可能出現不對稱作用。桌面越大、支托限制越少，越值得先驗證平衡構造。兩面同步同向且採同材，使試片較能代表指引優先方案。",
+    "explanation": "板心兩側材料的尺寸變化若不同，貼合後可能出現不對稱作用。桌面越大、支托限制越少，越值得先驗證平衡構造。兩面同步同向且採同材，使試片較能代表指引優先方案。",
+    "optionExplanations": [
+      "正確：方向材料與時間都一致",
+      "不能用不同貼合時序當基準",
+      "四角局部不是完整反面覆層",
+      "旋轉方向不等於同向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5675",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5675,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：背材門檻",
+    "question": "Forbo 2022 文件把紙質平衡背材列作實務替代，其中標準寫的是大於每平方公尺 230 克。等規格試片面積 0.50 平方公尺，哪個秤重符合此項篩選？",
+    "options": [
+      "113 克",
+      "114 克",
+      "116 克",
+      "115 克"
+    ],
+    "answer": 2,
+    "solution": "面密度是重量除以實際面積，秤得一百一十六克除以零點五等於每平方公尺二百三十二克。門檻有嚴格大於的語意，等值不能當成符合；即使通過此篩選仍不代表免作翹曲試樣。",
+    "explanation": "面密度是重量除以實際面積，秤得一百一十六克除以零點五等於每平方公尺二百三十二克。門檻有嚴格大於的語意，等值不能當成符合；即使通過此篩選仍不代表免作翹曲試樣。",
+    "optionExplanations": [
+      "換算為二百二十六不足",
+      "換算為二百二十八不足",
+      "正確：換算為二百三十二而通過",
+      "換算恰好二百三十而非大於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5676",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5676,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：溫度邊界",
+    "question": "只核對 Forbo 2022 壓貼文件的數值條件，已確認膠廠另無更嚴限制；下列哪筆設備實測最高溫度符合這項條件？",
+    "options": [
+      "69°C",
+      "71°C",
+      "70°C",
+      "72°C"
+    ],
+    "answer": 0,
+    "solution": "該版本用的是低於攝氏七十度，而非不超過七十度，故這四筆中只有六十九度符合這一條。溫度紀錄只是覆核其中一項，壓力選擇及黏著劑時間仍須按適用技術文件審查。",
+    "explanation": "該版本用的是低於攝氏七十度，而非不超過七十度，故這四筆中只有六十九度符合這一條。溫度紀錄只是覆核其中一項，壓力選擇及黏著劑時間仍須按適用技術文件審查。",
+    "optionExplanations": [
+      "正確：低於指定上限",
+      "高於指定上限一度",
+      "正好等於不符合",
+      "高於指定上限兩度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5677",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5677,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：圓弧判讀",
+    "question": "樣板貼裝前圖說為完整圓的外直徑，表面擬按 Forbo 2022 的大於 25 mm 半徑篩選。哪一圖號通過這項幾何條件？",
+    "options": [
+      "直徑 46 mm",
+      "直徑 52 mm",
+      "直徑 50 mm",
+      "直徑 48 mm"
+    ],
+    "answer": 1,
+    "solution": "圓形直徑必須除以二才是基材表面的曲率半徑，故五十二毫米換算為二十六毫米。其餘只有二十五毫米或更小。實作仍應看進出弧是否順接，不能只用一個直徑保證成品無缺陷。",
+    "explanation": "圓形直徑必須除以二才是基材表面的曲率半徑，故五十二毫米換算為二十六毫米。其餘只有二十五毫米或更小。實作仍應看進出弧是否順接，不能只用一個直徑保證成品無缺陷。",
+    "optionExplanations": [
+      "半徑二十三不足",
+      "正確：半徑二十六符合",
+      "半徑二十五碰到界值",
+      "半徑二十四不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5678",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5678,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：封邊外觀",
+    "question": "樣品甲是可見木夾板切邊，樣品乙要維持同色桌面但側向不露夾層。兩筆收邊工序如何編列才符合 Forbo 所列兩種不同做法？",
+    "options": [
+      "甲利用整齊板材切邊，乙加覆面側邊條",
+      "甲乙都混用夾板裸邊和側邊條不分區",
+      "甲加全覆側邊條，乙保留夾板切邊",
+      "甲乙都延伸正面油氈且保留側面夾層"
+    ],
+    "answer": 0,
+    "solution": "兩款外觀的差異在於能否看見底板的截面，不只是桌面材料相同即可。整齊切割可保留夾板層次，側邊條則用於遮住底板側面；應在剖面樣板上先確定兩種做法的交接。",
+    "explanation": "兩款外觀的差異在於能否看見底板的截面，不只是桌面材料相同即可。整齊切割可保留夾板層次，側邊條則用於遮住底板側面；應在剖面樣板上先確定兩種做法的交接。",
+    "optionExplanations": [
+      "正確：分別保留與遮蓋板邊",
+      "不分區無法落實樣品差異",
+      "把兩款外觀對調",
+      "露出夾層不符合乙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5679",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5679,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：尺度紀錄",
+    "question": "工場打算用材料不同的替代背層取代同款油氈。這是少支撐的大板，何種試做紀錄較能顯示替代品是否平衡？",
+    "options": [
+      "記錄桌板側邊厚度及辨識補印的批次號",
+      "記錄小塊面紙色澤及裝箱前保護層顏色",
+      "記錄代表尺寸及自由狀態的貼前貼後平整度",
+      "記錄兩板壓在平台時表面是否完全貼齊"
+    ],
+    "answer": 2,
+    "solution": "背層平衡功能要看板件脫離外力約束後是否仍有顯著變形。貼前貼後使用同一量測基準並記錄試板方向及尺度，比壓在平台上量測更能辨認材料組合的真實差異。",
+    "explanation": "背層平衡功能要看板件脫離外力約束後是否仍有顯著變形。貼前貼後使用同一量測基準並記錄試板方向及尺度，比壓在平台上量測更能辨認材料組合的真實差異。",
+    "optionExplanations": [
+      "厚度追溯不能取代面形量測",
+      "色澤不提供翹曲證據",
+      "正確：可比較不受約束時的改變",
+      "外力可能掩蓋變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5680",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5680,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：儲放轉換",
+    "question": "依 Forbo UK 桌櫃覆面指南，家具油氈從倉庫到貼合檯時，哪個流程正確區分儲放與裁片調節？",
+    "options": [
+      "低溫可結霜處直存，貼合之後再調節",
+      "依靠濕度提高解捲，裁大後直接覆貼",
+      "乾燥無霜處水平堆捲，裁大後直立調節",
+      "乾燥無霜處直存，裁大後水平調節"
+    ],
+    "answer": 3,
+    "solution": "文件區分未使用材料的直立乾燥儲存與裁片後的水平調節，這是不同工序，不宜互換。工程監造可同時記錄倉庫狀態與裁片開始時間，排除材料交接時因錯放形成的爭議。",
+    "explanation": "文件區分未使用材料的直立乾燥儲存與裁片後的水平調節，這是不同工序，不宜互換。工程監造可同時記錄倉庫狀態與裁片開始時間，排除材料交接時因錯放形成的爭議。",
+    "optionExplanations": [
+      "場地不得結霜且須貼前調節",
+      "指南未以加濕取代調節",
+      "對調了儲放與裁片狀態",
+      "正確：兩階段的位置與環境符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5681",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5681,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：貼邊計時",
+    "question": "Forbo UK 方法一指定使用 Eurocol 414，開始攤膠為 09:41；作業紀錄只到壓入油氈邊部這一步。哪個完成時刻最晚仍符合該步上限？",
+    "options": [
+      "09:54",
+      "09:50",
+      "09:52",
+      "09:51"
+    ],
+    "answer": 3,
+    "solution": "該方法明列從攤膠到邊緣壓入的最長時間為十分鐘，故九點四十一分加十分鐘等於九點五十一分。前一分鐘雖可但不是最晚；其餘已超過。不能用最後擦拭完成的時間代替壓邊時間。",
+    "explanation": "該方法明列從攤膠到邊緣壓入的最長時間為十分鐘，故九點四十一分加十分鐘等於九點五十一分。前一分鐘雖可但不是最晚；其餘已超過。不能用最後擦拭完成的時間代替壓邊時間。",
+    "optionExplanations": [
+      "十三分鐘已經超時",
+      "九分鐘符合但不最晚",
+      "十一分鐘已經超時",
+      "正確：正好等於容許最晚值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5682",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5682,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：嵌邊刮劃",
+    "question": "同一張已有正確框緣的桌板，依 Forbo UK 方法一要貼入凹口。哪一道操作能將實物的框緣位置傳到待裁油氈？",
+    "options": [
+      "把直線貼平於兩端，中段變化交給濕膠",
+      "把餘料疊到框緣，貼著既有界線劃線",
+      "只按原設計矩形長寬，預裁後插入凹口",
+      "只按桌面對角線，譯回四個直角"
+    ],
+    "answer": 1,
+    "solution": "實際框緣可能有微小變化，短式劃線工具可循實物邊界，讓覆面餘量在現場轉成對應切線。施工圖典型長寬有助下料，但不能取代現有框緣的逐段貼合檢查。",
+    "explanation": "實際框緣可能有微小變化，短式劃線工具可循實物邊界，讓覆面餘量在現場轉成對應切線。施工圖典型長寬有助下料，但不能取代現有框緣的逐段貼合檢查。",
+    "optionExplanations": [
+      "濕膠不是填補尺寸差的邊材",
+      "正確：用現物剖合界線轉移切線",
+      "未採到框緣實際局部位置",
+      "對角資料不足以定中段線形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5683",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5683,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：裁線剖面",
+    "question": "Forbo UK 方法一的樣品成品面接縫過緊，切口卻是全厚筆直。該文件針對循線裁切提出哪種面內處理？",
+    "options": [
+      "沿劃線採輕微內削",
+      "裁線向可視面退讓一段",
+      "以面層外斜形成飾縫",
+      "讓底側留超出框緣的翻邊"
+    ],
+    "answer": 0,
+    "solution": "指引的關鍵是沿既有實樣劃線，在厚度方向略作內削，不是把可見面的接縫向外擴大。檢查時應同時辨認正面裁切線是否對到框緣，不能從表面寬度直接推論底部剖面。",
+    "explanation": "指引的關鍵是沿既有實樣劃線，在厚度方向略作內削，不是把可見面的接縫向外擴大。檢查時應同時辨認正面裁切線是否對到框緣，不能從表面寬度直接推論底部剖面。",
+    "optionExplanations": [
+      "正確：符合循線並略內削",
+      "改變正面界線不等於內削",
+      "增加可見斜縫並非要求",
+      "額外翻邊可能影響貼底"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5684",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5684,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：套框次序",
+    "question": "下列哪件樣板的工序屬 Forbo UK 方法二，而不是方法一？",
+    "options": [
+      "先完成框緣，按劃線內削後壓貼油氈",
+      "先完成框緣，濕貼覆面後逐邊劃裁",
+      "先完成框緣，再以短式劃線器找實物界線",
+      "先貼較大覆面後整裁，再裝框緣"
+    ],
+    "answer": 3,
+    "solution": "這兩條工法都做帶框桌面，差別在何時確定最終輪廓與框緣位置。方法二把底板與覆面整成尺寸後才裝框緣，方法一則利用早已裝定的框緣，作為現場覆面的裁切依據。",
+    "explanation": "這兩條工法都做帶框桌面，差別在何時確定最終輪廓與框緣位置。方法二把底板與覆面整成尺寸後才裝框緣，方法一則利用早已裝定的框緣，作為現場覆面的裁切依據。",
+    "optionExplanations": [
+      "先裝框再劃裁也屬方法一",
+      "先有框才濕貼屬方法一",
+      "以已裝框緣定位屬方法一",
+      "正確：整裁先於安裝框緣屬方法二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5685",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5685,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：鄰材打磨",
+    "question": "已貼好桌面油氈，木邊框仍需依 Forbo UK 方法二精修。哪個作法較能保全兩種不同外露材的交界？",
+    "options": [
+      "將框邊遮住而讓油氈露出接受磨整",
+      "隔離相鄰油氈並控制砂磨不碰覆面",
+      "使用同一磨料跨兩種表面找共同高度",
+      "做完表面處理再檢查砂磨是否跨越"
+    ],
+    "answer": 1,
+    "solution": "木邊框後修是局部工作，油氈已經是施工完成面。文件指示砂磨框緣避免碰油氈，另在邊框表面處理前遮罩接鄰面。視覺上同一條直線不代表兩種材料可當成同一底材共磨。",
+    "explanation": "木邊框後修是局部工作，油氈已經是施工完成面。文件指示砂磨框緣避免碰油氈，另在邊框表面處理前遮罩接鄰面。視覺上同一條直線不代表兩種材料可當成同一底材共磨。",
+    "optionExplanations": [
+      "遮住了實際要精修的木框",
+      "正確：避免磨傷成品並隔離交界",
+      "共同打磨有破壞油氈風險",
+      "檢查太晚不能預防磨損"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5686",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5686,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：側邊排氣",
+    "question": "伸過桌鼻的油氈貼在曲面上時，樣板中央出現局部空鼓。依 Forbo UK 指引，哪個貼合順序較利於避免把空氣包在內部？",
+    "options": [
+      "先兩側邊封實，從中央朝已封側邊輾壓",
+      "先壓四角固定，再把空氣趕向接合線中段",
+      "從平段漸進至桌鼻，搓壓朝側邊排氣",
+      "先貼桌鼻最末端，再封住平段及側邊"
+    ],
+    "answer": 2,
+    "solution": "平段向曲段逐步貼合可保留操作空間，每段壓合時向側方做有出口的趕排，再進下一段。若先黏住周緣，空氣的撤出方向被封閉，之後壓中心也未必能讓局部空隙消失。",
+    "explanation": "平段向曲段逐步貼合可保留操作空間，每段壓合時向側方做有出口的趕排，再進下一段。若先黏住周緣，空氣的撤出方向被封閉，之後壓中心也未必能讓局部空隙消失。",
+    "optionExplanations": [
+      "兩側提早封住排氣途徑",
+      "封住周緣後失去可靠出口",
+      "正確：保留側向排氣並逐段貼合",
+      "不是文件的平段起貼方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5687",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5687,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：弧後保留",
+    "question": "按 Forbo UK 曲面法，曲線末端量至油氈線端有 28 mm。該指南要求超出曲線 30–50 mm，且每次調整以 5 mm 遞增，最小能接受的加量為何？",
+    "options": [
+      "10 mm",
+      "5 mm",
+      "0 mm",
+      "25 mm"
+    ],
+    "answer": 1,
+    "solution": "二十八毫米不足最低三十毫米，紙面差值是二毫米，但題設的可調增量為五毫米，所以最小一步即可達三十三毫米。仍要檢查留量是從曲線結束處算起，不可拿整段弧長混入。",
+    "explanation": "二十八毫米不足最低三十毫米，紙面差值是二毫米，但題設的可調增量為五毫米，所以最小一步即可達三十三毫米。仍要檢查留量是從曲線結束處算起，不可拿整段弧長混入。",
+    "optionExplanations": [
+      "雖為三十八但非最小",
+      "正確：加一步後為三十三毫米",
+      "仍為二十八毫米不足",
+      "五十三毫米超出該範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5688",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5688,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：比較彎折方向",
+    "question": "同張桌面油氈裁成兩款試片，一款沿捲材側邊走向包覆桌鼻，另一款橫跨捲材端口方向。依 Forbo UK 指南如何排列優先試做？",
+    "options": [
+      "方向由板材顏色決定，不必記捲材",
+      "兩片都改成斜向，以現場手感代替指引",
+      "先試沿側邊方向，並標注捲材原方位",
+      "先試跨端方向，再把出貨方位擦除"
+    ],
+    "answer": 2,
+    "solution": "桌面油氈沿捲材側邊方向較易彎折，並非任何方向對同一曲面等效。試做應標記原卷材方向及桌鼻軸線，以便複製量產樣板，且不把此經驗外推為其他產品的保證。",
+    "explanation": "桌面油氈沿捲材側邊方向較易彎折，並非任何方向對同一曲面等效。試做應標記原卷材方向及桌鼻軸線，以便複製量產樣板，且不把此經驗外推為其他產品的保證。",
+    "optionExplanations": [
+      "基板色不能代替卷材方位",
+      "斜切未直接驗證所列方向",
+      "正確：對應文件所指較易彎方向",
+      "優先方向及追溯均錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5689",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5689,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：養護順序",
+    "question": "家具交貨前做一次 Forbo 2023 建議的初始清潔，哪個收尾可以直接列入工地查驗表？",
+    "options": [
+      "用柔軟無絮布清潔，再另行擦乾",
+      "濕擦後讓表面水珠留到包膜完成",
+      "用微濕布清過，立即覆紙且不查乾燥",
+      "以粗纖維布乾磨，避免用到液體"
+    ],
+    "answer": 0,
+    "solution": "家具面宜用柔軟且不掉絮的布清理，再用同類布擦乾，包裝不能代替乾燥查驗。交付前應先清潔並檢查裝箱前的表面狀態，避免把水跡及殘絮留在保護材料下。",
+    "explanation": "家具面宜用柔軟且不掉絮的布清理，再用同類布擦乾，包裝不能代替乾燥查驗。交付前應先清潔並檢查裝箱前的表面狀態，避免把水跡及殘絮留在保護材料下。",
+    "optionExplanations": [
+      "正確：清潔與乾燥的工序完整",
+      "包膜前留下水分",
+      "覆紙不能取代擦乾",
+      "粗材磨擦並非柔和清潔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5690",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5690,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：清潔液比例",
+    "question": "依 Forbo 2023 以一份中性清潔劑對二十份水配製，量杯已盛 900 mL 水。需量取多少該指定清潔劑？",
+    "options": [
+      "50 mL",
+      "45 mL",
+      "43 mL",
+      "60 mL"
+    ],
+    "answer": 1,
+    "solution": "九百毫升是已量取的水量，應除以二十而不是除以水和清潔劑的總份數。答案是四十五毫升，所得總液量約九百四十五毫升。本題只適用於該文件所示的定期清潔配比。",
+    "explanation": "九百毫升是已量取的水量，應除以二十而不是除以水和清潔劑的總份數。答案是四十五毫升，所得總液量約九百四十五毫升。本題只適用於該文件所示的定期清潔配比。",
+    "optionExplanations": [
+      "相當於用較少的水份數",
+      "正確：九百除二十等於四十五",
+      "把水量誤當混合液總量",
+      "濃度高於文件指定比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5691",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5691,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：週期處理等待",
+    "question": "Forbo 家具面養護用原液局部處理已在 13:46 完成。依 2023 指引，一小時後接續定期清潔，下列何時最符合這筆程序？",
+    "options": [
+      "13:46",
+      "14:16",
+      "15:46",
+      "14:46"
+    ],
+    "answer": 3,
+    "solution": "這裡先做的是對耗損區的局部處理，不是用一般稀釋液例行抹拭。其後一小時再做定期清潔，十三點四十六分加六十分鐘是十四點四十六分，不與乾燥或上膠的時數混用。",
+    "explanation": "這裡先做的是對耗損區的局部處理，不是用一般稀釋液例行抹拭。其後一小時再做定期清潔，十三點四十六分加六十分鐘是十四點四十六分，不與乾燥或上膠的時數混用。",
+    "optionExplanations": [
+      "沒有等待",
+      "僅等待半小時",
+      "等待成為兩小時",
+      "正確：正好延後六十分鐘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5692",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5692,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：礦斑追查",
+    "question": "每次擦拭後待乾才出現礦物水痕，第一次驗收未見。依 Forbo 2023，有什麼最適合拿來做不改變清潔方式的對照？",
+    "options": [
+      "以加倍的清潔劑量重做同一擦拭流程",
+      "以更長的留水時間重做同一擦拭流程",
+      "以更硬的纖維刷重做同一擦拭流程",
+      "以去礦物質的水重做同一擦拭流程"
+    ],
+    "answer": 3,
+    "solution": "若痕跡與自來水乾後的礦物沉積一致，替換成去礦物質的水，其餘布料、擦乾程序和觀察方式維持不變，才有助於定位來源。增加清潔強度可能製造新的表面差異。",
+    "explanation": "若痕跡與自來水乾後的礦物沉積一致，替換成去礦物質的水，其餘布料、擦乾程序和觀察方式維持不變，才有助於定位來源。增加清潔強度可能製造新的表面差異。",
+    "optionExplanations": [
+      "改變配比無法隔離水質",
+      "延長積水並非正常養護",
+      "增加磨擦可能另傷成品",
+      "正確：僅改變疑似造成礦斑的水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5693",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5693,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：物件接觸",
+    "question": "展示桌面上的活動樣品底座帶粗糙硬底，反覆挪動造成同一路徑輕痕。依 Forbo 養護指南優先改善哪個環節？",
+    "options": [
+      "將粗糙底座換到桌面的另一側移動",
+      "擴大桌板長度但不改變底座材質",
+      "增加每日濕擦次數而維持原底座",
+      "在粗糙底座的接觸面設保護毛氈"
+    ],
+    "answer": 3,
+    "solution": "損傷反覆出現在活動物件的移動路徑，應先中斷粗糙物與桌面的直接磨損接觸。指引提出以毛氈保護，清潔能移除污物，卻不能讓原本會磨損表面的物件不再刮擦。",
+    "explanation": "損傷反覆出現在活動物件的移動路徑，應先中斷粗糙物與桌面的直接磨損接觸。指引提出以毛氈保護，清潔能移除污物，卻不能讓原本會磨損表面的物件不再刮擦。",
+    "optionExplanations": [
+      "移位只會轉移受損範圍",
+      "擴大尺寸不消除接觸",
+      "清潔未改變粗底的磨擦",
+      "正確：處理磨耗發生的接觸面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5694",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5694,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：刮痕修飾界線",
+    "question": "試面有淺痕及另一處已露出底板，若廠方文件說有局部刮痕遮掩方式，施工查驗應怎麼用？",
+    "options": [
+      "把兩種傷勢都交給例行清潔驗收",
+      "把遮掩作為露底已恢復厚度的證據",
+      "只把遮掩視為外觀修飾，露底另判缺損",
+      "看到兩處色接近即判表層均已恢復"
+    ],
+    "answer": 2,
+    "solution": "廠方所列方法目標是降低刮痕能見度，不等同補回材料厚度、恢復觸感或重建覆層。露底是不同程度的損傷，應獨立判斷修復或更換，不應拿視覺改善當作覆層已復原的證據。",
+    "explanation": "廠方所列方法目標是降低刮痕能見度，不等同補回材料厚度、恢復觸感或重建覆層。露底是不同程度的損傷，應獨立判斷修復或更換，不應拿視覺改善當作覆層已復原的證據。",
+    "optionExplanations": [
+      "例行清潔不能修復露底",
+      "遮掩未補回層厚",
+      "正確：明確區分修飾與材料缺失",
+      "顏色接近不代表覆層復原"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈養護指引（2023）",
+        "url": "https://media.forbo.com/forbodocuments/15240/Forbo_Cleaning_Maintenance_%26_Tips_Furniture_Linoleum_2023.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5695",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5695,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：墨線與外框",
+    "question": "設計樣品採深色 MDF 的乾淨切邊表現，但現行零件清單填了「深色 ABS 條」。哪一個覆核能區辨物料表出錯，還是設計有意改成覆邊？",
+    "options": [
+      "只比桌面油氈色碼及板件外觀的色值",
+      "只量桌面原長寬和安裝孔的中心距離",
+      "查剖面及轉角樣板，確認深色實際來自哪一層",
+      "只檢查板件總重和出貨數量是否相符"
+    ],
+    "answer": 2,
+    "solution": "相同視覺顏色可能由有色板心或額外封邊條提供，兩種做法的層次及角部拼合不同。透過看剖面和轉角樣可核對是否另有貼覆構件，再討論物料表或原設計需不需要變更。",
+    "explanation": "相同視覺顏色可能由有色板心或額外封邊條提供，兩種做法的層次及角部拼合不同。透過看剖面和轉角樣可核對是否另有貼覆構件，再討論物料表或原設計需不需要變更。",
+    "optionExplanations": [
+      "色碼不一定能區分層構造",
+      "平面位置不顯示側邊覆面",
+      "正確：直接核對可見色所屬構造",
+      "總重不能唯一辨識封邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5696",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5696,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：大型與小型壓合",
+    "question": "製作單件家具油氈小樣，現場有核准的接觸膠但無大型壓機。依 Forbo 2022，哪項檢核方向最妥？",
+    "options": [
+      "依膠廠要求評估橡膠滾輪，並驗證小樣壓合",
+      "以單次重物貼壓記錄，直接通用任何規模",
+      "以塗膠刷乾擦背面，無須再查實際貼合",
+      "採與高壓裝飾板同壓力才算有資格做小樣"
+    ],
+    "answer": 0,
+    "solution": "指引對接觸膠與小尺度試做提到橡膠滾輪可能足夠，但仍需依實際膠材要求及樣品結果判讀。不能因此推論任何膠系都不用均勻壓合，也不能把小樣成功當作大板同樣適用的保證。",
+    "explanation": "指引對接觸膠與小尺度試做提到橡膠滾輪可能足夠，但仍需依實際膠材要求及樣品結果判讀。不能因此推論任何膠系都不用均勻壓合，也不能把小樣成功當作大板同樣適用的保證。",
+    "optionExplanations": [
+      "正確：保留小尺度與指定膠兩項前提",
+      "把局部試做不當外推",
+      "背部清理不能代替壓合",
+      "指引反而要求低於高壓板用壓力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5697",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5697,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：基材處理砂粒度",
+    "question": "一塊不吸水板正要接受接觸膠；施工單寫 K100，而 Forbo 2022 要求 K120 或更細。批改這張施工單的依據為何？",
+    "options": [
+      "只核對上膠重量即可蓋過砂紙差異",
+      "改為無需研磨，按吸水木質板處理",
+      "調至至少 K120 的細度並留下基面試片",
+      "保留 K100，因為數值小即表示更細"
+    ],
+    "answer": 2,
+    "solution": "文件對非吸水底材寫明研磨使用一定細度或更細。較粗的工具不可僅因現場易取得就直接接受，試片還應保留讓監造查實際表面，並區分砂磨等級和黏著劑相容性兩項檢查。",
+    "explanation": "文件對非吸水底材寫明研磨使用一定細度或更細。較粗的工具不可僅因現場易取得就直接接受，試片還應保留讓監造查實際表面，並區分砂磨等級和黏著劑相容性兩項檢查。",
+    "optionExplanations": [
+      "膠量不能取代前處理",
+      "非吸水板不能套吸水板分支",
+      "正確：符合細度底線且可現物確認",
+      "同系列數值較小通常較粗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo 家具亞麻油氈施作指引（2022）",
+        "url": "https://media.forbo.com/forbodocuments/33790/Application_of_Forbo_Furniture_Linoleum_2022.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5698",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5698,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：小批取向標記",
+    "question": "一批活動門板準備同時覆同一卷材，但背面下料不是同一人作業。哪種標記能把 Forbo UK 的同向平衡要求傳下去？",
+    "options": [
+      "在板心與兩面裁片各標卷向及門件對應",
+      "兩人各用室內觀察光線決定背面轉角",
+      "只在最外一件門板正面標成品色號",
+      "只用同樣長寬裁片而不保留卷材方位"
+    ],
+    "answer": 0,
+    "solution": "板件形狀相同也可能發生九十度轉置，配對和卷向必須讓後續人員辨識。兩面材料同時施工並同向是改善平衡的優先條件，標記若只寫尺寸和色碼，不能追溯貼合方向是否一致。",
+    "explanation": "板件形狀相同也可能發生九十度轉置，配對和卷向必須讓後續人員辨識。兩面材料同時施工並同向是改善平衡的優先條件，標記若只寫尺寸和色碼，不能追溯貼合方向是否一致。",
+    "optionExplanations": [
+      "正確：可辨每片對應關係與原方向",
+      "觀察光線不能當成固定卷向基準",
+      "色號不記錄方向",
+      "同尺寸未必同方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5699",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5699,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "家具亞麻油氈：濕膠選型的例外",
+    "question": "舊桌翻修樣品的正面為 Forbo 桌面油氈，底板是保留不吸水 HPL。有人引用舊 Forbo UK 文件指稱平坦桌面均可直接套用列給「吸水基底」的 ForboFix 696。何者是較好的審核意見？",
+    "options": [
+      "只確認油氈顏色相同即可比照已核准木板",
+      "先判明吸水條件與產品文件，不因桌面平就套該條",
+      "先核對膠的施工時刻，不需分辨底板吸水性",
+      "只查是水平還是垂直，其他條件留給後續"
+    ],
+    "answer": 1,
+    "solution": "引用黏著文件須連同適用條件閱讀，一般水平面的敘述不能消去指定膠種另列的吸水底板限制。保留的不吸水層應另核對相容及表面前處理；過往木板樣品也不能直接替代該試貼。",
+    "explanation": "引用黏著文件須連同適用條件閱讀，一般水平面的敘述不能消去指定膠種另列的吸水底板限制。保留的不吸水層應另核對相容及表面前處理；過往木板樣品也不能直接替代該試貼。",
+    "optionExplanations": [
+      "同色不代表同基材",
+      "正確：將舊指引限定在列出的基面",
+      "時間控管不能修正選型錯誤",
+      "水平不是唯一條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Forbo UK 桌面與櫃台覆面施工指南（2014）",
+        "url": "https://www.forbo.com/media/document/6f53b743-465e-4e0d-a805-25fdd17814d6#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4296",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4296,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜積算比值",
+    "question": "某建築暖房熱泵同一季的計量邊界內交付 3,600 kWh 熱量，使用 1,200 kWh 電。該邊界的季節績效係數是多少？",
+    "options": [
+      "2,400",
+      "0.33",
+      "3.0",
+      "4.0"
+    ],
+    "answer": 2,
+    "solution": "季節績效係數按指定計量邊界，以暖房的有用熱量除以提供這些熱量所用的電能。題設給的是同一季的兩個能量積算值，三千六百除以一千二百等於三。這個比值描述該段實測績效，不是任一時間的即時功率比。",
+    "explanation": "季節績效係數按指定計量邊界，以暖房的有用熱量除以提供這些熱量所用的電能。題設給的是同一季的兩個能量積算值，三千六百除以一千二百等於三。這個比值描述該段實測績效，不是任一時間的即時功率比。",
+    "optionExplanations": [
+      "這是能量差而非比值。",
+      "把分子分母對調了。",
+      "正確：累積有用熱量作分子，輸入電量作分母。",
+      "並不是題定能量相除的結果。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4297",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4297,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜不同季段合併",
+    "question": "甲月暖房 900 kWh 熱、耗電 200 kWh，乙月供熱 1,500 kWh、耗電 600 kWh。兩月邊界相同，要報合併績效，何值正確？",
+    "options": [
+      "2.5",
+      "4.5",
+      "3.5",
+      "3.0"
+    ],
+    "answer": 3,
+    "solution": "兩月合併需把能量各自相加：交付熱量合計兩千四百，耗電合計八百，合併比值為三。個別月的係數只有用相應耗電量加權後才等於此結果。直接平均個別月的比值，會把耗電量差異很大的月份當成同權。",
+    "explanation": "兩月合併需把能量各自相加：交付熱量合計兩千四百，耗電合計八百，合併比值為三。個別月的係數只有用相應耗電量加權後才等於此結果。直接平均個別月的比值，會把耗電量差異很大的月份當成同權。",
+    "optionExplanations": [
+      "只看乙月。",
+      "只看甲月。",
+      "是兩月係數的未加權平均。",
+      "正確：用兩月的熱量與電量各自加總。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4298",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4298,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜輔機列入分母",
+    "question": "某季交付點不變，交付有用熱量 5,000 kWh，本體及已列入設備耗電 1,200 kWh；新計量邊界尚要計入未重複的循環泵 200 kWh。績效係數約多少？",
+    "options": [
+      "4.17",
+      "3.43",
+      "5.00",
+      "3.57"
+    ],
+    "answer": 3,
+    "solution": "題目說交付點與有用熱量沒有改變，所以分子仍是五千。分母從一千二百加上另外計量的循環泵二百成為一千四百。兩數相除約三點五七，和只分析較窄設備邊界不同。對外比較時必須把此邊界寫清楚。",
+    "explanation": "題目說交付點與有用熱量沒有改變，所以分子仍是五千。分母從一千二百加上另外計量的循環泵二百成為一千四百。兩數相除約三點五七，和只分析較窄設備邊界不同。對外比較時必須把此邊界寫清楚。",
+    "optionExplanations": [
+      "漏了另計的循環泵。",
+      "誤把泵電量再從熱量扣除。",
+      "不是五千除以總用電。",
+      "正確：在交付點固定下把輔機電能納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4299",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4299,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜備援熱與備援電",
+    "question": "一季熱泵送進共同管道 4,200 kWh 熱，用電 1,000 kWh。電阻備援另外送入 300 kWh 熱並耗電 300 kWh。忽略共同管道損失，這兩者合計邊界的績效約為何？",
+    "options": [
+      "3.46",
+      "3.23",
+      "4.20",
+      "4.50"
+    ],
+    "answer": 0,
+    "solution": "若分子要量兩種熱源到共同交付點的熱量，分母也必須包含兩種熱源消耗的電能。熱量共四千五百，耗電共一千三百，績效約三點四六。排除其中某一類電或熱會把不同邊界的資料混在同一個數字。",
+    "explanation": "若分子要量兩種熱源到共同交付點的熱量，分母也必須包含兩種熱源消耗的電能。熱量共四千五百，耗電共一千三百，績效約三點四六。排除其中某一類電或熱會把不同邊界的資料混在同一個數字。",
+    "optionExplanations": [
+      "正確：交付熱與耗電兩邊都納入備援。",
+      "納入備援電卻漏其熱。",
+      "只算熱泵本體的比。",
+      "納入備援熱卻漏其電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4300",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4300,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜輸送交付點",
+    "question": "同一套系統量得機房輸出 3,800 kWh 熱、末端交付 3,400 kWh 熱。比較兩邊界時分母題定都使用 1,000 kWh 電；哪項正確？",
+    "options": [
+      "兩處都是 3.8",
+      "機房 3.8，末端 3.4",
+      "機房 3.4，末端 3.8",
+      "兩處都是 3.4"
+    ],
+    "answer": 1,
+    "solution": "兩筆熱量來自不同交付面，題設的電量則相同。依各個交付點分別計算，機房的係數三點八，末端為三點四。此差異不是單憑功率表就可得知，必須在報告中說明用的是哪一位置的有用熱量。",
+    "explanation": "兩筆熱量來自不同交付面，題設的電量則相同。依各個交付點分別計算，機房的係數三點八，末端為三點四。此差異不是單憑功率表就可得知，必須在報告中說明用的是哪一位置的有用熱量。",
+    "optionExplanations": [
+      "忽略了末端量到的熱量較少。",
+      "正確：為兩個不同交付熱量分別除同分母。",
+      "機房和末端數值對調。",
+      "不能以末端值替代機房值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4301",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4301,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜能源計量重疊",
+    "question": "暖房總電表積算 1,050 kWh，端子分表另記壓縮機 820 kWh；確認分表負載已含於總表。估整套暖房耗電時怎麼處理？",
+    "options": [
+      "用相減的 230 kWh 當總耗電",
+      "使用 1,050 kWh，分表只供拆帳",
+      "加計得 1,870 kWh",
+      "只用 820 kWh"
+    ],
+    "answer": 1,
+    "solution": "總表涵蓋壓縮機和其他負載，分表記的是總電量的一部分。兩筆相加會讓壓縮機的電量被計算兩次。可用分表作設備拆帳，必要時以總表減分表估算其餘電量，但整體耗電仍使用完整總表讀數。",
+    "explanation": "總表涵蓋壓縮機和其他負載，分表記的是總電量的一部分。兩筆相加會讓壓縮機的電量被計算兩次。可用分表作設備拆帳，必要時以總表減分表估算其餘電量，但整體耗電仍使用完整總表讀數。",
+    "optionExplanations": [
+      "相減只剩未由分表量到的部分。",
+      "正確：不重複計量已包含的負載。",
+      "同一批壓縮機電能被加了兩次。",
+      "分表無法代表其他設備的耗電。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4302",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4302,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜地源取熱與交付熱",
+    "question": "地源系統的監測表將抽取地下熱的熱量和建築端實際交付暖房的熱量並列。計算指定為建築交付端的季節績效時，分子用哪一欄？",
+    "options": [
+      "使用建築端交付的暖房熱量",
+      "以兩欄絕對差作交付熱",
+      "兩個熱量欄相加",
+      "使用抽取的地源熱量"
+    ],
+    "answer": 0,
+    "solution": "地下迴路提取的能量描述來源端，並不等同建築末端收到的有用熱。兩者隔著熱泵和輸送路徑，耗電也可能對熱收支有貢獻。既然題目指定建築的交付端分子，就用所量的交付熱量，而不再將上游取熱重複加進去。",
+    "explanation": "地下迴路提取的能量描述來源端，並不等同建築末端收到的有用熱。兩者隔著熱泵和輸送路徑，耗電也可能對熱收支有貢獻。既然題目指定建築的交付端分子，就用所量的交付熱量，而不再將上游取熱重複加進去。",
+    "optionExplanations": [
+      "正確：與題目設定的建築端一致。",
+      "差量不能替代實際交付的熱流。",
+      "把兩個不同位置的熱流重複算入。",
+      "來源端量不是建築端交付。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4303",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4303,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜量測窗一致",
+    "question": "熱表於九月底截止，夾表的電量已讀到十月十五日。用兩筆累積值直接求季節績效前，應如何處理？",
+    "options": [
+      "直接相除，因儀表都是累積式",
+      "把後十五天電量平均加到熱量",
+      "用下一季的第一筆熱量補分母",
+      "對齊兩表的起訖日再積算"
+    ],
+    "answer": 3,
+    "solution": "一個可解釋的績效比需要有用輸出和輸入能源屬於同一組時間區間。若電表多計了後續期間，分母不再對應同一期服務。可查逐時或日期讀數，重新取得共同起訖的差值，而不是用跨期總數直接相除。",
+    "explanation": "一個可解釋的績效比需要有用輸出和輸入能源屬於同一組時間區間。若電表多計了後續期間，分母不再對應同一期服務。可查逐時或日期讀數，重新取得共同起訖的差值，而不是用跨期總數直接相除。",
+    "optionExplanations": [
+      "累積方式相同不會解決期間不一致。",
+      "不同能量項目不可互相補填。",
+      "新增跨期量仍無法對齊。",
+      "正確：相同窗的計量才有對應關係。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4304",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4304,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜欄位標示",
+    "question": "設備選型表的單一標準工況 COP 為 4.5。屋主要求用這個數字替代有逐時計量的實際一季績效。何者合理？",
+    "options": [
+      "只要型號沒變就無需看實測",
+      "保留實測季績效，工況值另列",
+      "直接以 4.5 視為整季績效",
+      "用一季平均室外溫度替代兩項數值"
+    ],
+    "answer": 1,
+    "solution": "型錄標準工況反映特定進出水溫、外氣或其他測試條件；季節績效來自長期間不同運轉狀態與明確邊界的能量比。兩者適合不同用途，應保留實測季績效，並將型錄值作對照而非無條件取代。",
+    "explanation": "型錄標準工況反映特定進出水溫、外氣或其他測試條件；季節績效來自長期間不同運轉狀態與明確邊界的能量比。兩者適合不同用途，應保留實測季績效，並將型錄值作對照而非無條件取代。",
+    "optionExplanations": [
+      "同型號不代表同輔機或操作。",
+      "正確：以現地量測描述實際季節結果。",
+      "固定試點不能描述整季各工況。",
+      "氣溫並不是熱量與電量的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4305",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4305,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜多服務共用電表",
+    "question": "複合熱泵一季同時提供暖房與生活熱水，電表只量設備總耗電。若文件要單獨發布暖房績效，現有資料還缺什麼？",
+    "options": [
+      "暖房用電的可靠分拆或獨立計量",
+      "把全部耗電視為暖房分母即可",
+      "只需將暖房與熱水的供熱量加總",
+      "用全年熱水日數直接扣掉同日電量"
+    ],
+    "answer": 0,
+    "solution": "同一設備的耗電不會在總表自動標示被哪一種服務使用。暖房單項的分子與分母都須對應暖房；若只有整機用電，還需分表或經驗證的分配方法。可在資料充分時報兩種服務合計，但不能把合計改名暖房。",
+    "explanation": "同一設備的耗電不會在總表自動標示被哪一種服務使用。暖房單項的分子與分母都須對應暖房；若只有整機用電，還需分表或經驗證的分配方法。可在資料充分時報兩種服務合計，但不能把合計改名暖房。",
+    "optionExplanations": [
+      "正確：需要對應暖房邊界的電能。",
+      "總表還包含另一類服務。",
+      "熱量合併只會變成合計服務。",
+      "按日期扣除不能辨別並行運轉。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4306",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4306,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜分表盤點",
+    "question": "兩份建築監測報告都寫「系統績效」，但一份含地源迴路泵，另一份沒有說明。用來選參考案例之前先查什麼？",
+    "options": [
+      "依兩個報告的頁數選較可靠者",
+      "將兩份績效取平均當作比較",
+      "分表負載及交付測點是否一致",
+      "以設備品牌相同視為邊界相同"
+    ],
+    "answer": 2,
+    "solution": "系統績效標題本身不說明用電涵蓋哪些泵、控制器或備援設備，也不一定告知熱量在哪裡量得。比較之前，應把兩份報告的電表負載和交付點列成對照。無法核對的部分應保留可比性的限制。",
+    "explanation": "系統績效標題本身不說明用電涵蓋哪些泵、控制器或備援設備，也不一定告知熱量在哪裡量得。比較之前，應把兩份報告的電表負載和交付點列成對照。無法核對的部分應保留可比性的限制。",
+    "optionExplanations": [
+      "頁數不能說明計量範圍。",
+      "平均不能消除邊界不一致。",
+      "正確：直接核對分子和分母的實體範圍。",
+      "同型號可接不同輔機及分表。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4307",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4307,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜長期資料缺段",
+    "question": "熱泵在一段寒流期間熱表離線，電表正常；團隊想用其餘期間的熱量除以全部耗電。應如何報告？",
+    "options": [
+      "把寒流期用電視為測得熱量",
+      "用最暖週的逐時供熱照抄補空",
+      "直接相除，結果仍叫完整季績效",
+      "標缺段，另報共同有效區間或重建"
+    ],
+    "answer": 3,
+    "solution": "寒流可能同時影響熱需求、備援和機組效率，遺失熱量不能只用已測月份替代而不說明。先找兩表共同有效區間；若須重建缺值，應有依據並標記不確定性。直接混比會用較長時窗的電量和較短時窗的熱量。",
+    "explanation": "寒流可能同時影響熱需求、備援和機組效率，遺失熱量不能只用已測月份替代而不說明。先找兩表共同有效區間；若須重建缺值，應有依據並標記不確定性。直接混比會用較長時窗的電量和較短時窗的熱量。",
+    "optionExplanations": [
+      "電量不等於交付熱量。",
+      "暖週的運轉與寒流不一定相似。",
+      "兩類能量來自不一致期間。",
+      "正確：維持相容時窗並交代缺口。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4308",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4308,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜電量校核",
+    "question": "電表更換當時，舊表讀值由 2,500 增至 3,100 kWh；新表讀值由 0 到 650 kWh。期間無缺測且兩者接同一負載。整段用電多少？",
+    "options": [
+      "650 kWh",
+      "1,250 kWh",
+      "50 kWh",
+      "3,750 kWh"
+    ],
+    "answer": 1,
+    "solution": "更換後累積計數重新起算，所以要先在舊表取差得到六百，再在新表取差得到六百五十。兩個獨立有效時段的用電相加就是一千二百五十。直接相加兩表末讀數會把舊表在研究期間以前的用電也混入。",
+    "explanation": "更換後累積計數重新起算，所以要先在舊表取差得到六百，再在新表取差得到六百五十。兩個獨立有效時段的用電相加就是一千二百五十。直接相加兩表末讀數會把舊表在研究期間以前的用電也混入。",
+    "optionExplanations": [
+      "只記到新表部分。",
+      "正確：先各自做期差，再跨表加總。",
+      "把兩個連續期間的用電互相抵扣。",
+      "漏扣舊表期初的既有讀數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4309",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4309,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜跨季運轉差異",
+    "question": "同一系統第二年季績效下降，兩年都有完整資料且設備未換。若想判斷原因，何者最有用？",
+    "options": [
+      "只看第二年的額定標籤",
+      "把兩季數值平均後不再看各年",
+      "比對天候、供水設定及備援運行紀錄",
+      "將全部落差直接歸因於熱泵老化"
+    ],
+    "answer": 2,
+    "solution": "季節耗電與供熱取決於運轉條件，設備不更換也會受外部氣溫、出水設定和輔助熱源使用影響。應對照兩季的條件和負載分布，再看剩餘差異是否可由機組性能解釋。單一係數差不能證明只由某個原因造成。",
+    "explanation": "季節耗電與供熱取決於運轉條件，設備不更換也會受外部氣溫、出水設定和輔助熱源使用影響。應對照兩季的條件和負載分布，再看剩餘差異是否可由機組性能解釋。單一係數差不能證明只由某個原因造成。",
+    "optionExplanations": [
+      "額定標記不包含現地時序。",
+      "平均看不到年份差異的原因。",
+      "正確：核對會改變實際能耗的條件。",
+      "沒有把其他變動條件排除。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4310",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4310,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜暖房與冷房符號",
+    "question": "監測表採暖房供熱為正、冷房移熱以負號記錄。年度報告要分別給暖房與冷房績效。怎樣整理熱量欄？",
+    "options": [
+      "同一筆負值同時列為冷量與暖量",
+      "將正負相抵後當暖房供熱總量",
+      "依服務分列，冷房以移除熱量的大小計",
+      "所有負值都當成熱表故障而移除"
+    ],
+    "answer": 2,
+    "solution": "正負方向只是監測系統採用的符號約定，不代表冷房沒有提供有用服務。暖房及冷房的分子應分列，冷房以移除熱量的大小表達，且各自要有一致的耗電分母。把兩種服務直接相抵只能得到代數淨值。",
+    "explanation": "正負方向只是監測系統採用的符號約定，不代表冷房沒有提供有用服務。暖房及冷房的分子應分列，冷房以移除熱量的大小表達，且各自要有一致的耗電分母。把兩種服務直接相抵只能得到代數淨值。",
+    "optionExplanations": [
+      "同筆不能作兩種服務的交付。",
+      "相抵會抹去有用的冷房服務。",
+      "正確：保留服務性質及各自計量邊界。",
+      "正常的冷房訊號本來就可帶負號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4311",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4311,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜局部計量位置",
+    "question": "熱量計放在儲熱槽上游，營運方想用它直接稱為每戶收到的熱量。若其他設備和管道都在其後，應怎麼命名？",
+    "options": [
+      "標為進槽熱量，另查戶端交付",
+      "將上游讀值減去戶數得交付量",
+      "只視為整季用電量",
+      "可直接標戶端交付，因沒有熱量流失"
+    ],
+    "answer": 0,
+    "solution": "熱量計的安裝位置界定該數值所跨越的物理邊界。上游讀值反映的是進入儲熱設備前的熱量，不能直接包含後段的儲放、循環和管線損失等效應。要報住戶實得熱量，應用戶端量測或經證實的收支計算。",
+    "explanation": "熱量計的安裝位置界定該數值所跨越的物理邊界。上游讀值反映的是進入儲熱設備前的熱量，不能直接包含後段的儲放、循環和管線損失等效應。要報住戶實得熱量，應用戶端量測或經證實的收支計算。",
+    "optionExplanations": [
+      "正確：標籤必須反映真實量測位置。",
+      "戶數無法替代傳輸熱量。",
+      "該儀表量的是熱量，不是電。",
+      "題目未證明槽與管線完全無損。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4312",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4312,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜特定系統的備援供熱",
+    "question": "資料表將電備援欄空白而未說是否有備援裝置，績效比較者要填零。應怎麼記較適當？",
+    "options": [
+      "先標未知，核對設備清單與電表",
+      "空白就是已測得零電量",
+      "用同品牌另一案的用電代替",
+      "把空白直接忽略，仍稱完整邊界"
+    ],
+    "answer": 0,
+    "solution": "空白可能是沒有設備、未量、併入其他支路或資料尚未整理，與經量測確認的零不同。先核對設備和電表迴路，查清未單獨記錄的原因。如果仍不能確認，應標註缺值或邊界不完整，避免讓比較數字看似確定。",
+    "explanation": "空白可能是沒有設備、未量、併入其他支路或資料尚未整理，與經量測確認的零不同。先核對設備和電表迴路，查清未單獨記錄的原因。如果仍不能確認，應標註缺值或邊界不完整，避免讓比較數字看似確定。",
+    "optionExplanations": [
+      "正確：不猜設備存在與否或耗用。",
+      "空白沒有提供已測為零的證據。",
+      "跨案品牌相同也不代表備援相同。",
+      "未核對的設備不宜宣稱已納入。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4313",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4313,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜功率轉能量",
+    "question": "一段四小時內，熱泵暖房交付功率維持 9 kW；包含輔機的總電表在此段積算 12 kWh。時段的績效係數為何？",
+    "options": [
+      "36.0",
+      "0.75",
+      "3.0",
+      "4.0"
+    ],
+    "answer": 2,
+    "solution": "供熱讀值是功率，所以須乘四小時取得交付熱量三十六千瓦小時。耗電已經是十二千瓦小時，不須再乘時間。用同時段的兩個能量相除得到三；若直接拿供熱功率除電表能量，會留下不相容的量綱。",
+    "explanation": "供熱讀值是功率，所以須乘四小時取得交付熱量三十六千瓦小時。耗電已經是十二千瓦小時，不須再乘時間。用同時段的兩個能量相除得到三；若直接拿供熱功率除電表能量，會留下不相容的量綱。",
+    "optionExplanations": [
+      "三十六是熱量，還沒除以耗電。",
+      "功率未乘時間就和能量相除。",
+      "正確：先把熱功率換成四小時能量。",
+      "四只代表運轉時數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4314",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4314,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜邊界對齊的排名",
+    "question": "甲案公布「設備輸出／設備電」為 4.2；乙公布「末端交付／整體電」為 3.9。兩案有不同傳輸及輔機。能否據此說甲在住戶服務的季節表現較佳？",
+    "options": [
+      "不能，但可用兩數較小值代表兩案",
+      "能，4.2 比 3.9 高即可判定",
+      "能，設備係數與末端係數一定相同",
+      "不能，需補甲的相同服務邊界"
+    ],
+    "answer": 3,
+    "solution": "公布數值的大小不等於相同服務效率的大小。甲的分子位置較靠設備，分母可能未含輸送輔機；乙使用更廣的實際服務範圍。若要比較末端，要先對齊測點及耗電範圍，再用同一定義計算並評估差異。",
+    "explanation": "公布數值的大小不等於相同服務效率的大小。甲的分子位置較靠設備，分母可能未含輸送輔機；乙使用更廣的實際服務範圍。若要比較末端，要先對齊測點及耗電範圍，再用同一定義計算並評估差異。",
+    "optionExplanations": [
+      "用共同較小值會失去各案實測意義。",
+      "數值大小不足以補足範圍差。",
+      "傳輸和輔機讓兩種比值可能不同。",
+      "正確：同一比較問題需用同服務邊界的數據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "SEPEMO-Build：System boundaries for SPF-calculation（IEA HPT）",
+        "url": "https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4315",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4315,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "熱泵季節績效｜主要熱源覆蓋率",
+    "question": "一套系統一季向暖房供熱 6,000 kWh，其中由備援熱源交付 900 kWh。若只問暖房熱量中由備援供應的份額，答案是多少？",
+    "options": [
+      "6.7%",
+      "15%",
+      "85%",
+      "66.7%"
+    ],
+    "answer": 1,
+    "solution": "供熱份額的分母是整季暖房交付的總熱量，不是耗電量。備援的份額是九百除以六千，等於百分之十五。這項指標回答備援供應了多少服務，與系統使用多少電取得這些熱量的季節績效並不相同。",
+    "explanation": "供熱份額的分母是整季暖房交付的總熱量，不是耗電量。備援的份額是九百除以六千，等於百分之十五。這項指標回答備援供應了多少服務，與系統使用多少電取得這些熱量的季節績效並不相同。",
+    "optionExplanations": [
+      "並非題設兩份熱量的正確比例。",
+      "正確：分子為備援熱量，分母為全部熱量。",
+      "是其餘熱源的供熱份額。",
+      "分母應為完整暖房交付熱量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IEA HPT Annex 52：德國案例長期監測與熱泵系統邊界",
+        "url": "https://heatpumpingtechnologies.org/annex52/wp-content/uploads/sites/60/2022/01/bockelmann2021case-study-report-annex-52germanyefbfinal.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5590",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5590,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "臺中市一項綠建築及社區規劃業務與公園路燈工程低碳執行需跨局處協作。條例如何區分兩種職掌？",
+    "options": [
+      "前者財政局，後者都發局",
+      "前者交通局，後者教育局",
+      "前者都發局，後者建設局",
+      "兩者均由環保局獨占職掌"
+    ],
+    "answer": 2,
+    "solution": "自治條例雖以市政府為主管機關，但按專業把各項執行工作分給業務機關。都發局辦智慧建築、綠建築和社區規劃，建設局辦公園與路燈等工程的生態低碳工作，沒有因此取消跨局處協作。",
+    "explanation": "自治條例雖以市政府為主管機關，但按專業把各項執行工作分給業務機關。都發局辦智慧建築、綠建築和社區規劃，建設局辦公園與路燈等工程的生態低碳工作，沒有因此取消跨局處協作。",
+    "optionExplanations": [
+      "財政局並非此款綠建築執行主體",
+      "交通及教育有別項職掌",
+      "正確：符合兩種工作的主要分工",
+      "環保局職責不包辦其他業務分工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5591",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5591,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "市府希望有常設協調機構統籌減碳事務，並有專責窗口推動工作。何種組合貼合條例？",
+    "options": [
+      "設低碳城市推動委員會，委員會下設推動辦公室",
+      "僅由工程招標評選委員會兼任",
+      "每個建築案自行成立民間評審接管市府工作",
+      "由承造人依契約設審議會替代本府委員會"
+    ],
+    "answer": 0,
+    "solution": "第四條將跨機關減碳議題的整合、督導和協調交低碳城市推動委員會，並由委員會所設辦公室推動業務。這是市府整體分工，不是單一工程承商、標案評選或民間團隊可以代替的層級。",
+    "explanation": "第四條將跨機關減碳議題的整合、督導和協調交低碳城市推動委員會，並由委員會所設辦公室推動業務。這是市府整體分工，不是單一工程承商、標案評選或民間團隊可以代替的層級。",
+    "optionExplanations": [
+      "正確：委員會及辦公室均有明文",
+      "採購評選另有目的",
+      "個案民間組織不具整體職權",
+      "承造人不替代市府組織"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5592",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5592,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "低碳城市推動辦公室欲依計畫性質採中央補助及本府基金預算支應。何者正確？",
+    "options": [
+      "基金預算一律禁止，只能用建照規費",
+      "兩者均在明列的經費來源範圍",
+      "只能由直接施工廠商付費",
+      "中央補助必須排除，只能用自籌"
+    ],
+    "answer": 1,
+    "solution": "條例對推動辦公室所需經費，准按計畫性質由本府公務或基金預算、中央補助及其他低碳相關經費支應。因此兩種擬用來源都有列舉依據，是否實際編列、核准及支用仍應按個案預算程序辦理。",
+    "explanation": "條例對推動辦公室所需經費，准按計畫性質由本府公務或基金預算、中央補助及其他低碳相關經費支應。因此兩種擬用來源都有列舉依據，是否實際編列、核准及支用仍應按個案預算程序辦理。",
+    "optionExplanations": [
+      "公務或基金都可依性質支應",
+      "正確：中央補助及基金均有明文",
+      "施工廠商不是此處唯一經費來源",
+      "中央補助是列舉之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5593",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5593,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某市立學校的低碳環境教育實施計畫目前只有宣導活動與教材文宣兩類。只看條例最低類別數，何者正確？",
+    "options": [
+      "不足一類，至少需三款",
+      "已合規，只須二款",
+      "不足四類，六項都必備",
+      "只要總時數夠，可以完全沒有類別要求"
+    ],
+    "answer": 0,
+    "solution": "第七條列舉六類計畫內容，但只要求實施計畫至少納入其中三款，不是六款全部必備。題設活動及教材是兩個類別，尚需再選一個適用項目；教育時數是在另一條規定，不會抵銷內容分類要求。",
+    "explanation": "第七條列舉六類計畫內容，但只要求實施計畫至少納入其中三款，不是六款全部必備。題設活動及教材是兩個類別，尚需再選一個適用項目；教育時數是在另一條規定，不會抵銷內容分類要求。",
+    "optionExplanations": [
+      "正確：兩類低於三類，差一類",
+      "門檻不是兩類",
+      "全部列舉並非必備",
+      "時數與計畫組成分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5594",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5594,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "市立學校研議只在教室宣讀一份簡報，不將校園空間與課程教學結合。依第八條如何調整？",
+    "options": [
+      "善用課程教學及校園空間設計學習並進行多元活動",
+      "低碳教育一律外包校外，不得使用校園",
+      "只要換成宣傳海報就不用研訂課程教材",
+      "只需對外部民眾辦理，校內師生不納入"
+    ],
+    "answer": 0,
+    "solution": "條例希望利用校園作為可學習的場域，要求結合既有課程教學與校園空間，設計環境學習課程或教材並實施多元活動。受教育對象包括學校教職員工及學生，不宜只將低碳概念當單向海報。",
+    "explanation": "條例希望利用校園作為可學習的場域，要求結合既有課程教學與校園空間，設計環境學習課程或教材並實施多元活動。受教育對象包括學校教職員工及學生，不宜只將低碳概念當單向海報。",
+    "optionExplanations": [
+      "正確：場域與教學均在條文明列",
+      "校園正是可用學習空間",
+      "宣傳不替代課程或教材",
+      "題設對象應有校內學生與教職員工"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5595",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5595,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "機關開辦年度環境教育，已列兩小時低碳教育。依條例誰辦理學習時數的登錄及呈報？",
+    "options": [
+      "各機關人事單位",
+      "學員自行向都市設計委員會登錄",
+      "設備採購廠商",
+      "工程承包商"
+    ],
+    "answer": 0,
+    "solution": "第九條除訂定機關學校每年於環境教育納入兩小時低碳內容，也指定由各機關人事單位辦理學習時數登錄及呈報。課程承辦、買賣設備和行政人事紀錄不同，不宜因活動有下包或跨機關協辦就轉移人事責任。",
+    "explanation": "第九條除訂定機關學校每年於環境教育納入兩小時低碳內容，也指定由各機關人事單位辦理學習時數登錄及呈報。課程承辦、買賣設備和行政人事紀錄不同，不宜因活動有下包或跨機關協辦就轉移人事責任。",
+    "optionExplanations": [
+      "正確：為條文明定的登錄及通報工作",
+      "都設委員會不是學習時數機關",
+      "設備廠商無此法定職責",
+      "承包不能改人事登錄主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5596",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5596,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "機構擬成立節能推動小組。哪些事項是小組應辦，且機構自己可設定工作目標？",
+    "options": [
+      "成立後只負責買設備，不作考核",
+      "督導考核節能工作，設置規定及工作目標由機構定",
+      "只審外部廠商資格，節能目標一律由中央逐案決定",
+      "只評建築外觀，工作目標由居民表決"
+    ],
+    "answer": 1,
+    "solution": "第十一條要求各機關學校設置節能推動小組，負責督導與考核，並把小組設置規定及工作目標交各機關學校訂定。上層業務機關得對成績評比公告，和個別機構設計自身內部目標並不衝突。",
+    "explanation": "第十一條要求各機關學校設置節能推動小組，負責督導與考核，並把小組設置規定及工作目標交各機關學校訂定。上層業務機關得對成績評比公告，和個別機構設計自身內部目標並不衝突。",
+    "optionExplanations": [
+      "考核是核心明文任務",
+      "正確：任務與工作目標設定權均正確",
+      "不以中央逐案決定內部工作目標",
+      "立面評審不是此小組職責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5597",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5597,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "市府擬推動社區、旅館及百貨的低碳認證。有人說只有公家機關適用推動名單。何者正確？",
+    "options": [
+      "只有社區，旅館及百貨不在列",
+      "只有國營機關可納入",
+      "旅館在列，百貨必作公有設施才入列",
+      "這三類均在條例的推動場所名單"
+    ],
+    "answer": 3,
+    "solution": "第十二條明列社區、校園、機關、宗教場所、旅館住宿業、餐廳及商店賣場百貨等。推動名單不侷限公家機關，也不以百貨國有為前件；個別如何取得認證，則待本府所訂的認證辦法及審核。",
+    "explanation": "第十二條明列社區、校園、機關、宗教場所、旅館住宿業、餐廳及商店賣場百貨等。推動名單不侷限公家機關，也不以百貨國有為前件；個別如何取得認證，則待本府所訂的認證辦法及審核。",
+    "optionExplanations": [
+      "旅館及百貨也已列明",
+      "名單明顯包含民間場所",
+      "條文未附公有條件",
+      "正確：三類均可在列舉中找到"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5598",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5598,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "機關綠色採購比例恰為百分之九十五。只看逐年提升的限制，何者正確？",
+    "options": [
+      "只到等值，仍須超過百分之九十五",
+      "任何比例都不得停止提升",
+      "達百分之九十五，已不受逐年提升限制",
+      "達百分之九十五即免全部綠色採購義務"
+    ],
+    "answer": 2,
+    "solution": "第十六條依法要求落實綠色採購，比例逐年提升；但達百分之九十五以上，不再受逐年提升限制。恰等於九十五已在包含等號的範圍，不代表此後可取消綠色採購或產品項目的相關要求。",
+    "explanation": "第十六條依法要求落實綠色採購，比例逐年提升；但達百分之九十五以上，不再受逐年提升限制。恰等於九十五已在包含等號的範圍，不代表此後可取消綠色採購或產品項目的相關要求。",
+    "optionExplanations": [
+      "門檻不是嚴格大於",
+      "條文明列例外",
+      "正確：已達及免除範圍皆準確",
+      "只放寬逐年提升並非廢止義務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第16條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5599",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5599,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "營業場所資源回收桶的設置規則由何者訂定？",
+    "options": [
+      "廠商自定即具有法規效力",
+      "臺中市地政局",
+      "臺中市環保局",
+      "市議會個別對每棟樓決議"
+    ],
+    "answer": 2,
+    "solution": "第十七條要求公共場所及營業場所原則設資源回收桶，並保留法律另有規定的可能。桶具具體設置規定由環保局訂定；場地業者可按實際需要安排，但不能代替法定規則的制定機關。",
+    "explanation": "第十七條要求公共場所及營業場所原則設資源回收桶，並保留法律另有規定的可能。桶具具體設置規定由環保局訂定；場地業者可按實際需要安排，但不能代替法定規則的制定機關。",
+    "optionExplanations": [
+      "廠商不具制定此規則的權限",
+      "地政局主管土地業務而非本款",
+      "正確：環保局有明文職權",
+      "不是由議會逐棟作成決議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第17條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5600",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5600,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某公私場所已由環保局依法公告指定為達一定規模的用電場所。依本條需提交何種管理資料？",
+    "options": [
+      "減量自主管理計畫報環保局核定，並執行排放量管理",
+      "提交一般建造執照便完成本項申報",
+      "只需由建設局口頭備查",
+      "只需一次性設備型錄，不需計畫"
+    ],
+    "answer": 0,
+    "solution": "對依法公告指定且達規模的用電或排放場所，第廿四條要求擬訂自主管理計畫規劃減量目標、執行排放管理，必要時進行碳抵換，再報環保局核定。建造執照或採購型錄並不涵蓋這套管理機制。",
+    "explanation": "對依法公告指定且達規模的用電或排放場所，第廿四條要求擬訂自主管理計畫規劃減量目標、執行排放管理，必要時進行碳抵換，再報環保局核定。建造執照或採購型錄並不涵蓋這套管理機制。",
+    "optionExplanations": [
+      "正確：管理內容及核定對象均正確",
+      "建照與本項核定對象不同",
+      "不是建設局備查",
+      "型錄不足以說明減量管理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第24條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5601",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5601,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "一個已指定的場所位於工業區，園區管理單位認為場所本身交自主管理方案就能完全代替園區單位責任。何者正確？",
+    "options": [
+      "工業區沒有任何區域管理責任",
+      "園區管理單位一律不需報環保局",
+      "只需地方商圈代全區書面認諾",
+      "仍須檢查區域開發或經營管理單位另負的計畫責任"
+    ],
+    "answer": 3,
+    "solution": "條例除對指定場所本身課予管理責任，也對其位於所列區域時的開發或經營管理單位規定自主管理計畫及減量等工作，報環保局核定。工業區屬列舉區域，不應把兩層責任合併成一份可相互代替的義務。",
+    "explanation": "條例除對指定場所本身課予管理責任，也對其位於所列區域時的開發或經營管理單位規定自主管理計畫及減量等工作，報環保局核定。工業區屬列舉區域，不應把兩層責任合併成一份可相互代替的義務。",
+    "optionExplanations": [
+      "工業區明列",
+      "區域計畫仍報環保局",
+      "商圈認諾不代替區域管理計畫",
+      "正確：場所及區域管理單位義務不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第25條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5602",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5602,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "市府欲訂出指定場所與區域管理單位的減量申報方式與查核規則。何種分工符合自治條例？",
+    "options": [
+      "一律由單一園區管理單位制定全市規則",
+      "由法院在每次採購時決定格式",
+      "由環保局另定相關管理與申報規則",
+      "不須另定申報或查核，只要自行申告"
+    ],
+    "answer": 2,
+    "solution": "第二十六條將用電或排放管理、減量與碳抵換及自主管理計畫內容、申報程序、查核等細節交環保局另定。區域及各場所負責執行，不因此能各自代替主管機關訂立整體查核規範。",
+    "explanation": "第二十六條將用電或排放管理、減量與碳抵換及自主管理計畫內容、申報程序、查核等細節交環保局另定。區域及各場所負責執行，不因此能各自代替主管機關訂立整體查核規範。",
+    "optionExplanations": [
+      "管理單位無全市法規制定職責",
+      "法院採購不涉及此項行政規範",
+      "正確：有明文授權環保局另定",
+      "條文專列申報與查核細節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第26條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5603",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5603,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某低碳城鄉開發團隊只畫雨水設備，不檢討全區保水及資源循環。依第三十五條如何修正較符原則？",
+    "options": [
+      "將全部保水議題延後到銷售之後",
+      "只保留單棟設備，與全區土地無關",
+      "把全區保水性能及水資源循環納入規劃",
+      "只有公園必須考量保水，其餘都市開發例外"
+    ],
+    "answer": 2,
+    "solution": "城市規劃或開發階段須導入開發全區保水性能與水資源循環的理念，公共設施的滯水及雨水用法又是可配合的另一項內容。只畫單棟設備並不足以回應全區尺度，也不應留到營運後才開始規劃。",
+    "explanation": "城市規劃或開發階段須導入開發全區保水性能與水資源循環的理念，公共設施的滯水及雨水用法又是可配合的另一項內容。只畫單棟設備並不足以回應全區尺度，也不應留到營運後才開始規劃。",
+    "optionExplanations": [
+      "時點應落在規劃或開發階段",
+      "縮成單棟未符合全區思考",
+      "正確：正確以全區規劃尺度補充",
+      "不僅公園適用這項規劃原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第35條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5604",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5604,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "低碳城市計畫要處理街區熱島。哪項是第三十五條直接列出的規劃手法？",
+    "options": [
+      "納入風道規劃以降低熱島效應",
+      "僅調整地籍登記順序",
+      "只設定廣告看板的高度統一",
+      "先將所有建築保固延長一年"
+    ],
+    "answer": 0,
+    "solution": "第三十五條將風道規劃明定為降低熱島效應的理念之一。它關注城市空間配置與通風條件，不是被能源設備、地政作業或延長保固所取代；實際規劃仍須依個別場域評估。",
+    "explanation": "第三十五條將風道規劃明定為降低熱島效應的理念之一。它關注城市空間配置與通風條件，不是被能源設備、地政作業或延長保固所取代；實際規劃仍須依個別場域評估。",
+    "optionExplanations": [
+      "正確：符合條文的空間規劃手法",
+      "地籍處理不是熱島規劃策略",
+      "高度一致不是本項風道治理要求",
+      "保固年限不能代替通風環境設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第35條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5605",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5605,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "已劃為學校用地的市府地塊，短期尚未使用。條例就低碳城市規劃給出的直接原則為何？",
+    "options": [
+      "只需購買未來植栽，現階段無空間安排",
+      "未動工前一律全面鋪不透水混凝土",
+      "使用前絕對不得植任何樹木",
+      "使用前應植樹，並儘量採原生樹種"
+    ],
+    "answer": 3,
+    "solution": "第卅五條對尚未使用的學校、機關用地，列有種植樹木並儘量使用原生樹種的原則。這是安排土地在等待正式利用階段的空間管理，並不是要求所有原生選擇在個別設計時都不容調整。",
+    "explanation": "第卅五條對尚未使用的學校、機關用地，列有種植樹木並儘量使用原生樹種的原則。這是安排土地在等待正式利用階段的空間管理，並不是要求所有原生選擇在個別設計時都不容調整。",
+    "optionExplanations": [
+      "規定處理實地用地而非將來採購",
+      "不透水鋪面與明定植樹要求相反",
+      "直接與條文相反",
+      "正確：同時掌握使用前植樹及選種原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第35條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5606",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5606,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某都市計畫的低碳設計要增加短程步行與單車服務。依第三十五條人本環境理念何者適合納入？",
+    "options": [
+      "把全區步道改由高架快速通行車道替代",
+      "人行道、徒步區、開放空間及自行車服務系統",
+      "改設只能汽車進出的封閉區",
+      "只設道路標線，不安排人行開放空間"
+    ],
+    "answer": 1,
+    "solution": "第卅五條人本環境一款把步道、徒步區、開放空間與自行車服務系統一併列入。這些空間共同利用和步行便利是規劃目標，不能在發展低碳交通時只靠汽車專用車行環境，或用線形標記取代完整配置。",
+    "explanation": "第卅五條人本環境一款把步道、徒步區、開放空間與自行車服務系統一併列入。這些空間共同利用和步行便利是規劃目標，不能在發展低碳交通時只靠汽車專用車行環境，或用線形標記取代完整配置。",
+    "optionExplanations": [
+      "高速車道不能補足徒步機能",
+      "正確：符合人本及慢行系統完整項目",
+      "只開汽車進出抵觸人本思考",
+      "只有標線不足以說明人行系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第35條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5607",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5607,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "已過條例規定時點，擬訂臺中一件都市更新計畫。應如何呈現低碳事項？",
+    "options": [
+      "於計畫書專列低碳城市章節",
+      "只在會議記錄提及，不必入計畫書",
+      "都市更新不是該條列舉類別",
+      "以採購文件的綠色產品表完全代替該章"
+    ],
+    "answer": 0,
+    "solution": "第三十六條針對指定的城鄉、土地開發、都設都更及應取綠建築標章工程，要求在計畫書中專列低碳城市章節。都市更新明列在本條，不因會議曾討論或採購有綠色項目，就免除計畫書本身的內容要求。",
+    "explanation": "第三十六條針對指定的城鄉、土地開發、都設都更及應取綠建築標章工程，要求在計畫書中專列低碳城市章節。都市更新明列在本條，不因會議曾討論或採購有綠色項目，就免除計畫書本身的內容要求。",
+    "optionExplanations": [
+      "正確：都市更新明列且要求專章",
+      "會議記錄非專門計畫章節",
+      "都市更新在列舉內",
+      "採購表只是部分證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第36條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5608",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5608,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "計畫的低碳城市章節已經第一次相關委員會審議，後續另有委員會審查其他事項。僅問低碳章節能否不重審？",
+    "options": [
+      "第一次專章審查可由申請人自己完成",
+      "必須每一委員會完整重審該章",
+      "後續委員會得免再審該章",
+      "後續委員會全案不得受理任何其他事項"
+    ],
+    "answer": 2,
+    "solution": "條例讓各審議委員會依低碳與碳中和理念審查專章，經第一次相關審議委員會審議後，後續委員會可免再審同一專章。此彈性是避免專章多次重複審查，不等於全案其他程序當然消滅。",
+    "explanation": "條例讓各審議委員會依低碳與碳中和理念審查專章，經第一次相關審議委員會審議後，後續委員會可免再審同一專章。此彈性是避免專章多次重複審查，不等於全案其他程序當然消滅。",
+    "optionExplanations": [
+      "第一次仍須由相關委員會審議",
+      "忽略明列的得免規定",
+      "正確：正確限於已審專章的後續免重審",
+      "免重審不消滅其他法定審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第36條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5609",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5609,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某機關規劃組成審議低碳專章的委員會，但不聘低碳專業委員，只請設計人發表。何者正確？",
+    "options": [
+      "無需聘委員而由事務人員作筆記",
+      "只要請設計者簡報即可",
+      "只有下一次委員會才要聘專家",
+      "至少應聘一位低碳領域專業委員"
+    ],
+    "answer": 3,
+    "solution": "第三十六條除要求委員會依低碳城市與碳中和理念審議，還確立成員專業條件，至少聘一位低碳領域專業委員。簡報者提供設計資訊，不能替代具審議職責的專業委員。",
+    "explanation": "第三十六條除要求委員會依低碳城市與碳中和理念審議，還確立成員專業條件，至少聘一位低碳領域專業委員。簡報者提供設計資訊，不能替代具審議職責的專業委員。",
+    "optionExplanations": [
+      "幕僚紀錄不替代專業席次",
+      "設計人和委員是不同角色",
+      "未限於後續而免首次聘任",
+      "正確：符合至少一位明定要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第36條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5610",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5610,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "低碳產業｜旅遊獎助規則",
+    "question": "臺中推動低碳旅遊，市府擬訂觀光事業獎助方案。依第二十七條，獎助資格、申請及審核事項由哪個局訂定？",
+    "options": [
+      "環境保護局",
+      "觀光旅遊局",
+      "經濟發展局",
+      "都市發展局"
+    ],
+    "answer": 1,
+    "solution": "這一條的對象是觀光遊樂業、旅館業、民宿等觀光產業。市府得給予獎助，而如何界定獎助對象與資格、受理申請及審查，條文明列由觀光旅遊局訂定，不能以一般綠建築或碳管理的機關分工代入。",
+    "explanation": "這一條的對象是觀光遊樂業、旅館業、民宿等觀光產業。市府得給予獎助，而如何界定獎助對象與資格、受理申請及審查，條文明列由觀光旅遊局訂定，不能以一般綠建築或碳管理的機關分工代入。",
+    "optionExplanations": [
+      "環保局負責其他事項，非本條訂定機關。",
+      "正確：依條文直接指定的觀光業務主管。",
+      "經濟發展局另有低碳產業事項，但本條特定觀光獎助非其權責。",
+      "都市發展局的業務不是此條的獎助程序。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第27條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5611",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5611,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "要訂定地方智慧建築適用的一定規模，何種程序符合第三十八條？",
+    "options": [
+      "交通局訂定，外部設計者簽名即可實施",
+      "由單一開發商決定全市規模",
+      "都發局訂定，並經臺中市議會審議通過後實施",
+      "由都市設計會只在第一次個案審查時確定全市法定規模"
+    ],
+    "answer": 2,
+    "solution": "規模標準涉及哪些建築落入智慧建築審查，條例令都發局訂定並須經臺中市議會審議通過後實施。這個標準形成機制與後續個案由都市設計審議委員會審議，不應混成每個案件由承辦各自創造門檻。",
+    "explanation": "規模標準涉及哪些建築落入智慧建築審查，條例令都發局訂定並須經臺中市議會審議通過後實施。這個標準形成機制與後續個案由都市設計審議委員會審議，不應混成每個案件由承辦各自創造門檻。",
+    "optionExplanations": [
+      "機關及私人簽准的層級均錯",
+      "開發商沒有規模制定權",
+      "正確：程序先後及兩機關均正確",
+      "混淆規模制定和個案審議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第38條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5612",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5612,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "交通與建設等業務機關檢討既有城市規劃審議準則時，若想維持所有準則完全不納入低碳條件，何者妥當？",
+    "options": [
+      "必須只調整宣傳摺頁，不能調整審議準則",
+      "應檢討原則或準則並納入低碳永續理念",
+      "可以不檢討，因低碳永遠只管環保局",
+      "只需用私人承諾等同機關檢討"
+    ],
+    "answer": 1,
+    "solution": "第三十九條要求第三十五條相關的各業務機關檢討審議原則或準則，把低碳永續理念納入制度。它從整體審議方法改進城市規劃，不僅是環保局內部宣導，也不因業務機關不同而完全無須檢視。",
+    "explanation": "第三十九條要求第三十五條相關的各業務機關檢討審議原則或準則，把低碳永續理念納入制度。它從整體審議方法改進城市規劃，不僅是環保局內部宣導，也不因業務機關不同而完全無須檢視。",
+    "optionExplanations": [
+      "宣傳內容不代替審議準則",
+      "正確：符合檢討既有制度的目的",
+      "第三十五條相關業務機關有工作",
+      "承諾不能更動機關準則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第39條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5613",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5613,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "臺中舊市區空間活化方案只打算擴增新建物，對閒置樓房與公共開放空間不評估。依第四十條哪項更符建築生命週期政策？",
+    "options": [
+      "禁止沿用任何既有公共開放空間",
+      "將閒置建物及公共開放空間活化再利用納入",
+      "只把完工新建數算為唯一指標",
+      "須先處分所有閒置建物才可活化"
+    ],
+    "answer": 1,
+    "solution": "第四十條的舊市區活化不以興建全新設施為唯一途徑，明列可推動閒置建築及公共開放空間的活化再利用。此做法能將現存空間的生命週期效益納入政策，也不等於免查現行土地與建築法規。",
+    "explanation": "第四十條的舊市區活化不以興建全新設施為唯一途徑，明列可推動閒置建築及公共開放空間的活化再利用。此做法能將現存空間的生命週期效益納入政策，也不等於免查現行土地與建築法規。",
+    "optionExplanations": [
+      "舊空間正是可活化對象",
+      "正確：再利用是明列工作",
+      "條文不以新建數量為唯一指標",
+      "沒有先全面處分的要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第40條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5614",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5614,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "一件屬第四十一條適用的新建建築，已領使用執照；關於綠建築認證的階段，何者正確？",
+    "options": [
+      "取得使照後三年內才開始申請候選證書即可",
+      "候選證書和最終標章是同一本文件",
+      "使照既核發，所有綠建築標章義務都終止",
+      "應取得候選證書，並於取得使照後一年內領得標章"
+    ],
+    "answer": 3,
+    "solution": "條例將新建的候選證明與完工後最終綠建築標章分開處理。適用案件應取得候選證書，並在取得使用執照後一年內領得標章，不能只用候選證書充作最終查驗結果，也不能把使照核發視同義務終止。",
+    "explanation": "條例將新建的候選證明與完工後最終綠建築標章分開處理。適用案件應取得候選證書，並在取得使用執照後一年內領得標章，不能只用候選證書充作最終查驗結果，也不能把使照核發視同義務終止。",
+    "optionExplanations": [
+      "不是三年後才提出候選",
+      "兩者性質及時點有別",
+      "條例明列使照之後的義務",
+      "正確：候選及最終標章階段與期限正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第41條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5615",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5615,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "開發一個集合住宅，計畫已在各樓層用途說明中提到垃圾分類，但未規畫設置資源回收空間。何者正確？",
+    "options": [
+      "回收空間只能由交屋後住戶表決決定是否要設",
+      "集合住宅不在條例所列對象",
+      "口頭鼓勵分類即等於設置空間",
+      "仍應規劃空間，設置規範由都發局會商環保局定"
+    ],
+    "answer": 3,
+    "solution": "第四十二條向開發新社區或集合住宅者課以規劃設置資源回收空間的要求，並由都發局會商環保局訂定設置規範。告知分類方法與實際預留用途及空間不同，不能讓設計階段把空間責任留給營運住戶決定。",
+    "explanation": "第四十二條向開發新社區或集合住宅者課以規劃設置資源回收空間的要求，並由都發局會商環保局訂定設置規範。告知分類方法與實際預留用途及空間不同，不能讓設計階段把空間責任留給營運住戶決定。",
+    "optionExplanations": [
+      "開發時就有規劃責任",
+      "集合住宅是明列主體",
+      "宣導未解決空間配置",
+      "正確：空間義務及主管機關分工都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第42條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5616",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5616,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "一案在第四十二條下違反回收空間規定。主管機關目前認定僅是首次違反。依第四十七條的處理順序何者正確？",
+    "options": [
+      "不分次數，每次一律只能警告",
+      "首次警告，第二次違反才依所定罰鍰及限改程序",
+      "首次直接適用第二次同額罰鍰",
+      "第一次不處理，第二次仍只做內部紀錄"
+    ],
+    "answer": 1,
+    "solution": "第四十七條特別把資源回收空間義務列入分階段處理，並規定第一次先警告、第二次違反則處規定罰鍰及通知限期改善。若屆期仍不改善才按次處罰，不宜把第一次與反覆違反的階段合併。",
+    "explanation": "第四十七條特別把資源回收空間義務列入分階段處理，並規定第一次先警告、第二次違反則處規定罰鍰及通知限期改善。若屆期仍不改善才按次處罰，不宜把第一次與反覆違反的階段合併。",
+    "optionExplanations": [
+      "第二次不止警告",
+      "正確：明確區分第一次與第二次的行政處理",
+      "第二次罰鍰不得提前",
+      "首次已有警告且第二次可能處罰"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第47條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5617",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5617,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中低碳城市行政",
+    "question": "某行為人已依法認定違反第四十七條範圍內規定。除條例所列個別處置，另有哪項要求？",
+    "options": [
+      "必須重讀正規學校全年課程",
+      "改由民間公會輔導即可免所有程序",
+      "因已被處置不能再要求任何環境教育",
+      "依環境教育法規定接受環境教育講習"
+    ],
+    "answer": 3,
+    "solution": "第五十二條把第四十五條至第五十條相關違反事項的行為人、負責人、管理人或代表人，連結到依環境教育法所規定的講習。它與個案警告、罰鍰及改善分屬不同效果，並非以普通學校修業代替。",
+    "explanation": "第五十二條把第四十五條至第五十條相關違反事項的行為人、負責人、管理人或代表人，連結到依環境教育法所規定的講習。它與個案警告、罰鍰及改善分屬不同效果，並非以普通學校修業代替。",
+    "optionExplanations": [
+      "講習與正式學校修業不同",
+      "公會輔導不是明文講習替代",
+      "既有處置不排除法定教育要求",
+      "正確：第四十七條在明列條次範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市發展低碳城市自治條例；103年5月9日府授法規第1030085187號令公布；依第53條及地方制度法第32條公布日起算第三日（103年5月11日）生效，個別條文另有延後啟動期者按該條。",
+    "explanationSources": [
+      {
+        "title": "臺中市發展低碳城市自治條例第52條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002077"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4787",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4787,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "同一批回收飲料盒板材有單板貼面及無貼面兩種。欲核對貼面是否在圖上，首要看什麼？",
+    "options": [
+      "產品外盒標記的重量",
+      "作動器行程的最大值",
+      "試驗室的照片亮度",
+      "標示試材分層的剖面資料"
+    ],
+    "answer": 3,
+    "solution": "剖面可確認附加單板有無及兩面分布。外盒重量、照片色彩或機台行程不會說明這個分層幾何；判讀機械對照時還須確認其他試件條件是否相符。",
+    "explanation": "剖面可確認附加單板有無及兩面分布。外盒重量、照片色彩或機台行程不會說明這個分層幾何；判讀機械對照時還須確認其他試件條件是否相符。",
+    "optionExplanations": [
+      "重量不能辨層",
+      "行程不是剖面",
+      "色彩不能定位薄層",
+      "正確：能直接回答分層配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4788",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4788,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "回收紙盒再生板原料為數種黏合薄層。若試驗只說「紙盒基板」而未列各相分布，可否直接標為全厚度均質紙板？",
+    "options": [
+      "不可，因此不存在任何等效模型",
+      "可以，重量固定便材料均質",
+      "不可，須說明這是材料假設",
+      "可以，名稱含紙便可判定只有紙"
+    ],
+    "answer": 2,
+    "solution": "原料可能包含紙纖維及其他薄層，硬化後試片也可能具分布差異。均質化可以作為一定尺度的分析簡化，但若缺少檢查，不能把它寫成已驗證的實體描述。",
+    "explanation": "原料可能包含紙纖維及其他薄層，硬化後試片也可能具分布差異。均質化可以作為一定尺度的分析簡化，但若缺少檢查，不能把它寫成已驗證的實體描述。",
+    "optionExplanations": [
+      "仍可建立有限的模型",
+      "質量不給相分布",
+      "正確：分開實體與模型假設",
+      "紙盒有多層可能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4789",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4789,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "教學比較相同面積試片，含兩片單板貼面的整板重五百克，無貼面的相同芯板重四百克。若題設黏著層質量忽略，兩面貼面合計占整板多少？",
+    "options": [
+      "百分之八十",
+      "百分之二十",
+      "百分之十",
+      "百分之二十五"
+    ],
+    "answer": 1,
+    "solution": "先用整板質量扣掉芯板質量，估得兩個面層合計重一百克。占整板的份額必須除以完整試片的五百克，不是以原先芯板的四百克為基準。並應完整描述試驗方法以供核對。",
+    "explanation": "先用整板質量扣掉芯板質量，估得兩個面層合計重一百克。占整板的份額必須除以完整試片的五百克，不是以原先芯板的四百克為基準。並應完整描述試驗方法以供核對。",
+    "optionExplanations": [
+      "這是芯材份額",
+      "正確：一百除五百",
+      "只算一側且假設均分",
+      "用了芯板作基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4790",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4790,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "貼面紙盒再生板的兩面具有不同的材料方向。若報告把載入方向翻轉後仍寫「同一側為受拉面」，應查何者？",
+    "options": [
+      "材料批號的字體",
+      "外載方向改變時兩面所處拉壓位置",
+      "機台的總重量",
+      "圖例中的紙盒品牌"
+    ],
+    "answer": 1,
+    "solution": "彎曲使兩側扮演不同的拉壓角色。翻轉試件或更改載荷方向時，實際受拉的貼面可能變化；應用荷載圖與面層位置核對，而非沿用原紀錄而不驗證。",
+    "explanation": "彎曲使兩側扮演不同的拉壓角色。翻轉試件或更改載荷方向時，實際受拉的貼面可能變化；應用荷載圖與面層位置核對，而非沿用原紀錄而不驗證。",
+    "optionExplanations": [
+      "批號不表示受力軸",
+      "正確：拉壓位置須依載況標示",
+      "機台重量無法定位拉區",
+      "品牌不是載入方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4791",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4791,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "同一混合紙盒板的紙質層與貼面薄木層都能看見。目視組成能否證明這兩層沒有相對滑移？",
+    "options": [
+      "不能，尚需量測或可驗證模型",
+      "不能，故兩層間必完全分離",
+      "能，能看見兩層便可證無滑移",
+      "能，因厚度不會變"
+    ],
+    "answer": 0,
+    "solution": "外觀檢查可以辨識層材位置，卻不會表明其在彎曲時是否共同伸長。若要確認界面相容性，須使用相應位移、局部應變或驗證模型，不能從靜止外觀直接宣稱。",
+    "explanation": "外觀檢查可以辨識層材位置，卻不會表明其在彎曲時是否共同伸長。若要確認界面相容性，須使用相應位移、局部應變或驗證模型，不能從靜止外觀直接宣稱。",
+    "optionExplanations": [
+      "正確：接合反應須有受載證據",
+      "未確認不等於分離",
+      "肉眼視圖不觀測滑移",
+      "初始厚度不定受載狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4792",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4792,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "兩種不同再生紙盒板同樣有單板貼面，但貼面的主要木紋方向不一致。報告只想評估芯材差異。何者最重要？",
+    "options": [
+      "貼面材名相同便不須查方位",
+      "只保留彎曲後的照片顏色",
+      "將芯材名義質量改成相同即可",
+      "讓貼面方向與其餘條件相符再比較"
+    ],
+    "answer": 3,
+    "solution": "貼層的取向可能改變同一板在特定方向的抗彎反應。若兩組芯材及貼面方向一起改變，外部曲線差可能混入貼面差，因此宜保留相符條件再討論芯材。",
+    "explanation": "貼層的取向可能改變同一板在特定方向的抗彎反應。若兩組芯材及貼面方向一起改變，外部曲線差可能混入貼面差，因此宜保留相符條件再討論芯材。",
+    "optionExplanations": [
+      "同材仍具不同方位",
+      "照片色彩不控制變因",
+      "質量不會改變木紋軸",
+      "正確：控制對照以隔離芯材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4793",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4793,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "假想學術試件的兩個貼面等重，各為三十克；其餘芯部二百四十克。將某一側貼面質量作為兩側貼面合計的比例，再以其作全板比例，分別得到多少？",
+    "options": [
+      "百分之五十與百分之十",
+      "百分之二十與百分之十",
+      "百分之五十與百分之二十",
+      "百分之十與百分之五十"
+    ],
+    "answer": 0,
+    "solution": "兩側貼面合計六十克，一側三十克所以占一半。全板包含兩側及芯部，共三百克，同一側只占三十除三百的比例。兩問的分子相同但分母不同。並應完整描述試驗方法以供核對。",
+    "explanation": "兩側貼面合計六十克，一側三十克所以占一半。全板包含兩側及芯部，共三百克，同一側只占三十除三百的比例。兩問的分子相同但分母不同。並應完整描述試驗方法以供核對。",
+    "optionExplanations": [
+      "正確：三十先除六十再除三百",
+      "全板兩面才占百分之二十",
+      "末項誤用兩側合計",
+      "兩份額的順序對調"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4794",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4794,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜包裝基板與貼面組成",
+    "question": "回收紙盒板材壓試件的截面圖只畫包裝紙片本身，沒有標薄木貼面。若要說明整組抗彎性能，還需要什麼？",
+    "options": [
+      "用零售包裝尺寸代表成板尺度",
+      "只有試驗人員姓名即可",
+      "原飲料包裝的印刷日期",
+      "實際試片各層及試驗邊界"
+    ],
+    "answer": 3,
+    "solution": "包裝紙片不是組合完成的板片，抗彎需對應實際貼層、芯部厚度及載荷與支承。若圖上省略配置，曲線雖可保留，但未能據以辨識各層在試驗中的貢獻。",
+    "explanation": "包裝紙片不是組合完成的板片，抗彎需對應實際貼層、芯部厚度及載荷與支承。若圖上省略配置，曲線雖可保留，但未能據以辨識各層在試驗中的貢獻。",
+    "optionExplanations": [
+      "零售尺度不是實驗板尺度",
+      "人名不能替代邊界",
+      "原零售資料不說明試片",
+      "正確：構件尺度須包括實際配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4795",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4795,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "再生紙盒板用三點彎曲取得荷載與位移曲線。欲報初始斜率，不應只用哪一資料？",
+    "options": [
+      "全段唯一的最大力",
+      "共同定義的跨中位移",
+      "校對過的同步載入資料",
+      "小位移段的相應反力讀值"
+    ],
+    "answer": 0,
+    "solution": "初始斜率是早期區段的力變化除相應位移增加量，而最大力只是一處極值。要報初期剛度，應選明確的區間並對齊同時力和位移；不能以峰值代替。",
+    "explanation": "初始斜率是早期區段的力變化除相應位移增加量，而最大力只是一處極值。要報初期剛度，應選明確的區間並對齊同時力和位移；不能以峰值代替。",
+    "optionExplanations": [
+      "正確：單一峰值沒有區間斜率",
+      "跨中觀測是斜率分母資料",
+      "同步資料能對應同時狀態",
+      "早期反力可供計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4796",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4796,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "兩塊再生包裝板在同一力下跨中讀值不同。甲的儀器以支承為基準，乙以地面為基準。單看數字可比較板彎曲量嗎？",
+    "options": [
+      "可以，只要讀值皆正",
+      "可以，地面在畫面下方故無影響",
+      "不可，須分開支承平移與板自身變形",
+      "不可，所以兩件必有相同撓度"
+    ],
+    "answer": 2,
+    "solution": "對固定地面的跨中量可能包含其下方支承的運動，而對支承量則更直接反映板件相對移動。應對齊物理參考及方向後才比較，不能以讀數皆向下當作基準相同。",
+    "explanation": "對固定地面的跨中量可能包含其下方支承的運動，而對支承量則更直接反映板件相對移動。應對齊物理參考及方向後才比較，不能以讀數皆向下當作基準相同。",
+    "optionExplanations": [
+      "正號不提供參考資訊",
+      "支承可相對地面動",
+      "正確：不同參考可能含不同組成",
+      "不可直接比較不等於同值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4797",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4797,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "教學假想試片在三點彎曲的共同位移區間中，兩件跨中位移增量皆二毫米。甲力增加八千牛頓，乙增加六千牛頓。哪個說法正確？",
+    "options": [
+      "兩件一樣，因位移變化同為二",
+      "甲的區間試驗剛度為四、乙為三千牛頓每毫米",
+      "甲為八、乙為六千牛頓每毫米",
+      "乙剛度較大，因增力較小"
+    ],
+    "answer": 1,
+    "solution": "各自的區間剛度要用所列反力變化除以共用位移變化。八除二為四，六除二為三；這些是試件及載況的等效剛度，不是脫離幾何後的單一材料常數。",
+    "explanation": "各自的區間剛度要用所列反力變化除以共用位移變化。八除二為四，六除二為三；這些是試件及載況的等效剛度，不是脫離幾何後的單一材料常數。",
+    "optionExplanations": [
+      "力的分子不同",
+      "正確：兩分式按相同區間換算",
+      "只是力增量而未除位移",
+      "同位移下增力大才有較大斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4798",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4798,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "實驗同時間記錄板中與板邊兩個位移。若用板邊的資料當作跨中值，會有何問題？",
+    "options": [
+      "只要相同時間即可替代任何位置",
+      "可由板邊資料轉成試件重量",
+      "不同位置的彎曲變形可能不同",
+      "只要標記皆向下便同量"
+    ],
+    "answer": 2,
+    "solution": "板面上的位移取決於其空間位置、支承以及載入的幾何。雖然量測同步，仍須保留各自測點；特定的跨中指標不能由板邊同時讀值不經驗證代替。並應完整描述試驗方法以供核對。",
+    "explanation": "板面上的位移取決於其空間位置、支承以及載入的幾何。雖然量測同步，仍須保留各自測點；特定的跨中指標不能由板邊同時讀值不經驗證代替。並應完整描述試驗方法以供核對。",
+    "optionExplanations": [
+      "無法消除空間差",
+      "位移不是質量讀數",
+      "正確：時間同步不代表位置配對",
+      "同方向仍可能不同幅"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4799",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4799,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "以顯微影像檢查再生板材中原有空隙，另有彎曲後照片。若圖文只留載後影像，可否確定可見的空隙都在載入時才出現？",
+    "options": [
+      "可以，因影像解析度相同",
+      "不可，因此空隙沒有任何分析價值",
+      "不可，還須有載入前同位置的觀測",
+      "可以，任何空隙只可能由彎曲造成"
+    ],
+    "answer": 2,
+    "solution": "載後影像可呈現當時表面，但有些空隙可能原先已存在。要討論由載入新形成的特徵，宜配對同一試件及位置的載前資料，否則不能僅按觀測時點推定成因。",
+    "explanation": "載後影像可呈現當時表面，但有些空隙可能原先已存在。要討論由載入新形成的特徵，宜配對同一試件及位置的載前資料，否則不能僅按觀測時點推定成因。",
+    "optionExplanations": [
+      "解析度相同不提供歷史",
+      "既有孔隙仍值得記錄",
+      "正確：時間對照資料不足",
+      "不能排除既有孔隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4800",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4800,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "三點彎曲板件的兩種試驗接觸頭在同一跨中位置，但接觸面大小不同。若比較的是板表面接觸印痕，可從相同總力直接推兩者相同嗎？",
+    "options": [
+      "可以，跨度相同可使壓頭完全等效",
+      "不可，接觸壓力分布仍可能不同",
+      "不可，因此壓頭必無任何施力",
+      "可以，總力相同就充分"
+    ],
+    "answer": 1,
+    "solution": "總力只能描述接觸區力量的合計，局部表面可能因接觸面積與壓力分配不同而有差。要比較印痕，需記載壓頭實際載入範圍及位置，不可只依整體合力推定。",
+    "explanation": "總力只能描述接觸區力量的合計，局部表面可能因接觸面積與壓力分配不同而有差。要比較印痕，需記載壓頭實際載入範圍及位置，不可只依整體合力推定。",
+    "optionExplanations": [
+      "跨度不是載入足跡",
+      "正確：局部壓力不由合力唯一決定",
+      "兩組仍可承受所施之力",
+      "忽略接觸尺度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4801",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4801,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "一組回收包裝板報告量得最大力時，各試片厚度並不相同。若要比較材性的彎曲名義應力，需要加入何者？",
+    "options": [
+      "各試片截面尺寸與對應試驗彎矩換算",
+      "改用每片重量當作兆帕數值",
+      "將全部最大力直接改標為名義應力",
+      "只用相同包裝材名稱就可比較"
+    ],
+    "answer": 0,
+    "solution": "最大力是外力讀數，不是材料某處的名義應力。彎曲應力計算需結合加載與支承幾何提供的彎矩，以及試片截面資料；不能以相同材料名稱或力值取代這些定義。",
+    "explanation": "最大力是外力讀數，不是材料某處的名義應力。彎曲應力計算需結合加載與支承幾何提供的彎矩，以及試片截面資料；不能以相同材料名稱或力值取代這些定義。",
+    "optionExplanations": [
+      "正確：需要相符的幾何及內力量",
+      "重量不是對應截面應力",
+      "力和應力為不同量",
+      "名稱不控制截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4802",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4802,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜三點彎曲之量測定義",
+    "question": "試片在三點彎曲中只有相機記錄材料面層，芯材未在該畫面可見。可否以面層未見變化宣稱芯材同樣沒有變形？",
+    "options": [
+      "可以，因材料都屬同一板",
+      "不可，因此面層的照片應刪除",
+      "可以，面層光線均勻即可證明",
+      "不可，觀測位置不同且芯材可能遮蔽"
+    ],
+    "answer": 3,
+    "solution": "影像只能提供相機所見表面的證據，且有測量解析度。若要掌握芯材變形需另有對應的量測；可見面無顯著變化不意味整個截面各層都不存在變形。",
+    "explanation": "影像只能提供相機所見表面的證據，且有測量解析度。若要掌握芯材變形需另有對應的量測；可見面無顯著變化不意味整個截面各層都不存在變形。",
+    "optionExplanations": [
+      "同板不同位置仍可有差",
+      "外表照片仍可支援局部觀察",
+      "光照不能提供內部資料",
+      "正確：限制在可見受到觀測的部位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4803",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4803,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "原研究把薄板的可見孔隙與彎曲試驗結果並列。是否可以把影像孔隙數直接當成彎曲強度？",
+    "options": [
+      "可以，孔隙數就是以力表達的強度",
+      "可以，材料名稱一致即等義",
+      "不可以，兩項分屬形貌及機械量",
+      "不可以，因此孔隙影像應刪去"
+    ],
+    "answer": 2,
+    "solution": "孔隙觀察可用於檢查材料結構，機械曲線則依外力和變形得出。二者可進一步研究關聯，但不是同一定義；不應將影像計數直接取代試驗強度。並應完整描述試驗方法以供核對。",
+    "explanation": "孔隙觀察可用於檢查材料結構，機械曲線則依外力和變形得出。二者可進一步研究關聯，但不是同一定義；不應將影像計數直接取代試驗強度。並應完整描述試驗方法以供核對。",
+    "optionExplanations": [
+      "孔隙數不是荷載或應力",
+      "材名不能補換算",
+      "正確：觀測對象和物理量不同",
+      "仍可保留影像供關聯研究"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4804",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4804,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "同一個樣本有正面及截面顯微照片。若分析需要厚度方向的多層缺口資訊，應選哪個？",
+    "options": [
+      "從報告字句數出缺口",
+      "有標尺且標明截面位置的厚度向影像",
+      "試驗室圓桌照片",
+      "只有外表顏色的正面照片"
+    ],
+    "answer": 1,
+    "solution": "正面影像可以觀察表面，不能自然看到板厚內部的多層狀態。應從有尺度及取樣位置的截面辨識層材及其缺口，才能說明觀測所及深度，不宜以平面表面替代。",
+    "explanation": "正面影像可以觀察表面，不能自然看到板厚內部的多層狀態。應從有尺度及取樣位置的截面辨識層材及其缺口，才能說明觀測所及深度，不宜以平面表面替代。",
+    "optionExplanations": [
+      "文字不是實際影像量測",
+      "正確：可對應實際深度範圍",
+      "與厚度幾何無關",
+      "不顯示內層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4805",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4805,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "教學影像統計兩塊同面積的有效區，第一區孔隙面積占百分之二、第二區八。若只報平均值，何個資訊會被遮蔽？",
+    "options": [
+      "兩區物理上沒有任何孔洞",
+      "第一區與第二區的實測相同",
+      "所有位置孔隙占比皆為百分之五",
+      "分區孔隙占比相差六個百分點"
+    ],
+    "answer": 3,
+    "solution": "等面積兩區合併後平均占比為五，但局部讀值一區低、一區高。相差八減二，即六個百分點。平均值適合總結指定範圍，不能代表各區有一樣的材料分布。",
+    "explanation": "等面積兩區合併後平均占比為五，但局部讀值一區低、一區高。相差八減二，即六個百分點。平均值適合總結指定範圍，不能代表各區有一樣的材料分布。",
+    "optionExplanations": [
+      "兩區都有正的孔隙比例",
+      "已量讀值不同",
+      "均值不是每區測值",
+      "正確：指出空間變異未被均值保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4806",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4806,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "判讀不同紙盒板的影像時，一組只取板中央截面，另一組只取兩邊。若量得孔隙面積不同，應如何報告？",
+    "options": [
+      "全部歸因於材料來源",
+      "因都用影像所以位置可忽略",
+      "取較少孔的一處當全板資料",
+      "把位置差列為可能的混淆因素"
+    ],
+    "answer": 3,
+    "solution": "影像取樣位置會影響所觀察的形貌，中央與邊緣未必例同。若要比較材料來源，應在相符部位取樣再核對；已觀測差可保留，但不應未經對照就全部歸給來源。",
+    "explanation": "影像取樣位置會影響所觀察的形貌，中央與邊緣未必例同。若要比較材料來源，應在相符部位取樣再核對；已觀測差可保留，但不應未經對照就全部歸給來源。",
+    "optionExplanations": [
+      "忽略取樣差",
+      "影像方法不補空間配對",
+      "單處不能代表全板",
+      "正確：位置與材料需分開控制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4807",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4807,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "研究者用新舊回收板樣本各一張照片和一筆力值，想宣稱所有批次都完全一致。何者適當？",
+    "options": [
+      "兩筆資料皆不能用於任何比較",
+      "限制在已觀測試件，再以重複試驗檢查批次變異",
+      "樣本越少越能代表全部",
+      "同種商品名稱即可確認等效"
+    ],
+    "answer": 1,
+    "solution": "單一試樣可提供有限的外觀或含載況讀值，不能說明同類板在多批次中的分布。要談再現性需有更多代表性試片及方法，原資料仍可作原型描述與後續對照。",
+    "explanation": "單一試樣可提供有限的外觀或含載況讀值，不能說明同類板在多批次中的分布。要談再現性需有更多代表性試片及方法，原資料仍可作原型描述與後續對照。",
+    "optionExplanations": [
+      "受限資料仍可比較所試件",
+      "正確：不得外推未測批次",
+      "資料少不能估散布",
+      "名稱不等於材料條件相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4808",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4808,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "曲線表將一個試片的「未量峰後」欄位填零。其他試片確實量到峰後位移。較合理做法？",
+    "options": [
+      "將缺資料標註未測，不與物理零合併",
+      "補零可讓樣本都有完整歷程",
+      "用另一組的峰後讀值冒充本試件",
+      "未測即代表沒有任何位移"
+    ],
+    "answer": 0,
+    "solution": "若試驗未取得該時段數據，原因可能是裝置停止或資料中斷，不能把缺值當成零反應。應區分已量與不可觀測的範圍，避免影響後續曲線或平均的解讀。",
+    "explanation": "若試驗未取得該時段數據，原因可能是裝置停止或資料中斷，不能把缺值當成零反應。應區分已量與不可觀測的範圍，避免影響後續曲線或平均的解讀。",
+    "optionExplanations": [
+      "正確：零與缺值必須區分",
+      "補零會造成偽資料",
+      "不同試片資料不可替換",
+      "尚未觀測不能推零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4809",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4809,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "研究的空隙影像與彎曲資料分別來自兩個批次，未建立對應到同一片。若仍要描述影像特徵與個別試件力的關係，需要先補什麼？",
+    "options": [
+      "同件可追溯的雙項配對量測",
+      "將每組平均隨意配到任一試片",
+      "按強度大小猜影像中的位置",
+      "只需把兩組圖表貼在同一頁"
+    ],
+    "answer": 0,
+    "solution": "不同來源能各自描述形貌和機械現象，卻不足以建立同一試片的關聯。若要討論個體層級的對應，需先為兩種觀測保留共用識別及對應的位置、試驗條件。",
+    "explanation": "不同來源能各自描述形貌和機械現象，卻不足以建立同一試片的關聯。若要討論個體層級的對應，需先為兩種觀測保留共用識別及對應的位置、試驗條件。",
+    "optionExplanations": [
+      "正確：同件配對是分析前提",
+      "組均不能重建個體配對",
+      "強度不能提供影像標記",
+      "排版不會建立資料關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4810",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4810,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "回收飲料紙盒再生板｜形貌、試驗結果與證據",
+    "question": "文章報告再生紙盒試片的三點彎曲。有人據此宣稱各種尺寸的實際建築板均能用同一結果核可。何者較可靠？",
+    "options": [
+      "研究只測小樣所以沒有學習價值",
+      "只要公開發表便可取代其他驗證",
+      "明列原實驗的尺寸和支承，不把它當通用核可",
+      "原料同為紙盒即可忽略構造及面層"
+    ],
+    "answer": 2,
+    "solution": "小試片數據可支援實際受測邊界內的比較。實際板件若更換幾何、材料配置或支承，尚需相應證據；公開實驗不等同某一建築構件的核可或其他用途的驗證。",
+    "explanation": "小試片數據可支援實際受測邊界內的比較。實際板件若更換幾何、材料配置或支承，尚需相應證據；公開實驗不等同某一建築構件的核可或其他用途的驗證。",
+    "optionExplanations": [
+      "小樣有明確尺度的用途",
+      "公開不代表另外配置已受測",
+      "正確：保留適用條件與範圍",
+      "材料名字不指定結構"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "多層柔性包裝再生板的彎曲與顯微觀察原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560011/"
+      },
+      {
+        "title": "回收飲料紙盒單板貼面的力學原始試驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261306908001143"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
