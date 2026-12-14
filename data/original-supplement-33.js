@@ -3699,5 +3699,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5728",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5728,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：完成面基準",
+    "question": "一般非防火室內門擬選標準地埋門擋，磁性座距離審查應採哪個垂直現場基準？",
+    "options": [
+      "地坪標高到門扇中心",
+      "門檻頂面到門扇上緣",
+      "樓板結構面到門框外緣",
+      "完工地面到門扇底面"
+    ],
+    "answer": 3,
+    "solution": "原廠限制指向地坪與門下緣的實際距離，結構板與完成板差厚可能影響判定。量測應在預定裝件的位置對準門扇底面，避免引用未完工的樓板標高冒充成品間隙。",
+    "explanation": "原廠限制指向地坪與門下緣的實際距離，結構板與完成板差厚可能影響判定。量測應在預定裝件的位置對準門扇底面，避免引用未完工的樓板標高冒充成品間隙。",
+    "optionExplanations": [
+      "門扇中心不涉及磁性配合",
+      "不是作用位置的上下基準",
+      "未扣除地坪飾面且未量門底",
+      "正確：符合原廠實際間隙關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5729",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5729,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：作用高度",
+    "question": "非防火非門禁室內門實測底隙 18 mm，依標準款原廠建議裝 5 mm 墊件於門與撞板之間後，有效間隙是多少？",
+    "options": [
+      "13 mm",
+      "18 mm",
+      "23 mm",
+      "15 mm"
+    ],
+    "answer": 0,
+    "solution": "墊件把撞板向地坪移近，不會改變門扇本身的尺寸。十八毫米底隙減掉五毫米，磁性撞板有效距離便是十三毫米；仍應在現場確認套件相容及實際地面並非其他高度。",
+    "explanation": "墊件把撞板向地坪移近，不會改變門扇本身的尺寸。十八毫米底隙減掉五毫米，磁性撞板有效距離便是十三毫米；仍應在現場確認套件相容及實際地面並非其他高度。",
+    "optionExplanations": [
+      "正確：十八減五後符合",
+      "沒有反映墊片位置",
+      "把朝地面下降誤當增加",
+      "十五是建議上限不是結果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5730",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5730,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：既有門不拆",
+    "question": "已裝妥的普通室內門不允許拆門扇，施工人員仍要評估同廠地埋配合。原廠問答指出哪種門側款式適合優先查看？",
+    "options": [
+      "地面孔套單件",
+      "一般門底埋裝款",
+      "門側表裝款",
+      "裸露替換銷款"
+    ],
+    "answer": 2,
+    "solution": "這裡限制的是門側元件的裝配途徑，並非要求地面機件一定全部外露。原廠把門側表裝款列成已裝門扇而不想卸下時的選項，應另查確切型號的輪廓及位置。",
+    "explanation": "這裡限制的是門側元件的裝配途徑，並非要求地面機件一定全部外露。原廠把門側表裝款列成已裝門扇而不想卸下時的選項，應另查確切型號的輪廓及位置。",
+    "optionExplanations": [
+      "孔套不能替代門側組件",
+      "標準工序在說明中有拆門需求",
+      "正確：此款用於既裝而不拆門",
+      "只有地面零件不解門側限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5731",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5731,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：空心型材",
+    "question": "非防火輕隔間門底是中空金屬型材，磁件在送審剖面上無止擋。原廠哪一附件與此缺口的功能相符？",
+    "options": [
+      "門側降高墊片",
+      "止擋孔透明套",
+      "地面清潔刷套",
+      "磁件容納座"
+    ],
+    "answer": 3,
+    "solution": "空心截面和完整實材底緣不同，如果缺乏專用容納座，磁件有落入型材內的可能。原廠已為中空型材提供相應配件，核查時應辨識門側座與地面套管各自的位置。",
+    "explanation": "空心截面和完整實材底緣不同，如果缺乏專用容納座，磁件有落入型材內的可能。原廠已為中空型材提供相應配件，核查時應辨識門側座與地面套管各自的位置。",
+    "optionExplanations": [
+      "用途是調整撞板距離",
+      "地面套不是門側座",
+      "清潔附件不固定磁件",
+      "正確：可避免磁件落入型材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5732",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5732,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：容納座孔限",
+    "question": "普通室內門磁件容納座原廠列本體直徑 26.74 mm、最小配孔 27 mm。樣板的 26.90 mm 圓孔如何判讀？",
+    "options": [
+      "比本體小而未達要求",
+      "大於本體但仍未達廠方最小孔徑",
+      "與規定最小孔徑相同",
+      "超過本體即符合最小規定"
+    ],
+    "answer": 1,
+    "solution": "孔徑是否大於零件外徑和是否符合廠方所列最小加工尺寸，是兩個不同判準。二十六點九確實大於本體，但小於二十七毫米，不能只以零件看似塞得進去判為合格。",
+    "explanation": "孔徑是否大於零件外徑和是否符合廠方所列最小加工尺寸，是兩個不同判準。二十六點九確實大於本體，但小於二十七毫米，不能只以零件看似塞得進去判為合格。",
+    "optionExplanations": [
+      "孔比本體大零點一六",
+      "正確：二十六點九仍小於二十七",
+      "相差零點一而非相同",
+      "忽略獨立規定的最小孔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5733",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5733,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：地毯保護",
+    "question": "短毛地毯下已有核准的裝件空間，試做前依 Fantom 說明先隔離毛圈的主要理由為何？",
+    "options": [
+      "讓套件能靠地毯毛束固定",
+      "以毛纖維遮蓋可見孔套邊緣",
+      "避免鬆散纖維纏動並拉出長線",
+      "讓地毯毛束代替地面墊片"
+    ],
+    "answer": 2,
+    "solution": "地毯毛束若仍橫跨開孔位置，施工機具可能捲住纖維並把拉扯傳到周圍，形成一道抽線。前處理的要求是保護已完成的地毯外觀，並非借絨毛摩擦讓零件就位。",
+    "explanation": "地毯毛束若仍橫跨開孔位置，施工機具可能捲住纖維並把拉扯傳到周圍，形成一道抽線。前處理的要求是保護已完成的地毯外觀，並非借絨毛摩擦讓零件就位。",
+    "optionExplanations": [
+      "毛束並不是固定介面",
+      "遮邊不是前置處理目的",
+      "正確：符合文件說明的纏繞和抽絲機制",
+      "纖維不能當公差控制件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5734",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5734,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：長毛相容性",
+    "question": "同一普通室內門的完成面變更為深毛地毯，門在表面看似無碰擦。廠家不建議長毛地毯的配合主因是什麼？",
+    "options": [
+      "地板布色使外套管直徑改變",
+      "門扇與絨毛同色造成不可辨識",
+      "套管落位較深使門側作用距離增大",
+      "毛束變軟使門扇體積變大"
+    ],
+    "answer": 2,
+    "solution": "門扇必須在毛面上方通過，地面套管卻需要進到較下的承接面。兩者位置差可能超過原廠建議條件，因此沒有擦到毛束不代表隱藏零件的作用距離也合格。",
+    "explanation": "門扇必須在毛面上方通過，地面套管卻需要進到較下的承接面。兩者位置差可能超過原廠建議條件，因此沒有擦到毛束不代表隱藏零件的作用距離也合格。",
+    "optionExplanations": [
+      "地毯色不改外套尺寸",
+      "顏色非此限制",
+      "正確：對應深毛與底層承接面的關係",
+      "毛束不改門扇尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5735",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5735,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：濕拖交付",
+    "question": "普通室內門地埋孔套已驗收，保潔人員想用濕拖把把孔套與周邊地板一起掃過。原廠指引適合怎麼轉成管理註記？",
+    "options": [
+      "只要清水透明即可直接覆拖",
+      "濕拖繞開孔套並保持零件乾燥",
+      "先補滿濕漬以帶走套中粉塵",
+      "先灌清水再擦乾地板即可"
+    ],
+    "answer": 1,
+    "solution": "嵌在地板中的零件不能因表面同高就當成一般地坪。原廠要求維持乾燥並建議濕拖繞道，應把此要求寫進清潔區分表，讓移交後不因日常保潔而把水帶進孔套。",
+    "explanation": "嵌在地板中的零件不能因表面同高就當成一般地坪。原廠要求維持乾燥並建議濕拖繞道，應把此要求寫進清潔區分表，讓移交後不因日常保潔而把水帶進孔套。",
+    "optionExplanations": [
+      "水的顏色不能解除濕暴露",
+      "正確：符合避免拖過地面零件的建議",
+      "水洗不是推薦保養方式",
+      "灌水與保持乾燥相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5736",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5736,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：孔規格互換",
+    "question": "普通室內門的標準款送審圖把磁座規格誤填成地面孔套規格。依 FAQ 哪組才是所述標準地面孔？",
+    "options": [
+      "直徑14、深50毫米",
+      "直徑27、深28毫米",
+      "直徑50、深14毫米",
+      "直徑28、深27毫米"
+    ],
+    "answer": 0,
+    "solution": "請先辨別門側磁件座與地面插座，它們在剖面上的位置和尺寸都不同。原廠地面標準孔為直徑十四毫米與深五十毫米，不能把另一個門側配件的直徑和深度換過來。",
+    "explanation": "請先辨別門側磁件座與地面插座，它們在剖面上的位置和尺寸都不同。原廠地面標準孔為直徑十四毫米與深五十毫米，不能把另一個門側配件的直徑和深度換過來。",
+    "optionExplanations": [
+      "正確：地面孔規格對應說明",
+      "混入門內磁座資料",
+      "直徑和深度對調",
+      "數字及部位均有誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5737",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5737,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：深度餘量",
+    "question": "普通室內門預定位置已有核准可用非結構深度 46 mm，不得變動其下層。與標準地面孔深 50 mm 相比，應怎麼記錄？",
+    "options": [
+      "多4毫米，現圖可通過",
+      "少4毫米，原案有衝突",
+      "少14毫米，差值等同孔徑",
+      "有46毫米餘量，報告無衝突"
+    ],
+    "answer": 1,
+    "solution": "所需安裝深度與核准可用厚度必須在同一個垂直方向比較，現況少四毫米屬真實介面衝突。應回報另選配置，不宜以其他部位的尺寸取代，也不得任意處理下方構造。",
+    "explanation": "所需安裝深度與核准可用厚度必須在同一個垂直方向比較，現況少四毫米屬真實介面衝突。應回報另選配置，不宜以其他部位的尺寸取代，也不得任意處理下方構造。",
+    "optionExplanations": [
+      "差值方向顛倒",
+      "正確：五十減四十六等於四",
+      "孔徑與鑽深不同軸",
+      "把可用總深當額外餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5738",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5738,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：最大墊件數",
+    "question": "一般非防火門底間隙 22 mm，有人提議疊兩個原廠 5 mm 墊件。這筆施工單應如何處理？",
+    "options": [
+      "取消撞板即可讓兩片變成標準",
+      "兩片後尺寸適合所以可核可",
+      "應反向裝一片使淨距增加",
+      "不能用兩片疊裝當原廠核可的解法"
+    ],
+    "answer": 3,
+    "solution": "即使疊片可以把數字減到較小，原廠另有只用一片的組件配置建議。二十二毫米超出已說明的配合範圍，故須改提適配方案，不把多墊片的算術結果當通用核可。",
+    "explanation": "即使疊片可以把數字減到較小，原廠另有只用一片的組件配置建議。二十二毫米超出已說明的配合範圍，故須改提適配方案，不把多墊片的算術結果當通用核可。",
+    "optionExplanations": [
+      "取消撞板改變了系統",
+      "數學結果不能越過配件限制",
+      "反向使目標更加偏離",
+      "正確：原廠建議僅一片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5739",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5739,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：乾式清潔",
+    "question": "一般室內木門門擋的地面套管內有粉塵，若要清到小刷具可觸的內面，原廠維護要領為何？",
+    "options": [
+      "用硬化填料封住管內粉塵",
+      "用布壓牢銷件後濕拖孔口",
+      "取出可拆銷後用小刷清掉雜屑",
+      "把銷按入最深再將粉塵吹回"
+    ],
+    "answer": 2,
+    "solution": "保養對象是可拆銷周圍及地面套管的內面，不只是地板的見光位置。根據原廠方法應在清潔時先依指引取出活動件，再用小刷清除灰屑並復裝查驗。",
+    "explanation": "保養對象是可拆銷周圍及地面套管的內面，不只是地板的見光位置。根據原廠方法應在清潔時先依指引取出活動件，再用小刷清除灰屑並復裝查驗。",
+    "optionExplanations": [
+      "填料阻擋正常機件行程",
+      "外面濕拖不能清理套管內",
+      "正確：先露出內面再刷除",
+      "留在裡面未清除殘屑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5740",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5740,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：朝向失誤",
+    "question": "普通內門使用後卡滯，沒有明顯間隙偏差。依原廠故障清單，撞板無法從照片看清前後，第一份現況證據應補哪個？",
+    "options": [
+      "門底板的實物朝向和手冊圖對照",
+      "平面轉角牆的磁磚編號",
+      "全室門框油漆批號的標籤",
+      "地面明暗差別的渲染圖"
+    ],
+    "answer": 0,
+    "solution": "撞板具有朝向，門卡滯時可先核對現物和型號指引，排除組件裝反。因為孔套正常也不能排除門側部件裝反，故驗收照片必須能看出兩個組件各自的實際方位。",
+    "explanation": "撞板具有朝向，門卡滯時可先核對現物和型號指引，排除組件裝反。因為孔套正常也不能排除門側部件裝反，故驗收照片必須能看出兩個組件各自的實際方位。",
+    "optionExplanations": [
+      "正確：可確認此前後組裝錯誤",
+      "磁磚編號與撞板朝向不同",
+      "油漆批次無法查方向",
+      "渲染圖非實物位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5741",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5741,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：埋得過深",
+    "question": "普通門的活動銷接近門側面時有黏住感，檢查發現撞板相對下緣凹得比樣板更深。依 FAQ 該偏差該從何處覆核？",
+    "options": [
+      "回查撞板嵌深與銷接觸位置",
+      "把離門的位置標高當作用縫",
+      "先把盤面顏色換成另一色",
+      "改成更深的撞板座以順外觀"
+    ],
+    "answer": 0,
+    "solution": "門底的撞板並非越看不見越好，凹得過深可能形成卡點，使用者要施加額外拉力。應比對核准樣板與成品接觸剖面，確認不是把飾面平順誤當成可任意加深。",
+    "explanation": "門底的撞板並非越看不見越好，凹得過深可能形成卡點，使用者要施加額外拉力。應比對核准樣板與成品接觸剖面，確認不是把飾面平順誤當成可任意加深。",
+    "optionExplanations": [
+      "正確：原廠列此因素可能造成卡住",
+      "作用縫須在實際配合處量",
+      "改色不改作用剖面",
+      "繼續加深可能加重問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5742",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5742,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：暫時膠帶",
+    "question": "一般室內門的撞板配合區留有施工定位雙面膠，承包商說不是垃圾所以可原樣移交。原廠故障排除怎麼看？",
+    "options": [
+      "查驗定位膠帶是否已按指引移除",
+      "讓膠帶與銷接觸以降低響聲",
+      "增加第二層膠帶補切口邊",
+      "把膠帶保留以形成長期軟墊"
+    ],
+    "answer": 0,
+    "solution": "施工時用來定位的雙面膠和功能配件不同，結束後若仍被留在接觸區，會妨礙審查作用狀況。應按原廠檢查清單確認有無撤除，而不是把暫時工料直接轉成永久緩衝。",
+    "explanation": "施工時用來定位的雙面膠和功能配件不同，結束後若仍被留在接觸區，會妨礙審查作用狀況。應按原廠檢查清單確認有無撤除，而不是把暫時工料直接轉成永久緩衝。",
+    "optionExplanations": [
+      "正確：雙面膠殘留是原廠列的查項",
+      "跨到活動件並非設計構件",
+      "多加改變界面且仍留膠",
+      "臨時定位不等於長期墊材"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5743",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5743,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：底隙下限",
+    "question": "一般非防火門成品底隙 4 mm。有人只核對未超過 15 mm 就放行，同廠 FAQ 的卡滯查核還有哪項？",
+    "options": [
+      "四毫米與五毫米是相同值",
+      "此數值低於5毫米下限",
+      "十五毫米是最小安裝需求",
+      "應將四毫米套為開孔直徑"
+    ],
+    "answer": 1,
+    "solution": "卡滯故障清單除了限制過大間隙，也寫有至少五毫米這項條件。四毫米雖比十五毫米小，卻不是合格範圍，故驗收表應寫雙端界值，不要只勾單一上限。",
+    "explanation": "卡滯故障清單除了限制過大間隙，也寫有至少五毫米這項條件。四毫米雖比十五毫米小，卻不是合格範圍，故驗收表應寫雙端界值，不要只勾單一上限。",
+    "optionExplanations": [
+      "未有任意進位依據",
+      "正確：四毫米沒有達到最低值",
+      "顛倒了上下限",
+      "垂直底距不是開孔寬度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5744",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5744,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：瓷磚工序選型",
+    "question": "普通門旁的硬質瓷磚已完成且先核准樣板開孔，對照原廠配件表哪一類是瓷磚材料分支？",
+    "options": [
+      "地毯用毛束打孔附件",
+      "金屬門底磁座套管",
+      "木材用平頭開孔器",
+      "瓷磚用鑽石取孔配件"
+    ],
+    "answer": 3,
+    "solution": "同一樣板規格的工具清單仍依底材分支，孔徑相同也不會把地毯用附件轉成瓷磚用設備。施工計畫應明確標出哪項配件對應此樓層的瓷磚細部，不以混合包裝自動推定。",
+    "explanation": "同一樣板規格的工具清單仍依底材分支，孔徑相同也不會把地毯用附件轉成瓷磚用設備。施工計畫應明確標出哪項配件對應此樓層的瓷磚細部，不以混合包裝自動推定。",
+    "optionExplanations": [
+      "地毯工具不能套到瓷磚",
+      "磁座不是地面加工用具",
+      "木材工具屬另一底材",
+      "正確：對應FAQ瓷磚用具分類"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5745",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5745,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：外觀更新",
+    "question": "普通內門設備交貨驗收中，透明及 Satin 款的銷件看見六角版，與早期送審照片不同。應先核對哪項訊息？",
+    "options": [
+      "一律視為錯裝其他門鎖組件",
+      "把銷外廓磨成舊圖所示形狀",
+      "依外觀不同判定整件失效",
+      "對照原廠該兩種色系的銷件改版公告"
+    ],
+    "answer": 3,
+    "solution": "同一色系的零件可能已在廠方改版，透明與霧面金屬兩色頁面均有新版銷件說明。應先核對批次、型號與廠方可追溯資料，不因一件照片角度或形狀不同就誤判錯貨。",
+    "explanation": "同一色系的零件可能已在廠方改版，透明與霧面金屬兩色頁面均有新版銷件說明。應先核對批次、型號與廠方可追溯資料，不因一件照片角度或形狀不同就誤判錯貨。",
+    "optionExplanations": [
+      "未先比較實際更新資訊",
+      "無核可改件且可能影響功能",
+      "外形差異不直接證明失效",
+      "正確：頁面明列兩色逐步改版"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5746",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5746,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：行程不能補落差",
+    "question": "普通室內門的試作單聲稱可延長原銷件露出行程達 19 mm，取代門底間隙協調。依原廠應如何判讀？",
+    "options": [
+      "不接受，原廠列最大露出15毫米",
+      "可接受，等於標準地面孔深",
+      "可接受，露出長度本來無上限",
+      "不接受，露出只容許14毫米"
+    ],
+    "answer": 0,
+    "solution": "插銷的最大上升量不是能用來填滿任意地面落差的施工自由度。原廠分別說明銷露出上限與門側調整，不應把地面開孔深度或直徑當成活動行程。",
+    "explanation": "插銷的最大上升量不是能用來填滿任意地面落差的施工自由度。原廠分別說明銷露出上限與門側調整，不應把地面開孔深度或直徑當成活動行程。",
+    "optionExplanations": [
+      "正確：十九超過露出上限",
+      "孔深是另一項維度",
+      "製造商有列數值",
+      "十四是標準孔直徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5747",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5747,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：表裝收貨核數",
+    "question": "普通室內門訂 6 套原廠 Face Mount，依該產品每套 4 顆不鏽鋼螺絲，收貨只有 22 顆，差多少？",
+    "options": [
+      "短2顆",
+      "無短少",
+      "短4顆",
+      "多2顆"
+    ],
+    "answer": 0,
+    "solution": "六套乘上每套四顆，套件清冊應有二十四顆不鏽鋼螺絲。實收二十二顆是缺兩顆，應查是否由某兩箱少件或有單箱少件，不能只看總包裝箱數就判齊備。",
+    "explanation": "六套乘上每套四顆，套件清冊應有二十四顆不鏽鋼螺絲。實收二十二顆是缺兩顆，應查是否由某兩箱少件或有單箱少件，不能只看總包裝箱數就判齊備。",
+    "optionExplanations": [
+      "正確：二十四減二十二為二",
+      "總需求不是二十二",
+      "不是缺一整套固定件",
+      "方向應為短少"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom Face Mount 原廠套件資料",
+        "url": "https://www.fantomdoorstop.com/products/facemount"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5748",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5748,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：乾吸與濕洗區別",
+    "question": "對普通內門地埋件交底時，有人以原廠測過一般吸塵器不會把銷吸出為據，改寫成可用濕洗設備直接覆清。應怎麼回覆？",
+    "options": [
+      "只要吸力同級就可把兩種清理合併",
+      "有吸塵測試就可認定可沖水",
+      "乾式抽吸的測試不能替代防水相容性",
+      "若指定深色零件即可濕洗通過"
+    ],
+    "answer": 2,
+    "solution": "原廠針對一般吸塵器描述的是活動銷不被抽出，與水分能不能落入地面套管是不同問題。交底文件應分開列乾式吸塵與避開濕拖，不應把一項測試改成另一項保證。",
+    "explanation": "原廠針對一般吸塵器描述的是活動銷不被抽出，與水分能不能落入地面套管是不同問題。交底文件應分開列乾式吸塵與避開濕拖，不應把一項測試改成另一項保證。",
+    "optionExplanations": [
+      "吸力相等不代表無水",
+      "干式測試沒有沖水證據",
+      "正確：兩種暴露方式不相同",
+      "顏色與耐水不相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5749",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5749,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：施工清冊分包",
+    "question": "普通內門標準款到貨箱內容多出一個獨立 Face Mount 背板，卻找不到尼龍撞板。承包商說背板可直接代替撞板。哪種查核適合？",
+    "options": [
+      "只核對地面套管且不查門側零件",
+      "按標準原套件清單分件並查缺尼龍撞板",
+      "以任一平板填足總件數即可",
+      "將金屬背板填為標準原裝撞板"
+    ],
+    "answer": 1,
+    "solution": "採購清點應確認零件名稱、位置與功能，不能把不同配件湊成相同件數。原廠標準款列尼龍撞板與地面套管，各自都應送到，另款表裝件的背板沒有替代證據。",
+    "explanation": "採購清點應確認零件名稱、位置與功能，不能把不同配件湊成相同件數。原廠標準款列尼龍撞板與地面套管，各自都應送到，另款表裝件的背板沒有替代證據。",
+    "optionExplanations": [
+      "沒有查完整性",
+      "正確：原套件有明列尼龍撞板",
+      "總件數不等於零件種類齊全",
+      "背板不是表列零件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5750",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5750,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "地埋磁吸門擋｜配合驗收",
+    "question": "一樘非防火、非門禁的普通內門已有閉門器。樣板證明磁吸地埋件能阻止門再打開，承包商據此保證門會一直維持開啟。依原廠問答還應分開確認哪一項？",
+    "options": [
+      "改用較長活動銷即可推定閉門器不再影響",
+      "只要樣板達到開門角，便可視為證實兩項功能",
+      "同一套件既然能止擋，就無需另驗保持開啟",
+      "依現有閉門器型式、強度及設定，實測維持開啟功能"
+    ],
+    "answer": 3,
+    "solution": "限制門扇繼續向開啟方向運動，和抵抗閉門器使門扇自行關閉，是不同的功能。原廠指出能否維持開啟會受閉門器型式、強度及調整狀態影響；已驗證止擋並不能代替以同一套實際配合件做保持開啟的驗收。",
+    "explanation": "限制門扇繼續向開啟方向運動，和抵抗閉門器使門扇自行關閉，是不同的功能。原廠指出能否維持開啟會受閉門器型式、強度及調整狀態影響；已驗證止擋並不能代替以同一套實際配合件做保持開啟的驗收。",
+    "optionExplanations": [
+      "原廠沒有允許作此推定",
+      "開門角不證明可抵抗回關力",
+      "把止擋與保持開啟混成同一驗收項",
+      "正確：以現有配置區別測試兩項功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5751",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5751,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：擋唇與坡面",
+    "question": "一般室內門試裝中，工程圖把停止唇與進出坡面的界線畫成完全對稱。原廠對撞板的設計說明支持哪項修正？",
+    "options": [
+      "兩側都改標成無方向的水平面",
+      "兩側都標成門框防撞緩衝條",
+      "標出不同側面的停擋與進出功能",
+      "在中央塗一條線當兩側配置證明"
+    ],
+    "answer": 2,
+    "solution": "撞板的一側是出入坡面，另一側有停止唇，中間另設停留位置。供裝配用的圖應讓工人辨別不同側的功能，若只畫對稱外框，即使尺寸都正確仍可能有零件方向疑義。",
+    "explanation": "撞板的一側是出入坡面，另一側有停止唇，中間另設停留位置。供裝配用的圖應讓工人辨別不同側的功能，若只畫對稱外框，即使尺寸都正確仍可能有零件方向疑義。",
+    "optionExplanations": [
+      "消除文件中的功能差異",
+      "混入框上緩衝構件",
+      "正確：兩側角色不同不能畫等效",
+      "識別線不是幾何或作用證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5752",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5752,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：外水暴露",
+    "question": "室內一般木門改畫至可能被外部雨水淋及的開放走道，工地依「仍是木門」申請同款地面件。原廠 FAQ 哪個變因最應重查？",
+    "options": [
+      "從門扇正面是否看得到尼龍板",
+      "孔套是否曝雨且可能積存水分",
+      "木門紋向是否已由橫改至直",
+      "走道牆面色是否與原樣板相同"
+    ],
+    "answer": 1,
+    "solution": "原廠對室外使用的疑慮包括天候與水聚在地面套管。即使原試片與新門同材，場地條件一變，原室內試作就不足以判斷新位置是否適配，須重新檢查暴露路徑。",
+    "explanation": "原廠對室外使用的疑慮包括天候與水聚在地面套管。即使原試片與新門同材，場地條件一變，原室內試作就不足以判斷新位置是否適配，須重新檢查暴露路徑。",
+    "optionExplanations": [
+      "可見性不判斷水進入",
+      "正確：原廠不建議外露的原因之一",
+      "木紋不是積水判據",
+      "牆色不能防止套中積水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 門擋工地相容性問答",
+        "url": "https://www.fantomdoorstop.com/pages/faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5753",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5753,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：對位功能區",
+    "question": "普通內門上另一款型號的尼龍撞板和地面銷在平面錯開，門底高度量起來合格。依原廠對尼龍件的敘述，哪項要先補核？",
+    "options": [
+      "換較亮的銷件以方便拍照",
+      "只用同高度結果證明作用正確",
+      "檢查門側磁件與地面套銷的相對中心",
+      "再量門扇與門框的上方顏色"
+    ],
+    "answer": 2,
+    "solution": "原廠說明尼龍配件除定位磁件，也涉及地面套管與銷的對位。高度和投影位置是不同的查驗資料，當平面錯開時，不能用一筆量好的底隙掩蓋對位問題。",
+    "explanation": "原廠說明尼龍配件除定位磁件，也涉及地面套管與銷的對位。高度和投影位置是不同的查驗資料，當平面錯開時，不能用一筆量好的底隙掩蓋對位問題。",
+    "optionExplanations": [
+      "提高能見度不是校正相對位置",
+      "欠缺第二個獨立幾何條件",
+      "正確：高度合格不能解除平面錯位",
+      "上方外觀不涉及作用中心"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom Product 5 原廠問答",
+        "url": "https://www.fantomdoorstop.com/pages/product-5-faqs"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5754",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5754,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：完成色型號",
+    "question": "只討論普通門側表裝件的原廠外觀選擇，設計要求到場後依木門色調整，依 Face Mount 產品頁應先提哪種送審？",
+    "options": [
+      "任意為透明地面銷件上色",
+      "原廠標示可上漆的白款",
+      "以標準尼龍撞板替代外飾板",
+      "未註明可上漆的鍍鉻款"
+    ],
+    "answer": 1,
+    "solution": "可後續上漆的選擇屬於特定表裝產品的外觀資訊。原廠把白款標成可上漆，鍍鉻另列，並未把兩者都說成可照門漆施作；更不能將這條說明延伸到地面活動銷。",
+    "explanation": "可後續上漆的選擇屬於特定表裝產品的外觀資訊。原廠把白款標成可上漆，鍍鉻另列，並未把兩者都說成可照門漆施作；更不能將這條說明延伸到地面活動銷。",
+    "optionExplanations": [
+      "題意是門側飾面不是銷",
+      "正確：白色款明列可上漆",
+      "更換配件並非調外觀",
+      "同頁未給鍍鉻此條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom Face Mount 原廠套件資料",
+        "url": "https://www.fantomdoorstop.com/products/facemount"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5755",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5755,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "普通室內地埋門擋：磨損界線",
+    "question": "普通室內門樣板尚未出廠，新版多邊外形銷件被承包商宣稱可免清潔。原廠若只說新版形狀能減輕灰屑影響，如何把它寫進交付表？",
+    "options": [
+      "只要是新版即可任意以水洗保養",
+      "把版次註記變成全面免保養",
+      "從功能未變推論可以取消查驗",
+      "記錄版次而保留例行清潔檢查"
+    ],
+    "answer": 3,
+    "solution": "廠方的新版描述僅指形狀在日常使用中有助減少灰屑干擾，不是說不會積屑或不用清潔。適當的交付紀錄既辨識版本也保留現行乾燥與套管清理要求。",
+    "explanation": "廠方的新版描述僅指形狀在日常使用中有助減少灰屑干擾，不是說不會積屑或不用清潔。適當的交付紀錄既辨識版本也保留現行乾燥與套管清理要求。",
+    "optionExplanations": [
+      "未支持水洗",
+      "原廠只說減輕影響",
+      "功能型式一樣仍須驗收",
+      "正確：改版不直接免除保養"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fantom 標準齊平門擋產品資料",
+        "url": "https://www.fantomdoorstop.com/products/fantom-doorstop"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4336",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4336,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "水分基準｜待測與參考角色",
+    "question": "送校的室內濕度探頭和 NIST 混合式濕度發生器接到同一校正作業；哪個角色配對正確？",
+    "options": [
+      "先將兩個讀數平均，所得即為校正基準",
+      "發生器供應已知狀態，探頭讀值是待比較量",
+      "以實驗室牆上的室溫顯示取代水分基準",
+      "由探頭自行定義參考，再把發生器讀值修到一致"
+    ],
+    "answer": 1,
+    "solution": "混合式濕度發生器提供具有已知水分狀態的空氣，待測探頭在這個條件下產生自己的讀值。比較的方向是以可追溯的參考狀態檢查待測器；若反過來用待測器定義基準，便無法分辨它是否偏離所要測量的值。",
+    "explanation": "混合式濕度發生器提供具有已知水分狀態的空氣，待測探頭在這個條件下產生自己的讀值。比較的方向是以可追溯的參考狀態檢查待測器；若反過來用待測器定義基準，便無法分辨它是否偏離所要測量的值。",
+    "optionExplanations": [
+      "平均不能建立溯源",
+      "正確：已知狀態和待測讀值角色分開",
+      "室溫顯示不提供含水基準",
+      "這形成循環比較，無獨立基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4337",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4337,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "試驗腔｜空間均勻",
+    "question": "三支待校探頭同時放進試驗腔，靠進氣口的量測位置較冷。承辦人想把腔中央的參考溫度直接當成三支的局部溫度，應先查什麼？",
+    "options": [
+      "三支探頭歷年的送修次數是否相同",
+      "哪個探頭的外殼體積最接近參考器",
+      "各支顯示到小數第幾位，並把位數設成一樣",
+      "參考氣體在腔內的溫度和壓力是否足夠均勻"
+    ],
+    "answer": 3,
+    "solution": "濕度發生器的相對濕度校正使用應具有足夠均勻條件的試驗腔。若位置間有溫度梯度，即使水汽條件接近，各處相對濕度也未必相等。先確認量測位置的環境條件，才有理由將中央參考狀態用於各支探頭。",
+    "explanation": "濕度發生器的相對濕度校正使用應具有足夠均勻條件的試驗腔。若位置間有溫度梯度，即使水汽條件接近，各處相對濕度也未必相等。先確認量測位置的環境條件，才有理由將中央參考狀態用於各支探頭。",
+    "optionExplanations": [
+      "修繕履歷不反映佈點均勻性",
+      "外殼尺寸不證明讀值環境相同",
+      "統一位數不會消除腔內梯度",
+      "正確：符合試驗腔作為共同參考的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4338",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4338,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷鏡｜外接溫度探頭",
+    "question": "委託冷鏡濕度計做相對濕度校正，設備另外帶一支讀取空氣溫度的外接探頭。哪項是 NIST 公開的校正安排？",
+    "options": [
+      "僅核對冷鏡面板是否能切到相對濕度顯示",
+      "冷鏡量測發生器的露點，外接探頭另與參考溫度計比對",
+      "只校外接溫度探頭，露點取兩次室溫的平均",
+      "冷鏡只當室溫計，另用外接探頭量測凝結溫度"
+    ],
+    "answer": 1,
+    "solution": "冷鏡在此配置負責讀取發生器提供的露點，另一支探頭則提供計算相對濕度所需的空氣溫度。兩條測量鏈都要有參考，才能區別露點與外接測溫的誤差；只確認面板出現百分比不能證明這兩項量測都準確。",
+    "explanation": "冷鏡在此配置負責讀取發生器提供的露點，另一支探頭則提供計算相對濕度所需的空氣溫度。兩條測量鏈都要有參考，才能區別露點與外接測溫的誤差；只確認面板出現百分比不能證明這兩項量測都準確。",
+    "optionExplanations": [
+      "顯示功能不等於值有溯源",
+      "正確：分別比對兩條量測鏈",
+      "只有外接測溫的校正無法涵蓋露點",
+      "顛倒兩支感測器的物理用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4339",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4339,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "不確定度｜百分比讀法",
+    "question": "NIST 濕度校正表某範圍標示相對濕度的擴展不確定度為「值的 0.5%」。若參考點是 64% RH，換算的擴展不確定度是多少個百分點？",
+    "options": [
+      "0.32 個百分點",
+      "3.20 個百分點",
+      "0.50 個百分點",
+      "0.032 個百分點"
+    ],
+    "answer": 0,
+    "solution": "這裡的百分比用於縮放被表達的值，不能把它當作固定的百分點。以百分比刻度上的六十四乘以千分之五，得到零點三二個百分點。若改用小數表示相對濕度，計算後也必須換回百分點，兩種表示才一致。",
+    "explanation": "這裡的百分比用於縮放被表達的值，不能把它當作固定的百分點。以百分比刻度上的六十四乘以千分之五，得到零點三二個百分點。若改用小數表示相對濕度，計算後也必須換回百分點，兩種表示才一致。",
+    "optionExplanations": [
+      "正確：六十四乘零點零零五",
+      "比正確結果大十倍",
+      "把相對比例誤認為固定點數",
+      "比正確結果小十倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4340",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4340,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "不確定度｜霜點量程",
+    "question": "讀 NIST 服務表時，在 −80°C 的霜點校正列查到的擴展不確定度應取哪個數字？",
+    "options": [
+      "0.04°C，因為霜點表的最小值可套全部區間",
+      "0.50°C，因為相對濕度欄的百分比可當溫度",
+      "0.12°C，因為所有零下霜點都適用首列",
+      "0.07°C，按包含 −80°C 的區間選取"
+    ],
+    "answer": 3,
+    "solution": "負八十度落在負八十五至負五十五度的區間，對應服務表的零點零七度。讀技術資料要先辨認被測量，再找實際覆蓋該讀值的範圍；不能拿另一溫段較小的數值，也不能從相對濕度欄借用不同量綱的數字。",
+    "explanation": "負八十度落在負八十五至負五十五度的區間，對應服務表的零點零七度。讀技術資料要先辨認被測量，再找實際覆蓋該讀值的範圍；不能拿另一溫段較小的數值，也不能從相對濕度欄借用不同量綱的數字。",
+    "optionExplanations": [
+      "較小數字不適用此工作點",
+      "兩欄表達的量與單位不同",
+      "首列只涵蓋更低的指定區間",
+      "正確：測點位於該列區間內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4341",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4341,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "濕度分率｜指定入口總壓",
+    "question": "校正示例只考慮理想混合氣體，水的莫耳分率為 0.006，入口總壓為 98 kPa。該入口水蒸氣分壓應使用多少？",
+    "options": [
+      "0.059 kPa",
+      "5.88 kPa",
+      "0.588 kPa",
+      "0.612 kPa"
+    ],
+    "answer": 2,
+    "solution": "在題設的理想氣體近似下，成分分壓是該成分莫耳分率乘以總壓，所以以零點零零六乘九十八得到零點五八八千帕。應採用實際指定的入口壓力，而不是將所有校正單元一律視為剛好一個標準大氣壓。",
+    "explanation": "在題設的理想氣體近似下，成分分壓是該成分莫耳分率乘以總壓，所以以零點零零六乘九十八得到零點五八八千帕。應採用實際指定的入口壓力，而不是將所有校正單元一律視為剛好一個標準大氣壓。",
+    "optionExplanations": [
+      "小數位偏移一位",
+      "小數點向另一側錯置一位",
+      "正確：分率乘入口總壓",
+      "不是依題給入口總壓計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4342",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4342,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "入口壓力｜跨測點換算",
+    "question": "濕度發生器出氣到冷鏡進口，管路沒有水分交換，但兩端壓力有可辨識差異。依 NIST 方法用已知莫耳分率推定受測冷鏡的參考露點，哪個壓力資料不可省？",
+    "options": [
+      "空調控制箱指定的送風靜壓",
+      "受測冷鏡入口的實際氣壓",
+      "濕度設備外殼內的散熱風壓",
+      "起始填充氣瓶的額定最大壓力"
+    ],
+    "answer": 1,
+    "solution": "水的莫耳分率在題設無水分交換的路段可以保持，但由其換算的水蒸氣分壓會跟總壓改變。因此要把發生器提供的組成量對應到受測儀器使用的露點，需量測該濕度計入口壓力。氣瓶額定值或建築風壓均不是這個狀態點。",
+    "explanation": "水的莫耳分率在題設無水分交換的路段可以保持，但由其換算的水蒸氣分壓會跟總壓改變。因此要把發生器提供的組成量對應到受測儀器使用的露點，需量測該濕度計入口壓力。氣瓶額定值或建築風壓均不是這個狀態點。",
+    "optionExplanations": [
+      "控制資料不屬送校樣氣鏈",
+      "正確：這是露點換算所在的壓力點",
+      "散熱風壓不代表樣氣壓力",
+      "額定壓力不是入口狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4343",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4343,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "方法範圍｜共用氣源",
+    "question": "業主送去校正一台露點計，另有一台以水莫耳分率表示讀值的光譜式儀器。就 NIST HHG 公開資料，下列說明何者適當？",
+    "options": [
+      "只要氣源相同，兩台的顯示單位必可互抄",
+      "同一發生器可服務兩種校正，參考量須按受測器選定",
+      "只可送校以百分比顯示的儀器，兩台都不適用",
+      "同一發生器校正代表兩台的校正範圍必完全相同"
+    ],
+    "answer": 1,
+    "solution": "氣源能產生可追溯的水分狀態，不等於每支儀器都量測同一被測量。露點須依樣氣狀況表示為溫度，而組成量測可對應水的莫耳分率。校正單應分開交代儀器響應的是哪一個量，以及實際採用的參考條件。",
+    "explanation": "氣源能產生可追溯的水分狀態，不等於每支儀器都量測同一被測量。露點須依樣氣狀況表示為溫度，而組成量測可對應水的莫耳分率。校正單應分開交代儀器響應的是哪一個量，以及實際採用的參考條件。",
+    "optionExplanations": [
+      "不同量不能互抄數字",
+      "正確：發生器可提供兩種項目所需條件",
+      "NIST 明列兩類校正",
+      "可用方法不等於個別量程相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4344",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4344,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "混合法｜守恆驗算",
+    "question": "簡化混合法中，濕流占合流總莫耳流率八分之一，濕流含水分率 0.032，乾流的水分略去，忽略損失。出口莫耳分率多少？",
+    "options": [
+      "0.004",
+      "0.028",
+      "0.016",
+      "0.256"
+    ],
+    "answer": 0,
+    "solution": "混合前只有濕流水分不可忽略，合流水分以水的莫耳流率除以總莫耳流率。濕流已明示是總量的八分之一，因此用零點零三二乘八分之一。這是由題設做守恆驗算，並非完整複製發生器的不確定度估算。",
+    "explanation": "混合前只有濕流水分不可忽略，合流水分以水的莫耳流率除以總莫耳流率。濕流已明示是總量的八分之一，因此用零點零三二乘八分之一。這是由題設做守恆驗算，並非完整複製發生器的不確定度估算。",
+    "optionExplanations": [
+      "正確：濕流貢獻除以總流率",
+      "錯以乾流的占比計水量",
+      "假設兩股流量一樣",
+      "分子與分母關係反了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4345",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4345,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "涵蓋區｜委託點選擇",
+    "question": "NIST 頁面列出一支冷鏡可委託校正的特定範圍。若建築材料試驗另需一個明顯超過此次報告最高值的工作點，應如何解讀這次證書？",
+    "options": [
+      "直接沿最高兩點連線延長，外推點視為已校正",
+      "把服務頁的儀器分類當成每台設備的完整保證",
+      "保留此次實際點位，超出者另尋資料或安排校正",
+      "只要同一序號曾送校，每次全量程都自動有證書"
+    ],
+    "answer": 2,
+    "solution": "公開服務範圍描述實驗室可提供什麼，不代表此次證書已量測所有點。判讀時要先對照證書上的實際點位及條件，對超出涵蓋的工作狀態另行查證；繪一條外推線並不能把外推結果變成有直接校正依據的資料。",
+    "explanation": "公開服務範圍描述實驗室可提供什麼，不代表此次證書已量測所有點。判讀時要先對照證書上的實際點位及條件，對超出涵蓋的工作狀態另行查證；繪一條外推線並不能把外推結果變成有直接校正依據的資料。",
+    "optionExplanations": [
+      "外推不等於該點有實測",
+      "服務能力不是個別全量程保證",
+      "正確：證書適用範圍依實際作業",
+      "送過校不等於任一條件有效"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4346",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4346,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷鏡報告｜相態註記",
+    "question": "前次紀錄寫成「−12°C，液態水的飽和基準」，本次報告記「−12°C，冰相基準」。若要當成同一水分參考做跨年比較，先處理什麼？",
+    "options": [
+      "既然溫度相同就視為同一水分，刪除文字備註",
+      "用一致的相態基準與壓力換算後再比較",
+      "將差異一律歸為溫度顯示器老化",
+      "把負號去掉，便能在同一水分軸上比較"
+    ],
+    "answer": 1,
+    "solution": "在低於冰點的情況下，對液水與對冰的飽和關係不同。相同鏡面溫度若配上不同相態，並不能直接當成同一水分組成。比較前應保留液水或冰相註記，依空氣壓力與相應的飽和關係把結果轉到共同基準。",
+    "explanation": "在低於冰點的情況下，對液水與對冰的飽和關係不同。相同鏡面溫度若配上不同相態，並不能直接當成同一水分組成。比較前應保留液水或冰相註記，依空氣壓力與相應的飽和關係把結果轉到共同基準。",
+    "optionExplanations": [
+      "溫度一致不消除相態差異",
+      "正確：同一基準才可能合理比較",
+      "先排除基準差異才談儀器漂移",
+      "去負號會改變物理狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4347",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4347,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "相對濕度｜比值讀取",
+    "question": "為讀懂冷鏡搭配外接溫度計的校正紀錄，題設忽略修正項。若由露點得到的水汽分壓為 1.44 kPa，空氣溫度對應飽和水汽壓為 2.40 kPa，所對應的 RH 為何？",
+    "options": [
+      "72% RH",
+      "83% RH",
+      "60% RH",
+      "40% RH"
+    ],
+    "answer": 2,
+    "solution": "忽略題設以外的小修正時，相對濕度用實際水蒸氣分壓除以同一空氣溫度下的飽和水蒸氣壓，以百分比表示。用一點四四除二點四零，結果是零點六。露點資訊提供的是分子，外部空氣溫度用來決定分母。",
+    "explanation": "忽略題設以外的小修正時，相對濕度用實際水蒸氣分壓除以同一空氣溫度下的飽和水蒸氣壓，以百分比表示。用一點四四除二點四零，結果是零點六。露點資訊提供的是分子，外部空氣溫度用來決定分母。",
+    "optionExplanations": [
+      "不是兩個題給壓力的比值",
+      "不符合分母所對應的飽和基準",
+      "正確：一點四四除二點四得到六成",
+      "這是距飽和的補數而非當前值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4348",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4348,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "直接比較｜誤差與修正",
+    "question": "校正紀錄明訂「修正值＝參考露點減儀器顯示」。一點的參考露點為 7.85°C，顯示 8.02°C；這一點的修正值為何？",
+    "options": [
+      "＋0.17°C",
+      "−0.85°C",
+      "−0.17°C",
+      "＋0.02°C"
+    ],
+    "answer": 2,
+    "solution": "題目已明定修正的符號須由參考值減去顯示值，計算後得到負零點一七度。把這個修正加回顯示的八點零二度，才回到參考的七點八五度。若報表改採「示值誤差」表示，常見方向會相反，因此要先讀欄位定義。",
+    "explanation": "題目已明定修正的符號須由參考值減去顯示值，計算後得到負零點一七度。把這個修正加回顯示的八點零二度，才回到參考的七點八五度。若報表改採「示值誤差」表示，常見方向會相反，因此要先讀欄位定義。",
+    "optionExplanations": [
+      "這是顯示減參考，方向反了",
+      "不等於兩數差",
+      "正確：按題設相減，回加可驗算",
+      "僅取顯示值的小數尾數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4349",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4349,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "不確定度｜擴展與標準",
+    "question": "一支濕度計的單點報告明列擴展不確定度 0.18°C、涵蓋因子 k＝2。依此報告定義，對應的合成標準不確定度為何？",
+    "options": [
+      "0.36°C",
+      "0.18°C",
+      "0.045°C",
+      "0.09°C"
+    ],
+    "answer": 3,
+    "solution": "按照報告給定的定義，擴展不確定度等於涵蓋因子乘上合成標準不確定度。反求時需把零點一八除以二，得零點零九度。這只是在同一個指定校正點換算兩種表達，並不代表儀器改變了準確度或報告涵蓋其他測點。",
+    "explanation": "按照報告給定的定義，擴展不確定度等於涵蓋因子乘上合成標準不確定度。反求時需把零點一八除以二，得零點零九度。這只是在同一個指定校正點換算兩種表達，並不代表儀器改變了準確度或報告涵蓋其他測點。",
+    "optionExplanations": [
+      "把已擴展的數字再乘二",
+      "仍是擴展值",
+      "相當於除四，不符指定因子",
+      "正確：按涵蓋因子反除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+        "url": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4350",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4350,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "溯源性｜標準鏈",
+    "question": "某濕度校正方案以 NIST HHG 交代露點溯源。報告要說明露點參考怎麼連到標準，哪類紀錄最有關？",
+    "options": [
+      "同廠同型產品的行銷資料與物流時間",
+      "待測冷鏡顯示的小數位設定和色彩",
+      "試驗室門牌和儀器運送公司的服務評價",
+      "發生器相關溫度和壓力量測的校正鏈"
+    ],
+    "answer": 3,
+    "solution": "露點的參考生成及換算依據發生器內相關溫度與壓力量測，因此應能說明這些輸入如何連到參考標準。設備型號、顯示位數與物流資料可用於識別工作，但沒有替代測量鏈及其不確定度的作用，也不構成溯源。",
+    "explanation": "露點的參考生成及換算依據發生器內相關溫度與壓力量測，因此應能說明這些輸入如何連到參考標準。設備型號、顯示位數與物流資料可用於識別工作，但沒有替代測量鏈及其不確定度的作用，也不構成溯源。",
+    "optionExplanations": [
+      "行銷資料不能建立與標準比較的鏈條",
+      "顯示解析度不是溯源紀錄",
+      "行政位置與運送評價無關",
+      "正確：指向 NIST 描述的溫度與壓力標準鏈"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4351",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4351,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "重量式方法｜量測邊界",
+    "question": "同一批空氣資料，重量式基準紀錄莫耳分率，室內監控需要相對濕度。若由重量式結果換算，還應記錄什麼？",
+    "options": [
+      "取對應樣氣的溫度和壓力量測後換算",
+      "只需知道送風口的平均風速與格柵開口率",
+      "只需取得房間體積，莫耳分率乘體積即是 RH",
+      "用裝置的重量直接除以相對濕度顯示值"
+    ],
+    "answer": 0,
+    "solution": "重量式方法提供空氣中水的組成量。要把組成量換成與飽和狀態比較的相對濕度，需對應同一樣氣的壓力和溫度：壓力影響分壓，溫度關係到飽和水汽壓。房間體積或格柵風速雖也可量測，並非這個換算的替代資料。",
+    "explanation": "重量式方法提供空氣中水的組成量。要把組成量換成與飽和狀態比較的相對濕度，需對應同一樣氣的壓力和溫度：壓力影響分壓，溫度關係到飽和水汽壓。房間體積或格柵風速雖也可量測，並非這個換算的替代資料。",
+    "optionExplanations": [
+      "正確：來源列出這兩項狀態量",
+      "送風資料不代替熱力狀態",
+      "體積相乘不會得到相對濕度",
+      "量綱與基準都不符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Gravimetric Hygrometer",
+        "url": "https://www.nist.gov/laboratories/tools-instruments/gravimetric-hygrometer"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4352",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4352,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "比對設計｜通道判讀",
+    "question": "外接溫度探頭相對參考計偏高，但冷鏡露點通道在該點吻合。若確認壓力一致，從這兩筆值計算的相對濕度會往哪一側偏？",
+    "options": [
+      "偏低，因為分母用到較高的飽和水汽壓",
+      "一定等於百分之百，因為冷鏡上已凝結",
+      "維持原值，因為露點一樣就消除外接探頭誤差",
+      "偏高，因為外接溫度偏高會使分子增加"
+    ],
+    "answer": 0,
+    "solution": "露點一致且壓力相同時，所代表的實際水蒸氣分壓不因此增加。若誤用偏高的空氣溫度求飽和水蒸氣壓，分母會偏大，所以相對濕度偏低。冷鏡上的凝結是鏡面達到平衡，不能當成試驗腔的整體空氣已飽和。",
+    "explanation": "露點一致且壓力相同時，所代表的實際水蒸氣分壓不因此增加。若誤用偏高的空氣溫度求飽和水蒸氣壓，分母會偏大，所以相對濕度偏低。冷鏡上的凝結是鏡面達到平衡，不能當成試驗腔的整體空氣已飽和。",
+    "optionExplanations": [
+      "正確：分母偏大，比例降低",
+      "鏡面條件不是全部樣氣的室溫條件",
+      "忽略外接測溫的敏感性",
+      "錯把外接溫度帶進分子"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Hygrometers 校正服務與不確定度",
+        "url": "https://www.nist.gov/pml/sensor-science/thermodynamic-metrology/hygrometers"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4353",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4353,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "品管｜查核標準",
+    "question": "NIST 文件的檢查標準出現與舊平均差距超過文件所述擴展總不確定度。下個合理判讀動作是什麼？",
+    "options": [
+      "把所有後續樣品強制加同一個差值，毋須調查",
+      "把新查核點直接加入舊平均以縮小差距後結案",
+      "不用理會，待測品不是檢查標準就不會受影響",
+      "先把結果視為可疑並調查，而非直接簽發"
+    ],
+    "answer": 3,
+    "solution": "查核標準用來監控整個校正系統的表現，出現超過文件所設界線的偏離，不能僅因主設備仍有讀值就視為可用。應把新結果列為可疑，追查條件、裝置與計算後再決定有效性；它本身不會自動指定待測品的補償量。",
+    "explanation": "查核標準用來監控整個校正系統的表現，出現超過文件所設界線的偏離，不能僅因主設備仍有讀值就視為可用。應把新結果列為可疑，追查條件、裝置與計算後再決定有效性；它本身不會自動指定待測品的補償量。",
+    "optionExplanations": [
+      "差值來源未明，不能直接統一套用",
+      "先混入平均會遮蔽檢查訊號",
+      "查核可能顯示校正系統變化",
+      "正確：文件明定需進一步調查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4354",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4354,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "報告識讀｜服務與發生器數字",
+    "question": "同事在一篇發生器性能論文找到比校正服務表更小的數字，想直接替代實際委託報告上的擴展不確定度。哪個回應恰當？",
+    "options": [
+      "以委託報告的量與條件為準，勿用不同測量邊界的數字替代",
+      "論文與委託報告都出自 NIST，數字可互換",
+      "把兩個數字平均就代表現場安裝後的誤差",
+      "應採同一機構所有公開數字的最小值"
+    ],
+    "answer": 0,
+    "solution": "儀器校正報告應對應本次測量的量、點位、環境及不確定度來源。發生器性能資料可能只涵蓋參考濕氣的產生，與整個委託流程或安裝後的現場量測不是同一邊界。比較前須先核對文件說的是哪一個結果。",
+    "explanation": "儀器校正報告應對應本次測量的量、點位、環境及不確定度來源。發生器性能資料可能只涵蓋參考濕氣的產生，與整個委託流程或安裝後的現場量測不是同一邊界。比較前須先核對文件說的是哪一個結果。",
+    "optionExplanations": [
+      "正確：本次校正依可追查的適用報告",
+      "機構相同不表示測量邊界相同",
+      "平均不能補上未量的現場因素",
+      "取最小值沒有物理依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4355",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4355,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "銜接品管｜點位可追查",
+    "question": "承包商以冷鏡當轉移基準核對兩個空調箱濕度探頭，只交一張寫「校正過」的貼紙。驗收記錄補什麼最能讓後人重算現場比對？",
+    "options": [
+      "只抄設備型號與年度，不留各點實測資訊",
+      "只有冷鏡箱的長寬高和運送日期",
+      "列出各點的參考讀值、探頭讀值、日期及測點溫壓",
+      "在貼紙上加上相對濕度與露點兩個名詞即可"
+    ],
+    "answer": 2,
+    "solution": "由參考與待測的成對讀值，可重算偏差並與接受標準比較；日期與現場狀態也讓後人知道引用的是哪次測量。溫壓資料對需要濕度換算時尤其重要。證書或貼紙可以辨識基準器，但不能取代各現場測點的實測比較。",
+    "explanation": "由參考與待測的成對讀值，可重算偏差並與接受標準比較；日期與現場狀態也讓後人知道引用的是哪次測量。溫壓資料對需要濕度換算時尤其重要。證書或貼紙可以辨識基準器，但不能取代各現場測點的實測比較。",
+    "optionExplanations": [
+      "序號年份不能重建現場數值",
+      "運送及箱尺寸不能驗算偏差",
+      "正確：保留成對數值與量測條件",
+      "增加名詞不會增加可查證數據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Calibration of Hygrometers with the Hybrid Humidity Generator（SP 250-83r1）",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.250-83r1.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5646",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5646,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "臺中市區公所承辦公有路燈之執行業務，是否因此全面取得該辦法的主管機關地位？",
+    "options": [
+      "是，區公所一接案便取代建設局",
+      "否，主管永遠是各里辦公處",
+      "是，而且區公所可自行另定全市辦法",
+      "否，建設局是主管機關，得委託區公所執行"
+    ],
+    "answer": 3,
+    "solution": "本辦法明分主管機關與受委託執行者，臺中市政府建設局為主管機關，並得委託所屬各區公所執行。執行端受理案件或做行政協助，不會令主管權限整體移轉，也不是由每區另立同名規則。",
+    "explanation": "本辦法明分主管機關與受委託執行者，臺中市政府建設局為主管機關，並得委託所屬各區公所執行。執行端受理案件或做行政協助，不會令主管權限整體移轉，也不是由每區另立同名規則。",
+    "optionExplanations": [
+      "執行委託不是主管替換",
+      "里辦公處不是指定主管",
+      "地方執行不生全市規則制定權",
+      "正確：與條文明列的主管和委託關係一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第2條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5647",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5647,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "店家自費在臺中道路旁設置照明，尚未被建設局或區公所接管。只看第三條，可否以民眾會受益認定是公有路燈？",
+    "options": [
+      "能，凡可照亮公共道路就當然是公有",
+      "不能，須是建設局或區公所裝設或接管的道路公用照明",
+      "不能，私人設置的燈永遠不得接管",
+      "能，私人設施臨路即取得公有身分"
+    ],
+    "answer": 1,
+    "solution": "第三條不只看設備是否照到道路，還確認建設局或區公所裝設或接管的行政關係。店家未完成接管不能只以照明效益推定公有，但私人自費的設施設於臺中道路並合法接管後，仍可符合定義。",
+    "explanation": "第三條不只看設備是否照到道路，還確認建設局或區公所裝設或接管的行政關係。店家未完成接管不能只以照明效益推定公有，但私人自費的設施設於臺中道路並合法接管後，仍可符合定義。",
+    "optionExplanations": [
+      "民眾受益不足以證明接管",
+      "正確：照明性質及裝設接管兩方面都重要",
+      "條文容許接管他人設置的設備",
+      "臨路不當然取得公有地位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5648",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5648,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "臺中一家公司正式申請公有路燈遷移。就第四條的起始文件與送件處，何者正確？",
+    "options": [
+      "送都設會完成都市計畫變更才能申請",
+      "只提供公司登記影本給電力公司",
+      "無須申請書，只要地址寫在顧客意見表上",
+      "填申請書附位置概略圖，向建設局或當地區公所提出"
+    ],
+    "answer": 3,
+    "solution": "第四條的起始程序適用設置、更新、遷移或拆除等，須有申請書及位置概略圖。這讓承辦機關掌握要變動的標的與現場位置，由建設局或當地區公所收件，並非由提供能源的事業單位一概受理。",
+    "explanation": "第四條的起始程序適用設置、更新、遷移或拆除等，須有申請書及位置概略圖。這讓承辦機關掌握要變動的標的與現場位置，由建設局或當地區公所收件，並非由提供能源的事業單位一概受理。",
+    "optionExplanations": [
+      "遷移並非必先變更都計",
+      "公司登記不能取代申請及位置資料",
+      "意見表不能代替正式申請",
+      "正確：文件與收件角色均符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5649",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5649,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "臺中公有路燈更新申請已完整送達，承辦是否可直接以申請人自備圖表核定，不做會勘？",
+    "options": [
+      "不可，主管或執行機關須會同相關機關現勘後核定",
+      "可，只要申請人是政府一律免會勘",
+      "不可，但須改由私人設計者獨自會勘後核定",
+      "可，自有圖表一律具有機關會勘效力"
+    ],
+    "answer": 0,
+    "solution": "位置圖提供案件的初步定位，不能獨自取代現場查證。辦法要求建設局或區公所會同相關機關現場勘查後再核定，藉以確認實際配置情況並協調權責；申請人性質不改變此項會勘要求。",
+    "explanation": "位置圖提供案件的初步定位，不能獨自取代現場查證。辦法要求建設局或區公所會同相關機關現場勘查後再核定，藉以確認實際配置情況並協調權責；申請人性質不改變此項會勘要求。",
+    "optionExplanations": [
+      "正確：完整保留會勘後核定的過程",
+      "沒有政府申請者免現勘的例外",
+      "私人設計者並非核定機關",
+      "圖表是資料而非法定會勘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5650",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5650,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "公有路燈確有必要附掛私人設施。第五條如何區分常態及例外？",
+    "options": [
+      "原則設於固定燈桿，必要時經所有權人同意可附掛",
+      "只要以通知代替同意即可自行附掛",
+      "一律只能用固定桿，絕無附掛途徑",
+      "任何時候可附在民宅牆壁，不必所有人同意"
+    ],
+    "answer": 0,
+    "solution": "辦法對承載位置採固定燈桿為原則，但必要時得經所有權人同意，附掛於民宅牆壁或其他私有設施。兩項條件都要檢視，公用照明的需求不會把私人設施使用權變成無條件許可。",
+    "explanation": "辦法對承載位置採固定燈桿為原則，但必要時得經所有權人同意，附掛於民宅牆壁或其他私有設施。兩項條件都要檢視，公用照明的需求不會把私人設施使用權變成無條件許可。",
+    "optionExplanations": [
+      "正確：有常態配置且有兩個例外要素",
+      "通知本身不是取得同意",
+      "忽略條文所留的附掛例外",
+      "無條件附掛忽略必要及同意"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5651",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5651,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "臺中某有門禁的封閉社區中庭不供公眾通行，住戶約定自行負擔全部費用。依第六條，何者正確？",
+    "options": [
+      "得先把住戶照明認養費繳庫再免除位置限制",
+      "住戶願負擔費用即可取代公眾通行要件",
+      "不符公眾通行及未設門禁要求，且屬列明不設場域",
+      "只要有人例行進出便符合公眾通行"
+    ],
+    "answer": 2,
+    "solution": "公有路燈的落點先看是否為供公眾通行、未設門禁的道路，封閉私設通路、安全管理下的中庭等也在不得設置分類。自費提升使用便利不會改變開放程度，認養費或過往管理記錄也不是位置限制的替代。",
+    "explanation": "公有路燈的落點先看是否為供公眾通行、未設門禁的道路，封閉私設通路、安全管理下的中庭等也在不得設置分類。自費提升使用便利不會改變開放程度，認養費或過往管理記錄也不是位置限制的替代。",
+    "optionExplanations": [
+      "認養程序不改設置條件",
+      "付款不能替代公共開放",
+      "正確：符合題設場地兩項欠缺",
+      "住戶進出不等於公眾可用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5652",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5652,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "一段開放道路雖基本符合公眾通行，經勘查新增公有路燈會使設置距離過於密集。只看第六條，何者正確？",
+    "options": [
+      "過密只影響認養費而不影響設置",
+      "只要民眾指定位置，主管機關須照辦",
+      "過於密集是明列不得裝設的情形",
+      "開放道路一律必裝，無須看距離"
+    ],
+    "answer": 2,
+    "solution": "辦法的開放道路前提並非唯一門檻，第六條另排除設置距離過於密集等情況。題設已由查勘判清密度，因此可按這個獨立限制審查，不能用道路已開放、多人提議或願意支付費用抵銷。",
+    "explanation": "辦法的開放道路前提並非唯一門檻，第六條另排除設置距離過於密集等情況。題設已由查勘判清密度，因此可按這個獨立限制審查，不能用道路已開放、多人提議或願意支付費用抵銷。",
+    "optionExplanations": [
+      "密度規定屬設置而非認養費",
+      "選址仍需審查",
+      "正確：直接適用另列的不裝設條件",
+      "把必要條件誤作充分條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5653",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5653,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "申請遷移臺中公有路燈到非公有土地，應提出何種土地文件？",
+    "options": [
+      "私人兩年租約加土地照片即可",
+      "所有權人永久無償使用同意書、地籍圖謄本及土地登記簿謄本",
+      "只附土地登記簿謄本，不須表示使用同意",
+      "口頭同意即可，兩項謄本均免附"
+    ],
+    "answer": 1,
+    "solution": "辦法對設置及遷移到非公有土地要求確認土地位置、權利及持續使用權源。土地所有權人須出具永久無償使用同意書，並附地籍圖、土地登記簿謄本；臨時口頭承諾或有期限私租不能替代這組文件。",
+    "explanation": "辦法對設置及遷移到非公有土地要求確認土地位置、權利及持續使用權源。土地所有權人須出具永久無償使用同意書，並附地籍圖、土地登記簿謄本；臨時口頭承諾或有期限私租不能替代這組文件。",
+    "optionExplanations": [
+      "期限及費用性質均不符",
+      "正確：權利及兩項謄本齊備",
+      "謄本只能證明權利現況，不表示同意",
+      "不符合書面及謄本要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5654",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5654,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "民間擬將已自費設置於道路的公用路燈捐贈市府。行政接管資料有哪些核心欄位？",
+    "options": [
+      "位置、數量、線路圖、燈具圖說及捐贈書",
+      "只附完工照片，免訂明數量",
+      "只交地段名稱，捐贈文件口頭取代",
+      "只附贊助者名單及廣告文案"
+    ],
+    "answer": 0,
+    "solution": "自費照明申請捐贈，辦法要求具體列位置、數量、線路圖、燈具圖說及捐贈書，以便建設局查驗接管標的、核對捐贈意思與資產範圍。這個問題只看行政書件對應，不要求申請人自行操作或改動任何設備。",
+    "explanation": "自費照明申請捐贈，辦法要求具體列位置、數量、線路圖、燈具圖說及捐贈書，以便建設局查驗接管標的、核對捐贈意思與資產範圍。這個問題只看行政書件對應，不要求申請人自行操作或改動任何設備。",
+    "optionExplanations": [
+      "正確：容納明文的標的識別及捐贈書件",
+      "照片不取代清冊與權利文件",
+      "口頭不取代捐贈書",
+      "廣告不足以讓機關核對資產"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5655",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5655,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "捐贈方已備文件，但未結清其自行設置的相關費用。只問接管先後，何者正確？",
+    "options": [
+      "施工單位收件後就取得主管機關接管權",
+      "可先接管並把全部既欠費用移轉市府",
+      "應繳清相關費用並送建設局審查同意後接管",
+      "遞交捐贈書即當然接管，不用審查"
+    ],
+    "answer": 2,
+    "solution": "捐贈意願和公用資產接手是不同的行政階段。規則要求捐贈方提出所需文件、繳清所有相關費用，再由建設局審查同意接管；本題的未清款項不能只靠首輪文件齊全就由政府自動接手。",
+    "explanation": "捐贈意願和公用資產接手是不同的行政階段。規則要求捐贈方提出所需文件、繳清所有相關費用，再由建設局審查同意接管；本題的未清款項不能只靠首輪文件齊全就由政府自動接手。",
+    "optionExplanations": [
+      "民間施工單位無接管權",
+      "既有費用未清不符合本條",
+      "正確：正確明列繳清及審查的接管前置",
+      "視同接管缺少主管局審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5656",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5656,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "新建房屋核准使用動線受既有公有路燈位置影響。依第九條，僅問能否以這個原因提出遷移？",
+    "options": [
+      "只需填新門牌號碼就視為已核准遷移",
+      "一律不得用房屋出入影響提出遷移",
+      "起造人可依施工計畫自行搬動",
+      "得申請遷移，但仍按個案程序審理"
+    ],
+    "answer": 3,
+    "solution": "第九條列出影響新建、增建或改建房屋出入的遷移申請事由。它只說明提出申請的資格，仍須經前端申請及現場會勘後核定，不能從新的使用動線已有證據就推論申請人可自行移動公有設施。",
+    "explanation": "第九條列出影響新建、增建或改建房屋出入的遷移申請事由。它只說明提出申請的資格，仍須經前端申請及現場會勘後核定，不能從新的使用動線已有證據就推論申請人可自行移動公有設施。",
+    "optionExplanations": [
+      "門牌資料不會直接生遷移許可",
+      "與條文明文相反",
+      "申請權限不包含自行搬動",
+      "正確：房屋出入受影響是明列申請事由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5657",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5657,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "一處原有公有路燈已無裝設必要，所屬機關確已完成事實認定。依第十條何者負責辦理拆除或遷移？",
+    "options": [
+      "由第一位提出意見的居民自行辦理",
+      "建設局或區公所依權責辦理",
+      "由附近土地登記名義人自動接管",
+      "由原認養者必須購回並拆除"
+    ],
+    "answer": 1,
+    "solution": "當公有路燈已無裝置需要時，辦法規定由建設局或區公所拆除或遷移。此是管理機關對公共資產的處置，與居民反映、認養期滿或附近土地私有權屬不同，不會因此改成民間自行處理。",
+    "explanation": "當公有路燈已無裝置需要時，辦法規定由建設局或區公所拆除或遷移。此是管理機關對公共資產的處置，與居民反映、認養期滿或附近土地私有權屬不同，不會因此改成民間自行處理。",
+    "optionExplanations": [
+      "建議者沒有公共資產處置權",
+      "正確：是條文直接指定的辦理機關",
+      "鄰地所有權不產生接管責任",
+      "認養不形成購回或拆除義務"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5658",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5658,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "一段公有路燈有多名公益認養者，建設局認為認養後例行巡檢即全部交民間。何者符合第十一條？",
+    "options": [
+      "仍由建設局或區公所管理維修清潔，並應經常巡檢",
+      "依認養人是否簽名決定是否永久取消巡檢",
+      "一旦有人認養就由最近商店全數管理",
+      "巡檢僅待認養契約終止後才辦"
+    ],
+    "answer": 0,
+    "solution": "辦法對公有路燈的一般維護責任，包含管理、維修、清潔及經常巡檢，都由建設局或區公所依分工辦理。民間公益認養及繳費是另一法律關係，並不是把公部門巡檢責任讓渡給認養人。",
+    "explanation": "辦法對公有路燈的一般維護責任，包含管理、維修、清潔及經常巡檢，都由建設局或區公所依分工辦理。民間公益認養及繳費是另一法律關係，並不是把公部門巡檢責任讓渡給認養人。",
+    "optionExplanations": [
+      "正確：公共設備經常巡檢是明文",
+      "認養簽名不能轉移責任",
+      "鄰店不是指定管理者",
+      "經常巡檢不因認養暫停"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5659",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5659,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "一名市民想用個人名義認養公有路燈，鄰居說只允許法人。依辦法何者正確？",
+    "options": [
+      "僅法人或政府機關有資格",
+      "個人也得填申請向建設局或區公所提出",
+      "個人須先成立公司才能申請",
+      "自然人只能捐贈新設備，不可認養既有公有設備"
+    ],
+    "answer": 1,
+    "solution": "第十二條將認養的申請人列為機關、團體、公司行號或個人，沒有把自然人排除在公益參與之外。個人仍應填申請書並循行政審查，未因具有資格而自動取得標的，也不須先設立營業組織。",
+    "explanation": "第十二條將認養的申請人列為機關、團體、公司行號或個人，沒有把自然人排除在公益參與之外。個人仍應填申請書並循行政審查，未因具有資格而自動取得標的，也不須先設立營業組織。",
+    "optionExplanations": [
+      "個人也是明列類型",
+      "正確：主體及提出機關皆符合",
+      "不必先設公司",
+      "認養與捐贈均非一律排除自然人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5660",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5660,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "認養人初次送件後尚在審查，承辦是否應在審查前要求先全額繳費？",
+    "options": [
+      "應，收款後即視為依法通過審查",
+      "不應，認養均為無償且任何階段不得收費",
+      "不應，經審查同意後才通知繳納認養費",
+      "應，先繳費才具備申請資格"
+    ],
+    "answer": 2,
+    "solution": "依第十二條的順序，先由申請人填具書件向建設局或區公所提出，經審查同意後再通知繳費。費用並非永遠免收，但也不能被當成申請核准的唯一證據或把法定審查節點反轉。",
+    "explanation": "依第十二條的順序，先由申請人填具書件向建設局或區公所提出，經審查同意後再通知繳費。費用並非永遠免收，但也不能被當成申請核准的唯一證據或把法定審查節點反轉。",
+    "optionExplanations": [
+      "收費不直接等同核准",
+      "費用另有明文",
+      "正確：符合通知繳款的階段",
+      "付款不是送件與審查前件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5661",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5661,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "團體想首次認養四年，機關稱只要預繳即可使用。依第十三條何者正確？",
+    "options": [
+      "首次年限介於一至三年，期滿可申請續認養",
+      "一律只能一年且絕對不能再申請",
+      "得立刻訂四年，因一次預繳即不受期限限制",
+      "原期可不限，但必在期滿前三個月續約"
+    ],
+    "answer": 0,
+    "solution": "第十三條把一期認養期間定為一年至三年，並允許期滿時申請繼續認養。首次四年超過明文上限，不能以一次繳費擴張可接受期間；是否繼續仍是續認養申請，不是先前付款產生自動延展。",
+    "explanation": "第十三條把一期認養期間定為一年至三年，並允許期滿時申請繼續認養。首次四年超過明文上限，不能以一次繳費擴張可接受期間；是否繼續仍是續認養申請，不是先前付款產生自動延展。",
+    "optionExplanations": [
+      "正確：期程範圍及續認養均符合",
+      "最長三年且可申請繼續",
+      "預繳不改變上限",
+      "原期有限且未規定本項三月窗口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5662",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5662,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "公有路燈認養申請審查中，申請人尚未指定哪個標的。依第十三條何者較準確？",
+    "options": [
+      "由既有認養者任意給另一人指定",
+      "可由建設局或區公所代為指定，仍不得重複",
+      "未指定一律無資格參加",
+      "欄空即視同申請人認養全市路燈"
+    ],
+    "answer": 1,
+    "solution": "預設可由認養者以盞、路段或區域為單位指定，未指定的情況也有機關代指定制度，因此不能把未填標的視作毫無申請權或全市指定。代選時仍受同一公有路燈不得重複認養的約束。",
+    "explanation": "預設可由認養者以盞、路段或區域為單位指定，未指定的情況也有機關代指定制度，因此不能把未填標的視作毫無申請權或全市指定。代選時仍受同一公有路燈不得重複認養的約束。",
+    "optionExplanations": [
+      "既有認養人不是代指定者",
+      "正確：符合未指定時之權責與限制",
+      "明文有機關代指定的替代程序",
+      "未作選擇不會擴大至所有標的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5663",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5663,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "甲認養某一路段，乙想以區域方式認養恰包含路段內已被甲認養的同一盞燈。何者正確？",
+    "options": [
+      "該燈不可重複認養，選擇不同單位也不例外",
+      "只要乙認養的區域比甲大即可優先重疊",
+      "兩種申請單位不同，一律可重疊",
+      "收過第二筆款項即合法共養同一燈"
+    ],
+    "answer": 0,
+    "solution": "認養可按盞、路段或區域表示規模，但第十三條最後仍以同一公有路燈作為禁止重複認養的判斷單位。申請範圍只要在個別燈具上重疊，就不能藉由變更地理尺度或繳款次序規避。",
+    "explanation": "認養可按盞、路段或區域表示規模，但第十三條最後仍以同一公有路燈作為禁止重複認養的判斷單位。申請範圍只要在個別燈具上重疊，就不能藉由變更地理尺度或繳款次序規避。",
+    "optionExplanations": [
+      "正確：對同一燈逐件避免重覆",
+      "區域大小不是優先權",
+      "單位不同不改標的重合",
+      "付款不創設條文例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5664",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5664,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "一案認養兩座單燈及一座雙燈式路燈，期程三年。按第十四條一次應繳多少？",
+    "options": [
+      "六千元",
+      "九千元",
+      "一萬五千元",
+      "一萬二千元"
+    ],
+    "answer": 3,
+    "solution": "每盞每年一千元，雙燈式以兩盞計。兩座單燈加一座雙燈，換算為四盞；四盞乘三年與一千元為一萬二千元。不能把桿位數直接當作盞數，也不能將三年的一次繳款視為僅繳第一年。",
+    "explanation": "每盞每年一千元，雙燈式以兩盞計。兩座單燈加一座雙燈，換算為四盞；四盞乘三年與一千元為一萬二千元。不能把桿位數直接當作盞數，也不能將三年的一次繳款視為僅繳第一年。",
+    "optionExplanations": [
+      "盞數或期間計算不足",
+      "錯設三盞",
+      "多計一盞三年的金額",
+      "正確：四盞乘三年乘千元正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5665",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5665,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "收取公有路燈認養費後，機關擬將款項留在承辦人自設場地基金，不列正式預算。何者正確？",
+    "options": [
+      "可交認養者自行保存以抵來年義務",
+      "只報款項總額，不必納入市庫",
+      "只須放在承辦人代管帳戶不必入預算",
+      "應繳入市庫並納入預算"
+    ],
+    "answer": 3,
+    "solution": "第十五條規定認養費為公共預算管理的一部分，應繳入市庫並納入預算。開立收據可以讓認養者保有繳費證明，卻不代替入庫程序；不能因認養地方性高就直接交私人或不入預算。",
+    "explanation": "第十五條規定認養費為公共預算管理的一部分，應繳入市庫並納入預算。開立收據可以讓認養者保有繳費證明，卻不代替入庫程序；不能因認養地方性高就直接交私人或不入預算。",
+    "optionExplanations": [
+      "認養人非費用保管者",
+      "報總額不替代入庫",
+      "代管不能取代預算程序",
+      "正確：收入流程兩項均有明定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第15條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5666",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5666,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "某認養人主張可自行定製認養銘牌安裝於任一處。依第十六條何者正確？",
+    "options": [
+      "銘牌只能由鄰近居民共同制定規格",
+      "同意認養即當然等於有權製作廣告",
+      "建設局得依其意願在適當位置標示，方式規格由建設局定",
+      "認養人可自行選任意位置及形式"
+    ],
+    "answer": 2,
+    "solution": "銘牌在辦法中是表彰熱心公益的做法，建設局得依認養者意願於適當位置標示。標示方式及規格由建設局另定，並非私人取得自由設置廣告及在任意公有設備上施工的權利。",
+    "explanation": "銘牌在辦法中是表彰熱心公益的做法，建設局得依認養者意願於適當位置標示。標示方式及規格由建設局另定，並非私人取得自由設置廣告及在任意公有設備上施工的權利。",
+    "optionExplanations": [
+      "未賦予附近居民制定規格權",
+      "認養標示不同於廣告許可",
+      "正確：位置標示與行政定規角色均正確",
+      "意願不等於私人自行安裝權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第16條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5667",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5667,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "兩區公所在草擬公有路燈申請書，對於本辦法所需書表格式由誰定有歧見。何者正確？",
+    "options": [
+      "由台電直接訂全部認養表格",
+      "由都市設計審議委員會逐案定格式",
+      "由個別申請人自製並具強制效力",
+      "由建設局另定格式"
+    ],
+    "answer": 3,
+    "solution": "公有路燈案件可跨不同區辦理，其申請和認養使用的書表格式，辦法由建設局另定。受理單位得提供程序協助，卻不因受理取得全市樣式制定權；供電事業及委員會也不是本條指定的格式主體。",
+    "explanation": "公有路燈案件可跨不同區辦理，其申請和認養使用的書表格式，辦法由建設局另定。受理單位得提供程序協助，卻不因受理取得全市樣式制定權；供電事業及委員會也不是本條指定的格式主體。",
+    "optionExplanations": [
+      "供應公共服務並非制定行政書表",
+      "非都設委員會職掌",
+      "自製表不能變為正式格式規則",
+      "正確：是第十七條明列的機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第17條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5668",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5668,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "某街道臨接地塊並非增建改建房屋，但既有公有路燈經確認妨害土地利用。可否用此理由申請？",
+    "options": [
+      "不可，土地利用與遷移完全無關",
+      "不可，必須同時有房屋出入口受影響",
+      "可，妨害土地利用是獨立的遷移事由",
+      "可，且一經提出便自動核准"
+    ],
+    "answer": 2,
+    "solution": "第九條列有影響新建增建改建房屋出入、妨害土地利用及其他特殊情形，任一適用即可提出遷移申請。妨害土地利用不是附屬於建物出入的次要條件，但仍須完成申請、會勘與行政核定。",
+    "explanation": "第九條列有影響新建增建改建房屋出入、妨害土地利用及其他特殊情形，任一適用即可提出遷移申請。妨害土地利用不是附屬於建物出入的次要條件，但仍須完成申請、會勘與行政核定。",
+    "optionExplanations": [
+      "第九條明文將其列入",
+      "兩者是各自獨立的事由",
+      "正確：妨害土地利用是可單獨提出的理由",
+      "申請資格不同於核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5669",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5669,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "認養人已依通知一次繳清認養期間費用。哪種帳務證明是本辦法要求交其收執？",
+    "options": [
+      "原設備的購買發票",
+      "施工廠商自製的交貨便條",
+      "建設局或區公所開立的認養費收據",
+      "只給未蓋章的認養意向書"
+    ],
+    "answer": 2,
+    "solution": "第十四條除訂明費率及一次繳清，也規定建設局或區公所開立收據供認養人收執。它記載的是已繳認養費，並非證明申請人購得燈具所有權，亦不能取代下一步將費用繳庫、納入預算的程序。",
+    "explanation": "第十四條除訂明費率及一次繳清，也規定建設局或區公所開立收據供認養人收執。它記載的是已繳認養費，並非證明申請人購得燈具所有權，亦不能取代下一步將費用繳庫、納入預算的程序。",
+    "optionExplanations": [
+      "認養費不是買燈價金",
+      "民間交貨便條不是行政收據",
+      "正確：正確開立機關及收支憑據",
+      "意向書不證明已付款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5670",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5670,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "道路開放且不屬封閉社區，仍有其他因素經建設局正式認定不宜設置。依第六條單以此認定能否影響設置結果？",
+    "options": [
+      "不可，只能等贊助者提出費用後調整",
+      "可，其他經建設局認為不宜裝設屬明列排除",
+      "不可，除前三款外不得考慮任何理由",
+      "可，但必須改由建造執照申請人決定結果"
+    ],
+    "answer": 1,
+    "solution": "第六條除了逐項列出的封閉性場域、密度等限制，也列其他經建設局認為不宜裝設的情形。符合道路開放前提不等於必須准設，仍應由有權機關依實際理由判斷；贊助及建照申請人不能替代此認定。",
+    "explanation": "第六條除了逐項列出的封閉性場域、密度等限制，也列其他經建設局認為不宜裝設的情形。符合道路開放前提不等於必須准設，仍應由有權機關依實際理由判斷；贊助及建照申請人不能替代此認定。",
+    "optionExplanations": [
+      "贊助費不改適當性審查",
+      "正確：第四款留有明文主管認定範圍",
+      "條文並未封閉於前三款",
+      "認定機關是建設局"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5671",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5671,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "某團體不想逐一列出單盞，擬以一個路段為認養單位。單就單位設定是否適用？",
+    "options": [
+      "只能以盞為單位，路段一概禁止",
+      "只能以區域為單位，路段要先改行政區範圍",
+      "路段可用，但禁止以單盞提出",
+      "可，盞、路段或區域均為認養單位"
+    ],
+    "answer": 3,
+    "solution": "條文字面將盞、路段及區域列為三種表示認養標的的方式。路段方便團體提出連續公共空間的範圍，並不要求先改行政區或逐盞申請；不過後續仍須確認範圍明確及不存在同一燈的重複認養。",
+    "explanation": "條文字面將盞、路段及區域列為三種表示認養標的的方式。路段方便團體提出連續公共空間的範圍，並不要求先改行政區或逐盞申請；不過後續仍須確認範圍明確及不存在同一燈的重複認養。",
+    "optionExplanations": [
+      "忽略條文列出的其餘方式",
+      "沒有改行政區的要求",
+      "單盞同為明列單位",
+      "正確：列舉三種方式並含路段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5672",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5672,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "認養者獲准兩年，第一年費用已知，想改為每年分開付款。依本辦法繳納節點何者正確？",
+    "options": [
+      "應一次繳清整個認養期間費用",
+      "按年逐筆付款是辦法明定原則",
+      "第一年可免繳，下一期開始才付款",
+      "僅需在期滿後結清款項"
+    ],
+    "answer": 0,
+    "solution": "第十四條的費用計算單位用每盞每年，但收取節點另明定一次繳清認養期間費用。因此每年是用來計價而非得逐年分期的意思，認養者不能僅因知道第一年費用便把剩下期間都延後到來年。",
+    "explanation": "第十四條的費用計算單位用每盞每年，但收取節點另明定一次繳清認養期間費用。因此每年是用來計價而非得逐年分期的意思，認養者不能僅因知道第一年費用便把剩下期間都延後到來年。",
+    "optionExplanations": [
+      "正確：正確分辨費率單位與繳款方式",
+      "年度計價不等於按年分期",
+      "未有第一年免繳規定",
+      "不得以自行延到期滿取代一次繳清"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市公有路燈管理及認養辦法；103年12月23日府授法規字第1030262416號令修正；依第18條及地方制度法第32條，自發布日起算第三日（103年12月25日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市公有路燈管理及認養辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001702"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5673",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5673,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公有路燈行政",
+    "question": "市府公告將部分公有照明維護管理交區公所。只按公告的增設、遷移會勘描述，下列何者可直接判定？",
+    "options": [
+      "主旨允許區公所接管全市私人照明",
+      "明列三盞以下的增設遷移會勘在委託範圍",
+      "一律不含任何增設遷移會勘",
+      "只有四盞或更多才列在公告所述會勘範圍"
+    ],
+    "answer": 1,
+    "solution": "市府公告明列轄區道路公有照明路燈維護管理，包括三盞以下增設、遷移會勘。這是本題所問的公告範圍，不能把它擴張到任意數量，也不代表機關接管所有私人照明。",
+    "explanation": "市府公告明列轄區道路公有照明路燈維護管理，包括三盞以下增設、遷移會勘。這是本題所問的公告範圍，不能把它擴張到任意數量，也不代表機關接管所有私人照明。",
+    "optionExplanations": [
+      "私人照明不在此委託主旨",
+      "正確：與公告列示範圍一致",
+      "有明文包含三盞以下",
+      "數量方向與公告相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局114年12月2日中市建道字第11400628901號公告；只考官方公告主旨文字，不考附件或未在主旨載明之生效日。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局轄區道路公有照明路燈維護管理委託公告",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004709"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4835",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4835,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "雷射測振對試梁給出光束方向的速度。若試梁同時沿垂直光束方向移動，該分量會直接入讀值嗎？",
+    "options": [
+      "會，因試梁在光點下方",
+      "不會，所以試梁在該方向絕無運動",
+      "會，讀值直接是三方向速度總和",
+      "不會，單束主要量視線方向分量"
+    ],
+    "answer": 3,
+    "solution": "單束光學測振描述被觀測點沿光束軸的分量，而不是完整三維向量。垂直分量不能從這筆讀值直接取得，仍可由其他方向量測補充，不能以未觀測作零值。",
+    "explanation": "單束光學測振描述被觀測點沿光束軸的分量，而不是完整三維向量。垂直分量不能從這筆讀值直接取得，仍可由其他方向量測補充，不能以未觀測作零值。",
+    "optionExplanations": [
+      "點位不能補方向",
+      "未測分量仍可能存在",
+      "不會同時量全向",
+      "正確：辨識單一方向的量測限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4836",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4836,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "兩支雷射各自測同一試梁速度，一支正對表面，另一支斜視。數值不同時，何者是第一項核對？",
+    "options": [
+      "兩台設備採樣頻率是否取整數",
+      "兩筆速度是否以同一數位濾波截止",
+      "兩支光束各自的空間方向",
+      "試梁表面在兩測點的反射強弱"
+    ],
+    "answer": 2,
+    "solution": "視線方向不同時，即使真實運動一致，投影大小仍可不同。要比較數字，宜先核對光束的方向以及試梁運動所用坐標，再選擇可重建或可比的速度分量。",
+    "explanation": "視線方向不同時，即使真實運動一致，投影大小仍可不同。要比較數字，宜先核對光束的方向以及試梁運動所用坐標，再選擇可重建或可比的速度分量。",
+    "optionExplanations": [
+      "同點斜視有幾何差異，不能先用採樣裁定",
+      "濾波值得做次序核對，不能先代替方向換算",
+      "正確：兩條視線不同，先確定投影基準",
+      "反射影響可用性，但題目首要明示的是方位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4837",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4837,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "假想試梁某點只沿豎向移動，速度二十毫米每秒。光束與豎向夾六十度。以沿光束的速度量值為讀數，結果為何？",
+    "options": [
+      "二十毫米每秒",
+      "四十毫米每秒",
+      "十毫米每秒",
+      "約十七點三毫米每秒"
+    ],
+    "answer": 2,
+    "solution": "沿光束的速度是豎向速度乘兩向量夾角的餘弦。六十度的餘弦為二分之一，觀測量值為十。這只適用已知運動方向的投影，不表示實際速度減半。報告時應保留可供查核的量測條件。",
+    "explanation": "沿光束的速度是豎向速度乘兩向量夾角的餘弦。六十度的餘弦為二分之一，觀測量值為十。這只適用已知運動方向的投影，不表示實際速度減半。報告時應保留可供查核的量測條件。",
+    "optionExplanations": [
+      "沒有考慮斜視投影",
+      "誤用除法",
+      "正確：二十乘二分之一",
+      "這是誤用正弦所得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4838",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4838,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "非接觸雷射與附著式感測器比較時，哪一項是非接觸量測的直接差異？",
+    "options": [
+      "可從一筆讀值取得全部三維速度",
+      "可自動消除所有夾具反應",
+      "不必把感測器質量附在量測點",
+      "任何材料都不需要光學訊號"
+    ],
+    "answer": 2,
+    "solution": "雷射以反射光取得被測點運動，不需把感測器的質量直接加在該點。這對輕小試件可能有價值，但不意味沒有視線限制、訊號品質要求或其他試驗邊界。",
+    "explanation": "雷射以反射光取得被測點運動，不需把感測器的質量直接加在該點。這對輕小試件可能有價值，但不意味沒有視線限制、訊號品質要求或其他試驗邊界。",
+    "optionExplanations": [
+      "一束仍只對應一分量",
+      "非接觸不會消除支承變形",
+      "正確：確實減少直接附加質量",
+      "訊號仍賴有效反射"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4839",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4839,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "以雷射量被測點的速度，某段反射訊號中斷。能否把中斷區段的速度填成零以表示不振動？",
+    "options": [
+      "可以，只要之前曾量到零",
+      "可以，沒有訊號便是速度為零",
+      "不能，故所有其他資料也要刪除",
+      "不能，訊號缺失與真零不同"
+    ],
+    "answer": 3,
+    "solution": "失去反射訊號讓儀器在那段沒有可靠量測，不是觀測到被測點停止。應在時序中分開標示缺值，並以其他訊號查原因，不能用零取代後再推論。報告時應保留可供查核的量測條件。",
+    "explanation": "失去反射訊號讓儀器在那段沒有可靠量測，不是觀測到被測點停止。應在時序中分開標示缺值，並以其他訊號查原因，不能用零取代後再推論。報告時應保留可供查核的量測條件。",
+    "optionExplanations": [
+      "先前的零不決定後來",
+      "反射失效不代表無運動",
+      "可保留其他有效區間",
+      "正確：維持缺測與數值的區別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4840",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4840,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "同一被測點的雷射速度曲線，甲以沿光束前進為正，乙以靠近儀器為正。若兩光束方向定義恰好互反，如何比較帶號資料？",
+    "options": [
+      "把兩者一律改為零",
+      "轉成同一正向後才比較",
+      "先平方再判斷運動旋向",
+      "直接比較相同原始正值"
+    ],
+    "answer": 1,
+    "solution": "速度分量的正負依測量使用的方向定義而異。兩套規則若互反，同一物理運動可得到相反數字；比較須轉換到共同有向軸，平方或只留幅值會丟失方向。",
+    "explanation": "速度分量的正負依測量使用的方向定義而異。兩套規則若互反，同一物理運動可得到相反數字；比較須轉換到共同有向軸，平方或只留幅值會丟失方向。",
+    "optionExplanations": [
+      "刪除觀測不解決坐標問題",
+      "正確：同一物理軸可用相反符號",
+      "平方會丟失方向",
+      "符號未換則正值意思不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4841",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4841,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "兩支光束的單位方向向量共面，第二支恰與第一支平行反向。若想以兩支讀值解出梁上該點完整的平面速度向量，還要什麼？",
+    "options": [
+      "延長原兩支的量測時間即可增加空間維度",
+      "不需新增量測，兩筆帶號資料可直接反解",
+      "加入一條與第一束不平行的平面量測方向",
+      "把讀值平均即可恢復兩個獨立速度分量"
+    ],
+    "answer": 2,
+    "solution": "同一直線上正反兩個方向的投影是線性相依的。即使兩支儀器都很精確，也只提供一個獨立的方向約束。要算共面向量的兩個分量，另需一條不平行的已知測量方向，並確保觀測的是同點同一狀態。",
+    "explanation": "同一直線上正反兩個方向的投影是線性相依的。即使兩支儀器都很精確，也只提供一個獨立的方向約束。要算共面向量的兩個分量，另需一條不平行的已知測量方向，並確保觀測的是同點同一狀態。",
+    "optionExplanations": [
+      "時間更長未改變投影幾何",
+      "兩筆不代表兩個獨立方向",
+      "正確：新增非平行方向才能使平面投影可解",
+      "平均不會創造未觀測的分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4842",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4842,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜視線分量與非接觸量測",
+    "question": "雷射得到試梁一個局部點的運動。報告要說所有梁長處都有相同振幅，哪個做法較合理？",
+    "options": [
+      "另量沿梁分布並保持同步基準",
+      "只量梁端照片大小",
+      "只查梁重及總長",
+      "以中央點資料複製全跨"
+    ],
+    "answer": 0,
+    "solution": "結構不同位置的振動可以有不同的大小與相位。局部單點只能代表自身位置與量測方向；若要比較全跨度，需取得多位置可對應的測值，並保持共同的歷程基準。",
+    "explanation": "結構不同位置的振動可以有不同的大小與相位。局部單點只能代表自身位置與量測方向；若要比較全跨度，需取得多位置可對應的測值，並保持共同的歷程基準。",
+    "optionExplanations": [
+      "正確：多位置資料支持空間分布",
+      "照片大小不是速度",
+      "質量與長度不足以指定響應",
+      "中點不能代表全部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4843",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4843,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "定點測振的光點一直在同位置，掃描測振則依序走過不同位置。若想把掃描訊號配給梁上的位置，最重要保留什麼？",
+    "options": [
+      "掃描位置對時間的紀錄",
+      "試梁箱子長度",
+      "把各處振幅先平均",
+      "雷射儀器出廠國"
+    ],
+    "answer": 0,
+    "solution": "掃描所得時間訊號同時受被測點運動和光點位置影響。若欠缺位置與時間的對應，便不能把一筆速度唯一指派給正確梁段；應保留座標或可重建的掃描歷程。",
+    "explanation": "掃描所得時間訊號同時受被測點運動和光點位置影響。若欠缺位置與時間的對應，便不能把一筆速度唯一指派給正確梁段；應保留座標或可重建的掃描歷程。",
+    "optionExplanations": [
+      "正確：時序需與空間位置配對",
+      "箱子不是掃描坐標",
+      "平均會丟失空間資訊",
+      "產地不提供光點時序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4844",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4844,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "一次掃描經過梁中點時訊號出現波峰。另一次以不同速度經過相同位置，波峰時間不同。可否據此判定波峰發生位置不同？",
+    "options": [
+      "可以，時間不同即位置不同",
+      "可以，兩次光點都在相同梁便足夠",
+      "不可，還須以時間換算兩次光點位置",
+      "不可，所以波峰必定沒有任何意義"
+    ],
+    "answer": 2,
+    "solution": "掃描速度不同可讓同一測點在不同時間被觀測。要斷言發生位置是否不同，需要在每次量測分別把時序對到空間坐標，不能把全域時間早晚直接當成梁段前後。",
+    "explanation": "掃描速度不同可讓同一測點在不同時間被觀測。要斷言發生位置是否不同，需要在每次量測分別把時序對到空間坐標，不能把全域時間早晚直接當成梁段前後。",
+    "optionExplanations": [
+      "不同速度可同位置異時",
+      "梁相同不決定掃描路徑",
+      "正確：位置與時間不能混用",
+      "仍可就對齊後資料解讀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4845",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4845,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "假想掃描光點依序通過三個標記，位置為零、二、四公分。正走時在第一、第二、第三時點依序經過零、二、四；反走同樣三時點依序經過四、二、零。若要比較零公分的兩筆資料，應選哪對？",
+    "options": [
+      "正走第二和反走第二",
+      "正走第一和反走第三",
+      "正走第一和反走第一",
+      "正走第三和反走第三"
+    ],
+    "answer": 1,
+    "solution": "欲配同一實體點，需用空間坐標而不是兩圈的取樣順位。正走的一開始位於零公分，反走最後才回到零；若對照第一筆便會把零和四公分混在一起。",
+    "explanation": "欲配同一實體點，需用空間坐標而不是兩圈的取樣順位。正走的一開始位於零公分，反走最後才回到零；若對照第一筆便會把零和四公分混在一起。",
+    "optionExplanations": [
+      "兩筆都在二公分",
+      "正確：兩筆都發生於零公分",
+      "反走第一是四公分",
+      "正走第三是四公分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4846",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4846,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "研究者以掃描資料建構各點的頻率響應曲線，但現有表格只保留光學速度，未保存對應輸入力。直接稱為力到速度的完整頻率響應可嗎？",
+    "options": [
+      "不可，還需輸入力及同步關係",
+      "可以，任何速度時序都是力響應函數",
+      "可以，使用同一台雷射已足以取代輸入",
+      "不可，因此速度資料一律無用"
+    ],
+    "answer": 0,
+    "solution": "頻率響應描述指定輸入與輸出之間的關係。只有出端速度可用於部分觀察，但無從直接核對對應的驅動力大小及相位，因此不能當成已取得完整的輸入力對速度關係。",
+    "explanation": "頻率響應描述指定輸入與輸出之間的關係。只有出端速度可用於部分觀察，但無從直接核對對應的驅動力大小及相位，因此不能當成已取得完整的輸入力對速度關係。",
+    "optionExplanations": [
+      "正確：需要配對輸入和輸出",
+      "單一速度時序不含輸入力",
+      "儀器不能取代輸入參考",
+      "仍可用於輸出側的研究"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4847",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4847,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "循環掃描中一個梁段被遮住，只能量相鄰兩段。結果檔將缺區用線性內插。報告應如何標註？",
+    "options": [
+      "內插值應稱為原始測值",
+      "因用了內插，其他觀測全部刪除",
+      "遮蔽區必沒有任何位移",
+      "缺區為推估，而非直接雷射量測"
+    ],
+    "answer": 3,
+    "solution": "內插是由相鄰讀值估計未觀測的位置，不能提供缺區內的獨立證據。可以保留明示的近似，但要把原始觀測與估計區分，避免將補點誤稱直接測振。",
+    "explanation": "內插是由相鄰讀值估計未觀測的位置，不能提供缺區內的獨立證據。可以保留明示的近似，但要把原始觀測與估計區分，避免將補點誤稱直接測振。",
+    "optionExplanations": [
+      "內插並非原始訊號",
+      "有效測點仍可使用",
+      "遮擋不代表梁靜止",
+      "正確：測得與估計須分列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4848",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4848,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "同一掃描資料切成兩段，其中前段有較密的空間點。若想平均代表整支梁的空間訊號，為何不能直接把所有點等權相加？",
+    "options": [
+      "空間密度不影響任何統計量",
+      "用等權平均就可消除所有量測噪音",
+      "點愈多必保證空間取樣均勻",
+      "密集區域會在平均中得到較大權重"
+    ],
+    "answer": 3,
+    "solution": "當樣本在一段較密，對所有記錄點等權會比較重視那一段。若研究目標是跨長度的空間平均，應明定代表區間或選一致的空間取樣，不宜任由點數比例決定。",
+    "explanation": "當樣本在一段較密，對所有記錄點等權會比較重視那一段。若研究目標是跨長度的空間平均，應明定代表區間或選一致的空間取樣，不宜任由點數比例決定。",
+    "optionExplanations": [
+      "點位分布會影響摘要",
+      "平均不保證去除噪音",
+      "筆數不判定點位平均",
+      "正確：按空間尺度區分取樣點權重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4849",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4849,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "掃描量測的光點在可比較時間區間依序走過梁段甲、乙；同一激勵下振動相位會隨時間變動。能否直接把甲的第一個速度和乙的末筆速度比較為同時空間分布？",
+    "options": [
+      "可以，兩段同量綱可忽略時間差",
+      "不能，因此永遠無法從掃描重建模態",
+      "可以，因兩筆皆出自同次試驗",
+      "不能，須有共同激勵相位或重建方法"
+    ],
+    "answer": 3,
+    "solution": "光點依序走過不同位置時，梁仍持續振動，互比不同時刻會混合時間變化與空間差。可借由可重複激勵、相位參照或適當重建來比較同一狀態，不能把任意兩筆當同時。",
+    "explanation": "光點依序走過不同位置時，梁仍持續振動，互比不同時刻會混合時間變化與空間差。可借由可重複激勵、相位參照或適當重建來比較同一狀態，不能把任意兩筆當同時。",
+    "optionExplanations": [
+      "單位不代替同步",
+      "合適方法仍可重建",
+      "同次試驗仍有時差",
+      "正確：先控制時間相位才能取得形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4850",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4850,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜掃描位置與時序",
+    "question": "研究把固定點和掃描還原的速度譜並列。若兩資料在同量測位置但掃描資料使用不同時間窗取樣，哪種核對有用？",
+    "options": [
+      "只看兩圖線條顏色是不是一樣",
+      "確認時間窗、頻率解析及座標是否一致",
+      "將一張圖重命名為另一種儀器即可",
+      "把每個頻率的數字都取最大"
+    ],
+    "answer": 1,
+    "solution": "頻譜圖受取樣區間與處理方式影響，同位置仍可能得到不同解析度和可辨頻帶。應按同一測試量與參考條件檢查資料，而不能將顯示差直接歸因試梁變化。",
+    "explanation": "頻譜圖受取樣區間與處理方式影響，同位置仍可能得到不同解析度和可辨頻帶。應按同一測試量與參考條件檢查資料，而不能將顯示差直接歸因試梁變化。",
+    "optionExplanations": [
+      "色彩不給頻率條件",
+      "正確：匹配資料處理與物理坐標",
+      "名稱不改時間窗",
+      "取極值不能改善可比性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4851",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4851,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "雷射設在某一個梁點，頻譜上有一個模態在其他位置明顯，但此處近乎看不到。適合的解讀是什麼？",
+    "options": [
+      "該位置可能接近這一模態的節點",
+      "所有頻率峰都該在每點一樣高",
+      "儀器一定接錯電源",
+      "該模態必不存在於整個梁"
+    ],
+    "answer": 0,
+    "solution": "模態在不同位置的振動幅度可以不同。若測點接近模態的節點，該分量可能很小；其他位置若有同頻反應，仍值得以空間分布和共同觀測核對，不能只看單點定存在與否。",
+    "explanation": "模態在不同位置的振動幅度可以不同。若測點接近模態的節點，該分量可能很小；其他位置若有同頻反應，仍值得以空間分布和共同觀測核對，不能只看單點定存在與否。",
+    "optionExplanations": [
+      "正確：測點可能沒有充分激發或觀察到該分量",
+      "模態本來可有空間差",
+      "沒有設備故障證據",
+      "一點不足以排除模態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4852",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4852,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "掃描測振擬比較某振形的兩段資料，一組用峰值幅度正規化，另一組用固定參考點正規化。可否直接比較每站的數值大小？",
+    "options": [
+      "能，兩曲線都叫振形",
+      "能，只要兩者皆無量綱",
+      "不能，應確認共用正規化基準",
+      "不能，因此無法比對兩條曲線任何特徵"
+    ],
+    "answer": 2,
+    "solution": "不同分母可能讓同一空間形狀畫出不同幅度尺度。若要比較站位數值，應先查明各自分母、相位符號與同測點，或重換成共同基準；不能由無量綱宣稱同定義。",
+    "explanation": "不同分母可能讓同一空間形狀畫出不同幅度尺度。若要比較站位數值，應先查明各自分母、相位符號與同測點，或重換成共同基準；不能由無量綱宣稱同定義。",
+    "optionExplanations": [
+      "名稱不能提供除數",
+      "無量綱仍可不同定義",
+      "正確：基準不同會改變尺度",
+      "仍能重新基準化後比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4853",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4853,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "教學用同一頻率的兩個模態估計圖，數值依序為（正一、負二、正一）和（負一、正二、負一），皆同位置記載。若振形整體符號由參考約定選擇，何者成立？",
+    "options": [
+      "兩組比例相同，只差整體反號",
+      "兩條曲線必對應頻率不同",
+      "中點的相對方向都不再可比",
+      "兩組不能寫成互為負一倍"
+    ],
+    "answer": 0,
+    "solution": "振形可因激勵參考相位或正規化方式整體換號。只要每個位置都按同一個負倍數改變，各點彼此的正負關係仍保持。題中第二組正好是第一組的負一倍。",
+    "explanation": "振形可因激勵參考相位或正規化方式整體換號。只要每個位置都按同一個負倍數改變，各點彼此的正負關係仍保持。題中第二組正好是第一組的負一倍。",
+    "optionExplanations": [
+      "正確：三項都同乘負一",
+      "題給頻率一樣",
+      "同一組內各點相對關係有保留",
+      "逐項確可同乘負一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4854",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4854,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "雷射振形的報告在同一條梁看到兩個相近頻率峰，卻只保留一個位置的訊號。欲宣稱為兩個已區分的模態，還需補什麼？",
+    "options": [
+      "兩個峰都是正值即可",
+      "只使用梁的質量和出廠批號",
+      "按峰高把較低者一律刪除",
+      "多位置與共同頻率解析的獨立證據"
+    ],
+    "answer": 3,
+    "solution": "相近峰值可能需要足夠的頻率解析及對應的空間訊號才能識別。單一位置不能驗查兩種不同振形，應用具方向和相位基準的多點資料，不宜只按峰高分類。",
+    "explanation": "相近峰值可能需要足夠的頻率解析及對應的空間訊號才能識別。單一位置不能驗查兩種不同振形，應用具方向和相位基準的多點資料，不宜只按峰高分類。",
+    "optionExplanations": [
+      "峰值正號非模態判據",
+      "材號不是實測振形",
+      "較低峰也可能有意義",
+      "正確：可分辨頻帶與空間形狀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4855",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4855,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "作兩次全梁振形量測，一次梁在原支承，另一次加了夾具。若自然頻率不同，可否只歸因試梁材料劣化？",
+    "options": [
+      "不可，建議先核對支承邊界變動",
+      "可以，只要梁本體相同",
+      "不可，所以梁完全不可能有材料變化",
+      "可以，只要兩次量測單位相同"
+    ],
+    "answer": 0,
+    "solution": "支承會改變可發生的變形模式及等效剛度，因此可能帶來自然頻率差。因兩次夾具條件並非相同，應先保留邊界資訊並尋找可比對照，而不能由單一差異確定材質原因。",
+    "explanation": "支承會改變可發生的變形模式及等效剛度，因此可能帶來自然頻率差。因兩次夾具條件並非相同，應先保留邊界資訊並尋找可比對照，而不能由單一差異確定材質原因。",
+    "optionExplanations": [
+      "正確：支承是重要試驗變因",
+      "同梁仍可受不同約束",
+      "未隔離原因不等於排除其他可能",
+      "單位不能控制支承"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4856",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4856,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "用雷射得到某梁的表面速度後，報告說已直接觀察到相同位置的應變。為何不恰當？",
+    "options": [
+      "應變就是速度的另一種單位",
+      "應變涉及空間變形，不是同點速度",
+      "同一位置的所有量都能直接互換",
+      "只要速度和應變都是正值即可"
+    ],
+    "answer": 1,
+    "solution": "速度是位移隨時間的變化，而應變描述材料一小段的相對長度變化。要由空間運動估應變，需要成組的位移、幾何定義及可核對處理，不能把同點速度直接稱為應變。",
+    "explanation": "速度是位移隨時間的變化，而應變描述材料一小段的相對長度變化。要由空間運動估應變，需要成組的位移、幾何定義及可核對處理，不能把同點速度直接稱為應變。",
+    "optionExplanations": [
+      "兩量量綱也不同",
+      "正確：兩量有不同物理定義",
+      "位置相同不足以互換",
+      "符號不決定物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4857",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4857,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "模型先用雷射的梁中央時序校正阻尼，研究另保留其他位置的資料。若要評估空間振形預測，如何安排？",
+    "options": [
+      "用全部資料重新調參後稱完全獨立",
+      "固定既有參數後再比對未使用的各位置資料",
+      "比較檔案容量是否接近",
+      "只再檢查原來的中央點"
+    ],
+    "answer": 1,
+    "solution": "用中央點校正只確保該項目受到模型約束。如果將保留的資料用於預測後的核對，可以驗查其他位置是否同樣吻合；投入新資料後再次調整，便不能算同一份獨立證據。",
+    "explanation": "用中央點校正只確保該項目受到模型約束。如果將保留的資料用於預測後的核對，可以驗查其他位置是否同樣吻合；投入新資料後再次調整，便不能算同一份獨立證據。",
+    "optionExplanations": [
+      "重新擬合已失獨立性",
+      "正確：保留的空間資料可供新驗證",
+      "檔案大小不對應力學",
+      "沒有增加空間覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4858",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4858,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "掃描雷射都卜勒測振｜振形及模型驗證",
+    "question": "實驗文獻以一支實驗室梁測試掃描方法。報告可直接宣稱所有建築構件的模式均已驗證嗎？",
+    "options": [
+      "可，雷射測振不受試件條件影響",
+      "不可，應註明試體與量測條件",
+      "不可，因此研究方法沒有參考價值",
+      "可，只要儀器沒有裝在梁上"
+    ],
+    "answer": 1,
+    "solution": "一個原型可驗證特定條件下的量測方法及其限制。其他構造若方向、表面反射、支承或振形不同，仍須核對其適用性；原結果仍可支援實驗條件中的數據判讀。",
+    "explanation": "一個原型可驗證特定條件下的量測方法及其限制。其他構造若方向、表面反射、支承或振形不同，仍須核對其適用性；原結果仍可支援實驗條件中的數據判讀。",
+    "optionExplanations": [
+      "量測依據試件與反射品質",
+      "正確：限於實際試測範圍",
+      "有範圍的研究仍有價值",
+      "非接觸不表示通用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Wisconsin 研究團隊：連續掃描雷射測振及梁振形的原始實驗",
+        "url": "https://engrsd.wiscweb.wisc.edu/wp-content/uploads/sites/709/2010/11/Allen-Sracic-CSLDV-IMAC2008.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
