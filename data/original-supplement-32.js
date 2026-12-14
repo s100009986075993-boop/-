@@ -7415,5 +7415,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20041) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5644",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5644,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：剖面讀圖",
+    "question": "RECKLI Rib Type M 的 PDF 紋理剖面標示「圖為襯模，非混凝土」。施工員把襯模的凸肋直接當成完成面凸肋，怎麼審？",
+    "options": [
+      "凸肋在襯模與成品位置及方向都相同",
+      "只以原配色照片判斷截面而不看模樣",
+      "先轉為成品反形，確認峰谷及實樣",
+      "將襯模從左到右翻閱即可，不用交換峰谷"
+    ],
+    "answer": 2,
+    "solution": "裝飾襯模與完成面的接觸邊互相補形，原廠也專門提醒線圖呈現的是襯模而非成品視圖。判讀凸凹須區別模具哪一面接觸料，以及去模後能看到的表面。拿核可樣板和反形剖面一同核查，避免把凹處當凸出來。",
+    "explanation": "裝飾襯模與完成面的接觸邊互相補形，原廠也專門提醒線圖呈現的是襯模而非成品視圖。判讀凸凹須區別模具哪一面接觸料，以及去模後能看到的表面。拿核可樣板和反形剖面一同核查，避免把凹處當凸出來。",
+    "optionExplanations": [
+      "讀圖忽略翻模形態轉換",
+      "色照不能確認實際峰谷",
+      "正確：保留接觸面的正反形關係",
+      "水平顛倒不等於截面凹凸反形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：Rib Type M 1/40 型錄剖面",
+        "url": "https://www.reckli.com/products/formliner-collection/f/140-rib-type-m"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5645",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5645,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：貼合界面",
+    "question": "Fitzgerald Vac-U-Form 面先做定位，片材正反紋比較相似，但包裝保留原廠面標。依施工資料，優先認哪一面？",
+    "options": [
+      "核原廠接觸面標記與紋理",
+      "因兩面像同花，任何一面均可朝混凝土",
+      "指定背面朝混凝土才能隱藏產品標籤",
+      "選摸起來較平滑的一面，無須核面標"
+    ],
+    "answer": 0,
+    "solution": "原廠在片上標示哪面接觸混凝土，也提到可輔看細毛孔質地或較清楚的紋理一側。定位作業要留下這個識別，不能只見兩面都有相近的圖形就互換。紋片放反，即使定位線準也不會得到指定表面。",
+    "explanation": "原廠在片上標示哪面接觸混凝土，也提到可輔看細毛孔質地或較清楚的紋理一側。定位作業要留下這個識別，不能只見兩面都有相近的圖形就互換。紋片放反，即使定位線準也不會得到指定表面。",
+    "optionExplanations": [
+      "正確：以原製品標示作主要判讀並於試樣對照",
+      "兩面具有不同成形用途",
+      "接觸面不能隨意倒反",
+      "手感平滑不是該文件的優先判據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：Vac-U-Form 塑膠襯模工法",
+        "url": "https://formliners.com/wp-content/resources/Vac-U-Form-Application-Guidelines.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5646",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5646,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：縫口處理",
+    "question": "Vac-U-Form 紋片與突入的分格條交接，分格條接觸面為斜面。表面樣件上，紋片仍留直切端，貼上後形成三角空隙。原廠修正方向？",
+    "options": [
+      "保持直切，用更大浮凸紋理遮縫",
+      "端部切相反斜度，保持相同角值",
+      "端部取同分格條接觸斜度再試配",
+      "在兩個部件間任意穿插不同碎片"
+    ],
+    "answer": 2,
+    "solution": "指引圖要求在紋片端和分格條對接時，裁切角與對接條的斜度相同。相同角值也要是互補界面的位置關係，不是把斜向反放。首件乾試應核實是否沿全接觸面服貼，不能只靠完工表面預期視覺掩掉空隙。",
+    "explanation": "指引圖要求在紋片端和分格條對接時，裁切角與對接條的斜度相同。相同角值也要是互補界面的位置關係，不是把斜向反放。首件乾試應核實是否沿全接觸面服貼，不能只靠完工表面預期視覺掩掉空隙。",
+    "optionExplanations": [
+      "較深紋不會填掉接縫內部空隙",
+      "相反方向仍可形成張口",
+      "正確：針對幾何不吻合直接找同角接觸",
+      "碎片可能另留下不是設計的印痕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：Vac-U-Form 塑膠襯模工法",
+        "url": "https://formliners.com/wp-content/resources/Vac-U-Form-Application-Guidelines.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5647",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5647,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：料件界線",
+    "question": "Fitzgerald Vac-U-Form 樣本有一次型及可多用型兩種硬質塑膠。訂單只寫「真空成形塑膠」就默認兩者可輪用。哪項核對正確？",
+    "options": [
+      "只要有同一紋樣編號就等於使用次數相同",
+      "一次型與多用型都默認同樣批次可重用",
+      "兩款都是一次型 ABS，能否重用只看顏色",
+      "一次型聚苯乙烯和多用 ABS 分列，勿按同外觀推重用"
+    ],
+    "answer": 3,
+    "solution": "在原廠指南，硬塑膠同系列可有單次聚苯乙烯或多次使用的ＡＢＳ規格。真空成形描述製造法，不是材料或可用次數保證。排程及收料要列實際品種，不能由互相相似的紋路把重用條件悄悄改掉。",
+    "explanation": "在原廠指南，硬塑膠同系列可有單次聚苯乙烯或多次使用的ＡＢＳ規格。真空成形描述製造法，不是材料或可用次數保證。排程及收料要列實際品種，不能由互相相似的紋路把重用條件悄悄改掉。",
+    "optionExplanations": [
+      "紋樣能各有不同材料型號",
+      "不可把一次型當成多次可用",
+      "兩者材料及次數說法都錯",
+      "正確：明確確認材質和原廠定位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：Vac-U-Form 塑膠襯模工法",
+        "url": "https://formliners.com/wp-content/resources/Vac-U-Form-Application-Guidelines.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5648",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5648,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：縫口處理",
+    "question": "SpecVac 直列紋造型有相鄰兩區，中間設分格凹線處理接縫。工班認為看不到縫即可，兩邊直條紋相位不必審。原廠資料支持哪種作法？",
+    "options": [
+      "兩側都隨機移位，讓線條有意外變化",
+      "只核中間有凹線，不看相鄰紋樣",
+      "以分格遮縫並核對花",
+      "完成後貼色帶掩蓋無法對齊的形狀"
+    ],
+    "answer": 2,
+    "solution": "廠商對多片並列造型建議用分格線遮住紋片拼口，但整體線條仍應在兩邊有連續的視覺關係。遮縫只處理接頭呈現，不表示可以取消壓紋位置的協調；下料前應在同一排版圖看兩側對位。",
+    "explanation": "廠商對多片並列造型建議用分格線遮住紋片拼口，但整體線條仍應在兩邊有連續的視覺關係。遮縫只處理接頭呈現，不表示可以取消壓紋位置的協調；下料前應在同一排版圖看兩側對位。",
+    "optionExplanations": [
+      "隨機錯動與需連續的題設不同",
+      "漏掉跨接點的紋樣秩序",
+      "正確：兩種控制互補，不互相替代",
+      "表層色帶不會重建幾何接續"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spec Formliners：SpecVac 一次性襯模與紋理接續",
+        "url": "https://www.specformliners.com/all_blog_posts/getting-the-most-from-single-use-formliners/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5649",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5649,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：封堵查驗",
+    "question": "SpecVac 有凹槽的襯模到達樣板邊模，末端各空腔朝外敞開。施工查核表只看正面線條。還應做什麼？",
+    "options": [
+      "只把可見槽口從中間封一半",
+      "用相容配件封空腔端口",
+      "將分格線移遠，但保留空腔開口",
+      "保持末端開放，讓外流平均色紋"
+    ],
+    "answer": 1,
+    "solution": "原廠指出紋模到了面板端應閉合敞開的型腔，避免泌流水分由局部流失，形成接近端部的面色不一致。這是表面成形與邊模接口查核，和只看露出的主紋線是否筆直不同；還要保留指定的成品輪廓。",
+    "explanation": "原廠指出紋模到了面板端應閉合敞開的型腔，避免泌流水分由局部流失，形成接近端部的面色不一致。這是表面成形與邊模接口查核，和只看露出的主紋線是否筆直不同；還要保留指定的成品輪廓。",
+    "optionExplanations": [
+      "半封不能完成端部阻隔",
+      "正確：處理末端空腔及對應滲漏集中的位置",
+      "改線不會自行閉合空腔",
+      "流失不會自然形成均勻顏色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spec Formliners：SpecVac 一次性襯模與紋理接續",
+        "url": "https://www.specformliners.com/all_blog_posts/getting-the-most-from-single-use-formliners/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5650",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5650,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：樣件接觸",
+    "question": "SpecVac 硬質襯模在承托面的一個低點上方搭橋，手壓會下沉但一放開復彈。正面線條暫仍符合圖。應先如何處理？",
+    "options": [
+      "在浮起點開孔，好讓濕料自行填下面",
+      "改善承托面並讓整片坐實",
+      "以表面做局部砂磨去除相鄰花紋",
+      "只看線條目前直便放行"
+    ],
+    "answer": 1,
+    "solution": "原廠指出這種硬塑膠不像彈性襯模能順著基面變化，必須坐實，不能有跨凹或邊翹。浮跨的原位看來可能很平，但成形受力後可改變表面反映；應先處理下方接觸而非補救未發生的成品。",
+    "explanation": "原廠指出這種硬塑膠不像彈性襯模能順著基面變化，必須坐實，不能有跨凹或邊翹。浮跨的原位看來可能很平，但成形受力後可改變表面反映；應先處理下方接觸而非補救未發生的成品。",
+    "optionExplanations": [
+      "濕料進到下面不是指定做法",
+      "正確：正確對應受壓變形前的問題界面",
+      "磨花紋失去正確造型亦不處理空隙",
+      "目視線形不能驗證座底"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spec Formliners：SpecVac 一次性襯模與紋理接續",
+        "url": "https://www.specformliners.com/all_blog_posts/getting-the-most-from-single-use-formliners/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5651",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5651,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：供料規劃",
+    "question": "Fitzgerald 17911 聚氨酯版能在 8′、16′、24′ 設端模並保持對花控制點。某段 18′ 不可拼接，欲從對花點取最短足料毛長再另確定終止紋。應先選哪個對花長度檔？",
+    "options": [
+      "24′",
+      "8′",
+      "18′ 是既定對花點",
+      "16′"
+    ],
+    "answer": 0,
+    "solution": "要同時符合長於需求與原廠既定對花控制點，不是只隨便找接近十八呎的數。八和十六雖有標示卻不夠長，二十四可容納十八；十八本身沒有在那組原廠定位值中，端部截斷的圖形另需確認。",
+    "explanation": "要同時符合長於需求與原廠既定對花控制點，不是只隨便找接近十八呎的數。八和十六雖有標示卻不夠長，二十四可容納十八；十八本身沒有在那組原廠定位值中，端部截斷的圖形另需確認。",
+    "optionExplanations": [
+      "正確：唯一既定控制點未短於需求",
+      "更不足題定單段",
+      "十八是案需長度，不是規格對花點",
+      "是控制點但不足十八呎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：17911 紋樣深度與接續控制點",
+        "url": "https://formliners.com/17911-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5652",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5652,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：造型深度",
+    "question": "Fitzgerald 17911 裝飾試景設定造型最大深度不得小於 1.40″，只核同圖樣兩種廠用品。聚氨酯最大 1.50″、塑膠最大 1.375″。供樣哪一選擇可初判？",
+    "options": [
+      "僅塑膠符合深度條件",
+      "僅聚氨酯符合深度條件",
+      "兩款皆不達 1.40″",
+      "兩款皆達 1.40″，因同一圖樣"
+    ],
+    "answer": 1,
+    "solution": "同圖樣的材料版本可有不同可實現的紋理深度。案需要至少一點四英寸，聚氨酯的一點五在範圍內，塑膠的一點三七五差零點零二五。此項僅作造型初選，不表示料號相同就能換材，深度之外仍要查其它要求。",
+    "explanation": "同圖樣的材料版本可有不同可實現的紋理深度。案需要至少一點四英寸，聚氨酯的一點五在範圍內，塑膠的一點三七五差零點零二五。此項僅作造型初選，不表示料號相同就能換材，深度之外仍要查其它要求。",
+    "optionExplanations": [
+      "塑膠最高比要求低",
+      "正確：一點五大於一點四",
+      "聚氨酯已足夠",
+      "同圖樣兩種深度不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：17911 紋樣深度與接續控制點",
+        "url": "https://formliners.com/17911-2/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5653",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5653,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：局部停紋",
+    "question": "RECKLI 的對稱波形襯模需在一處固定留平，不希望切掉整張原片。施工圖已核用相配反型條遮斷紋理。原廠對對稱紋如何說？",
+    "options": [
+      "每次只剪掉母模波形最高點",
+      "只可換無紋的平條，不必吻合原模",
+      "斜著放不同圖樣的餘料可代反型",
+      "可用吻合的同紋襯模條當作反型件"
+    ],
+    "answer": 3,
+    "solution": "對稱的波形或肋形可用同紋襯模條配成符合的反型，靠對合形狀形成有計畫的停紋。任意無紋平條會跨在波峰上而漏掉低點，使用不吻合的紋理也可能留下多餘轉印。這是保留原模完整時的局部作法。",
+    "explanation": "對稱的波形或肋形可用同紋襯模條配成符合的反型，靠對合形狀形成有計畫的停紋。任意無紋平條會跨在波峰上而漏掉低點，使用不吻合的紋理也可能留下多餘轉印。這是保留原模完整時的局部作法。",
+    "optionExplanations": [
+      "切原模不符合保留母材要求",
+      "平條不一定能密合波谷",
+      "異紋餘料不會自動相扣",
+      "正確：使用廠商列明的對稱紋對應件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：接縫、基準、反型及修補特殊細節",
+        "url": "https://www.reckli.com/know-how/special-scenarios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5654",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5654,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：基準放樣",
+    "question": "同一種 RECKLI 樣板的平框有「高於紋」和「深於紋」兩張原廠剖面。工務看到平框標尺寸相同，就拿斜邊定位混用。怎麼避免誤讀？",
+    "options": [
+      "僅用整片外寬，不用曲面高度基準",
+      "以任一凸點為零後刪去原基準",
+      "直接比較兩張效果照的亮暗定數值",
+      "指定深點、淺點或中線"
+    ],
+    "answer": 3,
+    "solution": "原廠將紋理深點、淺點或中央等作為可能的不同基準。相同文字尺寸若引用不同基準部位，平框或倒角在完成面上落的位置就不同。畫法須在放樣及工場圖上明定來源與量法，而非看同一個數就拚接。",
+    "explanation": "原廠將紋理深點、淺點或中央等作為可能的不同基準。相同文字尺寸若引用不同基準部位，平框或倒角在完成面上落的位置就不同。畫法須在放樣及工場圖上明定來源與量法，而非看同一個數就拚接。",
+    "optionExplanations": [
+      "外寬沒有指出高程相對關係",
+      "任意凸點不能替代已選定的基準",
+      "燈光亮暗不能代替尺寸座標",
+      "正確：確保比較的是同一基準及其位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：接縫、基準、反型及修補特殊細節",
+        "url": "https://www.reckli.com/know-how/special-scenarios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5655",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5655,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：背面階差",
+    "question": "RECKLI 試模兩片接合紋樣相同但背面厚差造成面側台階，在未貼前發現。只以材面不換為優先，應採何查修概念？",
+    "options": [
+      "不看背面，以成品染色遮台階",
+      "背面厚差可保留，只把面向翻反",
+      "磨去可見正面凸紋直到沒有光影",
+      "先對齊紋面，再在背面查平厚差"
+    ],
+    "answer": 3,
+    "solution": "原廠說紋片製造難以保證背厚完全相同，可先把紋面相合的兩片並靠，再從背面研究厚處減量或薄處補整。這才能修正座底而不抹去應轉印的紋樣。沒有先確認厚度來源就動到可見面，會同時破壞設計效果。",
+    "explanation": "原廠說紋片製造難以保證背厚完全相同，可先把紋面相合的兩片並靠，再從背面研究厚處減量或薄處補整。這才能修正座底而不抹去應轉印的紋樣。沒有先確認厚度來源就動到可見面，會同時破壞設計效果。",
+    "optionExplanations": [
+      "染色不能消除台階幾何",
+      "翻反不可維持可見紋理",
+      "磨紋會損失原紋形",
+      "正確：處理真正背景厚差而保持紋面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：接縫、基準、反型及修補特殊細節",
+        "url": "https://www.reckli.com/know-how/special-scenarios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5656",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5656,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：修補放行",
+    "question": "RECKLI 花紋襯模裂處按核可方法修妥，工務認為肉眼看不到就等同未修新品。對後續展示試件怎樣放行？",
+    "options": [
+      "留記錄並以試件驗痕",
+      "同款油劑一上即可取消再查",
+      "整片外觀看平即抹除修補記錄",
+      "修補完成代表絕不會轉印修位"
+    ],
+    "answer": 0,
+    "solution": "廠商提醒修補接點無法完全等同於未受損模面，成品上仍可能顯露原受損或修補部位。應將修點與混凝土表面位置關聯，試景先做檢查，不能由模面初看不顯就承諾完成完全不見。",
+    "explanation": "廠商提醒修補接點無法完全等同於未受損模面，成品上仍可能顯露原受損或修補部位。應將修點與混凝土表面位置關聯，試景先做檢查，不能由模面初看不顯就承諾完成完全不見。",
+    "optionExplanations": [
+      "正確：留存位置並以實際成品查結果",
+      "附材不能免除成品檢驗",
+      "看起來平不保證印紋一致",
+      "原廠並未承諾無痕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：接縫、基準、反型及修補特殊細節",
+        "url": "https://www.reckli.com/know-how/special-scenarios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5657",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5657,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：循環安排",
+    "question": "同一 RECKLI 紋型確認 C、F、T 皆可供；原廠標稱分別 100、50、10 用。題設一片要完成 48 次印紋，不備第二片，額外要求留至少 5 次未用容量。哪個最小級別符合？",
+    "options": [
+      "T：10 次",
+      "F：50 次",
+      "C：100 次",
+      "F：因可另加第二片"
+    ],
+    "answer": 2,
+    "solution": "設計的最小額定容量為四十八加五等於五十三次。Ｔ只有十次，Ｆ有五十仍短三，只有Ｃ能在同一片下符合餘量。額定不是完工保證，實作仍須遵守該廠附材及使用條件，並保留每次操作檢查。",
+    "explanation": "設計的最小額定容量為四十八加五等於五十三次。Ｔ只有十次，Ｆ有五十仍短三，只有Ｃ能在同一片下符合餘量。額定不是完工保證，實作仍須遵守該廠附材及使用條件，並保留每次操作檢查。",
+    "optionExplanations": [
+      "能力低於需要的實務次數",
+      "只得兩次餘量",
+      "正確：有足夠標稱餘量且為合格最小者",
+      "題設不允許加第二片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5658",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5658,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：系列選料",
+    "question": "同一片連續展示牆的紋型能由 RECKLI C 與 F 系列製造，現場想用二種緊鄰且不做分界。產品屬性說明最直接提醒何事？",
+    "options": [
+      "在圖上改用相同料號即可排除色差",
+      "先比對兩種成品樣面",
+      "同花型表示兩系列的成品顏色必然相同",
+      "並列只可能影響產量、不影響成品面"
+    ],
+    "answer": 1,
+    "solution": "原廠指出各系列的表面性狀可能不一，在同一構件的連續面使用不同系列，顏色差異有機會被轉到混凝土外觀。此警示有別於是否能製出相同圖案，需依確定片材實際做成兩側樣件，再決定有無視覺上接受的界面。",
+    "explanation": "原廠指出各系列的表面性狀可能不一，在同一構件的連續面使用不同系列，顏色差異有機會被轉到混凝土外觀。此警示有別於是否能製出相同圖案，需依確定片材實際做成兩側樣件，再決定有無視覺上接受的界面。",
+    "optionExplanations": [
+      "圖面編號不改變實際放入的材質",
+      "正確：忠實保留跨系列並列的外觀風險",
+      "共用圖樣不等於成品色貌一致",
+      "說明已提醒成品表面風險"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5659",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5659,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：訂料級距",
+    "question": "RECKLI F 普通紋樣不是砌紋特例，寬固定，長度可每 10 cm 選至最大 3.40 m。案定訂料至少 3.16 m、不可超出 3.30 m，取最小合項。長度？",
+    "options": [
+      "3.20 m",
+      "3.16 m",
+      "3.10 m",
+      "3.30 m"
+    ],
+    "answer": 0,
+    "solution": "先把三點一六到三點三公尺當作允許範圍，再取零點一公尺級距中的值。三點二與三點三都落在範圍、也低於產品上限，要求取最小則是三點二。訂到合適標稱值仍應在收料後核實料的製造及運輸偏差。",
+    "explanation": "先把三點一六到三點三公尺當作允許範圍，再取零點一公尺級距中的值。三點二與三點三都落在範圍、也低於產品上限，要求取最小則是三點二。訂到合適標稱值仍應在收料後核實料的製造及運輸偏差。",
+    "optionExplanations": [
+      "正確：同時滿足級距及最小要求",
+      "沒有落在十公分步進",
+      "低於工地指定起點",
+      "可選但不是最短合格量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5660",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5660,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：混材接口",
+    "question": "Fitzgerald 同款造型在一側採帶板聚氨酯，在其緊鄰採硬塑膠。樣景只把兩片貼同一原背板就以為面等高。FAQ 提醒核何項？",
+    "options": [
+      "把聚氨酯背板拆掉後一律用未核剖面",
+      "只換兩側成品色名，不查斷面",
+      "同款名便比例全一，直接固定",
+      "檢兩種成形厚度差與近接的成品紋澤"
+    ],
+    "answer": 3,
+    "solution": "原廠指出硬塑膠和帶背板聚氨酯組合的厚度不同，且近接時成品複製的清晰可能有差異。兩種原材不應只憑同紋樣名稱便作實體等效，按基底及可見面高程核查，或考慮不要安排直接比鄰。",
+    "explanation": "原廠指出硬塑膠和帶背板聚氨酯組合的厚度不同，且近接時成品複製的清晰可能有差異。兩種原材不應只憑同紋樣名稱便作實體等效，按基底及可見面高程核查，或考慮不要安排直接比鄰。",
+    "optionExplanations": [
+      "拆件屬未核准構造變更",
+      "顏色改稱不能填補實際階差",
+      "不代表總厚同一",
+      "正確：檢查同料號下仍不同的幾何與外觀"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：混用聚氨酯／塑膠及曲面應用 FAQ",
+        "url": "https://formliners.com/faqs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5661",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5661,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：包裝尺寸",
+    "question": "RECKLI 柔性襯模展開後外周略大於原下單尺寸，圖案看起來未短少。施工員只量外接尺寸較大就決定整片退料。依原廠如何先核？",
+    "options": [
+      "查是否正常留大保護，再按定位紋及實際可修尺寸驗",
+      "應一律退料，任何超大都非原廠交貨",
+      "立刻將全部尺寸以運送箱外徑取代",
+      "把外邊餘量當成新增完整圖案重複"
+    ],
+    "answer": 0,
+    "solution": "廠商說襯片可能因裝載、運送伸縮，且常有外周略放大保護邊緣，供在場精確裁到設計。僅看到超尺寸不能斷定印紋區不符。應先查圖案實際位置、實際完整尺度及可修邊範圍，判定該批可否實作。",
+    "explanation": "廠商說襯片可能因裝載、運送伸縮，且常有外周略放大保護邊緣，供在場精確裁到設計。僅看到超尺寸不能斷定印紋區不符。應先查圖案實際位置、實際完整尺度及可修邊範圍，判定該批可否實作。",
+    "optionExplanations": [
+      "正確：區分外邊保護餘量與製品實際可用範圍",
+      "原廠有明列稍大的交貨情形",
+      "運輸箱與裝飾有效尺寸不同",
+      "餘料不預設新增完整花位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5662",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5662,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：配套背襯",
+    "question": "Spec Formliners 型配背板已有指定對應紋型。工務欲將同外框尺寸但內部凹格位置偏移的另一片代替。表面造型驗收應先怎麼判？",
+    "options": [
+      "核背面逐格對合",
+      "將背板轉到紋片前面即可補償",
+      "外框接上就可，內部輪廓不用吻合",
+      "兩片色澤相同就當同一套組"
+    ],
+    "answer": 0,
+    "solution": "原廠這套背板以與紋片相合的輪廓托住其紋型，並不是僅封住一個同大小外框。不同圖樣的背位置若偏，會留下局部無支承的圖案區，造成成品失真。題目只查配套件與表面效果，不等同任何模板承載審查。",
+    "explanation": "原廠這套背板以與紋片相合的輪廓托住其紋型，並不是僅封住一個同大小外框。不同圖樣的背位置若偏，會留下局部無支承的圖案區，造成成品失真。題目只查配套件與表面效果，不等同任何模板承載審查。",
+    "optionExplanations": [
+      "正確：核指定相合界面而非外尺寸",
+      "置於前面會蓋掉紋理接觸面",
+      "沒有確認真正接觸的位置",
+      "顏色不能確認相配的輪廓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spec Formliners：型配背板與塑膠裝飾襯模套組",
+        "url": "https://www.specformliners.com/patented-backer-panel/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5663",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5663,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：貼合界面",
+    "question": "RECKLI 柔性襯模鋪到作業板，帳上黏合才剛完成，另一班打算立即用腳踩著做面位標記。原廠說應如何排程？",
+    "options": [
+      "黏材硬化前避免踩踏，改由外緣標記",
+      "踩住會讓模更平均平整，應鼓勵",
+      "補配重集中在新貼正面就能同時施作",
+      "先在新貼層表面打磨，再核中心標線"
+    ],
+    "answer": 0,
+    "solution": "原廠提醒在黏著材還未硬化時不要踩踏剛貼在板上的紋片，以免變形。這個控制是對柔性裝飾襯模的製作驗收，是否有人行走和圖案能否維持兩件事有關，不因總定位線畫好便視為板面可行走。",
+    "explanation": "原廠提醒在黏著材還未硬化時不要踩踏剛貼在板上的紋片，以免變形。這個控制是對柔性裝飾襯模的製作驗收，是否有人行走和圖案能否維持兩件事有關，不因總定位線畫好便視為板面可行走。",
+    "optionExplanations": [
+      "正確：改序以避開原廠不允許踩踏階段",
+      "踩載正可能造成扭曲",
+      "局部配重可形成新的壓變形",
+      "打磨不是避免未硬化擾動的方法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：裝飾襯模原廠施工與表面查驗",
+        "url": "https://www.reckli.com/know-how/application/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5664",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5664,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：清潔保護",
+    "question": "RECKLI 可重用襯片本次拆下後留有少量白色殘屑，場內想用機械刷直接掃遍紋面。依其保養指引可如何修訂？",
+    "options": [
+      "留殘屑再覆同色漆以掩飾",
+      "先把紋面切薄再換下一次使用",
+      "用硬刷或磨盤清到所有紋峰平整",
+      "以布配指定保養材輕清"
+    ],
+    "answer": 3,
+    "solution": "原廠對脫模後的混凝土殘屑說明可用布與其適用材料清潔，並提醒機械清理可能損傷紋面。清潔的目的只移除污染，不是更改紋峰或提高光澤。選工具時須保留原紋面的完整，避免下一次把刮痕轉印到成品。",
+    "explanation": "原廠對脫模後的混凝土殘屑說明可用布與其適用材料清潔，並提醒機械清理可能損傷紋面。清潔的目的只移除污染，不是更改紋峰或提高光澤。選工具時須保留原紋面的完整，避免下一次把刮痕轉印到成品。",
+    "optionExplanations": [
+      "殘屑與油漆可能再轉印",
+      "切薄屬破壞性改造",
+      "磨平會改變原有紋理",
+      "正確：同時去除殘留並保護原紋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：裝飾襯模原廠施工與表面查驗",
+        "url": "https://www.reckli.com/know-how/application/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5665",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5665,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：倉儲保護",
+    "question": "RECKLI 這批柔性紋片為捲裝交付，另一批平板碼放。庫房擬把捲片抽掉原捲管，以尖細管重新懸存。手冊建議如何改？",
+    "options": [
+      "改直接曝曬以避免材料潮氣",
+      "捲裝維持指定芯管，存放乾燥避日照",
+      "堆到邊緣承重的一角，便於省地",
+      "所有捲片改用任意尖管，通風就足"
+    ],
+    "answer": 1,
+    "solution": "製造商要求襯模存放時避免紫外線、潮氣、霜凍和尖物，捲件僅用指定捲芯搬運或保存。不能以兩批次最後壓出的圖案相同就把交付型態的處置互換；使用過窄或尖端硬芯可能在紋面造成永久形變。",
+    "explanation": "製造商要求襯模存放時避免紫外線、潮氣、霜凍和尖物，捲件僅用指定捲芯搬運或保存。不能以兩批次最後壓出的圖案相同就把交付型態的處置互換；使用過窄或尖端硬芯可能在紋面造成永久形變。",
+    "optionExplanations": [
+      "乾燥並不表示需要曝曬",
+      "正確：符合捲片芯管及環境條件",
+      "局部承載未符合平整保護",
+      "任意尖管與防刮傷要求矛盾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5666",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5666,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：輔助板件",
+    "question": "RECKLI 同片圖紋要在不同榫模方案間轉用。製造商提到把紋片先固定到輔助木板以利取出，哪個安排符合該用途？",
+    "options": [
+      "將輔助板放在紋面外遮住印紋",
+      "把輔助板留在最終可見成品當飾紋",
+      "每次從輔助板硬撕紋片，板原處不動",
+      "連輔助板卸出，再核定位"
+    ],
+    "answer": 3,
+    "solution": "輔助板是被先固定於襯模背側的構件，可讓這組裝飾襯片和板一起離開工作臺或模體，以便往後重排或保護收存。這個做法不是每次將紋片從輔助板粗暴剝離，也不含把木板放在需要印紋的面上。",
+    "explanation": "輔助板是被先固定於襯模背側的構件，可讓這組裝飾襯片和板一起離開工作臺或模體，以便往後重排或保護收存。這個做法不是每次將紋片從輔助板粗暴剝離，也不含把木板放在需要印紋的面上。",
+    "optionExplanations": [
+      "遮住紋面使設計無法印出",
+      "不是完成面的一部分",
+      "拆散兩件違背這項安排",
+      "正確：保留輔助板與紋片一起取用的優點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：裝飾襯模原廠施工與表面查驗",
+        "url": "https://www.reckli.com/know-how/application/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5667",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5667,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：材料確認",
+    "question": "RECKLI 產品資料列襯片全部最小製作尺寸為 1 m²、方形或矩形。試樣要單張訂製，四選只看此門檻。哪個矩形合項？",
+    "options": [
+      "0.80×1.20 m",
+      "0.75×1.30 m",
+      "0.80×1.25 m",
+      "0.95×1.00 m"
+    ],
+    "answer": 2,
+    "solution": "最小訂製門檻是面積，不是規定每邊都至少一公尺。零點八乘一點二五剛好等於一平方公尺，其他乘積分別是零點九六、零點九五及零點九七五，仍不足。料型另有個別最大尺寸，本題只核最小面積。",
+    "explanation": "最小訂製門檻是面積，不是規定每邊都至少一公尺。零點八乘一點二五剛好等於一平方公尺，其他乘積分別是零點九六、零點九五及零點九七五，仍不足。料型另有個別最大尺寸，本題只核最小面積。",
+    "optionExplanations": [
+      "乘積只有零點九六",
+      "面積零點九七五",
+      "正確：恰達一平方公尺而不短少",
+      "面積零點九五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5668",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5668,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：製品厚型",
+    "question": "Fitzgerald GrayLastic 來料面上是彈性層，背面另有木質底層；接收人員寫「全件都是 0.75″ 實心聚氨酯」。依原廠應如何修正材料表？",
+    "options": [
+      "兩層都是木質材，只外面上灰色薄膜",
+      "聚氨酯與 0.75″ 合板分層",
+      "0.75″ 是紋理起伏全高，底層不算",
+      "木質層只是運送保護，施工必先撕掉"
+    ],
+    "answer": 1,
+    "solution": "GrayLastic 是實心聚氨酯紋面在工廠模接於四分之三英寸合板，該尺寸是背基，不是把整片厚度或所有紋起伏寫成同一數值。送審應保留不同層的用途，核對厚度與現有模面空間的相容。",
+    "explanation": "GrayLastic 是實心聚氨酯紋面在工廠模接於四分之三英寸合板，該尺寸是背基，不是把整片厚度或所有紋起伏寫成同一數值。送審應保留不同層的用途，核對厚度與現有模面空間的相容。",
+    "optionExplanations": [
+      "正面並非木質外覆薄膜",
+      "正確：兩種材料及背基寸標清分",
+      "所標是合板厚度不是起伏深",
+      "合板是工廠成形的背基部件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fitzgerald：GrayLastic 固態聚氨酯及背板系統",
+        "url": "https://formliners.com/graylastic/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5669",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5669,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：開口處理",
+    "question": "RECKLI 室內裝飾牆樣板預留一處方洞，紋片設計允許依標線開窗並另置輪廓嵌件。下單把它誤寫成「貼完後在成品用印色表示洞」。按技術說明怎麼區分？",
+    "options": [
+      "每次裝片任意移動洞位，外觀顏色會遮住",
+      "把紋深加大即可等同開洞",
+      "先把洞位當成形開口納進紋片與嵌件排圖",
+      "印色可以代替所需實體開口"
+    ],
+    "answer": 2,
+    "solution": "製造商的特殊開口資料說，門窗等成形開口可以在紋片準確裁出位置並放相應模具，因此這是實際幾何邊界，不是表面圖案的深色。需在排圖階段同時核洞位、周邊紋理終止和另置輪廓，不能只靠成品補畫。",
+    "explanation": "製造商的特殊開口資料說，門窗等成形開口可以在紋片準確裁出位置並放相應模具，因此這是實際幾何邊界，不是表面圖案的深色。需在排圖階段同時核洞位、周邊紋理終止和另置輪廓，不能只靠成品補畫。",
+    "optionExplanations": [
+      "任意移動違反核定輪廓",
+      "紋理深度不是整個洞口的尺寸",
+      "正確：明確保留物理洞口與預先排圖",
+      "印色沒有實際留出空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：接縫、基準、反型及修補特殊細節",
+        "url": "https://www.reckli.com/know-how/special-scenarios/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5670",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5670,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：脫模查驗",
+    "question": "RECKLI 裝飾樣品安排留模時間比原規劃長很多，工務認為多留只會使紋面更穩，未安排後續查驗。依製造商哪項說明應列入？",
+    "options": [
+      "留越久越保證易拆，沒有紋面風險",
+      "長時間接觸可能形成吸滯，依合規時點核拆模",
+      "先刮掉所有凸紋再等待，拆模會更乾淨",
+      "改把拆模當成與材料毫無關係的固定時刻"
+    ],
+    "answer": 1,
+    "solution": "原廠指出長時間使紋片與混凝土密接，可能增加真空吸附而阻礙分離，提高造型面受損機會。因此要在仍符合工程及材料的拆模時間窗內評估，而不是把每次延後都當成保護。此題不指定結構拆模時間。",
+    "explanation": "原廠指出長時間使紋片與混凝土密接，可能增加真空吸附而阻礙分離，提高造型面受損機會。因此要在仍符合工程及材料的拆模時間窗內評估，而不是把每次延後都當成保護。此題不指定結構拆模時間。",
+    "optionExplanations": [
+      "留置更久並不等於更易分離",
+      "正確：兼顧長接觸的缺陷機制和適用時間窗",
+      "主動刮掉原凸紋會破壞設計",
+      "實際材料與工程前提仍要核"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "RECKLI：系列、尺寸級距、運輸與耐久",
+        "url": "https://www.reckli.com/know-how/formliner-properties/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5671",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5671,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土裝飾紋理襯模：料件界線",
+    "question": "Spec Formliners 的單次塑膠已足夠做每塊都開不同洞的樣板，下一批改為完全相同的圖案、尺寸與開口。原廠哪個說法最適合作採購比較起點？",
+    "options": [
+      "應維持單次型，所有案件不能重用",
+      "需買多用型但每次切不同料形都不影響使用",
+      "按重複及留料需求比較多用型",
+      "只要同一宣稱花名，重用一定省費且不需檢驗"
+    ],
+    "answer": 2,
+    "solution": "廠商指出很多獨特變更形狀的構件較適合單次型，但幾何、留空和裝飾形狀實質重複的生產，可比較多用襯片以較少換片。應與實際能保留的版型及現場損耗一起評估，不是每一批按同一名稱就能重用。",
+    "explanation": "廠商指出很多獨特變更形狀的構件較適合單次型，但幾何、留空和裝飾形狀實質重複的生產，可比較多用襯片以較少換片。應與實際能保留的版型及現場損耗一起評估，不是每一批按同一名稱就能重用。",
+    "optionExplanations": [
+      "廠商提供多次使用系列",
+      "反覆拆裁可能失去可重用區",
+      "正確：將可重複使用與圖案和開口一致性相連",
+      "名稱相同沒有計入重用條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Spec Formliners：SpecVac 一次性襯模與紋理接續",
+        "url": "https://www.specformliners.com/all_blog_posts/getting-the-most-from-single-use-formliners/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4276",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4276,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜受試姿勢",
+    "question": "Fanger 等人的 1985 年實驗讓受試者坐姿受測。有人要將結果直接宣稱為劇場演出者在高活動量時的耐受限度。關鍵問題為何？",
+    "options": [
+      "劇場可以省略所有舒適評估",
+      "坐姿研究等於驗證所有代謝率",
+      "只有未記錄座位型號才有缺陷",
+      "活動與姿勢超出受試條件"
+    ],
+    "answer": 3,
+    "solution": "原研究對特定衣著和坐姿的受試者量出局部輻射反應，這是一組可對照的受測條件，而不是所有活動型態的直接證據。演出者的活動強度、暴露姿勢和衣著可能不同，引用時應將這些差異列為外推限制。",
+    "explanation": "原研究對特定衣著和坐姿的受試者量出局部輻射反應，這是一組可對照的受測條件，而不是所有活動型態的直接證據。演出者的活動強度、暴露姿勢和衣著可能不同，引用時應將這些差異列為外推限制。",
+    "optionExplanations": [
+      "超出研究範圍不等於不必評估。",
+      "坐姿未涵蓋其他活動與代謝條件。",
+      "座椅型號不是此題最主要的差別。",
+      "正確：研究條件不能無限制移用。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4277",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4277,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜試驗控制",
+    "question": "1985 年局部不對稱試驗允許依受試者需求調整空氣溫度。這項安排主要用來分離什麼？",
+    "options": [
+      "在全身維持近中性時評估局部反應",
+      "取消所有熱源表面造成的輻射",
+      "把室內平均空氣溫度定為每人同值",
+      "讓不同方向的長波輻射自動相等"
+    ],
+    "answer": 0,
+    "solution": "試驗希望受試者整體沒有明顯偏冷或偏熱，但仍可感受來源方向不同造成的局部不適。調整空氣溫度有助維持整體熱中性；它不會抹去所施加的表面輻射差異，因此局部問卷仍具意義。",
+    "explanation": "試驗希望受試者整體沒有明顯偏冷或偏熱，但仍可感受來源方向不同造成的局部不適。調整空氣溫度有助維持整體熱中性；它不會抹去所施加的表面輻射差異，因此局部問卷仍具意義。",
+    "optionExplanations": [
+      "正確：控制整體熱感並未消除局部刺激。",
+      "調氣溫不會讓所有表面不再輻射。",
+      "依人調整不等於每人固定同一氣溫。",
+      "輻射方向是實驗故意維持的差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4278",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4278,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜調查兩種問題",
+    "question": "實驗問卷把「哪個部位感到偏冷偏暖」和「該感覺是否不舒服」分開詢問。研究資料為何要保留兩欄？",
+    "options": [
+      "偏冷與不舒服本來是同一答案",
+      "有局部熱感不必然等於不適",
+      "偏暖即代表人體核心溫度上升",
+      "把局部位置改為匿名資料即可合併"
+    ],
+    "answer": 1,
+    "solution": "受試者可能清楚感到一側較暖或較涼，但在程度不大時仍未判斷為不舒服。問卷分開記錄感覺及評價，才可分別得到感知方向與不滿意比例。若直接合併，研究中的不適門檻會被局部感覺的存在所取代。",
+    "explanation": "受試者可能清楚感到一側較暖或較涼，但在程度不大時仍未判斷為不舒服。問卷分開記錄感覺及評價，才可分別得到感知方向與不滿意比例。若直接合併，研究中的不適門檻會被局部感覺的存在所取代。",
+    "optionExplanations": [
+      "確有偏冷不等於受試者不滿意。",
+      "正確：辨別感覺及是否排斥兩個問題。",
+      "局部主觀熱感不足以確定核心溫度。",
+      "是否匿名不改變兩欄物理意義。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4279",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4279,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜牆面方向反應",
+    "question": "依 Fanger 等人的 1985 年實驗結論，只比較冷牆與暖牆造成的輻射不對稱，何者正確？",
+    "options": [
+      "冷暖牆的反應一律相同",
+      "暖牆引起的不適較少",
+      "研究只比較天花板方向",
+      "冷牆引起的不適較少"
+    ],
+    "answer": 1,
+    "solution": "該實驗分別建立冷牆、暖牆和冷天花的受試反應曲線，不能只按不對稱幅度而忽略哪一側偏暖或偏冷。就研究報告的牆面比較，暖牆引起的不適較少；這是受測條件下的結果而不是任何場地的通則。",
+    "explanation": "該實驗分別建立冷牆、暖牆和冷天花的受試反應曲線，不能只按不對稱幅度而忽略哪一側偏暖或偏冷。就研究報告的牆面比較，暖牆引起的不適較少；這是受測條件下的結果而不是任何場地的通則。",
+    "optionExplanations": [
+      "資料指出牆面冷暖反應有別。",
+      "正確：符合原實驗的牆面配對結論。",
+      "研究也包括兩種牆面條件。",
+      "冷暖牆的方向比較顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4280",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4280,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜垂直方向反應",
+    "question": "把原研究的結論和其引用的先前暖天花實驗合併看，哪項相對關係符合文獻？",
+    "options": [
+      "只要暴露時間一樣就沒有方向效應",
+      "暖天花的容許幅度必較冷天花大",
+      "同類比較下冷天花較少引起不適",
+      "冷暖天花可以始終沿用同一曲線"
+    ],
+    "answer": 2,
+    "solution": "報告指出冷天花不對稱比暖天花引起較少不適，且暖天花結果來自先前研究，不是這組受測者另外做完同一份試驗。引用時應交代來源不同，不能把兩種方向的曲線合併，也不能宣稱換方向後反應保持不變。",
+    "explanation": "報告指出冷天花不對稱比暖天花引起較少不適，且暖天花結果來自先前研究，不是這組受測者另外做完同一份試驗。引用時應交代來源不同，不能把兩種方向的曲線合併，也不能宣稱換方向後反應保持不變。",
+    "optionExplanations": [
+      "相同暴露時間不足以去除方向差異。",
+      "暖天花更容易有不適，排序顛倒。",
+      "正確：比較方向符合原研究對前人成果的說明。",
+      "兩種方向的局部反應不同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4281",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4281,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜原始資料範圍",
+    "question": "報告準備引用 1985 年實驗直接建立的三條不適關係曲線。哪一類是作者引用先前研究，而非列於該次三種暴露中的？",
+    "options": [
+      "暖天花",
+      "冷天花",
+      "冷牆",
+      "暖牆"
+    ],
+    "answer": 0,
+    "solution": "該篇報告這次用冷牆、暖牆及冷天花作暴露並整理曲線；暖天花的對照值則出自該報告提到的既有研究。兩者可以並列討論，但資料來源不同，要避免把引用的暖天花值說成此次實驗直接量測。",
+    "explanation": "該篇報告這次用冷牆、暖牆及冷天花作暴露並整理曲線；暖天花的對照值則出自該報告提到的既有研究。兩者可以並列討論，但資料來源不同，要避免把引用的暖天花值說成此次實驗直接量測。",
+    "optionExplanations": [
+      "正確：這個方向的比較採用先前研究。",
+      "冷天花屬此次實驗。",
+      "冷牆屬此次實驗。",
+      "暖牆屬此次實驗。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4282",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4282,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜條件對齊",
+    "question": "兩間相同大小的實驗室，一間的座位受到暖天花，另一間受到暖牆，方向不對稱幅值相同。要使用已出版的不適曲線，應如何選？",
+    "options": [
+      "各用與暖側方向相符的曲線",
+      "先平均兩種方向才可套用",
+      "一律用暖牆曲線作兩處估算",
+      "以空間面積大小決定採哪條線"
+    ],
+    "answer": 0,
+    "solution": "幅度相同只說明相對方向輻射差的大小一致，並不消除暖側位於上方或側面的差別。依原研究及標準中的分向資料，分析時應用對應不適類型的曲線，並保留天花與牆面的分別。",
+    "explanation": "幅度相同只說明相對方向輻射差的大小一致，並不消除暖側位於上方或側面的差別。依原研究及標準中的分向資料，分析時應用對應不適類型的曲線，並保留天花與牆面的分別。",
+    "optionExplanations": [
+      "正確：依輻射暖側的方向選資料。",
+      "平均會去掉文章要區別的方向效應。",
+      "暖牆不能代表暖天花。",
+      "房間尺寸不是此分類的依據。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4283",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4283,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜衣著控制",
+    "question": "重做坐姿局部輻射實驗時，一組穿厚外套，另一組為原報告的 0.6 clo；熱源設定相同。若目的為比較兩組房間布置，怎麼處理？",
+    "options": [
+      "僅記厚外套色澤與品牌",
+      "採相同衣著條件，或將衣著分組報告",
+      "只要熱源相同即可忽略受試者衣著",
+      "用兩組衣著的名目平均作每人的值"
+    ],
+    "answer": 1,
+    "solution": "衣著的隔熱會影響人體和周圍環境的熱交換，尤其改變上身是否受局部暴露。要把差異歸因於房間布置，應控制衣著一致；若研究故意保留衣著差異，則需讓它成為明示的分組條件，而不是把不同衣著視為同一組。",
+    "explanation": "衣著的隔熱會影響人體和周圍環境的熱交換，尤其改變上身是否受局部暴露。要把差異歸因於房間布置，應控制衣著一致；若研究故意保留衣著差異，則需讓它成為明示的分組條件，而不是把不同衣著視為同一組。",
+    "optionExplanations": [
+      "色澤品牌不足以表示隔熱量。",
+      "正確：避免把衣著差異與布置效應混合。",
+      "熱源相同不會使人體條件相同。",
+      "平均值抹去個別衣著的差異。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4284",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4284,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜版本限定的暖頂判讀",
+    "question": "僅按 ASHRAE 55-2010 Addendum f 表中的暖天花不對稱條件「小於 5°C」，某測值恰為 5.0°C，不考慮量測不確定性。此單項通過嗎？",
+    "options": [
+      "通過，名目數字相等即符合",
+      "通過，暖天花應換查冷牆條件",
+      "無法判定，攝氏溫差必須先加 273.15",
+      "不通過，等於不滿足嚴格小於"
+    ],
+    "answer": 3,
+    "solution": "題目刻意限定舊版附錄的一欄，且排除量測不確定性，因此判斷完全取決於表中小於符號。五點零不小於五，所以未通過這一欄。這不是對當前標準版本的聲明，也沒有評估其他整體舒適條件。",
+    "explanation": "題目刻意限定舊版附錄的一欄，且排除量測不確定性，因此判斷完全取決於表中小於符號。五點零不小於五，所以未通過這一欄。這不是對當前標準版本的聲明，也沒有評估其他整體舒適條件。",
+    "optionExplanations": [
+      "將小於誤解成小於或等於。",
+      "改用冷牆會套錯方向。",
+      "溫差用開爾文或攝氏的數值相同。",
+      "正確：在嚴格小於的界線上不合。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4285",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4285,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜版本限定的配對門檻",
+    "question": "依同一 ASHRAE 55-2010 附錄表，只比較 12°C 的不對稱值。甲為冷天花（小於 14°C），乙為冷牆（小於 10°C）。何者通過該單項？",
+    "options": [
+      "甲乙皆通過",
+      "兩者皆未通過",
+      "僅甲",
+      "僅乙"
+    ],
+    "answer": 2,
+    "solution": "使用表中的局部分類，而不是只看兩處的數值一樣。十二度小於甲的十四度，故甲通過；十二度大於乙的十度，所以乙不通過。這僅以題設的舊版單項作數值練習，不能推定兩處的整體舒適情況。",
+    "explanation": "使用表中的局部分類，而不是只看兩處的數值一樣。十二度小於甲的十四度，故甲通過；十二度大於乙的十度，所以乙不通過。這僅以題設的舊版單項作數值練習，不能推定兩處的整體舒適情況。",
+    "optionExplanations": [
+      "乙超過自己的門檻。",
+      "甲的數值仍低於其界線。",
+      "正確：比較兩欄後只有甲成立。",
+      "兩者判斷結果恰好相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4286",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4286,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜實驗比例換算",
+    "question": "教學取與原研究概念相同的假想樣本：40 人皆回答，6 人覺得該方向的輻射不舒服。該組觀測不滿意比例是多少？",
+    "options": [
+      "40%",
+      "15%",
+      "6%",
+      "85%"
+    ],
+    "answer": 1,
+    "solution": "不滿意比例的分子是這個組別回答不舒服的六人，分母是該組四十位有效受試者。六除以四十等於零點一五，換成百分比是百分之十五。這個假想比例只描述該組，不能當成原始論文或整棟建築的統計。",
+    "explanation": "不滿意比例的分子是這個組別回答不舒服的六人，分母是該組四十位有效受試者。六除以四十等於零點一五，換成百分比是百分之十五。這個假想比例只描述該組，不能當成原始論文或整棟建築的統計。",
+    "optionExplanations": [
+      "把樣本總數當作結果。",
+      "正確：不滿意人數除以有效樣本數。",
+      "把人數直接當成百分比。",
+      "這是其餘受試者占的比例。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4287",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4287,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜有效答覆分母",
+    "question": "某方向一組登記 50 人，8 人未填局部不適題，另外 7 人答不舒服。若只報有效答覆的比例且另列缺答，應是多少？",
+    "options": [
+      "約 16.7%",
+      "30.0%",
+      "14.0%",
+      "84.0%"
+    ],
+    "answer": 0,
+    "solution": "可用答覆是五十減八，等於四十二；在這四十二筆中，七人表示不舒服，所以七除四十二約為百分之十六點七。未答者應另外列出而不能當作舒適，否則會由錯誤的分母拉低不適率。",
+    "explanation": "可用答覆是五十減八，等於四十二；在這四十二筆中，七人表示不舒服，所以七除四十二約為百分之十六點七。未答者應另外列出而不能當作舒適，否則會由錯誤的分母拉低不適率。",
+    "optionExplanations": [
+      "正確：使用四十二份有效答覆。",
+      "未答者不能算入不舒服的人數。",
+      "把缺答者也當成有效分母。",
+      "這不是有效答覆中的不適份額。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4288",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4288,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜歷史研究與標準",
+    "question": "原論文回顧的暖天花不適門檻資料與設計表列值不完全相同。若報告須分列「研究觀察」與「設計參考」，應怎麼做？",
+    "options": [
+      "只保留較有利的數值並稱最新版",
+      "把兩份數值平均後自訂正式標準",
+      "分次引用並明記試驗及標準版本",
+      "兩份皆稱為台灣法定最低要求"
+    ],
+    "answer": 2,
+    "solution": "原研究的數值來自特定受試條件與採用的不適比例，標準表有指定的編製版本和適用範圍。兩者可以比較，但需分列其來源、條件和目的，不宜自行合成門檻，更不能把國外研究和舊版標準自動視為國內法規。",
+    "explanation": "原研究的數值來自特定受試條件與採用的不適比例，標準表有指定的編製版本和適用範圍。兩者可以比較，但需分列其來源、條件和目的，不宜自行合成門檻，更不能把國外研究和舊版標準自動視為國內法規。",
+    "optionExplanations": [
+      "是否較有利不決定更新日期。",
+      "平均不具標準制定效力。",
+      "正確：可分辨經驗證據和文獻設計參考。",
+      "題設來源不是台灣法規。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4289",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4289,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜量測座標",
+    "question": "工位的四向平面輻射資料都有記錄，但表中一組把天花與地板標成東、西。欲應用垂直方向資料，優先核對什麼？",
+    "options": [
+      "將四筆平均作方向校正",
+      "直接把最大與最小讀值當成天花和地板",
+      "依感測器面法線與現場標記重建配對",
+      "把標錯的兩筆視為對側相同"
+    ],
+    "answer": 2,
+    "solution": "方向類型不是由讀值大小編碼，而是由感測器朝向及測點位置決定。要知道差異發生在上、下或水平兩側，必須回查原始座標和感測器感應面的朝向。平均數或極端值可作摘要，卻無法補回欄位丟掉的方向資料。",
+    "explanation": "方向類型不是由讀值大小編碼，而是由感測器朝向及測點位置決定。要知道差異發生在上、下或水平兩側，必須回查原始座標和感測器感應面的朝向。平均數或極端值可作摘要，卻無法補回欄位丟掉的方向資料。",
+    "optionExplanations": [
+      "平均會消除所需的對向資訊。",
+      "大小排序不能找回物理朝向。",
+      "正確：方向來源能重建正確的相對面。",
+      "標記有疑問不代表兩筆本就相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4290",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4290,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜四分之一轉位",
+    "question": "同一點的一對輻射感測面先朝東西，後把感測器在水平面轉 90 度。若想考察暖牆方向，這兩次讀值怎麼存？",
+    "options": [
+      "取兩組的絕對值作同一對重複",
+      "把第二組當成天花與地板方向",
+      "兩次都註為東西，只保留較大值",
+      "分列東西與南北，並保留暖牆方位"
+    ],
+    "answer": 3,
+    "solution": "水平旋轉四分之一圈，量測法線仍是水平的，但取樣已換到另一對相反方位。若房間的暖牆主要在其中一個方向，兩組資料代表不同對向，而不是同對重複觀測。報表應直接標示兩條軸及物件方位。",
+    "explanation": "水平旋轉四分之一圈，量測法線仍是水平的，但取樣已換到另一對相反方位。若房間的暖牆主要在其中一個方向，兩組資料代表不同對向，而不是同對重複觀測。報表應直接標示兩條軸及物件方位。",
+    "optionExplanations": [
+      "兩次觀測軸不同，不能直接合併。",
+      "水平轉向不會令法線改成垂直。",
+      "旋轉後不再量相同東西軸。",
+      "正確：以實際方位注記，能對到暖牆。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4291",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4291,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜下側暖面分類",
+    "question": "某坐姿區的實驗顯示向下面讀值較高，向上面較低。顧問只看差的絕對值，準備直接套「暖天花」資料。判讀應如何修正？",
+    "options": [
+      "最高讀數應一律改記為天花讀數",
+      "核對暖側在下，不可直接當暖天花",
+      "上下兩側溫差取絕對值就可通用",
+      "差值說明空氣從地面到天花升高"
+    ],
+    "answer": 1,
+    "solution": "不對稱幅度可以用正數表示，但分類不能丟失方向。向下側較暖與暖天花使向上側較暖是不同的場。需要保留測面方向，再找與實際場景相符的資料；不能直接因為數字幅度相同，就認定身體不適反應也一致。",
+    "explanation": "不對稱幅度可以用正數表示，但分類不能丟失方向。向下側較暖與暖天花使向上側較暖是不同的場。需要保留測面方向，再找與實際場景相符的資料；不能直接因為數字幅度相同，就認定身體不適反應也一致。",
+    "optionExplanations": [
+      "最高值不能指派給錯誤量測面。",
+      "正確：暖側方向與暖天花類型不相符。",
+      "取絕對值會丟掉方向不可互用。",
+      "平面輻射讀值不是氣溫剖面。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4292",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4292,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜原試驗適用範圍",
+    "question": "設計說明以暖牆和冷天花兩組各自的不適率，直接相加用於會同時出現兩者的室內。是否有足夠證據？",
+    "options": [
+      "可，只要牆面和天花的面積一樣",
+      "不足，但可以直接把兩率乘起來當不適",
+      "可，受試比例相加永遠代表聯合不適",
+      "不足，單項暴露結果不能直接相加"
+    ],
+    "answer": 3,
+    "solution": "原來單項暴露曲線各自記錄受試者反應，沒有說明同一人在兩項同時暴露時會如何回答。若將比例相加，可能把同樣的人算兩次，也可能忽略兩刺激互動。合併場景要有相應證據或明確揭露模型假設。",
+    "explanation": "原來單項暴露曲線各自記錄受試者反應，沒有說明同一人在兩項同時暴露時會如何回答。若將比例相加，可能把同樣的人算兩次，也可能忽略兩刺激互動。合併場景要有相應證據或明確揭露模型假設。",
+    "optionExplanations": [
+      "面積相等不能建立統計獨立性。",
+      "相乘同樣缺乏必要的關係假設。",
+      "不能假設兩組不滿意者完全不重疊。",
+      "正確：未提供同時暴露的反應資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4293",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4293,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜控制後的變量",
+    "question": "某次實驗面板溫度不動，只用送風把室內空氣溫度調到受試者選定值。能否宣稱不對稱輻射值依同樣的溫差變動？",
+    "options": [
+      "能，空氣溫度變化等於輻射差變化",
+      "不能，但可把面板設定直接當對向差",
+      "不能，須另量空間的對向輻射溫度",
+      "能，但只將空氣溫度差乘二"
+    ],
+    "answer": 2,
+    "solution": "氣溫設定改變的是人體與空氣接觸的熱環境，不等於空間兩側的平面輻射溫度一定出現同樣差值。要知道受試位置的不對稱量，仍要觀察對向輻射條件。面板的單一溫度也不足以描述另一側空間的場。",
+    "explanation": "氣溫設定改變的是人體與空氣接觸的熱環境，不等於空間兩側的平面輻射溫度一定出現同樣差值。要知道受試位置的不對稱量，仍要觀察對向輻射條件。面板的單一溫度也不足以描述另一側空間的場。",
+    "optionExplanations": [
+      "將對流環境與輻射方向差混為一談。",
+      "單一面板溫度不是兩方向測量。",
+      "正確：實測目標應是不同方向的輻射條件。",
+      "任意乘二不會補回輻射場資訊。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4294",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4294,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜資料邊界的結論",
+    "question": "檢核表已完成暖牆不對稱項目，尚未量其他方向，也未收集垂直空氣溫差和地表溫度。報告可宣稱什麼？",
+    "options": [
+      "缺其他資料所以暖牆數據應丟棄",
+      "暖牆通過即可不再看地面",
+      "所有局部舒適項目已驗證",
+      "只報暖牆單項結果，其他項待驗"
+    ],
+    "answer": 3,
+    "solution": "舊版附錄把不對稱輻射、垂直空氣溫差與不同地表條件分開討論，各量測結果支持的判斷範圍有別。一項已有資料即可如實報告，但其結果不能自動填到其他未測欄位，也不需要為此丟掉已完成的量測。",
+    "explanation": "舊版附錄把不對稱輻射、垂直空氣溫差與不同地表條件分開討論，各量測結果支持的判斷範圍有別。一項已有資料即可如實報告，但其結果不能自動填到其他未測欄位，也不需要為此丟掉已完成的量測。",
+    "optionExplanations": [
+      "統整時保留可用的已測資料。",
+      "暖牆結果不排除地面造成不適。",
+      "其他局部狀態並未實測。",
+      "正確：有資料的欄位和待測欄位要分開。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE Standard 55-2010 Addendum f，歷史版 §5.2.4.1",
+        "url": "https://www.ashrae.org/File%20Library/Technical%20Resources/Standards%20and%20Guidelines/Standards%20Addenda/55_2010_f_Published.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4295",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4295,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "局部輻射舒適｜相對量與百分點",
+    "question": "假想驗證場景中，參考策略的不適率為 20%，調整後為 10%。報告要同時表示百分點差與相對下降幅度。哪組正確？",
+    "options": [
+      "下降 10 個百分點、相對減少 50%",
+      "下降 10 個百分點、相對減少 10%",
+      "下降 50 個百分點、相對減少 10%",
+      "下降 20 個百分點、相對減少 50%"
+    ],
+    "answer": 0,
+    "solution": "先直接相減，百分之二十扣百分之十得到十個百分點。若問相對於參考策略的下降比例，則用這十個百分點除以原來的二十個百分點，因此是百分之五十。用「百分點」和「相對減少」標明分母，可避免兩種表達混為一談。",
+    "explanation": "先直接相減，百分之二十扣百分之十得到十個百分點。若問相對於參考策略的下降比例，則用這十個百分點除以原來的二十個百分點，因此是百分之五十。用「百分點」和「相對減少」標明分母，可避免兩種表達混為一談。",
+    "optionExplanations": [
+      "正確：兩種統計表達按各自的定義計算。",
+      "相對下降仍須除以參考值。",
+      "調換了絕對差與相對差。",
+      "絕對差不是參考策略的原比率。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Fanger 等（1985），Comfort limits for asymmetric thermal radiation",
+        "url": "https://doi.org/10.1016/0378-7788(85)90006-4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5562",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5562,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "臺中交通局管理的轉運中心候車空間能否原則上納入招呼站設施認養？",
+    "options": [
+      "能，交通局轄管的轉運中心屬列舉類型",
+      "不能，轉運中心只能現金捐贈不能認養",
+      "不能，只列路旁獨立候車亭",
+      "能，且任何私人長途站都當然納入"
+    ],
+    "answer": 0,
+    "solution": "這裡的招呼站設施是行政範圍而不是狹義的路邊候車亭。要點把局管的候車亭、公車專用道站體與轉運中心等都列入，但是否通過仍須個案審核，不能僅依私人場所提供候車機能就納入。",
+    "explanation": "這裡的招呼站設施是行政範圍而不是狹義的路邊候車亭。要點把局管的候車亭、公車專用道站體與轉運中心等都列入，但是否通過仍須個案審核，不能僅依私人場所提供候車機能就納入。",
+    "optionExplanations": [
+      "正確：交通局轄管是前提且轉運中心明列",
+      "要點未將轉運中心排除認養",
+      "漏掉另兩類公共設施",
+      "私人長途站並不當然由交通局轄管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5563",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5563,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "原認養即將期滿，團體希望續作。依要點何種時點及期間說法正確？",
+    "options": [
+      "認養期間一年至五年，期滿前三個月得申請續認養",
+      "期間無上限，只須在期滿時通知團體內部",
+      "一律五年，期滿後六個月仍可自動續認養",
+      "認養最長一年且不得申請繼續"
+    ],
+    "answer": 0,
+    "solution": "原始認養的年限有一年至五年的範圍，想延續應在期滿前三個月申請。期滿前三個月是申請時段，不表示可自動取得續期，也不能以認養人內部延長計畫或再排值班替代。",
+    "explanation": "原始認養的年限有一年至五年的範圍，想延續應在期滿前三個月申請。期滿前三個月是申請時段，不表示可自動取得續期，也不能以認養人內部延長計畫或再排值班替代。",
+    "optionExplanations": [
+      "正確：同時符合原期及申請時段",
+      "有期限且須向機關申請",
+      "不以五年固定並無自動續期",
+      "最長不是一年且有續認養途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5564",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5564,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "申請者已送計畫，尚等機關審核，卻想立刻以認養人名義接管。程序上何者正確？",
+    "options": [
+      "一交計畫就可正式接管",
+      "由區公所備查即可跳過交通局",
+      "先接管後以新聞稿代替契約",
+      "須待交通局審核通過並簽書面契約"
+    ],
+    "answer": 3,
+    "solution": "申請階段應填具申請書並提出認養計畫，送交通局審核；通過之後才簽訂書面契約。提出構想和實際成立認養的程序節點不同，單方公開資訊、掛收文號或其他機關備查均非替代程序。",
+    "explanation": "申請階段應填具申請書並提出認養計畫，送交通局審核；通過之後才簽訂書面契約。提出構想和實際成立認養的程序節點不同，單方公開資訊、掛收文號或其他機關備查均非替代程序。",
+    "optionExplanations": [
+      "送出只是申請行為",
+      "交通局具有本要點審核權",
+      "新聞稿不能規範雙方權利義務",
+      "正確：保留審核與簽約兩個節點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5565",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5565,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "交通局對同案兩座候車亭及一座公車專用道站體要求按原額收保證金，沒有酌減。合計多少？",
+    "options": [
+      "二十八萬元",
+      "三十四萬元",
+      "二十二萬元",
+      "四十二萬元"
+    ],
+    "answer": 0,
+    "solution": "此處要按照設施類型和件數計算，候車亭每座六萬元，專用道站體每座十六萬元。兩座候車亭為十二萬元，加一座專用道站體十六萬元，合計二十八萬元；題設已排除是否酌減及是否要求繳交的裁量。",
+    "explanation": "此處要按照設施類型和件數計算，候車亭每座六萬元，專用道站體每座十六萬元。兩座候車亭為十二萬元，加一座專用道站體十六萬元，合計二十八萬元；題設已排除是否酌減及是否要求繳交的裁量。",
+    "optionExplanations": [
+      "正確：六乘二再加十六等於二十八",
+      "多計一座候車亭",
+      "漏計一座候車亭",
+      "不是依件數套用每類所定金額"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5566",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5566,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養人發現候車亭已毀損。僅就要點要求的程序，何處理正確？",
+    "options": [
+      "只在結案報告記錄，等認養期滿一起處理",
+      "立即設相關安全警示再通報，並在指定期限內負擔修復",
+      "只在社群公告即可，無須通報主管機關",
+      "先清除現場紀錄，再請交通局無條件負擔損失"
+    ],
+    "answer": 1,
+    "solution": "毀損應先就現況立即作安全警示，再正式通知交通局，並於指定期限修復、負擔相關費用。逾期未修復，交通局得代修並請求費用；不是只補一次活動紀錄或由市府無條件吸收。",
+    "explanation": "毀損應先就現況立即作安全警示，再正式通知交通局，並於指定期限修復、負擔相關費用。逾期未修復，交通局得代修並請求費用；不是只補一次活動紀錄或由市府無條件吸收。",
+    "optionExplanations": [
+      "結案紀錄不足以應對即時損壞",
+      "正確：兼顧即時警示、通報和修復",
+      "一般公告不能代替通報",
+      "條文費用亦由認養人負擔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5567",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5567,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養人發現標的被占用，要點規定如何通報？",
+    "options": [
+      "只向附近商店私下口頭反映",
+      "只貼公告於候車亭就算完成",
+      "立即電話通知，再書面通報交通局",
+      "先在年底清潔報表略記即可"
+    ],
+    "answer": 2,
+    "solution": "規則把占用通報分成即時通知與可保存的書面紀錄，認養人應先以電話通知並再以書面通報交通局。對個案的書面追蹤可以由通知機關後續處理，不應與毀損時的自行修復程序混淆。",
+    "explanation": "規則把占用通報分成即時通知與可保存的書面紀錄，認養人應先以電話通知並再以書面通報交通局。對個案的書面追蹤可以由通知機關後續處理，不應與毀損時的自行修復程序混淆。",
+    "optionExplanations": [
+      "附近商店不是主管機關收件對象",
+      "現場告示不是交通局書面通報",
+      "正確：符合電話後書面的通報順序",
+      "缺乏即時回報"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5568",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5568,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養團體想在候車亭設藝術裝置，設計不涉及結構改變。何者符合設置及費用規則？",
+    "options": [
+      "未改結構即一律任意設置，不須同意",
+      "只要藝術裝置非營利，全部行政程序自動免除",
+      "由交通局付款後才可送申請",
+      "提出計畫經交通局同意後設置，費用由認養者負擔"
+    ],
+    "answer": 3,
+    "solution": "要點把美化、廣告及裝置藝術列為可提案事項，但須先由交通局審核同意才施作，相關費用由認養者負擔。是否牽涉結構是另有文件要求的判斷，不影響這些設置原先應走的核准程序。",
+    "explanation": "要點把美化、廣告及裝置藝術列為可提案事項，但須先由交通局審核同意才施作，相關費用由認養者負擔。是否牽涉結構是另有文件要求的判斷，不影響這些設置原先應走的核准程序。",
+    "optionExplanations": [
+      "免結構文件不等於免同意",
+      "非營利未被列為豁免",
+      "費用不是當然由交通局支付",
+      "正確：正確區分前置審核及認養人費用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5569",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5569,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養美化方案已涉及設施結構改變。相較於不改結構的方案，哪份追加資料合乎要點？",
+    "options": [
+      "申請者自填的保固意向",
+      "設計者保存的選色小樣",
+      "技師簽證的安全鑑定報告",
+      "候車亭路線圖版面照片"
+    ],
+    "answer": 2,
+    "solution": "第六點對增改設施或結構變動設定追加審查證據，即須檢附技師簽證的安全鑑定報告。這是既有設施認養中的特定變更，不同於捐贈新建設施時的工程設計圖，也不是以視覺圖面自證安全。",
+    "explanation": "第六點對增改設施或結構變動設定追加審查證據，即須檢附技師簽證的安全鑑定報告。這是既有設施認養中的特定變更，不同於捐贈新建設施時的工程設計圖，也不是以視覺圖面自證安全。",
+    "optionExplanations": [
+      "意向表沒有專業鑑定功能",
+      "色樣不說明結構安全",
+      "正確：符合既有設施改變時的安全資料",
+      "路線圖非結構性證明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5570",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5570,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "團體不自建，擬以現金捐贈候車亭。相較於一般捐贈申請，何種文件在第七點明列要另外製作？",
+    "options": [
+      "候車亭租賃清冊",
+      "交通局接管證明",
+      "指定捐款用途聲明書",
+      "續認養申請書"
+    ],
+    "answer": 2,
+    "solution": "以現金捐贈候車亭適用附加文件要求，須另外繕具指定捐款用途聲明書。這份文書讓款項與指定施作目的建立對應，不是申請延長認養、證明現有租賃關係，也不是提前取得完工後的接管憑據。",
+    "explanation": "以現金捐贈候車亭適用附加文件要求，須另外繕具指定捐款用途聲明書。這份文書讓款項與指定施作目的建立對應，不是申請延長認養、證明現有租賃關係，也不是提前取得完工後的接管憑據。",
+    "optionExplanations": [
+      "現金贈與不是設施出租",
+      "接管是完成後另辦事項",
+      "正確：直接對應現金捐贈的附加聲明",
+      "續認養屬另一制度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5571",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5571,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "捐贈方打算依交通局設計施工圖興建。就第七點列明的豁免，何項正確？",
+    "options": [
+      "必須重繪工程設計圖，不得引用機關原圖",
+      "免備工程設計圖，但仍依規定辦理捐贈申請和審核",
+      "免備興建計畫書，但一律重作設計圖",
+      "免備所有申請文件和書面契約"
+    ],
+    "answer": 1,
+    "solution": "第七點原則要求興建計畫和經相關技師簽證的工程設計圖；如採交通局設計施工圖，才就備具工程設計圖訂出例外。這是單項文件免備，並沒有排除捐贈申請、機關審核及簽訂書面契約。",
+    "explanation": "第七點原則要求興建計畫和經相關技師簽證的工程設計圖；如採交通局設計施工圖，才就備具工程設計圖訂出例外。這是單項文件免備，並沒有排除捐贈申請、機關審核及簽訂書面契約。",
+    "optionExplanations": [
+      "否定了明列豁免",
+      "正確：精確適用例外且保留其他流程",
+      "顛倒得免文件與主要計畫",
+      "將單項例外擴張到全部申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5572",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5572,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "捐贈方自行興建公車招呼站設施；工程尚未完工就發生施工損壞。依要點施工期間責任如何分配？",
+    "options": [
+      "捐贈方負責工地管理及施工造成的損壞等",
+      "由日後使用的乘客共同分攤費用",
+      "接獲捐贈申請後全部責任立刻移給交通局",
+      "完成點交後再追認施工期間無人負責"
+    ],
+    "answer": 0,
+    "solution": "自行興建是不同於現金捐贈的途徑。要點在施工期把應備工程文件、工地管理、環境清潔和施工所致損壞等交給捐贈單位負責；市府未來會接管的事實，不能直接提前改變施工期的責任分配。",
+    "explanation": "自行興建是不同於現金捐贈的途徑。要點在施工期把應備工程文件、工地管理、環境清潔和施工所致損壞等交給捐贈單位負責；市府未來會接管的事實，不能直接提前改變施工期的責任分配。",
+    "optionExplanations": [
+      "正確：責任與自行興建控制權相符",
+      "未將責任轉嫁給乘客",
+      "收件不等於提前接管",
+      "施工期間已明定責任人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5573",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5573,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "公車招呼站捐建方已提出建築型式，想自己定施工地點及亭體大小。第九點如何安排？",
+    "options": [
+      "完全由捐贈方依品牌展示需求獨立決定",
+      "地點只能以廠商倉庫中已有的型式決定",
+      "一律選私人土地最大空間，不必考察道路",
+      "地點由交通局及相關單位會同勘定，型式大小按路幅及實需"
+    ],
+    "answer": 3,
+    "solution": "捐建公共設施須回應道路及候車環境。要點讓交通局與相關單位會同勘定興建地點，型式大小按路幅及實際需要評估；此安排不同於受贈單位不經勘查直接接受捐贈方自定位置。",
+    "explanation": "捐建公共設施須回應道路及候車環境。要點讓交通局與相關單位會同勘定興建地點，型式大小按路幅及實際需要評估；此安排不同於受贈單位不經勘查直接接受捐贈方自定位置。",
+    "optionExplanations": [
+      "捐贈者未取得單方定址權",
+      "型式儲備不等於符合實際需求",
+      "未以私地面積最大的方式選址",
+      "正確：位置及型式的查核基準俱全"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5574",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5574,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "捐造站體七月二日完工、七月八日由交通局接管。保固依法定最低年期從哪一節點起算？",
+    "options": [
+      "兩年後點交結算時再起算",
+      "七月八日接管日起至少二年",
+      "開工日起一年",
+      "七月二日完工日起至少二年"
+    ],
+    "answer": 1,
+    "solution": "要點指定捐造公共設施的最低保固為兩年，自交通局接管日起算。承造完成的日期不等同於機關接管，因此本例以七月八日為基準；雙方約定高於最低年期另依契約，本題只考現行要點底線。",
+    "explanation": "要點指定捐造公共設施的最低保固為兩年，自交通局接管日起算。承造完成的日期不等同於機關接管，因此本例以七月八日為基準；雙方約定高於最低年期另依契約，本題只考現行要點底線。",
+    "optionExplanations": [
+      "接管當時即開始起算",
+      "正確：接管時點與最低年限都正確",
+      "時點及年限皆不是條文規定",
+      "誤以完工作接管日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5575",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5575,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "捐建設施已交經簽認的竣工圖，經交通局點交合格而接管。何者正確？",
+    "options": [
+      "保固期間產權必然仍歸捐贈者",
+      "由地方居民團體共同持有產權",
+      "產權歸臺中市，捐贈者不得索補償",
+      "市府只管理路線圖，其餘保留捐贈方產權"
+    ],
+    "answer": 2,
+    "solution": "該點要求完工後檢附簽認竣工圖，合格點交接管後產權屬於臺中市，捐贈人不得要求補償。點交時確定公共資產歸屬，不應與其後繼續履行的保固義務混同，亦不因捐贈目的保留部分私人權利。",
+    "explanation": "該點要求完工後檢附簽認竣工圖，合格點交接管後產權屬於臺中市，捐贈人不得要求補償。點交時確定公共資產歸屬，不應與其後繼續履行的保固義務混同，亦不因捐贈目的保留部分私人權利。",
+    "optionExplanations": [
+      "保固不改變點交後的產權",
+      "要點未設居民共有",
+      "正確：正確辨識點交後權屬及不補償",
+      "沒有按設備組件保留私有"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5576",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5576,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "交通局同意一所學校使用被認養的公共設施，認養者認為認養等於排他管理權。何者正確？",
+    "options": [
+      "認養者不得拒絕或妨礙這項同意使用",
+      "認養人可自行撤銷交通局同意",
+      "交通局有同意也須向認養人付排他使用費",
+      "認養期間一律不得開放任何學校使用"
+    ],
+    "answer": 0,
+    "solution": "認養沒有授予排除主管機關或所同意使用者的排他權。要點規定交通局或經交通局同意的機關團體等需要使用標的時，認養者不得拒絕或妨礙，既有認養契約也不使公共目的停止。",
+    "explanation": "認養沒有授予排除主管機關或所同意使用者的排他權。要點規定交通局或經交通局同意的機關團體等需要使用標的時，認養者不得拒絕或妨礙，既有認養契約也不使公共目的停止。",
+    "optionExplanations": [
+      "正確：在題設同意時明文禁止排除",
+      "認養者無權撤銷機關同意",
+      "條文並無排他使用補償",
+      "學校屬可能經同意之使用者"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5577",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5577,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養人欲把認養契約的一部分權利義務讓與鄰近企業。依要點，哪項說法正確？",
+    "options": [
+      "部分讓與也遭禁止，不只是整約移轉",
+      "只有完整權利義務移轉才受限制",
+      "任何一半以下的契約讓與都可免審",
+      "關係企業之間可當成自動移轉"
+    ],
+    "answer": 0,
+    "solution": "第十點將禁止範圍寫成全部或一部分的契約權利義務，適用認養者及捐贈者。部分移轉雖不一定改變整個契約外觀，仍屬禁止事項，不能假定只要轉給關係企業或比例較小就自然容許。",
+    "explanation": "第十點將禁止範圍寫成全部或一部分的契約權利義務，適用認養者及捐贈者。部分移轉雖不一定改變整個契約外觀，仍屬禁止事項，不能假定只要轉給關係企業或比例較小就自然容許。",
+    "optionExplanations": [
+      "正確：部分也落入條文明文",
+      "不只禁止移轉全部",
+      "沒有一半以下免除的門檻",
+      "關係企業不創設例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5578",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5578,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養期滿時留下原已核定的認養標誌。就期滿時對這個標誌的要求為何？",
+    "options": [
+      "自動改成永久捐贈標誌",
+      "只須改成其他企業名稱，標誌本身不用處理",
+      "應回復原狀",
+      "可無條件保留至下一家認養者同意"
+    ],
+    "answer": 2,
+    "solution": "認養標誌與捐贈標誌的續存規則不能混用。第十一點先規定標誌規格位置等須報交通局核定，再明定認養期滿或終止時，認養標誌應回復原狀；初次同意設置不能解為契約結束後仍可永久保留。",
+    "explanation": "認養標誌與捐贈標誌的續存規則不能混用。第十一點先規定標誌規格位置等須報交通局核定，再明定認養期滿或終止時，認養標誌應回復原狀；初次同意設置不能解為契約結束後仍可永久保留。",
+    "optionExplanations": [
+      "原標誌不自動轉種類",
+      "改名稱不等同回復原狀",
+      "正確：適用認養標誌而非捐贈標誌的期滿責任",
+      "下個認養人並非本項義務條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5579",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5579,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養者績效不彰，交通局已通知改善但期限過後毫無改善。何者符合要點的契約處理？",
+    "options": [
+      "沒有書面期滿通知便一律自動續約",
+      "交通局得終止認養",
+      "改由所在社區住戶表決是否終止",
+      "只要認養人有設置標誌，便不得終止"
+    ],
+    "answer": 1,
+    "solution": "考核並非只作表揚，也有對績效不彰或違反要點與法令的後續安排。交通局得通知認養者改善，逾期未改善則得終止認養，因此行政終止仍和通知及改善期限相連，不以現場是否有標誌為準。",
+    "explanation": "考核並非只作表揚，也有對績效不彰或違反要點與法令的後續安排。交通局得通知認養者改善，逾期未改善則得終止認養，因此行政終止仍和通知及改善期限相連，不以現場是否有標誌為準。",
+    "optionExplanations": [
+      "缺失不會形成自動續約",
+      "正確：具備通知及逾期未改善事實",
+      "處理主體仍是交通局",
+      "標誌不是免除終止的保障"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5580",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5580,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "認養期滿但尚有一項契約應辦事項未結案。對已繳保證金何者符合要點？",
+    "options": [
+      "不論有無待辦一律沒收",
+      "應提前轉給下一任認養者作為其保證金",
+      "一到期便無條件全退",
+      "待無應辦事項後才退還，期滿不是單一條件"
+    ],
+    "answer": 3,
+    "solution": "要點在保證金規定中，把認養期滿或終止以及無應辦事項連結為退還條件。題設雖然已期滿，但仍有未完成事項，因此不能只以日期到期自動退款，亦不能由此逕認必須全部沒收或轉給他人。",
+    "explanation": "要點在保證金規定中，把認養期滿或終止以及無應辦事項連結為退還條件。題設雖然已期滿，但仍有未完成事項，因此不能只以日期到期自動退款，亦不能由此逕認必須全部沒收或轉給他人。",
+    "optionExplanations": [
+      "文本沒有期滿一律沒收",
+      "未有自動轉作他人保證金規則",
+      "省略清結應辦事項要求",
+      "正確：正確判斷期滿尚不足夠"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5581",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5581,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "候車公共設施認養及捐贈",
+    "question": "一座候車亭正常營運有照明電費及清潔維護費。依認養人於認養期間的工作，何者正確？",
+    "options": [
+      "交通局是產權人，故清潔與電費必全由交通局付",
+      "認養者負責清潔維護並負擔其相關費用，包括電費",
+      "清潔由認養者辦理，但電費一律由使用者負擔",
+      "只要不設公司標誌，認養人就可免除所有維護支出"
+    ],
+    "answer": 1,
+    "solution": "要點要求認養者辦理標的的清潔及維護並負擔相關費用，且直接點明包含電費。這是認養期間執行責任，與捐贈完成後設備產權、曾否受表揚、標誌有無並不是相同層次。",
+    "explanation": "要點要求認養者辦理標的的清潔及維護並負擔相關費用，且直接點明包含電費。這是認養期間執行責任，與捐贈完成後設備產權、曾否受表揚、標誌有無並不是相同層次。",
+    "optionExplanations": [
+      "權屬不決定本項認養費用",
+      "正確：項目和費用負擔皆符合明文",
+      "電費不是由途經使用者按次負擔",
+      "有無標誌未設定為免責條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點；114年3月24日府授交設字第1140076917號函修正；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府交通局所轄公車招呼站公共設施認養及捐贈作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003886"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5582",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5582,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "臺中建設局總價發包的道路工程何時安排願景說明牌經費？",
+    "options": [
+      "由得標廠商自行收取沿線住戶費用",
+      "工程決標後以臨時捐款代替預算",
+      "一律到竣工結算時才追加",
+      "列入發包預算，按實際狀況編列"
+    ],
+    "answer": 3,
+    "solution": "規範對總價發包工程要求設置說明牌，並將該項費用列入發包預算，再依實際情況確定金額。它不是竣工後才追加的工地宣傳費，不能把原先應編的費用留待捐贈或轉嫁給住戶。",
+    "explanation": "規範對總價發包工程要求設置說明牌，並將該項費用列入發包預算，再依實際情況確定金額。它不是竣工後才追加的工地宣傳費，不能把原先應編的費用留待捐贈或轉嫁給住戶。",
+    "optionExplanations": [
+      "標案費用不向住戶任意收取",
+      "事後捐款不替代發包預算",
+      "不是結算時才開始考量",
+      "正確：符合預算編列時點及原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5583",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5583,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "某臺中建設局工程採開口契約，機關沒有特別指定。願景說明牌的設置原則為何？",
+    "options": [
+      "一概不得設牌，即使機關明確指定也相同",
+      "原則必須設置，但得由廠商決定免設",
+      "原則不予設置，機關另指定者除外",
+      "因工程存在即必須與總價發包一樣設牌"
+    ],
+    "answer": 2,
+    "solution": "規範對開口契約與總價發包分採不同處理。開口契約原則不設願景說明牌，但保留機關另行指定的可能；題設明言沒有指定，因此依原則不設。這不是開口工程在任何情況下都禁止設說明牌。",
+    "explanation": "規範對開口契約與總價發包分採不同處理。開口契約原則不設願景說明牌，但保留機關另行指定的可能；題設明言沒有指定，因此依原則不設。這不是開口工程在任何情況下都禁止設說明牌。",
+    "optionExplanations": [
+      "排除了明文的例外",
+      "是否例外是機關指定而非廠商單方決定",
+      "正確：準確保留機關指定例外",
+      "不能直接套用總價工程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5584",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5584,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "一項適用工程原則規畫兩處願景說明牌，現勘發現場地及地方需求特殊。何者可依規範調整？",
+    "options": [
+      "明定只設兩處，不許往上或往下調整",
+      "以不少於兩處為原則，必要時由機關調整",
+      "原則只設一處，地方提議就一律改為五處",
+      "由廠商不經確認自行減少處數"
+    ],
+    "answer": 1,
+    "solution": "說明牌處數不是全案固定值。規範以不少於兩處為原則，並要求考量工程特性、工址環境與地方情況；遇必要情形，機關得調整，並不是廠商可用成本或工程方便作為單方減設依據。",
+    "explanation": "說明牌處數不是全案固定值。規範以不少於兩處為原則，並要求考量工程特性、工址環境與地方情況；遇必要情形，機關得調整，並不是廠商可用成本或工程方便作為單方減設依據。",
+    "optionExplanations": [
+      "兩處是原則性的最低配置而非固定值",
+      "正確：基準及機關必要時調整均吻合",
+      "未定一處或五處強制值",
+      "條文把調整權交機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5585",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5585,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "道路銑鋪工程因交管而持續彈性移動施工圍籬。何種願景說明牌安排最直接符合第五點？",
+    "options": [
+      "只在竣工後以銘牌替代施工期間的說明",
+      "固定以落地樁永久設置",
+      "採移動式告示牌",
+      "由宣傳車單次播報取代工區牌"
+    ],
+    "answer": 2,
+    "solution": "道路銑鋪或道路改善採彈性調整施工圍籬時，應配合運作改用移動式告示牌。這與工期長而效益明顯工程的豎立牌模式不同，也不是延後至竣工才讓市民知道範圍及效益。",
+    "explanation": "道路銑鋪或道路改善採彈性調整施工圍籬時，應配合運作改用移動式告示牌。這與工期長而效益明顯工程的豎立牌模式不同，也不是延後至竣工才讓市民知道範圍及效益。",
+    "optionExplanations": [
+      "竣工銘牌不是願景說明牌替代",
+      "固定配置不符合本特定方式",
+      "正確：符合可隨交通維持調整的情境",
+      "播報非規範指定的表示方式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5586",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5586,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "工址緊鄰人車密集區，機關要縮小交通維持所新增的占用。第五點何種配置最符合？",
+    "options": [
+      "統一附掛於工程圍籬",
+      "設在不可見的工務所內側",
+      "另設獨立占地的站立展示亭",
+      "一律移到距工址最遠的道路上"
+    ],
+    "answer": 0,
+    "solution": "第五點對人車密集區的工程要求願景說明牌統一附掛在工程圍籬，考量是減少交維新增用地。附掛也不免第四點的可見性與安全考量，不能另占大片行走區域或移到讓市民無法辨識工址的位置。",
+    "explanation": "第五點對人車密集區的工程要求願景說明牌統一附掛在工程圍籬，考量是減少交維新增用地。附掛也不免第四點的可見性與安全考量，不能另占大片行走區域或移到讓市民無法辨識工址的位置。",
+    "optionExplanations": [
+      "正確：以圍籬既有界面減少新增占地",
+      "不可見與本案揭示目的不符",
+      "獨立展示亭增加新增占地",
+      "規範沒有越遠越好的設置原則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5587",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5587,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "某案按未達查核金額級距的原則尺寸製作兩張願景說明牌，每張單面，忽略邊料。兩張單面面積合計？",
+    "options": [
+      "三點六平方公尺",
+      "零點九平方公尺",
+      "二點四平方公尺",
+      "一點八平方公尺"
+    ],
+    "answer": 3,
+    "solution": "本級距原則尺寸為一百二十公分乘七十五公分，換算一點二公尺乘零點七五公尺，單張單面為零點九平方公尺。由於題設有兩張、各算一面，合計一點八平方公尺，不應誤算單張或全部雙面。",
+    "explanation": "本級距原則尺寸為一百二十公分乘七十五公分，換算一點二公尺乘零點七五公尺，單張單面為零點九平方公尺。由於題設有兩張、各算一面，合計一點八平方公尺，不應誤算單張或全部雙面。",
+    "optionExplanations": [
+      "相當於雙面計兩張",
+      "是單張單面的面積",
+      "沒有按七十五公分換算短邊",
+      "正確：零點九乘二等於一點八"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5588",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5588,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "某工程的願景說明牌草稿只列施工廠商與聯絡電話，數字都正確。依第七點如何補充才能回到「願景說明」的資訊功能？",
+    "options": [
+      "只用活動宣傳口號和園區品牌圖示即可",
+      "附驗收合格證明取代所有改善範圍資訊",
+      "只加發包決標金額與施工公司信箱即可",
+      "列工程名稱內容、推動目標、改善期程、位置範圍圖與局部剖面等"
+    ],
+    "answer": 3,
+    "solution": "願景說明牌的基本資料重在讓人看懂工程的推動目標、期程及實際改善在哪裡，因此第七點另列改善範圍、工程位置及局部剖面等圖示。聯絡方式不能替代標的及時空範圍，驗收文書的目的也不相同。",
+    "explanation": "願景說明牌的基本資料重在讓人看懂工程的推動目標、期程及實際改善在哪裡，因此第七點另列改善範圍、工程位置及局部剖面等圖示。聯絡方式不能替代標的及時空範圍，驗收文書的目的也不相同。",
+    "optionExplanations": [
+      "宣傳口號未表達實際工程內容",
+      "驗收不是此處的資訊用途",
+      "發包費用不能替代目標和範圍",
+      "正確：涵蓋法規要求的文字與圖面資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5589",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5589,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "工程願景說明牌",
+    "question": "某工程得標廠商準備直接掛工程告示牌，打算施工一段時間後再報願景說明牌。依第八點應如何辦理？",
+    "options": [
+      "兩種牌可用口頭承諾代替，無須審查",
+      "開工前兩種牌一併送機關審查，核可後設置",
+      "先掛工程告示牌後，另一種只需在竣工前自行補掛",
+      "開工之後再由周邊商家確認是否需要提報"
+    ],
+    "answer": 1,
+    "solution": "規範要求得標廠商在開工前將工程告示牌與願景說明牌一併提報機關審查，機關核可後才設置。這把公共工程的資訊揭露整合在同一審查節點，不是兩張牌各自選方便的時點或交外部商家核准。",
+    "explanation": "規範要求得標廠商在開工前將工程告示牌與願景說明牌一併提報機關審查，機關核可後才設置。這把公共工程的資訊揭露整合在同一審查節點，不是兩張牌各自選方便的時點或交外部商家核准。",
+    "optionExplanations": [
+      "承諾不是機關審查",
+      "正確：時間、兩種文件及核可要求相符",
+      "拆開提報且時點往後錯置",
+      "商家不具有本規範的審核權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府建設局及所屬機關願景說明牌設置作業規範；108年9月3日局授建養道字第1080038999號函訂定；官方資料未另標示生效日，不作版本日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府建設局及所屬機關願景說明牌設置作業規範第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003699"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4763",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4763,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "石膏抹材研究比對粉料、拌合後與硬化後的名義密度。若要說明一塊硬化試件的質量除體積，應選哪一欄？",
+    "options": [
+      "硬化試件狀態的密度",
+      "拌合當下的漿體密度",
+      "三種狀態密度的算術平均",
+      "乾粉倒入容器的堆積密度"
+    ],
+    "answer": 0,
+    "solution": "硬化試件的密度要用同一狀態的質量與體積。粉粒堆置、拌合與硬化的水分比例及孔隙結構不同，其他階段的數字不能不經說明直接填入硬化欄。",
+    "explanation": "硬化試件的密度要用同一狀態的質量與體積。粉粒堆置、拌合與硬化的水分比例及孔隙結構不同，其他階段的數字不能不經說明直接填入硬化欄。",
+    "optionExplanations": [
+      "正確：符合題設狀態及量測對象",
+      "仍未成為硬化材料",
+      "平均不能替代目標狀態",
+      "粉料的空隙定義不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4764",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4764,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "同一批珍珠岩石膏試件在狀態轉換後質量變小，但量測體積也不同。僅知道質量降，能確定密度是否降低嗎？",
+    "options": [
+      "不能，因此體積保持不變",
+      "能，材料名稱不變就不會改變密度",
+      "能，質量下降必使密度下降",
+      "不能，還須核對體積變化"
+    ],
+    "answer": 3,
+    "solution": "密度以量得質量除以相同狀態的體積。質量與體積若同時改變，比例可升可降，須有前後兩組的對應資訊；不能只以分子變化判定整個比值。報告時宜保留實際測試條件以便讀者查核。",
+    "explanation": "密度以量得質量除以相同狀態的體積。質量與體積若同時改變，比例可升可降，須有前後兩組的對應資訊；不能只以分子變化判定整個比值。報告時宜保留實際測試條件以便讀者查核。",
+    "optionExplanations": [
+      "未提供體積證據",
+      "名稱不固定比例",
+      "忽略體積變動",
+      "正確：分母亦可能改變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4765",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4765,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "教學比較兩塊石膏試片，各自體積為三百及四百立方公分；質量分別二百四十及三百二十克。何者正確？",
+    "options": [
+      "名義密度同為零點八克每立方公分",
+      "兩片的質量與體積皆相同",
+      "第一件密度為零點六",
+      "第二件較密，因二百四十小於三百二十"
+    ],
+    "answer": 0,
+    "solution": "先用每片的質量除以自身體積，再比較比值。二百四十除三百、三百二十除四百，均為零點八；第二件雖較重，也有較大體積，不能用重量排序取代密度。",
+    "explanation": "先用每片的質量除以自身體積，再比較比值。二百四十除三百、三百二十除四百，均為零點八；第二件雖較重，也有較大體積，不能用重量排序取代密度。",
+    "optionExplanations": [
+      "正確：各用對應體積作分母",
+      "題給各量本身不同",
+      "不符合第一組比例",
+      "只看片重忽略其體積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4766",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4766,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "用量筒量硬化石膏材料的外形時，影像顯示其一側有明顯缺角。為保持密度意義清楚，應怎麼註明？",
+    "options": [
+      "任意改用其他試片體積以求可比",
+      "以照片像素數直接當三維體積",
+      "缺角不重要，只要保留同一單位",
+      "註明名義或實測外形體積"
+    ],
+    "answer": 3,
+    "solution": "名義尺寸描述理想幾何，實體外形可以有缺角或其他偏差。兩種體積的分母若不同，密度就不能不加註明地互換，應公開採用的定義及可核對的量測。",
+    "explanation": "名義尺寸描述理想幾何，實體外形可以有缺角或其他偏差。兩種體積的分母若不同，密度就不能不加註明地互換，應公開採用的定義及可核對的量測。",
+    "optionExplanations": [
+      "別件資料不能代替本件量測",
+      "二維影像不直接給體積",
+      "單位一樣仍可能取不同體積",
+      "正確：分母定義決定結果含義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4767",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4767,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "同一砌料分類中，粉料堆積密度與單顆珍珠岩的表觀密度都用同一單位。哪項解讀合適？",
+    "options": [
+      "兩者名稱含密度必完全相同",
+      "只有單顆粒有重量",
+      "堆積值可含顆粒間間隙，不能視為單顆值",
+      "粉料顆粒之間絕不會留空間"
+    ],
+    "answer": 2,
+    "solution": "堆積測試中的容器體積可能包括顆粒間的空間，而單顆試件的表觀體積是另一種定義。相同單位不能消去量測邊界差異，報告應分清粒子、堆積樣本與硬化體。",
+    "explanation": "堆積測試中的容器體積可能包括顆粒間的空間，而單顆試件的表觀體積是另一種定義。相同單位不能消去量測邊界差異，報告應分清粒子、堆積樣本與硬化體。",
+    "optionExplanations": [
+      "名稱不能保證分母一致",
+      "堆積樣本也可量重",
+      "正確：體積定義不相同",
+      "堆積可有粒間空隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4768",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4768,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "一份硬化石膏密度資料按自然狀態，另一份按乾燥後狀態。若同時比較機械性質，先補什麼？",
+    "options": [
+      "各圖例顏色及試樣標籤",
+      "只將密度換成同一公制再比較",
+      "兩份表格的小數位數一致",
+      "試驗含水狀態及取樣時間"
+    ],
+    "answer": 3,
+    "solution": "含水狀態可能影響質量，也可能使同材料的力學反應不同。比較時應記住乾燥基準和機械試驗所處狀態，否則數值差可能包含未控制的水分影響。",
+    "explanation": "含水狀態可能影響質量，也可能使同材料的力學反應不同。比較時應記住乾燥基準和機械試驗所處狀態，否則數值差可能包含未控制的水分影響。",
+    "optionExplanations": [
+      "外觀不是狀態紀錄",
+      "換單位不消去條件差",
+      "排版不控制含水",
+      "正確：讓密度及機械測試可對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4769",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4769,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "假想一種硬化石膏密度為每立方公尺八百公斤，與同體積對照材相比少二百公斤每立方公尺。以對照材為分母，減幅為何？",
+    "options": [
+      "百分之二十五",
+      "百分之八十",
+      "百分之二十",
+      "百分之一百二十五"
+    ],
+    "answer": 2,
+    "solution": "對照密度為八百加二百等於一千。題目要求密度減幅，因此用兩者差二百除以對照一千；若用較輕試件為分母，會得到不同的比較定義。報告時宜保留實際測試條件以便讀者查核。",
+    "explanation": "對照密度為八百加二百等於一千。題目要求密度減幅，因此用兩者差二百除以對照一千；若用較輕試件為分母，會得到不同的比較定義。報告時宜保留實際測試條件以便讀者查核。",
+    "optionExplanations": [
+      "誤以八百為分母",
+      "這是輕料密度保留比",
+      "正確：二百除一千",
+      "是反向的完整比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4770",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4770,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜乾濕與密度定義",
+    "question": "硬化珍珠岩石膏塊密度較低，報告人想直接說它可以用在每一種受力部位。為何不行？",
+    "options": [
+      "只要名稱相同就不用查強度",
+      "密度數字可代替完整構件試驗",
+      "密度未代表各部受力性能",
+      "質量較少必等於力學性能更一致"
+    ],
+    "answer": 2,
+    "solution": "輕量只是材料的一種物性，不會描述在不同荷載方向、支承或時間條件下的機械反應。要宣稱特定用途仍需相關材料與組件證據，不能從單一密度推廣到所有載況。",
+    "explanation": "輕量只是材料的一種物性，不會描述在不同荷載方向、支承或時間條件下的機械反應。要宣稱特定用途仍需相關材料與組件證據，不能從單一密度推廣到所有載況。",
+    "optionExplanations": [
+      "材名不決定結構用途",
+      "沒有系統尺度的觀測",
+      "正確：密度和受力性能不同",
+      "輕不保證性能一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4771",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4771,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "石膏小試體一組做彎曲，另一組做壓縮。兩欄都標為「機械強度」。要避免誤讀，應增補什麼？",
+    "options": [
+      "照片檔名及字體",
+      "試驗方式、受力方向及名義應力定義",
+      "石膏容器顏色",
+      "整理人員位置"
+    ],
+    "answer": 1,
+    "solution": "彎曲和壓縮會形成不同的應力分布，兩種名義強度也由不同試驗定義。即使欄名相同，仍需保留方法資料，不能直接說它們表示同一種材料性能。報告時宜保留實際測試條件以便讀者查核。",
+    "explanation": "彎曲和壓縮會形成不同的應力分布，兩種名義強度也由不同試驗定義。即使欄名相同，仍需保留方法資料，不能直接說它們表示同一種材料性能。報告時宜保留實際測試條件以便讀者查核。",
+    "optionExplanations": [
+      "不是力學條件",
+      "正確：保留試驗及換算定義",
+      "顏色與應力定義無關",
+      "位置非試件受力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4772",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4772,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "珍珠岩石膏小試片量表面硬度及壓縮反力。若某配對樣本表面較硬，是否必然代表其整體抗壓較大？",
+    "options": [
+      "不必然，局部硬度不同於整件壓縮",
+      "不必然，所以硬度資料應刪除",
+      "必然，硬度等於所有方向強度",
+      "必然，只要尺寸一致"
+    ],
+    "answer": 0,
+    "solution": "表面硬度描述局部材料對特定測試的反應，壓縮反映試件在給定端部及截面下的載入。二者可以有關，但不能從一項必然推出另一項，宜分別保存資料。",
+    "explanation": "表面硬度描述局部材料對特定測試的反應，壓縮反映試件在給定端部及截面下的載入。二者可以有關，但不能從一項必然推出另一項，宜分別保存資料。",
+    "optionExplanations": [
+      "正確：兩者所量的尺度不同",
+      "硬度仍具觀測意義",
+      "不能直接等同材料強度",
+      "同尺寸仍屬不同試法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4773",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4773,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "教學中相同試片於相同小位移區間，硬化甲試件反力由二增到五、乙由三增至七千牛頓。哪件在這段的增量剛度較大？",
+    "options": [
+      "兩者相同，只有起點不同",
+      "乙，因剛度等於末端七千牛頓",
+      "乙，因同位移區間內力增加四而非三",
+      "甲，因其起點反力比較低"
+    ],
+    "answer": 2,
+    "solution": "在相同位移增量內，區間剛度比依各自反力增加量而定。甲的增量為五減二，乙為七減三，因此乙的變率更大；起點力及末值均不能單獨當成這一段的等效剛度。",
+    "explanation": "在相同位移增量內，區間剛度比依各自反力增加量而定。甲的增量為五減二，乙為七減三，因此乙的變率更大；起點力及末值均不能單獨當成這一段的等效剛度。",
+    "optionExplanations": [
+      "兩段反力差不同",
+      "剛度不是單一力值",
+      "正確：四大於三而分母相同",
+      "起點不是斜率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4774",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4774,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "一份彎曲試片曲線的橫軸是跨中位移，另一份是作動器行程。若沒有校正，為何難以比較斜率？",
+    "options": [
+      "行程的範圍與變形分項不同",
+      "因此不得報告任一原始值",
+      "同以毫米呈現便沒有問題",
+      "只看力單位即可消除差異"
+    ],
+    "answer": 0,
+    "solution": "作動器的移動可能包含框架、夾具與端部接觸變形，跨中觀測則針對試件上特定部位。比較抗彎曲線時應核對各自測點與參考，不能只由名稱相似判為等效。",
+    "explanation": "作動器的移動可能包含框架、夾具與端部接觸變形，跨中觀測則針對試件上特定部位。比較抗彎曲線時應核對各自測點與參考，不能只由名稱相似判為等效。",
+    "optionExplanations": [
+      "正確：位移測量邊界有別",
+      "原始資料仍可分列",
+      "單位相同不足",
+      "力量單位不定義位移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4775",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4775,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "珍珠岩石膏壓縮試驗的端面有同樣輪廓，表面是否平整卻未核對。報告想判斷是否均勻加載，還需要什麼？",
+    "options": [
+      "拍攝日期與室內背景",
+      "實際端面接觸與載入力線",
+      "材料的商品名",
+      "試片編號的字級"
+    ],
+    "answer": 1,
+    "solution": "輪廓相同不表示兩個受壓面同樣平整，也不會使力作用線必然位在中心。應核對接觸範圍及對中情況，才知道量測來自何種受力狀態，不能只由名義形狀推定。",
+    "explanation": "輪廓相同不表示兩個受壓面同樣平整，也不會使力作用線必然位在中心。應核對接觸範圍及對中情況，才知道量測來自何種受力狀態，不能只由名義形狀推定。",
+    "optionExplanations": [
+      "照片日期無法指出力線",
+      "正確：直接支持受力邊界判讀",
+      "材名不確定幾何",
+      "編號不提供接觸量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4776",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4776,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "同批石膏試件只做兩個破壞性彎曲試驗。作者公布平均名義強度。可否用平均值描述每一支試件的實測數值？",
+    "options": [
+      "可以，前提是比較單位相同",
+      "不可，平均不能代表每件原始讀值",
+      "不可，所以平均數不能出現在報告",
+      "可以，兩件平均必等於每件"
+    ],
+    "answer": 1,
+    "solution": "平均是將多個觀測集中描述的摘要，個別值可能在平均上下。若要說明反應再現性及試體差異，應另保留原值或離散程度；平均可以報告，但不能用它取代未列的個別讀值。",
+    "explanation": "平均是將多個觀測集中描述的摘要，個別值可能在平均上下。若要說明反應再現性及試體差異，應另保留原值或離散程度；平均可以報告，但不能用它取代未列的個別讀值。",
+    "optionExplanations": [
+      "相同量綱不消除離散",
+      "正確：平均與個別觀測有別",
+      "平均仍可作摘要",
+      "均值不使數列完全相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4777",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4777,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "同一批硬化石膏試件先量表層硬度，再從另一小組取得彎曲曲線。若要計算同一試件的表面硬度與跨中變形的對應，還欠什麼？",
+    "options": [
+      "同件編號及對應量測",
+      "兩項測試相同日期就足夠",
+      "只需要兩組各自的平均值",
+      "將所有試件的重量相加即可"
+    ],
+    "answer": 0,
+    "solution": "不同小組數據可能反映同一材料族群，但不能當成同個試片的配對觀測。若研究問題關心個別樣本的表面與全體變形關聯，兩項量測需有共同試件識別與相應條件。",
+    "explanation": "不同小組數據可能反映同一材料族群，但不能當成同個試片的配對觀測。若研究問題關心個別樣本的表面與全體變形關聯，兩項量測需有共同試件識別與相應條件。",
+    "optionExplanations": [
+      "正確：同件配對才能比較個體關聯",
+      "日期不等於識別",
+      "組平均沒有同件對應",
+      "總質量與目標量無直接關聯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4778",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4778,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜硬度、彎曲及壓縮量測",
+    "question": "名義上同類珍珠岩石膏，一組小梁跨距較短、另一組跨距較長。只用兩組在已知等力下的撓度判斷材料本構是否不同，主要問題是什麼？",
+    "options": [
+      "位移不同就證明兩組材料名稱寫錯",
+      "同樣荷重會使所有跨度條件等效",
+      "整體位移也受跨度及支承條件影響",
+      "跨距只影響照片大小"
+    ],
+    "answer": 2,
+    "solution": "構件位移取決於材料性質，還取決於試片的橫截面、跨距和邊界。若兩組長度或支承不相配，應先用同條件對照或有驗證的模型，而不能用單一等力點歸因。",
+    "explanation": "構件位移取決於材料性質，還取決於試片的橫截面、跨距和邊界。若兩組長度或支承不相配，應先用同條件對照或有驗證的模型，而不能用單一等力點歸因。",
+    "optionExplanations": [
+      "材料相同亦可有不同變形",
+      "力相同不能消除幾何",
+      "正確：跨度是獨立的影響因素",
+      "照片並非實際跨距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4779",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4779,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "珍珠岩石膏的硬化資料同時有較輕配對組和無珍珠岩對照。若兩組改用不同的試驗溼度，哪個解讀有根據？",
+    "options": [
+      "只要力的單位相同即可控制水分",
+      "所有差異必來自溼度而與材料無關",
+      "只要試樣是石膏可以排除溼度作用",
+      "先報組合差，不單歸因材料"
+    ],
+    "answer": 3,
+    "solution": "材料組成和試驗狀態若同時改變，兩個原因都可能影響測到的反應。應先保留已執行條件與讀值，若要區分各自貢獻，須另作匹配環境的試件比較。",
+    "explanation": "材料組成和試驗狀態若同時改變，兩個原因都可能影響測到的反應。應先保留已執行條件與讀值，若要區分各自貢獻，須另作匹配環境的試件比較。",
+    "optionExplanations": [
+      "單位不代表環境控制",
+      "沒有隔離組成效應",
+      "材料共同相態不能排除水分",
+      "正確：有兩項因素未分離"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4780",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4780,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "材料試驗只對一種硬化石膏試件的單一加載方向有資料。若要用該值代表對不同方向也完全一樣，還欠什麼？",
+    "options": [
+      "若方向不明就把試片全部排除",
+      "對應方向的觀測或已驗證的材料假定",
+      "只需確認以上試片同時拍照",
+      "只需相同名義密度"
+    ],
+    "answer": 1,
+    "solution": "要說明不同方向的材料反應相同，須有足以支持各方向等效的觀測或模型。單向數據只在其邊界與方向上直接有效，同樣的密度不能保證所有力學方向性已消失。",
+    "explanation": "要說明不同方向的材料反應相同，須有足以支持各方向等效的觀測或模型。單向數據只在其邊界與方向上直接有效，同樣的密度不能保證所有力學方向性已消失。",
+    "optionExplanations": [
+      "仍可保留已知載向結果",
+      "正確：需要新方向資料或等向證據",
+      "拍照不驗證方向性",
+      "密度不是相同方向的機械性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4781",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4781,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "教學表格中，搭配珍珠岩與無珍珠岩組的彎曲名義值差二、壓縮名義值差同樣二，兩欄均用兆帕。能否直接宣布兩種性能的相對差一樣？",
+    "options": [
+      "不能，因此兩組的各項強度一定相等",
+      "可以，因兩種強度有同一單位",
+      "不能，還需各自比較的參考值",
+      "可以，兩個差值數字一樣即可"
+    ],
+    "answer": 2,
+    "solution": "相對差是某試驗量的差值除以該量的比較基準。即使兩欄絕對差同為二，參考強度仍可能不同，故需先分別取本欄基準，再比較其相對變化。報告時宜保留實際測試條件以便讀者查核。",
+    "explanation": "相對差是某試驗量的差值除以該量的比較基準。即使兩欄絕對差同為二，參考強度仍可能不同，故需先分別取本欄基準，再比較其相對變化。報告時宜保留實際測試條件以便讀者查核。",
+    "optionExplanations": [
+      "相對比未知不代表原值相等",
+      "單位不能補分母資料",
+      "正確：分母可不同",
+      "相同分子不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4782",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4782,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "某珍珠岩石膏試品試驗公布整批硬化密度及各別彎曲觀測，未保留密度配對試件編號。若要推每片的密度與彎曲關聯，需怎麼辦？",
+    "options": [
+      "用一個共同名字代替識別即可",
+      "按彎曲結果依序猜哪片較密",
+      "把批均密度當成每片實測密度",
+      "回查各試件的配對資料"
+    ],
+    "answer": 3,
+    "solution": "批次平均描述全批代表值，不能表明每一個試片的密度是否一樣，也沒有個別散布。若想分析樣本層次的關聯，須保留同一試件的兩項量測及時間條件。",
+    "explanation": "批次平均描述全批代表值，不能表明每一個試片的密度是否一樣，也沒有個別散布。若想分析樣本層次的關聯，須保留同一試件的兩項量測及時間條件。",
+    "optionExplanations": [
+      "共名無法分清樣本",
+      "不可用所問結果猜分組",
+      "平均不等於每片",
+      "正確：須恢復同件量測關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4783",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4783,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "研究量測某組石膏試樣在室溫時的硬度。寫成「已量每一安裝構件的硬度分布」有何問題？",
+    "options": [
+      "材料同名就會保有同樣表面分布",
+      "小樣不代表現場全數",
+      "一處量測即可知道所有厚度的值",
+      "室溫資料是無效資料應全面刪除"
+    ],
+    "answer": 1,
+    "solution": "小試片的硬度只對可對應的取樣點、表面與條件提供觀測。不同實裝構件有各自的製作和使用狀態，若要聲稱其分布已量，應有該組構件的相應證據。",
+    "explanation": "小試片的硬度只對可對應的取樣點、表面與條件提供觀測。不同實裝構件有各自的製作和使用狀態，若要聲稱其分布已量，應有該組構件的相應證據。",
+    "optionExplanations": [
+      "材料相同不證各處均一",
+      "正確：量測尺度及空間覆蓋不同",
+      "點測不能描述完整場",
+      "室溫結果仍有本身用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4784",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4784,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "兩組硬化後的試片圖都提供最大反力，甲只公開一張圖，乙顯示三個重複值。若想評估兩組結果的再現性，何者最妥？",
+    "options": [
+      "若甲無完整重複就需要刪除乙的讀值",
+      "列樣本數與原始離散",
+      "乙有多筆即可代表甲也重複過",
+      "取兩組最大力相加即得再現性"
+    ],
+    "answer": 1,
+    "solution": "再現性需要在相同配置下觀察試件間變異。乙的多個結果可提供其組內資料，不能推為甲也有同樣重複與離散；應分組交代樣本數及目前結論能涵蓋的範圍。",
+    "explanation": "再現性需要在相同配置下觀察試件間變異。乙的多個結果可提供其組內資料，不能推為甲也有同樣重複與離散；應分組交代樣本數及目前結論能涵蓋的範圍。",
+    "optionExplanations": [
+      "甲缺資料不影響乙保留",
+      "正確：區分資料可辨識程度",
+      "不能轉借組內變異",
+      "相加不是變異估計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4785",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4785,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "原試驗的機械資料來自室溫調理後的小試件。另一個數值模型用硬化密度擬合，仍想驗證它是否能預測彎曲。應增加什麼？",
+    "options": [
+      "未參與調整的彎曲資料並配對相同試件條件",
+      "只要題名同為石膏即可作完整驗證",
+      "直接將密度欄改成彎曲欄名稱",
+      "再把原密度資料重畫一次"
+    ],
+    "answer": 0,
+    "solution": "密度吻合代表模型在一項材料量上與觀測相符，還沒驗證彎曲變形。應在固定相關參數後另和條件一致且未用於校正的力位移資料比對，才可評估預測能力。",
+    "explanation": "密度吻合代表模型在一項材料量上與觀測相符，還沒驗證彎曲變形。應在固定相關參數後另和條件一致且未用於校正的力位移資料比對，才可評估預測能力。",
+    "optionExplanations": [
+      "正確：增加不同物理量的獨立檢查",
+      "材名不是可觀察數值",
+      "重命名不增加量測",
+      "同證據不會驗證新輸出"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4786",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4786,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "膨脹珍珠岩石膏室溫機械試驗｜研究證據與比較界線",
+    "question": "作者試驗某類珍珠岩石膏組合後公開其室溫機械結果。若讀者打算用於其他來源的粉料及構件形狀，何者可靠？",
+    "options": [
+      "同稱珍珠岩石膏就適用任何來源",
+      "因不能通用而不可保留任何資料",
+      "試片名字相同可不查幾何",
+      "現有證據限原受測條件"
+    ],
+    "answer": 3,
+    "solution": "室內小樣試驗能支持實際測到的材料配對和測量條件。若其他材料來源、外形或支承不同，不能直接視為已驗證，應先確立適用範圍再查補需要的比較。",
+    "explanation": "室內小樣試驗能支持實際測到的材料配對和測量條件。若其他材料來源、外形或支承不同，不能直接視為已驗證，應先確立適用範圍再查補需要的比較。",
+    "optionExplanations": [
+      "同名不保證同材料特性",
+      "資料仍有受限範圍的價值",
+      "幾何影響可測反應",
+      "正確：限定在原始證據可及處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "膨脹珍珠岩石膏抹材的原始研究：第 3.1 節密度、硬度與機械強度",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950061822021547"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
