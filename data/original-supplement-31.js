@@ -3751,5 +3751,3901 @@ if (typeof originalBank !== "undefined" && originalBank.length === 19641) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5504",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5504,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：雙界面判讀",
+    "question": "水泥砂漿安裝型 DITRA 試作剖面，工人把帶凹格的一面朝基底，絨布面供磁磚砂漿使用。如何修正？",
+    "options": [
+      "上下朝向皆可，依剩料拼縫方便決定",
+      "凹格面留在下方，上方先把絨布撕去",
+      "兩層都改用自黏背膠，不必看朝向",
+      "絨布面朝基底砂漿，凹格面朝貼磚層"
+    ],
+    "answer": 3,
+    "solution": "北美產品資料明確要求絨布朝下嵌進適合基層的砂漿，縮口凹格朝上讓貼磚砂漿填實。兩面材料與固定作用不同，並不是一塊左右翻轉仍可等效的墊片；剖面檢查應在覆磚前確認。",
+    "explanation": "北美產品資料明確要求絨布朝下嵌進適合基層的砂漿，縮口凹格朝上讓貼磚砂漿填實。兩面材料與固定作用不同，並不是一塊左右翻轉仍可等效的墊片；剖面檢查應在覆磚前確認。",
+    "optionExplanations": [
+      "表層與背層用途不相同",
+      "底面方向和拆除背布都錯",
+      "題定是水泥砂漿型，不能任意改背膠",
+      "正確：按兩面材料分別入漿及填格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5505",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5505,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：雙界面判讀",
+    "question": "開工截樣中，DITRA 格口以下的放大剖面畫出倒扣凹腔。但工務說薄貼砂漿只需跨在槽口上，不能進入凹腔。哪項修正吻合產品機理？",
+    "options": [
+      "使貼磚砂漿填實倒扣凹腔",
+      "先把所有格口用平面薄膜封住",
+      "先刨去縮口，再以表面黏著替代",
+      "保留縮口凹腔空著，只黏周圍凸肋"
+    ],
+    "answer": 0,
+    "solution": "這個產品的上部接口不是一般平滑塑膠面黏貼。貼磚砂漿填進有縮口的方格，凝結後在槽內形成咬合，因此施工剖面要呈現填格。若只讓砂漿跨過槽口或先封孔，會取消原本依賴的形狀界面。",
+    "explanation": "這個產品的上部接口不是一般平滑塑膠面黏貼。貼磚砂漿填進有縮口的方格，凝結後在槽內形成咬合，因此施工剖面要呈現填格。若只讓砂漿跨過槽口或先封孔，會取消原本依賴的形狀界面。",
+    "optionExplanations": [
+      "正確：描寫原廠倒扣槽與砂漿的機械固定",
+      "封孔改掉了格槽功能",
+      "刨除是未核准擅改斷面",
+      "空腔讓機械鍵無法形成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5506",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5506,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：樣板查驗",
+    "question": "用水泥系薄貼砂漿安裝 DITRA，剛壓入後要驗證墊背層轉印，面磚尚未做。哪項抽查最直接？",
+    "options": [
+      "看上方格槽位置與磚縫是否相合",
+      "確認後續磁磚的批號及顏色",
+      "用直尺只核橘色面是否平",
+      "掀起局部，核對背布與砂漿轉印"
+    ],
+    "answer": 3,
+    "solution": "原廠的覆蓋抽查對象是墊片底部的絨布與砂漿接觸，掀角可以直接看轉印。上面平整、表層格口方向或磁磚色批完全合格，也沒辦法代替被遮住的黏接面證據；覆磚前保留紀錄可減少後續爭議。",
+    "explanation": "原廠的覆蓋抽查對象是墊片底部的絨布與砂漿接觸，掀角可以直接看轉印。上面平整、表層格口方向或磁磚色批完全合格，也沒辦法代替被遮住的黏接面證據；覆磚前保留紀錄可減少後續爭議。",
+    "optionExplanations": [
+      "對花方向不能證明背層轉印",
+      "批號是另項品質資料，不是底層證據",
+      "平整度沒有顯示絨布沾漿",
+      "正確：直接驗證尚能打開的底面接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5507",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5507,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：工序邊界",
+    "question": "地面區的 DITRA 黏著砂漿已先大面積梳開，墊片尚未放下，表面開始結皮。依北美說明，哪個處置合適？",
+    "options": [
+      "噴水使砂漿表面再濕後照鋪",
+      "移除結皮砂漿並重新施作",
+      "以較重壓輥強行擠透結皮層",
+      "直接在結皮面再補乾粉施貼"
+    ],
+    "answer": 1,
+    "solution": "墊片絨布需要在砂漿仍符合工作時間時與之濕接觸。砂漿在壓墊前已結皮，原廠要求移除並重鋪，並非以表面補水或更高壓力來回復使用。工地可分小區施作，避免梳漿後等待過久。",
+    "explanation": "墊片絨布需要在砂漿仍符合工作時間時與之濕接觸。砂漿在壓墊前已結皮，原廠要求移除並重鋪，並非以表面補水或更高壓力來回復使用。工地可分小區施作，避免梳漿後等待過久。",
+    "optionExplanations": [
+      "補水不是恢復開放時間的方式",
+      "正確：按原廠的結皮處置重作界面",
+      "加壓不等於砂漿恢復濕黏",
+      "乾粉不會形成原本薄貼層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5508",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5508,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：裁配邊界",
+    "question": "北美 DITRA 的乾區樣板無另設防水節點，依原廠相鄰墊片鋪法，兩片的端邊及側邊如何安排？",
+    "options": [
+      "兩片上格面至少重疊一排格槽",
+      "端邊與側邊均對接，不搭疊",
+      "重疊後再壓平兩片背絨布",
+      "端縫留長條砂漿帶，側縫重疊"
+    ],
+    "answer": 1,
+    "solution": "此步是解耦墊面材彼此就位，不是另外附帶的某種接縫表面系統。廠商指定相鄰片材的端面及側邊直接併接。以一片蓋過另一片會使墊材本身增厚，不可把其他節點的覆帶概念套到這個膜片排鋪界面。",
+    "explanation": "此步是解耦墊面材彼此就位，不是另外附帶的某種接縫表面系統。廠商指定相鄰片材的端面及側邊直接併接。以一片蓋過另一片會使墊材本身增厚，不可把其他節點的覆帶概念套到這個膜片排鋪界面。",
+    "optionExplanations": [
+      "重疊格槽增加額外一層厚度",
+      "正確：依原廠描述以片邊相抵就位",
+      "雙層按壓不能使相同厚度",
+      "兩方向都應按對接原則檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5509",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5509,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：放行界線",
+    "question": "水泥砂漿型 DITRA 已按圖壓妥，背布接觸抽查合格，施工仍在原廠適用期間。工班安排必須等底層砂漿完全固化才貼磚。按原廠一般工序怎麼核？",
+    "options": [
+      "須先以整面清水浸泡，乾透才可填格",
+      "就位後可貼，不必等底漿固化",
+      "至少待七天才可試放第一片磚",
+      "規定一律至少隔三天才可填格"
+    ],
+    "answer": 1,
+    "solution": "產品原廠允許在該墊正確安裝後立即開始貼磚，不必等待下部砂漿完全養護。這是兩道連續工序間的產品特性，不代表可以跳過基層適用、開放時間、背布接觸等前提或提前開放使用。",
+    "explanation": "產品原廠允許在該墊正確安裝後立即開始貼磚，不必等待下部砂漿完全養護。這是兩道連續工序間的產品特性，不代表可以跳過基層適用、開放時間、背布接觸等前提或提前開放使用。",
+    "optionExplanations": [
+      "原廠沒有要求全面浸水",
+      "正確：正確區分可開始貼磚與其他固化限制",
+      "七日並非首片設置門檻",
+      "沒有這項固定等待日數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5510",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5510,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：品項界線",
+    "question": "同工程同時收 DITRA 與 DITRA-PS，工人按橘色外觀看成同一款。PS 的背面工序要怎麼從一般水泥砂漿型區分？",
+    "options": [
+      "在上方格槽剝離型紙後直接乾鋪磚",
+      "先把離型紙留住並砂漿貼在紙外",
+      "把下方壓敏層撕除後當普通絨布型",
+      "撕離型紙後直接壓黏核准基面"
+    ],
+    "answer": 3,
+    "solution": "同色系材料的主要差異是 PS 有壓敏黏層與可剝離型紙。黏墊片到基底時用這個自黏背層，既不是在離型紙表面另鋪砂漿，也不是把自黏層去掉。自黏的範圍是膜背，不能推成上方磁磚也不用貼磚層。",
+    "explanation": "同色系材料的主要差異是 PS 有壓敏黏層與可剝離型紙。黏墊片到基底時用這個自黏背層，既不是在離型紙表面另鋪砂漿，也不是把自黏層去掉。自黏的範圍是膜背，不能推成上方磁磚也不用貼磚層。",
+    "optionExplanations": [
+      "格槽位置不是離型紙位置",
+      "離型紙應移除而非當黏著基層",
+      "未經核可更改背材構造",
+      "正確：確認正確工件、層位與離型程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA-PS 壓敏自黏膜",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-PS/p/DITRAPS110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5511",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5511,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料前處理",
+    "question": "DITRA-PS 曾低於原廠存放溫度範圍。週二 09:15 取回持續 21°C 庫房且條件已恢復，至少再調適 24 小時；哪時最早取用？",
+    "options": [
+      "週四 09:15",
+      "週三 08:15",
+      "週二 21:15",
+      "週三 09:15"
+    ],
+    "answer": 3,
+    "solution": "壓敏背材的原廠溫度區間為攝氏五至三十度，超出後必須在範圍內重新調適至少二十四小時。二十一度符合，週二九時十五分起加一整天得到週三同時刻。這不代表另一批膜或低溫現場都可套同一判定。",
+    "explanation": "壓敏背材的原廠溫度區間為攝氏五至三十度，超出後必須在範圍內重新調適至少二十四小時。二十一度符合，週二九時十五分起加一整天得到週三同時刻。這不代表另一批膜或低溫現場都可套同一判定。",
+    "optionExplanations": [
+      "過四十八小時已合但不是最早",
+      "尚差一小時",
+      "只恢復了十二小時",
+      "正確：完整經過一天且溫度在允許範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA-PS 壓敏自黏膜",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-PS/p/DITRAPS110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5512",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5512,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料前處理",
+    "question": "試作壓敏背 DITRA-PS 的基底清潔、平實，但已確認這個表面難以黏接。哪份送審符合製造商補強方向？",
+    "options": [
+      "以一般地板清潔液代替指定底漆",
+      "在膜背加清水使壓敏膠重新活化",
+      "查適用底漆及技術條件再試黏",
+      "一律移除原廠背膠改直接用磁磚膠"
+    ],
+    "answer": 2,
+    "solution": "難黏基層下，產品頁建議採經確認相容的底漆以改善效果，並核對實際技術資料。不應因為膜背可自黏就忽略基材表面，也不能以補水或清潔液替代黏接介面確認；後續試樣才可檢視相容性。",
+    "explanation": "難黏基層下，產品頁建議採經確認相容的底漆以改善效果，並核對實際技術資料。不應因為膜背可自黏就忽略基材表面，也不能以補水或清潔液替代黏接介面確認；後續試樣才可檢視相容性。",
+    "optionExplanations": [
+      "清潔劑不具已證明的底漆作用",
+      "本款壓敏材不是靠清水活化",
+      "正確：底漆相容及試作是原廠方向",
+      "任意更改產品系統欠缺證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA-PS 壓敏自黏膜",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-PS/p/DITRAPS110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5513",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5513,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：工序邊界",
+    "question": "指定原廠 DITRA-ROLLER 層板配重上限 75 lb，現已確定裝了 45 lb；剩餘配重各組毛重含容器如下。可加的最大一組？",
+    "options": [
+      "34 lb",
+      "32 lb",
+      "30 lb",
+      "28 lb"
+    ],
+    "answer": 2,
+    "solution": "原廠限制是壓輥層板所加重量，不是整台設備總重量。由七十五減已裝四十五，還能增加三十磅，且上限包含等於。二十八雖可加但不是最大；其他候選會超過，因此不能用不同容器把重量排除。",
+    "explanation": "原廠限制是壓輥層板所加重量，不是整台設備總重量。由七十五減已裝四十五，還能增加三十磅，且上限包含等於。二十八雖可加但不是最大；其他候選會超過，因此不能用不同容器把重量排除。",
+    "optionExplanations": [
+      "總重七十九磅，超標",
+      "總重七十七磅，超標",
+      "正確：恰好達上限而不超過",
+      "合但低於可加的最大量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5514",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5514,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料組合",
+    "question": "北美 DITRA-XL 底面黏結的作業卡誤用一般 DITRA 列表的 1/4″×3/16″ V 齒。只核型材下方這道工序，應改哪款？",
+    "options": [
+      "1/4″×3/8″ 方齒",
+      "11/64″×11/64″ 方齒",
+      "1/4″×1/4″ 方齒",
+      "1/4″×3/16″ V 齒"
+    ],
+    "answer": 2,
+    "solution": "同一產品家族的普通款與加厚款，膜下施工的梳刀規格不同。北美原廠要求此加厚款用四分之一乘四分之一英寸方齒，把普通款所列的細齒或另一步磚面施工刀帶到這裡會混淆砂漿層。",
+    "explanation": "同一產品家族的普通款與加厚款，膜下施工的梳刀規格不同。北美原廠要求此加厚款用四分之一乘四分之一英寸方齒，把普通款所列的細齒或另一步磚面施工刀帶到這裡會混淆砂漿層。",
+    "optionExplanations": [
+      "資料另列於貼磚估料前提，非題定膜下",
+      "列在標準 DITRA 專用工具",
+      "正確：是加厚款膜下規定",
+      "列在標準 DITRA 膜下選用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5515",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5515,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：估料分層",
+    "question": "北美 DITRA-XL 工區 220 ft²，採廠商列表指定刀具估料；膜下每袋 100 ft²，膜上貼磚這次按保守每袋 35 ft²。兩道分別領整袋不共用，最少共幾袋？",
+    "options": [
+      "10 袋",
+      "9 袋",
+      "8 袋",
+      "11 袋"
+    ],
+    "answer": 0,
+    "solution": "兩道砂漿用量不能用同一覆蓋率計算。膜下二百二十除一百向上取三袋；膜上除三十五不足七袋但要向上取七。兩批不共用，故三加七為十。估料所用配比與實際施工耗量仍應另核。",
+    "explanation": "兩道砂漿用量不能用同一覆蓋率計算。膜下二百二十除一百向上取三袋；膜上除三十五不足七袋但要向上取七。兩批不共用，故三加七為十。估料所用配比與實際施工耗量仍應另核。",
+    "optionExplanations": [
+      "正確：分列後分別進位得三加七",
+      "容易把下層或上層少算一袋",
+      "兩層皆有不足的進位錯誤",
+      "題定的最低整袋量不需十一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5516",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5516,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：品項界線",
+    "question": "同案有磁磚區與非磁磚轉接區。MAPEI 北美問答核可特定系統上用 LVT，承包商想把原指定 Mapeguard UM 直接換成 UM 35。哪個判讀合適？",
+    "options": [
+      "兩款都應永久否決，原廠從不准鋪 LVT",
+      "UM 35 可用 LVT，只要維持地面顏色",
+      "UM 的核可可跨 UM 35，僅厚度不同",
+      "LVT 的核可不延伸到 UM 35，同名族仍需分開"
+    ],
+    "answer": 3,
+    "solution": "原廠問答明分可核用的產品是 Mapeguard UM，不適用到 UM 35。這不是判斷其他廠牌或所有非磁磚面材均不可用，而是不要把名稱相近系列當成具有相同的覆面適配性。替代文件須對到確切型號。",
+    "explanation": "原廠問答明分可核用的產品是 Mapeguard UM，不適用到 UM 35。這不是判斷其他廠牌或所有非磁磚面材均不可用，而是不要把名稱相近系列當成具有相同的覆面適配性。替代文件須對到確切型號。",
+    "optionExplanations": [
+      "原廠有核可指定 UM",
+      "顏色不是產品覆面限制",
+      "同族並不保證覆面相容",
+      "正確：明確保留兩型號的不同批准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MAPEI 北美：Mapeguard UM 產品與應用問答",
+        "url": "https://www.mapei.com/us/en-us/faq?product=mapeguard-um"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5517",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5517,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料組合",
+    "question": "工區工法表說 Mapeguard UM 北美型黏墊和黏磚兩道都使用任意未改質砂漿，理由是另一品牌部分搭配可用。應怎樣改？",
+    "options": [
+      "底層任意未改質，面層只看色號",
+      "兩道均選各自核准的改質砂漿",
+      "底層改質，面層沿用任意未改質",
+      "兩道皆取消砂漿改直接自黏"
+    ],
+    "answer": 1,
+    "solution": "MAPEI 對這個型號問答要求安裝膜本身，以及在膜上安裝磁磚兩道均使用聚合物改質砂漿。別廠同類解耦膜的說明不能輸入這套系統。選材也不可只看改質字樣，仍應核對各道對應基材和覆面。",
+    "explanation": "MAPEI 對這個型號問答要求安裝膜本身，以及在膜上安裝磁磚兩道均使用聚合物改質砂漿。別廠同類解耦膜的說明不能輸入這套系統。選材也不可只看改質字樣，仍應核對各道對應基材和覆面。",
+    "optionExplanations": [
+      "底層亦有限制，顏色不構成選材",
+      "正確：符合原廠兩個貼合界面的要求",
+      "上層不能擅改為任意未改質",
+      "這款工序不是兩道自黏"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "MAPEI 北美：Mapeguard UM 產品與應用問答",
+        "url": "https://www.mapei.com/us/en-us/faq?product=mapeguard-um"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5518",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5518,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：樣板查驗",
+    "question": "STRATA_MAT 試鋪中，相鄰區塊由半透明面看有一小塊比周圍淺，底漿仍在施工時限內。技術表建議如何查驗？",
+    "options": [
+      "待貼好磁磚才從外觀猜是哪一區",
+      "淺塊代表已深度固化，不須再驗",
+      "以深淺初檢，疑點再掀膜核查",
+      "調換面磚霧度以覆蓋淺色區"
+    ],
+    "answer": 2,
+    "solution": "半透明是該款用來觀察膜下接觸的施工特徵；技術表指出嵌妥部分比未嵌妥處顯深，疑點可以進一步掀查。色差不是強度數字，也不該用磁磚把不明的底層狀態遮住；應在尚能檢查時處理。",
+    "explanation": "半透明是該款用來觀察膜下接觸的施工特徵；技術表指出嵌妥部分比未嵌妥處顯深，疑點可以進一步掀查。色差不是強度數字，也不該用磁磚把不明的底層狀態遮住；應在尚能檢查時處理。",
+    "optionExplanations": [
+      "覆蓋後反而失掉檢驗機會",
+      "淺色不是固化深度的證據",
+      "正確：符合該款的視覺診斷和必要掀驗",
+      "面磚不會改善膜下接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5519",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5519,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：裁配邊界",
+    "question": "STRATA_MAT 樣區夾於兩相對固定牆之間，實測淨寬 2050 mm。依原廠牆邊約 6 mm，本案明定每邊取 6 mm；相鄰膜片無開縫。兩牆間膜的總鋪幅多少？",
+    "options": [
+      "2038 mm",
+      "2062 mm",
+      "2050 mm",
+      "2044 mm"
+    ],
+    "answer": 0,
+    "solution": "技術表對牆及固定物件旁有一個周邊留量，而相鄰膜片的邊緣是對齊、無開隙。兩相對牆每側扣六毫米，從二千零五十扣十二得二千零三十八；不能把周邊留量平均加到每條膜內接縫。",
+    "explanation": "技術表對牆及固定物件旁有一個周邊留量，而相鄰膜片的邊緣是對齊、無開隙。兩相對牆每側扣六毫米，從二千零五十扣十二得二千零三十八；不能把周邊留量平均加到每條膜內接縫。",
+    "optionExplanations": [
+      "正確：兩端的牆邊留量各扣一次",
+      "加上留量反而超過淨寬",
+      "未留任何牆邊距離",
+      "只扣了一側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5520",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5520,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：施工溫度",
+    "question": "STRATA_MAT 在混凝土基面做乾區樣板，上午溫度 38°F、午後 45°F；資料表採 40–90°F，其他條件已核。哪次讀值可作當次施工的溫度放行？",
+    "options": [
+      "上午可、午後不可",
+      "上午午後皆可",
+      "上午午後皆不可",
+      "午後可、上午不可"
+    ],
+    "answer": 3,
+    "solution": "這是該款技術表給混凝土基面施作時使用的華氏下限和上限，不是室內恆溫器設定。三十八度低於下限，四十五度落在區間，故只有午後讀值符合。仍應以實際作業時的基面條件核對，不把一次合格當成全天許可。",
+    "explanation": "這是該款技術表給混凝土基面施作時使用的華氏下限和上限，不是室內恆溫器設定。三十八度低於下限，四十五度落在區間，故只有午後讀值符合。仍應以實際作業時的基面條件核對，不把一次合格當成全天許可。",
+    "optionExplanations": [
+      "兩個時段判斷被對調",
+      "忽略上午低於下限",
+      "午後四十五明確合範圍",
+      "正確：逐一與四十至九十比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5521",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5521,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：品項界線",
+    "question": "STRATA_MAT 北美技術表被轉寫為「凡木質面都可直貼」。樣板有可核可膠合板與刨花板相接。工務應如何畫界線？",
+    "options": [
+      "刨花板可直貼，膠合板須從白名單刪除",
+      "不直接貼刨花板；膠合板另按條件",
+      "兩者一律不准，該表只允許混凝土",
+      "刨花板與膠合板同為木，全部視為可直貼"
+    ],
+    "answer": 1,
+    "solution": "產品基材列表包含特定室內膠合板應用，但限制段明確不允許黏到刨花板。不能用同為木質、看起來類似或同一面平整作為材料替代。放行時應把兩基材分開核對，不能把其中一種的核可移植給另一種。",
+    "explanation": "產品基材列表包含特定室內膠合板應用，但限制段明確不允許黏到刨花板。不能用同為木質、看起來類似或同一面平整作為材料替代。放行時應把兩基材分開核對，不能把其中一種的核可移植給另一種。",
+    "optionExplanations": [
+      "把兩種材料的適用結論反過來",
+      "正確：照用材白名單與明列限制分開判定",
+      "原廠也列適用的室內膠合板",
+      "忽略刨花板明文排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5522",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5522,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：施工保護",
+    "question": "STRATA_MAT 已鋪妥且未貼磁磚，區域要讓其他工種進出；計畫延後 80 小時才貼，不超過一週。技術表對這段暴露要先做什麼？",
+    "options": [
+      "只在最近的門口貼完成警示，其餘裸放",
+      "以薄貼砂漿覆蓋抹平，再保護",
+      "等超過一週才需要做任何保護",
+      "只封首尾接縫，格槽區仍裸露使用"
+    ],
+    "answer": 1,
+    "solution": "技術表說若延後超過七十二小時，應以薄貼砂漿連續覆住墊材並抹平來減少暴露傷害，且平時須避免其他工種損傷。八十小時雖未碰到一週暴露上限，已超過觸發這種覆蓋的門檻，兩條件不能互相抵銷。",
+    "explanation": "技術表說若延後超過七十二小時，應以薄貼砂漿連續覆住墊材並抹平來減少暴露傷害，且平時須避免其他工種損傷。八十小時雖未碰到一週暴露上限，已超過觸發這種覆蓋的門檻，兩條件不能互相抵銷。",
+    "optionExplanations": [
+      "門口警示不處理未貼面",
+      "正確：超過七十二小時應採全面覆蓋",
+      "誤把一週當作唯一標準",
+      "局部封接邊不等於完整覆蓋"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5523",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5523,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：工序邊界",
+    "question": "STRATA_MAT 已選用於一般室內瓷磚，工地主任沿用型錄的「次日可填縫」作成固定開放填縫時間，不實測砂漿。複核哪個條件較正確？",
+    "options": [
+      "只按十五分鐘表面摸乾即填",
+      "凡產目宣稱次日，可不查工地與磚種",
+      "無論砂漿或環境一律等十四日",
+      "依砂漿可承輕步行的條件"
+    ],
+    "answer": 3,
+    "solution": "技術資料給通常十六至二十四小時的參考，但仍取決於所用砂漿、磚材及工地條件，並要達可承受輕步行的固化階段。不能把型錄簡稱轉成必然達到的承諾；應由現場可核查條件確認後續填縫。",
+    "explanation": "技術資料給通常十六至二十四小時的參考，但仍取決於所用砂漿、磚材及工地條件，並要達可承受輕步行的固化階段。不能把型錄簡稱轉成必然達到的承諾；應由現場可核查條件確認後續填縫。",
+    "optionExplanations": [
+      "摸乾不能代表可承輕行",
+      "刪掉技術表明列的變數",
+      "原資料未設固定十四日門檻",
+      "正確：保留原廠對實際固化的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5524",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5524,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：雙界面判讀",
+    "question": "技術表要求在 STRATA_MAT 上抹貼磚砂漿時先平刮，再梳齒。工班只梳面上脊線，切片見圓孔仍有未填處。如何更正？",
+    "options": [
+      "只梳第二遍，不要求孔內填充",
+      "用礦物粉撒入圓孔，再在上面乾置磚",
+      "先以平刀填滿圓槽與通口再梳貼磚漿",
+      "在平刮前先封住每個通口"
+    ],
+    "answer": 2,
+    "solution": "製造商的次序是先以平面刮刀把圓槽和通口完全填實，再用合適的齒刀梳出磁磚黏著層。外觀看到平行脊線並不能證明洞穴已填滿。抽核有空洞時應按這一道工法補齊，而不是用第二層脊線遮掉。",
+    "explanation": "製造商的次序是先以平面刮刀把圓槽和通口完全填實，再用合適的齒刀梳出磁磚黏著層。外觀看到平行脊線並不能證明洞穴已填滿。抽核有空洞時應按這一道工法補齊，而不是用第二層脊線遮掉。",
+    "optionExplanations": [
+      "平梳面存在但孔可能仍空",
+      "乾粉不是指定的貼磚砂漿",
+      "正確：兩個形態對應兩道工作",
+      "封孔跟填滿及咬合層相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5525",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5525,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：尺寸適配",
+    "question": "依 Schlüter 歐洲 DITRA 地坪產品頁，案定採其一般瓷磚下限 5×5 cm 及厚至少 5.5 mm；不做超條件專案。何者同時通過？",
+    "options": [
+      "瓷磚 40×70 mm，厚 6.0 mm",
+      "瓷磚 60×48 mm，厚 6.0 mm",
+      "瓷磚 50×55 mm，厚 5.6 mm",
+      "瓷磚 50×50 mm，厚 5.0 mm"
+    ],
+    "answer": 2,
+    "solution": "兩個平面尺度都不能小於五十毫米，另有最小厚度五點五毫米。長邊尺寸或面積較大不能補短邊未達下限，符合尺寸也不能抵銷過薄。題設採歐洲該款的一般頁面，不把厚度條件泛化到其他地區產品。",
+    "explanation": "兩個平面尺度都不能小於五十毫米，另有最小厚度五點五毫米。長邊尺寸或面積較大不能補短邊未達下限，符合尺寸也不能抵銷過薄。題設採歐洲該款的一般頁面，不把厚度條件泛化到其他地區產品。",
+    "optionExplanations": [
+      "一邊只有四十毫米",
+      "短邊四十八毫米不到下限",
+      "正確：兩個尺度及厚度都符合",
+      "平面尺度合但少半毫米厚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 歐洲：DITRA 歐洲原廠施工說明",
+        "url": "https://eu.schluter.com/en-GB/uncoupling-316/e/22049/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5526",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5526,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：估料分層",
+    "question": "按 Schlüter 歐洲產品頁計 18 m²；膜下薄貼約 1.5 kg/m²，填入上側方格約 2.0 kg/m²。只估這兩項、不計在格面後梳貼磚漿。合計約多少？",
+    "options": [
+      "63 kg",
+      "27 kg",
+      "72 kg",
+      "36 kg"
+    ],
+    "answer": 0,
+    "solution": "兩個單位量對應不同界面：膜下二十七公斤，填格三十六公斤，兩者相加六十三公斤。題目沒有估算填格後再梳的貼磚膠，因此不能把這個總量當成上下全部完成的材料採購量，也不可再任意加另一道。",
+    "explanation": "兩個單位量對應不同界面：膜下二十七公斤，填格三十六公斤，兩者相加六十三公斤。題目沒有估算填格後再梳的貼磚膠，因此不能把這個總量當成上下全部完成的材料採購量，也不可再任意加另一道。",
+    "optionExplanations": [
+      "正確：十八乘三點五得六十三",
+      "只計算膜下一項",
+      "相當於每平方公尺四公斤，與題設不合",
+      "只計算填格一項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 歐洲：DITRA 歐洲原廠施工說明",
+        "url": "https://eu.schluter.com/en-GB/uncoupling-316/e/22049/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5527",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5527,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料組合",
+    "question": "工場採歐洲 Schlüter DITRA 手冊，瓷磚單邊 40 cm，工程沒有另定施工膠。依產品建議，哪個黏著類型優先審查？",
+    "options": [
+      "改以壓敏膜背膠直接貼這種磚",
+      "不看硬化方式，加入水使施工時間變長",
+      "具結晶結合水能力的快凝合宜膠材",
+      "只要求運來的砂漿顏色接近瓷磚"
+    ],
+    "answer": 2,
+    "solution": "原廠在覆面單邊超過三十公分時，建議選快速凝結且能結晶結合水的瓷磚黏著材，以配合乾燥硬化。四十公分已達這個建議的情況；這並不表示任意標示快乾的膠都可用，仍需顧及面材及本套膜材。",
+    "explanation": "原廠在覆面單邊超過三十公分時，建議選快速凝結且能結晶結合水的瓷磚黏著材，以配合乾燥硬化。四十公分已達這個建議的情況；這並不表示任意標示快乾的膠都可用，仍需顧及面材及本套膜材。",
+    "optionExplanations": [
+      "膜背膠非此貼磚層設計",
+      "額外稀釋不是核准的選料條件",
+      "正確：直接對應手冊大於三十公分的建議",
+      "顏色無法證明硬化能力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 歐洲：DITRA 歐洲原廠施工說明",
+        "url": "https://eu.schluter.com/en-GB/uncoupling-316/e/22049/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5528",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5528,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：前置查驗",
+    "question": "Schlüter 歐洲 DITRA 安裝完成後，一處開放工區早晨發現方格內有積水，當天正要平刮貼磚膠。在貼磚膠前先做哪件事？",
+    "options": [
+      "清掉凹格中可見積水後再施膠",
+      "保留凹格水量讓薄貼膠自行吸收",
+      "直接撒乾粉吸水再壓一層墊",
+      "只用布吸凸肋，不抽除格內積水"
+    ],
+    "answer": 0,
+    "solution": "手冊要求在施作水泥系磁磚膠以前，移除膜上凹槽內累積的水。積水恰在需填實及形成咬合的封閉外形內，不能視為可用的拌合水。先清除及檢查格槽後再做砂漿工序，不需猜測粉料能否就地吸乾。",
+    "explanation": "手冊要求在施作水泥系磁磚膠以前，移除膜上凹槽內累積的水。積水恰在需填實及形成咬合的封閉外形內，不能視為可用的拌合水。先清除及檢查格槽後再做砂漿工序，不需猜測粉料能否就地吸乾。",
+    "optionExplanations": [
+      "正確：完成原廠指定的凹格前處理",
+      "積水不是產品允許的水量補給",
+      "撒乾粉不是適用除水做法",
+      "只擦表面凸肋仍留下不符條件的水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 歐洲：DITRA 歐洲原廠施工說明",
+        "url": "https://eu.schluter.com/en-GB/uncoupling-316/e/22049/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5529",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5529,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料保護",
+    "question": "DITRA-PS 未開封卷材存放在櫥窗下，日間長時間直曬但溫度保持 20°C。工務判定溫度合格就可儲存；哪一條應補進倉單？",
+    "options": [
+      "先開卷貼牆受光，再捲回當常備料",
+      "壓敏層怕持續直曬，改放無長時直射之處",
+      "撕開離型紙讓太陽照背可保護黏層",
+      "穩定 20°C 即可承受任意長時直曬"
+    ],
+    "answer": 1,
+    "solution": "原廠把壓敏層的紫外敏感性與儲存溫度分別列為條件。室內溫度看似合適，不會消除長期直射對材料的顧慮；應換到不長時日照且仍保持合適溫度的地方。不要藉撕掉保護材測試存放穩定性。",
+    "explanation": "原廠把壓敏層的紫外敏感性與儲存溫度分別列為條件。室內溫度看似合適，不會消除長期直射對材料的顧慮；應換到不長時日照且仍保持合適溫度的地方。不要藉撕掉保護材測試存放穩定性。",
+    "optionExplanations": [
+      "貼牆再捲不是指定保存方式",
+      "正確：分清熱條件及紫外照射兩個約束",
+      "撕離型紙會暴露壓敏面",
+      "溫度合格不是紫外合格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA-PS 壓敏自黏膜",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-PS/p/DITRAPS110"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5530",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5530,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：材料範圍",
+    "question": "乾區室外混凝土步道面磚下指定 STRATA_MAT，承包商提以北美 DITRA 普通款直接取代，稱同樣有解耦功能就同等。原廠使用界線如何核？",
+    "options": [
+      "分別查室內外限制；DITRA 限室內",
+      "只比兩片格槽外觀，不須再核施工區",
+      "北美普通 DITRA 同意全部室外步道，可直接換",
+      "兩者都沒有混凝土應用，因此同樣不適用"
+    ],
+    "answer": 0,
+    "solution": "技術資料列 STRATA_MAT 可用於某些室外混凝土水平步道，而所引北美普通 DITRA 頁明列室內使用。解耦功能相近不會自動取得室外適用性；應由確切產品所列構造、區域和條件判斷，不能將別國資料替代。",
+    "explanation": "技術資料列 STRATA_MAT 可用於某些室外混凝土水平步道，而所引北美普通 DITRA 頁明列室內使用。解耦功能相近不會自動取得室外適用性；應由確切產品所列構造、區域和條件判斷，不能將別國資料替代。",
+    "optionExplanations": [
+      "正確：按兩款及區域版本先核適用限制",
+      "外觀相近不能代替應用限制",
+      "與指定北美版室內限定相反",
+      "兩款都有各自混凝土基層用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Schluter 北美：DITRA/DITRA-XL 產品組成及施工",
+        "url": "https://www.schluter.com/schluter-us/en_US/Membranes/Uncoupling-%28DITRA%29/Schluter-DITRA-%26-DITRA-XL/p/DITRA30M"
+      },
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5531",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5531,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "磁磚解耦墊施工：使用界線",
+    "question": "乾區走道先布 STRATA_MAT 且嵌埋外觀正常。工程變更想省略地磚，直接把墊面當走道最終可踩面。依該技術表應怎麼核？",
+    "options": [
+      "它不是磨耗面，仍需合適的覆磚層",
+      "若把格緣修平，便等同地面磁磚",
+      "只要最終覆面不上色即可裸露使用",
+      "墊露出的紋理一致即可當地面完工"
+    ],
+    "answer": 0,
+    "solution": "技術表將產品視為磁磚或石材下墊，而非抵抗日常踩踏磨耗的完成面。嵌埋狀態合格只能驗收墊層本身，不能證明它符合最終走道面規格。若工序暫停還須做區域保護，不得將暫時可進場誤作交屋狀態。",
+    "explanation": "技術表將產品視為磁磚或石材下墊，而非抵抗日常踩踏磨耗的完成面。嵌埋狀態合格只能驗收墊層本身，不能證明它符合最終走道面規格。若工序暫停還須做區域保護，不得將暫時可進場誤作交屋狀態。",
+    "optionExplanations": [
+      "正確：正確保留需有最終覆面這個產品界線",
+      "修改格線不會把墊材變為地磚",
+      "是否著色與能否充當磨耗面無關",
+      "表面觀察不支持耐磨用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LATICRETE 北美：STRATA_MAT DS-26-0626 技術資料",
+        "url": "https://cdnmdm.laticrete.com/Datasheet/NA/231/Datasheet_NA_en_231.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4176",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4176,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜事件分段與服務基準",
+    "question": "淋浴末端每秒記錄流量與溫度。題設把「首次達 36°C 前、且水確實流出」定為等候期。開始前溫度探頭先記到 12 秒冷水，但流量為零。哪種統計符合定義？",
+    "options": [
+      "以探頭首次低於 36°C 為等候起點",
+      "以熱水器首次出水為末端等候起點",
+      "以開始有流量為起點，首次達標為終點",
+      "以整次淋浴結束作為等候終點"
+    ],
+    "answer": 2,
+    "solution": "這個指標計算打開末端之後，使用者為了等到指定服務溫度而經歷的時間。出水前的低溫只是管路初始狀態，不是已開始的等候；熱水器出口也不等於末端出水。若後段再降溫，是否另分類須遵從本題指定的首次達標定義。",
+    "explanation": "這個指標計算打開末端之後，使用者為了等到指定服務溫度而經歷的時間。出水前的低溫只是管路初始狀態，不是已開始的等候；熱水器出口也不等於末端出水。若後段再降溫，是否另分類須遵從本題指定的首次達標定義。",
+    "optionExplanations": [
+      "會誤納尚未出水的空閒時間",
+      "熱源與末端不是同一量測邊界",
+      "正確：由末端出水開始至題定門檻",
+      "會把達標後的使用時間納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4177",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4177,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜等候體積積分",
+    "question": "某次出水前 12 秒平均為 0.10 L/s，接下來 8 秒平均為 0.15 L/s，滿 20 秒首度達標。依題定等候窗，流出的水有多少？",
+    "options": [
+      "2.4 L",
+      "2.5 L",
+      "3.0 L",
+      "2.0 L"
+    ],
+    "answer": 0,
+    "solution": "分兩段積分流量，由於每段已給時間平均，可以各自用流量乘秒數得到 1.2 L，合為 2.4 L。兩段長度不同，不能直接取兩個流率的算術平均乘總時間。此為量測點實際流過的體積，是否全屬浪費仍視使用者有無把這些水留作他用。",
+    "explanation": "分兩段積分流量，由於每段已給時間平均，可以各自用流量乘秒數得到 1.2 L，合為 2.4 L。兩段長度不同，不能直接取兩個流率的算術平均乘總時間。此為量測點實際流過的體積，是否全屬浪費仍視使用者有無把這些水留作他用。",
+    "optionExplanations": [
+      "正確：兩段各流出 1.2 L，合為 2.4 L",
+      "忽略兩段的時長權重",
+      "等於把全段都視為每秒 0.15 L",
+      "等於把全段都視為每秒 0.10 L"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4178",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4178,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜小流量與等候時間",
+    "question": "兩次使用同一末端，等候窗口內流率各自恆定：甲 15 秒、0.12 L/s；乙 24 秒、0.06 L/s。只比較達標前的排放，哪個敘述成立？",
+    "options": [
+      "甲等候較短，排放量也必較少",
+      "甲乙等候排放相同，只是速度不同",
+      "乙等候較久，且等候排放量較多",
+      "乙等候較久，但等候排放量較少"
+    ],
+    "answer": 3,
+    "solution": "甲的等候排放是 1.80 L，乙是 1.44 L。等候時間是服務品質的一個量，排放體積則同時取決於流率與時間，所以低流率案例可能等得更久卻流出較少的水。比較改善方式時若只留下一個指標，就可能把兩種效果混為一談。",
+    "explanation": "甲的等候排放是 1.80 L，乙是 1.44 L。等候時間是服務品質的一個量，排放體積則同時取決於流率與時間，所以低流率案例可能等得更久卻流出較少的水。比較改善方式時若只留下一個指標，就可能把兩種效果混為一談。",
+    "optionExplanations": [
+      "等候較短不保證流出較少",
+      "兩次的流率乘時間並不相等",
+      "只看秒數，漏看乙的流量較低",
+      "正確：時間較長與體積較少可以同時成立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4179",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4179,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜熱量基準與單位",
+    "question": "等待期間，混合出水合計 2.0 kg，質量加權平均 27°C。同時冷水基準為 15°C，水比熱取 4.18 kJ/(kg·K)。只算該股出水相對基準帶走的顯熱，最接近多少？",
+    "options": [
+      "50.2 kJ",
+      "100.3 kJ",
+      "225.7 kJ",
+      "12.0 kJ"
+    ],
+    "answer": 1,
+    "solution": "該股水在所定邊界帶走的顯熱為質量乘比熱再乘相對基準的溫度差，故使用 2.0×4.18×12，約 100.3 kJ。這不是熱水器耗電，也不包含管內殘留或外散的熱量。以出水的攝氏讀數直接當溫差會改變能量參考點。",
+    "explanation": "該股水在所定邊界帶走的顯熱為質量乘比熱再乘相對基準的溫度差，故使用 2.0×4.18×12，約 100.3 kJ。這不是熱水器耗電，也不包含管內殘留或外散的熱量。以出水的攝氏讀數直接當溫差會改變能量參考點。",
+    "optionExplanations": [
+      "這近似只計入一公斤流出水",
+      "正確：按題定基準及全段質量計算",
+      "拿 27 當溫差，未扣冷水基準",
+      "溫差的數值不是以 kJ 表示的熱量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4180",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4180,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜溫度的質量加權",
+    "question": "同一等候事件分成兩個各 10 秒的時段，分別流出 1 kg、3 kg；各段水溫分別維持 20°C、32°C。欲用單一水溫搭配合計質量求顯熱，下列哪個值適用？",
+    "options": [
+      "32°C，採末段穩定水溫",
+      "29°C，按流出質量加權",
+      "28°C，按合計體積平均",
+      "26°C，兩段歷時相同"
+    ],
+    "answer": 1,
+    "solution": "兩段傳出的水質量不同，能量內含的是各段熱量總和，因此可把水溫換成（1×20＋3×32）／4，得到 29°C。流率隨時間變動時，純粹時間平均所得的 26°C 對低流量的冷段給了偏高權重，並不能保留整段的能量。",
+    "explanation": "兩段傳出的水質量不同，能量內含的是各段熱量總和，因此可把水溫換成（1×20＋3×32）／4，得到 29°C。流率隨時間變動時，純粹時間平均所得的 26°C 對低流量的冷段給了偏高權重，並不能保留整段的能量。",
+    "optionExplanations": [
+      "會把最初較冷的一公斤也當成 32°C",
+      "正確：能與總質量結合而保留顯熱",
+      "若密度相同，體積加權也應為 29°C",
+      "算術時間平均不是這裡的能量權重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4181",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4181,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜感測點與混水",
+    "question": "淋浴把手固定在某檔，熱水支管探頭率先到 42°C，混合出水探頭仍是 33°C。研究只想判定使用者是否等到題設的 36°C，應採哪個訊號？",
+    "options": [
+      "熱水支管已足以判定",
+      "兩支探頭同權平均",
+      "使用熱水器出口訊號",
+      "混合出水端仍未達標"
+    ],
+    "answer": 3,
+    "solution": "人體接觸的是通過混水裝置後的出水，題定服務門檻理應使用混合出水的訊號比較。支管的溫度可用來分析傳輸或混水行為，但就算那裡已高於門檻，也無法替代使用點。探頭讀數直接平均有時恰好接近末端讀值，並沒有量測意義。",
+    "explanation": "人體接觸的是通過混水裝置後的出水，題定服務門檻理應使用混合出水的訊號比較。支管的溫度可用來分析傳輸或混水行為，但就算那裡已高於門檻，也無法替代使用點。探頭讀數直接平均有時恰好接近末端讀值，並沒有量測意義。",
+    "optionExplanations": [
+      "支管溫度未反映混入的冷水",
+      "沒有以實際混水或量測邊界為基礎",
+      "熱源出口不是使用點",
+      "正確：33°C 仍低於 36°C"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4182",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4182,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜採樣頻率與短放水",
+    "question": "原資料為每秒記錄，另一份只抽每分鐘整點、不保留累積總量。一個放水持續 11 秒且落在兩個整點之間。改用後者分析時最可能出現什麼情況？",
+    "options": [
+      "熱水端有用電，因此可補回精確流量",
+      "事件起點誤差至多一秒，不影響辨識",
+      "短事件被漏記，需明示解析度限制",
+      "整點資料仍會保留 11 秒的排放體積"
+    ],
+    "answer": 2,
+    "solution": "題目描述的是抽取瞬時樣本而非逐分鐘累計，兩筆整點資料可能都落在無流狀態，因而完全漏掉該短事件。採樣解析度會影響事件數、等待時間及體積統計，特別是短頻次取水；電表即使顯示耗電，也不表示能逆推出末端逐秒流量。",
+    "explanation": "題目描述的是抽取瞬時樣本而非逐分鐘累計，兩筆整點資料可能都落在無流狀態，因而完全漏掉該短事件。採樣解析度會影響事件數、等待時間及體積統計，特別是短頻次取水；電表即使顯示耗電，也不表示能逆推出末端逐秒流量。",
+    "optionExplanations": [
+      "用電不能唯一決定末端流量歷線",
+      "一分鐘間隔不能提供一秒定位",
+      "正確：兩個瞬時樣本都可能沒有流量",
+      "題設並未保留兩整點間累積量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4183",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4183,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜未達標事件的分母",
+    "question": "一次短暫開啟在 7 秒就關閉，全程低於門檻。團隊需要同時回報「達標事件等待時間」與「全部事件未達標比率」。此筆如何處理？",
+    "options": [
+      "把 7 秒記成成功達標的等待時間",
+      "把等待時間填 0 秒，納入達標事件",
+      "從兩項統計都移除，因為時間太短",
+      "不納達標等待分布，計入未達標事件"
+    ],
+    "answer": 3,
+    "solution": "使用者關閉前沒有觀測到達標，因此達標等待時間不是零，也不是七秒。達標者的等待分布本來就是條件式指標；全部事件的未達標比率則需要把這類事件保留在分母及未達標分子。兩項一起公開，可避免只看成功者而高估服務品質。",
+    "explanation": "使用者關閉前沒有觀測到達標，因此達標等待時間不是零，也不是七秒。達標者的等待分布本來就是條件式指標；全部事件的未達標比率則需要把這類事件保留在分母及未達標分子。兩項一起公開，可避免只看成功者而高估服務品質。",
+    "optionExplanations": [
+      "七秒是事件長度，不是達標時刻",
+      "零秒代表一開啟就達標",
+      "會低估所有事件的未達標頻率",
+      "正確：同時維持兩個指標正確的資料範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4184",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4184,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜時間戳偏移",
+    "question": "同一末端的流量記錄器慢了 6 秒，溫度記錄器時間正確。未校正就用兩份資料原始時間相減，從開始出水到升溫達標的等候時間如何偏移？",
+    "options": [
+      "高估 6 秒",
+      "完全不影響",
+      "低估 6 秒",
+      "高估 12 秒"
+    ],
+    "answer": 0,
+    "solution": "真實開水時刻若是 10:00:10，慢六秒的流量記錄器會把它記成 10:00:04。達標時間沒有偏移，所以減去較早的錯誤起點時，計算的等待時間增加六秒。兩個訊號同步後才能配對同時間的流量與水溫，也才能估算熱量。",
+    "explanation": "真實開水時刻若是 10:00:10，慢六秒的流量記錄器會把它記成 10:00:04。達標時間沒有偏移，所以減去較早的錯誤起點時，計算的等待時間增加六秒。兩個訊號同步後才能配對同時間的流量與水溫，也才能估算熱量。",
+    "optionExplanations": [
+      "正確：達標時刻不變，起點提早六秒",
+      "兩儀器並未同向等量偏移",
+      "慢錶使起點更早，差值變大",
+      "本題只有一條資料時間偏移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4185",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4185,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜探頭遲滯與判讀",
+    "question": "在同一末端測得門檻到達時間，兩支探頭初始讀值相同，甲探頭的熱反應較慢。冷水升到穩定熱水後無再降溫。甲較晚記到達標，可先據何者判讀？",
+    "options": [
+      "甲的真實用水體積必然較大",
+      "甲所屬管段必然較長",
+      "用相同基準試驗分辨探頭反應差異",
+      "改取較高的溫度讀值即可排除問題"
+    ],
+    "answer": 2,
+    "solution": "相同位置、相同出水的兩支探頭，測到不同到達時間首先應檢查感測器自身的動態響應與接觸方式。慢探頭遇到升溫階躍後會較晚越過門檻，不能把差值直接歸因為水流傳輸。可使用共同溫度變化交叉試驗，再區分量測誤差與真實事件。",
+    "explanation": "相同位置、相同出水的兩支探頭，測到不同到達時間首先應檢查感測器自身的動態響應與接觸方式。慢探頭遇到升溫階躍後會較晚越過門檻，不能把差值直接歸因為水流傳輸。可使用共同溫度變化交叉試驗，再區分量測誤差與真實事件。",
+    "optionExplanations": [
+      "探頭遲滯不等於實際多排水",
+      "試驗指定同一末端，未提供不同管長",
+      "正確：共同輸入可隔離探頭自身反應",
+      "挑較高讀值不能檢驗來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4186",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4186,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜重疊事件分攤",
+    "question": "熱水器出口與兩個末端都裝了表。某段時間廚房和淋浴同時用水。分析師打算把熱源出口同段量得的 18 L 同時計為兩個末端各自的熱水量。如何修改？",
+    "options": [
+      "把 18 L 全歸開始時間較早的末端",
+      "把每個末端的混水量當成熱源出水量",
+      "把 18 L 直接均分為每個末端 9 L",
+      "用末端各自的熱側記錄；熱源流量只記一次"
+    ],
+    "answer": 3,
+    "solution": "熱水器出口量反映共同熱源邊界，不提供同時用水時各支路的分配比例。已有各末端熱側資料時可用其各自數據歸屬事件，出口總量則在系統層級只計一次；若末端只有混合量，須再辨認冷水加入的部分，而不能直接代換。",
+    "explanation": "熱水器出口量反映共同熱源邊界，不提供同時用水時各支路的分配比例。已有各末端熱側資料時可用其各自數據歸屬事件，出口總量則在系統層級只計一次；若末端只有混合量，須再辨認冷水加入的部分，而不能直接代換。",
+    "optionExplanations": [
+      "開始早晚和分流比例無必然關係",
+      "混合流量包含局部冷水",
+      "等分需要兩支路分流相等的證據",
+      "正確：用分支量測分配並避免重複計量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4187",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4187,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜短間隔事件的初始條件",
+    "question": "同一浴室長時間閒置後測一次等候，兩分鐘後立刻重測且條件相同。第二次顯著縮短，哪個解讀最合理？",
+    "options": [
+      "由兩筆平均就能估計全年住戶行為",
+      "只用第二次代表每日最久等待",
+      "先按使用間隔分組，管內餘熱可能不同",
+      "證明第一筆流量計有固定偏差"
+    ],
+    "answer": 2,
+    "solution": "前一次取水後，支管內可能仍存較熱的水，第二次開啟和管路完全冷卻後不是相同初始狀態。應保留時間間隔與溫度資訊，必要時把長閒置和短間隔的事件分層。若把它們視為同條件重複試驗，容易把用水模式差異誤當量測誤差。",
+    "explanation": "前一次取水後，支管內可能仍存較熱的水，第二次開啟和管路完全冷卻後不是相同初始狀態。應保留時間間隔與溫度資訊，必要時把長閒置和短間隔的事件分層。若把它們視為同條件重複試驗，容易把用水模式差異誤當量測誤差。",
+    "optionExplanations": [
+      "兩筆不能代表全年事件頻率與情境",
+      "短間隔不可能單獨代表長等待條件",
+      "正確：用上一事件時間描述熱狀態不同的樣本",
+      "未見證據足以判定儀器固定偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4188",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4188,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜跨事件比率加權",
+    "question": "兩次事件的等候排放占比，第一次為 4 L／10 L，第二次為 3 L／30 L。報告要的是「兩次合計等候排放占總排放」，應填多少？",
+    "options": [
+      "17.5%",
+      "25.0%",
+      "10.0%",
+      "40.0%"
+    ],
+    "answer": 0,
+    "solution": "這是合計水量的占比，不是典型事件的平均占比，應先把等候水量及全部排放分別加總，得 7 L／40 L＝17.5%。直接平均四成與一成得到的是每次事件各佔一票的統計量，回答另外一個問題，不能代替合計水量占比。",
+    "explanation": "這是合計水量的占比，不是典型事件的平均占比，應先把等候水量及全部排放分別加總，得 7 L／40 L＝17.5%。直接平均四成與一成得到的是每次事件各佔一票的統計量，回答另外一個問題，不能代替合計水量占比。",
+    "optionExplanations": [
+      "正確：分子與分母各自加總",
+      "這是兩事件百分比的等權平均",
+      "只報了較長事件的百分比",
+      "只報了較短事件的百分比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4189",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4189,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜節水與節能口徑",
+    "question": "改造後等候排放體積減少 20%。團隊另想報告熱水系統的能源節省率，現有資料只有末端水表。哪一項結論成立？",
+    "options": [
+      "熱水器耗電或耗燃料同樣省 20%",
+      "水量結果可報，能源需另對應量測",
+      "節水率應直接除以加熱器效率",
+      "由末端體積即可換算電表節省"
+    ],
+    "answer": 1,
+    "solution": "節水百分比只描述體積差。能源還取決於水的溫差、設備能效、儲存與配送散熱，以及比較期的使用條件；即使流出水量少了，設備耗能也未必等比例下降。先清楚報告已量到的水量，另外定義熱量或能源輸入邊界，再量測或建模。",
+    "explanation": "節水百分比只描述體積差。能源還取決於水的溫差、設備能效、儲存與配送散熱，以及比較期的使用條件；即使流出水量少了，設備耗能也未必等比例下降。先清楚報告已量到的水量，另外定義熱量或能源輸入邊界，再量測或建模。",
+    "optionExplanations": [
+      "水量占比不是輸入能源占比",
+      "正確：保留已知水量結論，不假借能源數字",
+      "沒有只靠節水率和效率的換算關係",
+      "缺溫度、設備及其他熱損資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4190",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4190,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜住戶典型值與偏態",
+    "question": "五戶的每日熱水量代表值為 20、22、25、27、106 L。若報告希望給「受一戶高值影響較小」的中心位置，哪個數值適合？",
+    "options": [
+      "中位數 25 L",
+      "全距 86 L",
+      "最高值 106 L",
+      "平均數 40 L"
+    ],
+    "answer": 0,
+    "solution": "排序後第三個值是 25 L，對最高一戶的數值變大或變小，只要仍排在最後，中位數就不變。平均值為四十公升，受到 106 L 拉高；它在做總量估算時仍有用，但本題問的是較不受單個高值影響的中心，而不是要求刪除異常住戶。",
+    "explanation": "排序後第三個值是 25 L，對最高一戶的數值變大或變小，只要仍排在最後，中位數就不變。平均值為四十公升，受到 106 L 拉高；它在做總量估算時仍有用，但本題問的是較不受單個高值影響的中心，而不是要求刪除異常住戶。",
+    "optionExplanations": [
+      "正確：排序的第三筆正好是中位數",
+      "全距是散布幅度而非中心",
+      "最大值是邊界而非中心",
+      "平均會受最右端的大值拉動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-4830E｜Lutz 等：獨棟住宅熱水使用型態",
+        "url": "https://eta-publications.lbl.gov/publications/hot-water-draw-patterns-single-family"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4191",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4191,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜計量邊界不閉合",
+    "question": "取樣起訖時刻相同，在無儲水變化的簡化假設下，熱源側累積 53 L，而已監測的各末端熱側合計 48 L。盤點發現有一個未裝表的末端。應先做什麼？",
+    "options": [
+      "認定熱源端的 53 L 必是儀器誤差",
+      "列為未分配量，核查漏測與儀表差",
+      "把 5 L 等比加到已裝表的各末端",
+      "把差額全部換算為已確定的管道熱損"
+    ],
+    "answer": 1,
+    "solution": "差額在單位上先是水量，無法直接當成顯熱，更不能在支路資料不足時指定給某一已知末端。既然現場有未監測的分支，先把差額列為未分配量，核對端點涵蓋率、儀表讀值和期間，再決定可否用補測證據結算。",
+    "explanation": "差額在單位上先是水量，無法直接當成顯熱，更不能在支路資料不足時指定給某一已知末端。既然現場有未監測的分支，先把差額列為未分配量，核對端點涵蓋率、儀表讀值和期間，再決定可否用補測證據結算。",
+    "optionExplanations": [
+      "不能在漏測已知時一律歸因儀器",
+      "正確：明確呈現資料缺口及查核次序",
+      "比例分配缺乏各支路用水證據",
+      "水量差不是熱損量，也不代表已知原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4192",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4192,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜兩種溫度門檻",
+    "question": "同一事件連續出水且溫度平順上升。首次達到 34°C 在第 15 秒，首次達到 38°C 在第 23 秒。分析師把門檻從 34°C 提高到 38°C，其他資料不變。哪個判讀成立？",
+    "options": [
+      "等待多 23 秒，因為重設計時起點",
+      "等待多 8 秒，未證明管線性能變差",
+      "等待少 8 秒，因為更快進入服務",
+      "等待仍 15 秒，門檻不影響統計"
+    ],
+    "answer": 1,
+    "solution": "兩種門檻用的是同一個出水起點，所以等待差是 23 減 15 秒。這反映服務定義改變，而非硬體改造或熱輸送表現改變。比較不同住宅或方案時，應讓水溫門檻一致，或並列各門檻的結果，避免把統計規則變更看成運轉劣化。",
+    "explanation": "兩種門檻用的是同一個出水起點，所以等待差是 23 減 15 秒。這反映服務定義改變，而非硬體改造或熱輸送表現改變。比較不同住宅或方案時，應讓水溫門檻一致，或並列各門檻的結果，避免把統計規則變更看成運轉劣化。",
+    "optionExplanations": [
+      "門檻調整不會重設出水起點",
+      "正確：同起點換門檻造成八秒差",
+      "提高門檻的達標時刻較晚",
+      "兩個門檻的首次通過時刻不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4193",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4193,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜短停頓與分段規則",
+    "question": "出水曲線出現 6 秒放水、3 秒完全停止、再放水 9 秒。計畫事先規定無流間隔小於 5 秒時合併為一次事件。合併後的事件歷時與累積出水時間為何？",
+    "options": [
+      "歷時與出水皆 18 秒",
+      "歷時 15 秒，出水 18 秒",
+      "歷時與出水皆 15 秒",
+      "歷時 18 秒，出水 15 秒"
+    ],
+    "answer": 3,
+    "solution": "事件區間從第一段開水至第二段關水，因 3 秒停頓不足分成兩事件，歷時為 6＋3＋9＝18 秒。實際有流量的時間仍只剩兩段相加的 15 秒。計算體積時停頓段流量是零；若另報總歷時，則應明說是否採合併事件規則。",
+    "explanation": "事件區間從第一段開水至第二段關水，因 3 秒停頓不足分成兩事件，歷時為 6＋3＋9＝18 秒。實際有流量的時間仍只剩兩段相加的 15 秒。計算體積時停頓段流量是零；若另報總歷時，則應明說是否採合併事件規則。",
+    "optionExplanations": [
+      "錯把無流的三秒當成出水",
+      "兩個時間定義對調了",
+      "沒把間隔計入事件起訖長度",
+      "正確：歷時含停頓，出水時間不含"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-6946E｜Liao 等：住宅熱水配送系統現場監測",
+        "url": "https://eta-publications.lbl.gov/publications/performance-monitoring-residential"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4194",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4194,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜設備改造的配對比較",
+    "question": "改造前監測樣本多為早晨第一個用水事件，改造後多為兩次淋浴中短間隔的第二次。後者平均等候更短。在判斷設備改善前，哪項做法合適？",
+    "options": [
+      "依前次用水間隔等條件配對，再比較",
+      "改用最大等候時間，就不受取樣差異所影響",
+      "用等候平均差直接申報設備成效",
+      "把所有短間隔事件都改設同一等候值"
+    ],
+    "answer": 0,
+    "solution": "兩批樣本在初始管路蓄熱條件上偏向不同類型，前後平均差可能來自抽到的使用情境不同。應用可觀測的前次用水間隔、冷水基準或流率匹配，或對同一末端安排同條件重測，然後分開呈現能歸因的變化和無法分離的影響。",
+    "explanation": "兩批樣本在初始管路蓄熱條件上偏向不同類型，前後平均差可能來自抽到的使用情境不同。應用可觀測的前次用水間隔、冷水基準或流率匹配，或對同一末端安排同條件重測，然後分開呈現能歸因的變化和無法分離的影響。",
+    "optionExplanations": [
+      "正確：配對可降低起始熱狀態不同的干擾",
+      "最大值也取決於收進了哪些事件",
+      "前後平均差混入初始條件偏差",
+      "替換量測數字會抹去真實差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4195",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4195,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "住宅熱水等候期的事件量測｜樣本範圍與通用係數",
+    "question": "一項住宅田野研究用少數住宅的資料算出示例淋浴的排放占比。新設計案的配管長度、氣候與住戶作息都不同。如何使用這個報告最恰當？",
+    "options": [
+      "把原示例占比直接當成新案標準值",
+      "把早晨與晚間假設為研究的固定比例",
+      "借用監測與分段方法，數值另以個案驗證",
+      "用一個示例推估所有末端具有相同占比"
+    ],
+    "answer": 2,
+    "solution": "原研究可以提供量測位置、事件界定及水熱分帳的可行方法，也可提醒等候排放有多大影響。但特定樣本的數值受到住戶行為、管路體積、初始溫度與入水條件影響，不適合作為各建物的共通換算。新案若要估量或宣稱成效，應提供相應個案證據。",
+    "explanation": "原研究可以提供量測位置、事件界定及水熱分帳的可行方法，也可提醒等候排放有多大影響。但特定樣本的數值受到住戶行為、管路體積、初始溫度與入水條件影響，不適合作為各建物的共通換算。新案若要估量或宣稱成效，應提供相應個案證據。",
+    "optionExplanations": [
+      "少數案例的結果不是通用係數",
+      "原結果未固定新案的時段行為",
+      "正確：方法可借用，參數保留案例差異",
+      "不同末端用途和事件長度可能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "LBNL-5115E｜Lutz：住宅淋浴事件的水量與熱量現場分析",
+        "url": "https://eta-publications.lbl.gov/publications/water-and-energy-wasted-during-residential-shower-events-findings-pilot-field-study-hot-water-distri"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5422",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5422,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜分流辨識",
+    "question": "同一名申請人向臺中市都發局申請閱覽一件一般業務往返公文，另申請影印合法建築物的使用執照存根。承辦應如何分流？",
+    "options": [
+      "前件屬一般公文，後件屬建管檔案",
+      "因同一人提出，兩件合為一般公文",
+      "依是否影印決定，閱覽和影印正好互換",
+      "只要機關是都發局，兩件都是建管檔案"
+    ],
+    "answer": 0,
+    "solution": "都發局要點分一般公文檔案及建管檔案兩類。依申請標的辨識而非看同一申請人、受理機關或使用方式；一般業務往返文書走一般公文線，而影印使用執照存根有明定屬建管檔案的申請項目。",
+    "explanation": "都發局要點分一般公文檔案及建管檔案兩類。依申請標的辨識而非看同一申請人、受理機關或使用方式；一般業務往返文書走一般公文線，而影印使用執照存根有明定屬建管檔案的申請項目。",
+    "optionExplanations": [
+      "正確：以檔案種類及明列標的正確分流",
+      "同一申請人不會改變標的屬性",
+      "閱覽和影印不是分類中唯一決定因素",
+      "都發局受理的檔案並非全為建管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5423",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5423,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜一般公文申請形式",
+    "question": "申請人想請都發局提供一件可公開的一般公文複製件，寫了理由但未填申請書。只問要點要求的文書，不問實質准駁，何者正確？",
+    "options": [
+      "填附表一申請書，並敘明申請理由",
+      "只交理由說明，不必使用一般申請書",
+      "改用檔案簽收單並先確認收件即可審查",
+      "改填附表二就可省略一般公文申請理由"
+    ],
+    "answer": 0,
+    "solution": "一般公文檔案之閱覽、抄錄或複製均須按要點第三點填具一般公文申請書並說明理由。即便題設公文可公開，行政表件要求仍是獨立事項；附表二及簽收單分別屬建管申請和交付使用程序，不可互代。",
+    "explanation": "一般公文檔案之閱覽、抄錄或複製均須按要點第三點填具一般公文申請書並說明理由。即便題設公文可公開，行政表件要求仍是獨立事項；附表二及簽收單分別屬建管申請和交付使用程序，不可互代。",
+    "optionExplanations": [
+      "正確：兩項形式要求都滿足",
+      "理由不能替代明定申請書",
+      "簽收單不是一般公文申請書",
+      "附表二屬另一類檔案流程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5424",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5424,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜申請書遞送",
+    "question": "某人依規定填妥都發局檔案申請書及附件，想以書面郵寄，承辦認為要點只准本人拿紙本到機關送件。何者正確？",
+    "options": [
+      "只能先電話同意，再到指定處所送件",
+      "申請書可親自持送，也可書面通訊送出",
+      "書面通訊只可告知欲閱覽時間，不能送申請",
+      "一般公文可郵寄，建管文書必須親送"
+    ],
+    "answer": 1,
+    "solution": "第三點把一般公文與建管檔案的申請書列於前兩項，接著同樣准許親自送件或書面通訊。申請送達和日後指定處所領取、閱覽分屬不同階段，不能把後段需要親到的要求倒用來限制前段送件途徑。",
+    "explanation": "第三點把一般公文與建管檔案的申請書列於前兩項，接著同樣准許親自送件或書面通訊。申請送達和日後指定處所領取、閱覽分屬不同階段，不能把後段需要親到的要求倒用來限制前段送件途徑。",
+    "optionExplanations": [
+      "沒有先取得電話同意的前置要求",
+      "正確：涵蓋兩類申請書的可行送件方式",
+      "書面通訊可提出申請書本身",
+      "條文未按兩類區別是否可郵寄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5425",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5425,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜一般公文補正",
+    "question": "一件臺中市都發局的一般公文檔案申請，業務單位確認附檔資料不全。若瑕疵可補正，何者符合程序？",
+    "options": [
+      "直接駁回，只能由申請人另案重新送件",
+      "准予使用後再以三十天作為補正期間",
+      "通知申請人七日內補正，逾期不補得駁回",
+      "由檔案管理單位自行推定資料，不必通知當事人"
+    ],
+    "answer": 2,
+    "solution": "一般公文案件受理後由業務單位檢查，資料不全應通知申請人限期補正，期限為七日。逾期不補正或不能補正才可能駁回；這與機關書面准駁的三十日期限不同，不能用後者替代申請人的補正期限。",
+    "explanation": "一般公文案件受理後由業務單位檢查，資料不全應通知申請人限期補正，期限為七日。逾期不補正或不能補正才可能駁回；這與機關書面准駁的三十日期限不同，不能用後者替代申請人的補正期限。",
+    "optionExplanations": [
+      "可補時不能省略補正通知",
+      "三十日是書面准駁期限而非此處補件期限",
+      "正確：先通知七日補正，才檢查逾期效果",
+      "自行推定不等同申請人補送"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5426",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5426,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜一般公文准駁起算",
+    "question": "都發局受理一般公文申請後通知補件，申請人在期限內完成補正。承辦計算書面准駁期限時，應採哪項？",
+    "options": [
+      "以調到原卷年度為基準，期限不固定",
+      "從補正通知製作時起算七日內書面准駁",
+      "改以補正日為基準，三十日內書面通知",
+      "一律以首次受理日為基準，不考慮補正"
+    ],
+    "answer": 2,
+    "solution": "一般公文檔案應用案件通常從受理時計算三十日書面通知；案件已依程序補正資料時，則改從申請人補正之日計算。補正通知所給的時間是申請人提供資料的期限，並非業務單位作成准駁通知的期限。",
+    "explanation": "一般公文檔案應用案件通常從受理時計算三十日書面通知；案件已依程序補正資料時，則改從申請人補正之日計算。補正通知所給的時間是申請人提供資料的期限，並非業務單位作成准駁通知的期限。",
+    "optionExplanations": [
+      "調卷或原卷歸檔年份不是本題起點",
+      "七日是補正期限，不是准駁期限",
+      "正確：補正完成構成本例的起算基準",
+      "明文例外否定一律採原收件日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5427",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5427,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜可分離公開",
+    "question": "某都發局一般公文檔案含一處依法限制公開的資訊，其餘內容可分離且無限制事由。依要點一般處理作法為何？",
+    "options": [
+      "公開可分離部分，並在審核表註明遮掩",
+      "只要文件內有一欄受限，就不提供整份檔案",
+      "由申請人自行承諾不外流後即供完整內容",
+      "核准部分提供時應直接讓申請人查看未處理原件"
+    ],
+    "answer": 0,
+    "solution": "一項限制公開資訊不應自動連帶遮蔽可分離部分。業務單位應只公開其餘可以提供的內容；需要抽離或遮掩時，在申請審核表註明。這是對限制範圍的精確處理，而不是讓承辦以概括拒絕或申請者承諾取代。",
+    "explanation": "一項限制公開資訊不應自動連帶遮蔽可分離部分。業務單位應只公開其餘可以提供的內容；需要抽離或遮掩時，在申請審核表註明。這是對限制範圍的精確處理，而不是讓承辦以概括拒絕或申請者承諾取代。",
+    "optionExplanations": [
+      "正確：正確兼顧可公開部分及限制資訊",
+      "此例已可分離，不宜整份排除",
+      "承諾不改變限制公開的法定性質",
+      "直接給未處理原件保護不足"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5428",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5428,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜入場閱覽身分與通知",
+    "question": "一般公文檔案閱覽申請准許後，申請人僅拿電子行事曆記錄抵達指定處所。依要點，何者是應確認的入場資料與步驟？",
+    "options": [
+      "只報收文號和申請日期即可進入閱覽",
+      "出示通知、附照身分等證明並登記",
+      "在影印費繳納後自動視作閱覽登記",
+      "提交建管申請書第二聯與印章即可"
+    ],
+    "answer": 1,
+    "solution": "一般公文檔案現場應用要求於指定日到指定處所，出示審核通知書、附有本人照片的身分證明及其他相關證明文件，完成登記後始得進入。申請案件早已存在不表示現場無須確認來人和審核結果。",
+    "explanation": "一般公文檔案現場應用要求於指定日到指定處所，出示審核通知書、附有本人照片的身分證明及其他相關證明文件，完成登記後始得進入。申請案件早已存在不表示現場無須確認來人和審核結果。",
+    "optionExplanations": [
+      "收文號不驗證身分及審核結果",
+      "正確：所列文件及登記對應一般公文流程",
+      "繳費不能替代身分檢驗與登記",
+      "第二聯印章是建管領取相關條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5429",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5429,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜核准影印處理時限種類",
+    "question": "一件使用執照存根與一套建管圖說都已准許影印。一般狀況下，要點分別要求何種處理時限？",
+    "options": [
+      "存根與圖說各五個工作天",
+      "存根五天，建管圖說一個工作天",
+      "存根與圖說各三十日，自原受理日起同算",
+      "存根一個工作天，建管圖說五天"
+    ],
+    "answer": 3,
+    "solution": "本點處理的是已准影印後的製作與通知，並非作成准駁。使用執照存根須在一個工作天內完成影印並通知領取；建管圖說須在五天內調檔印圖並通知。規定兩者寫法不同，不能把工作天概念都移用到圖說。",
+    "explanation": "本點處理的是已准影印後的製作與通知，並非作成准駁。使用執照存根須在一個工作天內完成影印並通知領取；建管圖說須在五天內調檔印圖並通知。規定兩者寫法不同，不能把工作天概念都移用到圖說。",
+    "optionExplanations": [
+      "存根不是五天且圖說原文沒有加工作日",
+      "兩種處理期限被倒置",
+      "三十日是另一流程的准駁期限",
+      "正確：分別辨識兩種核准資料及不同時限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5430",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5430,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜一般公文交付紀錄",
+    "question": "一般公文閱覽者已完成入場登記，業務單位把核准的檔案交由申請人使用。關於交付紀錄，何者正確？",
+    "options": [
+      "既已入場登記，不用另記檔案交付",
+      "簽收只在有複本販售時才必要",
+      "仍需請申請人在檔案應用簽收單上簽名",
+      "業務單位可用申請書上的敘明理由代替收件簽名"
+    ],
+    "answer": 2,
+    "solution": "入場登記用於申請者到場和資格查驗，簽收紀錄用於某件檔案已交付使用，屬不同控制點。業務單位把檔案交給申請人使用時，還應請其在應用簽收單上簽名，不能以入場紀錄或申請理由替代。",
+    "explanation": "入場登記用於申請者到場和資格查驗，簽收紀錄用於某件檔案已交付使用，屬不同控制點。業務單位把檔案交給申請人使用時，還應請其在應用簽收單上簽名，不能以入場紀錄或申請理由替代。",
+    "optionExplanations": [
+      "出入登記未記載具體交付",
+      "不以收費或販售為紀錄前提",
+      "正確：交付時要另有申請人簽收",
+      "理由是提出申請，不是確認收到檔案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5431",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5431,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜複製准駁與權利邊界",
+    "question": "一般公文檔案含第三人著作，機關已准申請者以複製方式應用。題目只問檔案作業要點如何處理涉及著作權事項，何者正確？",
+    "options": [
+      "只要簽收檔案，著作權即讓與申請人",
+      "只要改成手抄，著作權事項不再適用",
+      "都發局准予複製即視為任何後續公開之概括授權",
+      "涉及著作權時，另依著作權法及相關規定辦理"
+    ],
+    "answer": 3,
+    "solution": "業務檔案核准複製與著作權處理是不同層次。要點明定抄錄或複製涉及著作權時，仍依著作權法及相關規定辦理；本題不判定是否構成特定侵權，只否定把檔案准許、持有或簽收等同於全面授權的推論。",
+    "explanation": "業務檔案核准複製與著作權處理是不同層次。要點明定抄錄或複製涉及著作權時，仍依著作權法及相關規定辦理；本題不判定是否構成特定侵權，只否定把檔案准許、持有或簽收等同於全面授權的推論。",
+    "optionExplanations": [
+      "簽收證明交付並不移轉著作權",
+      "抄錄也在要點所列情形",
+      "准予檔案應用不是後續用途概括授權",
+      "正確：另依著作權規範，不推定全面處分權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5432",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5432,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜建管資格疑義分工",
+    "question": "建管檔案已由秘書室收文，秘書室不能判斷申請者資格或圖說是否得提供。依要點接下來應如何受理並回覆？",
+    "options": [
+      "申請人自行去檔案室確認圖說能否提供",
+      "移由各業務單位受理審核並書面通知",
+      "留在秘書室待原設計者逕行通知准駁",
+      "只要秘書室不能確定就直接口頭拒絕"
+    ],
+    "answer": 1,
+    "solution": "建管檔案雖通常先由秘書室收文處理，但對資格或圖說提供的疑義，規則有明確轉分工。改由相關業務單位受理審核，並將准駁結果書面通知申請者，不把初收單位的疑義變成直接拒絕。",
+    "explanation": "建管檔案雖通常先由秘書室收文處理，但對資格或圖說提供的疑義，規則有明確轉分工。改由相關業務單位受理審核，並將准駁結果書面通知申請者，不把初收單位的疑義變成直接拒絕。",
+    "optionExplanations": [
+      "判斷是否提供不是申請人自行認定",
+      "正確：符合處理疑義時的審核與通知機制",
+      "原設計者不是此項准駁的通知主體",
+      "不確定不等於可以跳過業務審查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5433",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5433,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜建管領取證明",
+    "question": "核准影印使用執照存根後，申請人依指定日期到指定處所領取。關於要點所列領取憑據，何者正確？",
+    "options": [
+      "出示當年承造契約及建築師證書兩件",
+      "出示申請書第二聯，以及申請人的印章",
+      "出示擬使用的影本紀錄及承辦人名片",
+      "出示一般公文審核通知書後免其他建管憑據"
+    ],
+    "answer": 1,
+    "solution": "建管檔案領取準備不等同於一般公文檔案閱覽入場。依建管程序，申請人依指定日到指定處所，出示申請書第二聯及申請人印章，始得領取；題目只考此項指定憑據，不把原工程交易文書當成事後領取憑據。",
+    "explanation": "建管檔案領取準備不等同於一般公文檔案閱覽入場。依建管程序，申請人依指定日到指定處所，出示申請書第二聯及申請人印章，始得領取；題目只考此項指定憑據，不把原工程交易文書當成事後領取憑據。",
+    "optionExplanations": [
+      "工程人員資格證件不是本條所列領件文件",
+      "正確：兩件均是建管領取階段明列憑據",
+      "辦理意向或名片沒有此種證明功能",
+      "一般公文入場通知不替代本項文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5434",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5434,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜原件閱覽陪同",
+    "question": "都發局分別核准一件一般公文原件與一件建管原件的閱覽。若區分兩種原件應由何方陪同，何者符合要點？",
+    "options": [
+      "兩類都只能由申請人自備見證人員",
+      "一般公文與建管都不需機關人員陪同",
+      "一般公文由畢業實習生拍照，建管由承造人陪同",
+      "一般公文由業務指派，建管由檔管陪同"
+    ],
+    "answer": 3,
+    "solution": "接觸原件須有人員陪同，但要區分規則就不同檔案的角色分配：一般公文由業務單位指派人員，建管檔案原件則由檔案管理人員陪同。外部申請者、原工程團隊或另有見證人員都不能取代指定角色。",
+    "explanation": "接觸原件須有人員陪同，但要區分規則就不同檔案的角色分配：一般公文由業務單位指派人員，建管檔案原件則由檔案管理人員陪同。外部申請者、原工程團隊或另有見證人員都不能取代指定角色。",
+    "optionExplanations": [
+      "申請人自備人員不屬規定指定角色",
+      "原件應用須機關安排陪同",
+      "承造人並非規定的建管陪同人員",
+      "正確：兩類各有明文陪同角色"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5435",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5435,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜其他機關依法調用",
+    "question": "另一有權調用檔案的政府機關準備向臺中市都發局正式調用資料。依要點來函應載明哪些核心資訊？",
+    "options": [
+      "申請人個人學經歷、目的及地址",
+      "調用目的、借用人的姓名及個人資產證明",
+      "須敘明調用的法律依據、目的及期間",
+      "專案設計總經費、用印記錄及受文單位"
+    ],
+    "answer": 2,
+    "solution": "這是有法定權限之機關正式調用，不是一般民眾的檔案應用申請。來函應說明調用法律依據、調用目的和調用期間，使受理業務單位得依來函簽核及後續催還；寫了目的卻未說明權源及期限，仍非完整。",
+    "explanation": "這是有法定權限之機關正式調用，不是一般民眾的檔案應用申請。來函應說明調用法律依據、調用目的和調用期間，使受理業務單位得依來函簽核及後續催還；寫了目的卻未說明權源及期限，仍非完整。",
+    "optionExplanations": [
+      "個人背景不取代公權調用要件",
+      "姓名及資產不替代法律依據與期間",
+      "正確：三項分別識別權源、理由及借用時界",
+      "經費及用印資訊不是這三項核心內容"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5436",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5436,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜跨機關借調粒度",
+    "question": "都發局收到機關借調需求，內部準備由調案人申辦。要點對借調單元與文書有何要求？",
+    "options": [
+      "按案件或案卷填調案單，向檔案管理單位調卷",
+      "按單張照片任意拆出借給調用機關，不用調案單",
+      "只寫案件名稱讓收文櫃台便可代為調卷",
+      "按同年度全宗借走較省事，事後再登錄"
+    ],
+    "answer": 0,
+    "solution": "機關借調是案卷追蹤，而不是以便於取得為由任意拆散或擴大範圍。規則明定以案件或案卷為單元，由調案人填具調案單，向檔案管理單位調卷。是否獲准與實際借調的範圍和文書仍應分別確認。",
+    "explanation": "機關借調是案卷追蹤，而不是以便於取得為由任意拆散或擴大範圍。規則明定以案件或案卷為單元，由調案人填具調案單，向檔案管理單位調卷。是否獲准與實際借調的範圍和文書仍應分別確認。",
+    "optionExplanations": [
+      "正確：以案件或案卷及調案單建立追蹤",
+      "單頁任意拆出與檔案單元規則不符",
+      "櫃台聯繫不取代正式單據",
+      "擴大到全宗與單元要求不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5437",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5437,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜閱覽離席暫存",
+    "question": "申請人在都發局申請閱覽原件，臨時需要離開應用處所片刻，稍後返回。文件在離席期間如何處理？",
+    "options": [
+      "交給同行的另一位申請人代看",
+      "留在自己座位，以私人物品壓住即可",
+      "帶原件離開閱覽處所，回來再重新登記",
+      "先交業務人員保管，回來再依程序閱覽"
+    ],
+    "answer": 3,
+    "solution": "需要暫離應用處所時，規則要求將檔案移交業務單位人員保管。這與不中斷閱讀或跨日歸還不同，只處理短暫離場時文件的責任和完整性；同行者保管、桌上留置或自行攜出都不是規定的處理。",
+    "explanation": "需要暫離應用處所時，規則要求將檔案移交業務單位人員保管。這與不中斷閱讀或跨日歸還不同，只處理短暫離場時文件的責任和完整性；同行者保管、桌上留置或自行攜出都不是規定的處理。",
+    "optionExplanations": [
+      "同行申請人非規則指定保管者",
+      "無人看管的座位不能取代保管",
+      "不得因暫離而自行把原件帶走",
+      "正確：臨時離場應交業務單位人員暫管"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5438",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5438,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜建管特殊延遲通知",
+    "question": "一件建管圖說已准影印，但因特殊原因不能按通常作業期限安排領取。依要點，辦理單位對此次延遲應有何聯絡？",
+    "options": [
+      "一律改發不准申請的書面通知",
+      "不通知，等申請民眾依原日期到場再談",
+      "以電話聯絡申請民眾說明延遲領件",
+      "通知原起造人，由原起造人轉告申請人"
+    ],
+    "answer": 2,
+    "solution": "第五點在已審核准許申請後，另外處理遇特殊情形致領取延後時的聯繫。作法是以電話聯絡申請民眾，這不是撤銷核准或將原因推回原起造人，也和因資格或提供疑義所需的書面准駁通知不同。",
+    "explanation": "第五點在已審核准許申請後，另外處理遇特殊情形致領取延後時的聯繫。作法是以電話聯絡申請民眾，這不是撤銷核准或將原因推回原起造人，也和因資格或提供疑義所需的書面准駁通知不同。",
+    "optionExplanations": [
+      "領取延遲並非改變准駁結果",
+      "不能只等待申請人白跑一趟",
+      "正確：特殊延遲用電話直接聯絡申請人",
+      "通知對象是申請民眾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5439",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5439,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜一般公文調案簽核鏈",
+    "question": "都發局收件後，業務單位研判一般公文申請需要檢調已歸檔文件。由檢調到核示階段的流程何者適當？",
+    "options": [
+      "檔案管理單位調案後直接准駁，不需業務單位簽審",
+      "承辦直接在申請人面前調檔展示，再回頭請權責長官確認",
+      "只需文書掛號，就可由法院代為決定是否公開",
+      "向檔管調案，備通知書及審核表簽核後通知與副知"
+    ],
+    "answer": 3,
+    "solution": "一般公文案件依文書性質分給業務單位。業務單位先檢視申請，循規向檔案管理單位檢調，將審核通知書與申請審核表送權責長官核示，再通知申請人並副知檔管；調到文件不等於取得個案核准。",
+    "explanation": "一般公文案件依文書性質分給業務單位。業務單位先檢視申請，循規向檔案管理單位檢調，將審核通知書與申請審核表送權責長官核示，再通知申請人並副知檔管；調到文件不等於取得個案核准。",
+    "optionExplanations": [
+      "檔案管理機關不因此代替業務審查簽核",
+      "先展示使核准程序流於事後",
+      "掛號只是收文，不會把准駁權轉法院",
+      "正確：保留調案、簽核與通知各個不同節點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5440",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5440,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜調卷後的稽催歸屬",
+    "question": "其他機關依法來函調用，臺中市都發局權責長官已核准。負責簽辦的業務單位主張核准後一律改由文書收件窗口催還。依要點應如何分工？",
+    "options": [
+      "檔案管理單位接受來函即完全承擔業務稽催",
+      "業務單位向檔案管理單位調卷，並負責稽催",
+      "文書收件窗口應一律管理借卷與歸還",
+      "改由申請人自行登記及決定歸還，不必機關稽催"
+    ],
+    "answer": 1,
+    "solution": "依法調用案件有來函、業務簽辦、權責長官核准及調卷等節點；核准後業務單位向檔案管理單位辦理調卷並負責稽催。保管與追蹤不必然同人，不能把收件、檔案庫管理和專案稽催責任混為一談。",
+    "explanation": "依法調用案件有來函、業務簽辦、權責長官核准及調卷等節點；核准後業務單位向檔案管理單位辦理調卷並負責稽催。保管與追蹤不必然同人，不能把收件、檔案庫管理和專案稽催責任混為一談。",
+    "optionExplanations": [
+      "檔管協助調卷但不代替業務稽催",
+      "正確：業務單位確有調卷及稽催責任",
+      "收件窗口任務不是追蹤借調",
+      "法定流程不把稽催責任交給外部自行管理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5441",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5441,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜原件核對手段",
+    "question": "閱覽人為了比較前後版的普通公文，打算在裝訂原件上用鉛筆暫做可擦記號。依要點哪種判斷正確？",
+    "options": [
+      "取得同行者見證後，就可暫註於檔案頁邊",
+      "鉛筆可以擦掉，因此可直接在原件圈點",
+      "只要不遮住關鍵數字，就可把原件作為筆記",
+      "不在原件圈點或添註，另用紙張記錄"
+    ],
+    "answer": 3,
+    "solution": "保存原件的義務不因所用文具可擦而解除。檔案不得添註、圈點或污損；即使用鉛筆屬可能允許的抄寫文具，允許抄寫也只在另外的筆記進行，不是容許在原件做比較記號。",
+    "explanation": "保存原件的義務不因所用文具可擦而解除。檔案不得添註、圈點或污損；即使用鉛筆屬可能允許的抄寫文具，允許抄寫也只在另外的筆記進行，不是容許在原件做比較記號。",
+    "optionExplanations": [
+      "第三人見證不排除原件使用禁令",
+      "可擦不構成允許原件圈點的理由",
+      "限制不限於有沒有遮住重要資訊",
+      "正確：方便比較不能破壞原件不註記的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5442",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5442,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜違反檔案應用的後續",
+    "question": "申請人在閱覽時擅自拆散裝訂好的檔案，已確定違反應用規定，但是否涉及刑事責任另待判斷。依要點先如何處理？",
+    "options": [
+      "停止其應用，若涉及刑事責任再移送該管檢察機關",
+      "只收回當頁，原申請人仍可任意繼續使用其餘裝訂件",
+      "一律由都發局自行作刑事裁判，不另移送",
+      "不必停止，只有查明刑事責任才限制閱覽"
+    ],
+    "answer": 0,
+    "solution": "擅自拆散裝訂檔案是明文禁止事項。違反即停止其檔案應用；另有涉及刑事責任時，才依要點移送該管檢察機關。行政作業上的停止和刑事責任處理分屬不同階段，不須等刑事問題確定才能保全檔案。",
+    "explanation": "擅自拆散裝訂檔案是明文禁止事項。違反即停止其檔案應用；另有涉及刑事責任時，才依要點移送該管檢察機關。行政作業上的停止和刑事責任處理分屬不同階段，不須等刑事問題確定才能保全檔案。",
+    "optionExplanations": [
+      "正確：先停止檔案應用，刑事移送另依條件",
+      "停止規定不是只收走單頁",
+      "受理閱覽機關無刑事裁判權",
+      "混淆停止應用與刑事處理的門檻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5443",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5443,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜現場抄寫文具",
+    "question": "申請人抄寫公文部分摘要到另備紙張，不接觸檔案頁面，現場擬帶原子筆抄錄。依要點所列抄寫規則，何種做法最直接？",
+    "options": [
+      "改用毛筆，因筆尖柔軟不易劃破紙張",
+      "改以鉛筆抄寫於筆記",
+      "攜帶修正液，隨手更正原件和筆記",
+      "原子筆允許用在個人筆記而不用更換"
+    ],
+    "answer": 1,
+    "solution": "抄寫檔案允許使用鉛筆，其他如可攜式電腦或媒體須按事前許可條件辦理；原子筆和毛筆等易塗損檔案的文具則禁止帶入。縱使申請人主觀上只想寫在自備紙張，仍須遵循現場文具限制。",
+    "explanation": "抄寫檔案允許使用鉛筆，其他如可攜式電腦或媒體須按事前許可條件辦理；原子筆和毛筆等易塗損檔案的文具則禁止帶入。縱使申請人主觀上只想寫在自備紙張，仍須遵循現場文具限制。",
+    "optionExplanations": [
+      "毛筆亦在禁止列表",
+      "正確：鉛筆是明列可用抄寫文具",
+      "修正液不適用且不得更動原件",
+      "個人筆記並未使禁帶筆具例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5444",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5444,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜歸還完整性核對",
+    "question": "應用完畢交還檔案，承辦人看到原件有異常污損。依要點，哪種記錄與檢視方式適當？",
+    "options": [
+      "只要檔案件數不缺，外觀異常不需查核",
+      "在申請人的影本背面描繪污損，不做正式紀錄",
+      "當場檢查完整性，異常記入簽收單並依規處理",
+      "先收卷入庫，等年度盤點再確認是否污損"
+    ],
+    "answer": 2,
+    "solution": "歸還並非只核對件數。業務單位或檔案管理單位須當場確認完整性與不當破壞情形，依程序還卷，並把污損或其他不當使用註記於檔案應用簽收單，再由既有程序處理，以保留交還當下事實。",
+    "explanation": "歸還並非只核對件數。業務單位或檔案管理單位須當場確認完整性與不當破壞情形，依程序還卷，並把污損或其他不當使用註記於檔案應用簽收單，再由既有程序處理，以保留交還當下事實。",
+    "optionExplanations": [
+      "完整性與不當破壞均須檢視",
+      "私人影本不是本點所用的紀錄媒介",
+      "正確：即時檢視及要點指定紀錄均已保留",
+      "日後盤點不是本點要求的當場查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5445",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5445,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜跨日閱覽還卷",
+    "question": "都發局閱覽人直到當日結束仍未看完普通公文卷宗，隔日想接著看。依要點有何流程？",
+    "options": [
+      "由申請人帶回卷宗，次日依原收據送回",
+      "在簽收單註記，當日先還卷，另日再調閱",
+      "留在閱覽室上鎖，按原調案狀態延續就好",
+      "由申請人指定桌面留置，不用辦理還卷"
+    ],
+    "answer": 1,
+    "solution": "檔案應用須當日歸還，看不完也不是過夜續留的理由。業務單位應在應用簽收單註記當日使用情形，先把卷宗按流程歸還，另日再行調閱；此為跨日制度，與短時間離席暫由人員保管的作法區別。",
+    "explanation": "檔案應用須當日歸還，看不完也不是過夜續留的理由。業務單位應在應用簽收單註記當日使用情形，先把卷宗按流程歸還，另日再行調閱；此為跨日制度，與短時間離席暫由人員保管的作法區別。",
+    "optionExplanations": [
+      "不能以個人持有取代歸還",
+      "正確：先註記與還卷，再另日調閱",
+      "夜間留室並不完成規定的還卷",
+      "留桌與當日還卷要求不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5446",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5446,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜正常還卷聯單",
+    "question": "申請人閱畢都發局檔案，業務單位已點收確認無誤。依要點，申請人此時應得到哪種程序紀錄？",
+    "options": [
+      "由保管單位把原卷封印封套交申請人留存",
+      "刪除原申請紀錄後提供新收文掛號",
+      "沒有還卷註記的原申請書影本一式兩份",
+      "有還卷註記的檔案應用簽收單一聯"
+    ],
+    "answer": 3,
+    "solution": "點收無訛之後，業務單位還須於檔案應用簽收單上註明已還卷，並將一聯交付申請人。這建立正常交還的雙方紀錄，與收件時的案件掛號及應用完成時對污損的異常註記都屬不同用途。",
+    "explanation": "點收無訛之後，業務單位還須於檔案應用簽收單上註明已還卷，並將一聯交付申請人。這建立正常交還的雙方紀錄，與收件時的案件掛號及應用完成時對污損的異常註記都屬不同用途。",
+    "optionExplanations": [
+      "封套不是交還程序發給申請人的紀錄",
+      "歸還不構成刪除申請紀錄的理由",
+      "未記還卷且不是規定的文書",
+      "正確：含還卷註記且須交付一聯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5447",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5447,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜申辦及閱覽窗口時段",
+    "question": "普通星期二不是例假，也沒有特別公告停開。市民在十五時三十分已到都發局辦理事項。此時按要點，申辦窗口與閱覽分別如何？",
+    "options": [
+      "兩者都不在時段內，須等次日上午",
+      "只有申辦在時段內，閱覽下午已結束",
+      "兩者都在通常時段，閱覽仍須核准",
+      "只有閱覽在時段內，申辦下午已結束"
+    ],
+    "answer": 2,
+    "solution": "平日下午申辦為十三時至十七時，閱覽為十四時至十六時。十五時三十分同時落在兩段的交集，只表示一般排程上兩種服務正在時段內，並不表示任何人都不用申請及審核就可現場接觸檔案。",
+    "explanation": "平日下午申辦為十三時至十七時，閱覽為十四時至十六時。十五時三十分同時落在兩段的交集，只表示一般排程上兩種服務正在時段內，並不表示任何人都不用申請及審核就可現場接觸檔案。",
+    "optionExplanations": [
+      "時間本身未落在兩項服務時段之外",
+      "閱覽通常要到十六時才結束",
+      "正確：十五時三十分同時在兩區間內",
+      "申辦通常要到十七時才結束"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5448",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5448,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜駁回書面說明",
+    "question": "都發局審查一般公文檔案申請後依法不准，擬在規定期限內僅寄一張寫著不予核准的公文。就通知內容何者正確？",
+    "options": [
+      "駁回仍須在書面通知中敘明理由",
+      "不提供內容時不得告知任何駁回理由",
+      "只要期限內寄出，原因可完全省略",
+      "添上收文掛號即可替代理由說明"
+    ],
+    "answer": 0,
+    "solution": "一般公文案件的程序要求包含書面准駁通知及駁回應敘明理由，是兩個不同要件。即使機關在期限內通知，單純載明不予核准仍未滿足理由說明，亦不能以收文號或未提供檔案本身取代理由。",
+    "explanation": "一般公文案件的程序要求包含書面准駁通知及駁回應敘明理由，是兩個不同要件。即使機關在期限內通知，單純載明不予核准仍未滿足理由說明，亦不能以收文號或未提供檔案本身取代理由。",
+    "optionExplanations": [
+      "正確：符合駁回通知須具備的說明",
+      "不公開內容不代表不可說明駁回原因",
+      "送達期限不排除內容要求",
+      "掛號與否不回答駁回的理由"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5449",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5449,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建管與都發檔案應用｜准駁依據與自訂條件",
+    "question": "審查臺中市都發局普通行政公文申請時，某單位想以內部年度工作量自行建立一律不予提供的准駁標準。依要點何者正確？",
+    "options": [
+      "依要點援引的檔案與政府資訊公開等法令准駁",
+      "只看申請人是否本市居民即可定准駁",
+      "可一律拒絕，只要由業務主管在內部口頭背書",
+      "只看是抄錄或複製，不必檢視法律上的限制原因"
+    ],
+    "answer": 0,
+    "solution": "第四點規定准駁按檔案法、政府資訊公開法、行政程序法及其他法令辦理。內部工作量可影響案件安排，但不因此成為要點援引的概括不公開依據；是否有個別需限制理由與是否在期限內審查另須分辨。",
+    "explanation": "第四點規定准駁按檔案法、政府資訊公開法、行政程序法及其他法令辦理。內部工作量可影響案件安排，但不因此成為要點援引的概括不公開依據；是否有個別需限制理由與是否在期限內審查另須分辨。",
+    "optionExplanations": [
+      "正確：依法令檢驗而非自設全面拒絕",
+      "要點未用居民身分作唯一准駁條件",
+      "口頭同意不創設法定拒絕理由",
+      "使用方式不能取代具體法律限制判斷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府都市發展局檔案申請應用作業要點；111年2月8日中市都秘字第1110028416號函修正，現行官方沿革未另標示生效日期，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府都市發展局檔案申請應用作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001860"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4643",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4643,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "兩塊土木用發泡聚苯乙烯輕量填材的尺寸相同，試驗初期縮短也相同，但一塊持續受壓而另一塊立即卸載。兩者可用來直接比較什麼？",
+    "options": [
+      "比較不同載重歷程下的後續變形",
+      "同一載荷時間下的固有潛變參數",
+      "材料內所有密度分布的差異",
+      "完全相同的固定位移鬆弛反應"
+    ],
+    "answer": 0,
+    "solution": "起始的縮短相同，只反映兩件在該時刻的位移。之後一件保持荷載，另一件卸除荷載，已具有不同的邊界歷史。所觀察的後續變形要連同施力程序一起說明，不應作為同條件材料值。",
+    "explanation": "起始的縮短相同，只反映兩件在該時刻的位移。之後一件保持荷載，另一件卸除荷載，已具有不同的邊界歷史。所觀察的後續變形要連同施力程序一起說明，不應作為同條件材料值。",
+    "optionExplanations": [
+      "正確：邊界不同故是兩種歷程的對照",
+      "沒有相同的保持歷程",
+      "單一壓縮曲線不提供密度空間分布",
+      "題目未設定固定位移保持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4644",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4644,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "教學壓縮曲線在裝置壓頭初次接觸前有一段位移，研究者想描述填材真正受壓後的小應變曲線。哪項紀錄最有用？",
+    "options": [
+      "整段壓頭從示意起點開始的行程",
+      "壓頭移動時畫面的平均亮度",
+      "接觸基準與本體局部位移",
+      "試件標籤所用的字體大小"
+    ],
+    "answer": 2,
+    "solution": "壓頭到達試件前的走位不屬於材料變形，初接觸後的裝置整體位移也可能混有機架柔度。研究小應變性能時，應按明確接觸事件對齊基準，並用試片標距或補償後位移計算。",
+    "explanation": "壓頭到達試件前的走位不屬於材料變形，初接觸後的裝置整體位移也可能混有機架柔度。研究小應變性能時，應按明確接觸事件對齊基準，並用試片標距或補償後位移計算。",
+    "optionExplanations": [
+      "把未接觸行程納入會過估",
+      "光線不提供力學零點",
+      "正確：把非材料位移與實體縮短分離",
+      "字體不能說明接觸狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4645",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4645,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "教材研究EPS小變形效應，同一密度塊用一支無側限壓縮試體及另一支有側面圍束試體。若兩者量到相同軸向壓縮變形，可否據此說所對應的軸應力也相同？",
+    "options": [
+      "可以，只需外形及密度相同",
+      "不可，側向約束可改變同軸變形所需的反力",
+      "可以，因軸向變形的單位相同",
+      "不可，因此有側限時不再可能有任何軸向反力"
+    ],
+    "answer": 1,
+    "solution": "無側限和有側限的試驗有不同的橫向變形邊界，軸向與橫向反應也可能相互關聯。即使兩件達到相同的軸向縮短，仍須用量測力和實際截面換算應力，不能從位移直接宣布力相等。",
+    "explanation": "無側限和有側限的試驗有不同的橫向變形邊界，軸向與橫向反應也可能相互關聯。即使兩件達到相同的軸向縮短，仍須用量測力和實際截面換算應力，不能從位移直接宣布力相等。",
+    "optionExplanations": [
+      "忽略圍束效應",
+      "正確：側限是額外受力邊界",
+      "同單位不表示物理條件相同",
+      "側限不會刪除軸向傳力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4646",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4646,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "相較於多孔顆粒的堆置試體，研究中的EPS輕量填充塊為整塊材料。若要用試件外形體積定義名義密度，下列何者適合？",
+    "options": [
+      "不看試件外形，直接用實驗室固定容器容積",
+      "計算試件與機器托座之間空間並合入塊體體積",
+      "把泡孔體積全部扣除，才稱為整塊名義密度",
+      "以含材料泡孔的整塊外輪廓體積計算"
+    ],
+    "answer": 3,
+    "solution": "整塊的名義體積密度參照試件的外部包絡，會反映材料中包含密度差異的發泡孔隙。若改用只計固相的體積，就在算另一種材料密度，兩者不能直接當成相同物理量。",
+    "explanation": "整塊的名義體積密度參照試件的外部包絡，會反映材料中包含密度差異的發泡孔隙。若改用只計固相的體積，就在算另一種材料密度，兩者不能直接當成相同物理量。",
+    "optionExplanations": [
+      "容器並非一定和試件體積一致",
+      "裝置外間隙不是試件本體",
+      "排泡孔後屬不同體積定義",
+      "正確：定義符合整塊名義密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4647",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4647,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "兩試件的全塊質量密度均在同一級，院內試驗準備以兩種不同速率做低應變壓縮。可否將任何曲線差別事先認定為儀器誤差？",
+    "options": [
+      "不可，所以儀器一定不會有任何誤差",
+      "可以，泡孔物理反應完全不可能隨時間改變",
+      "不可，還要控制其他條件以檢驗速率效應",
+      "可以，密度級相同必保證所有載入速率結果相同"
+    ],
+    "answer": 2,
+    "solution": "密度級相同只是比較材料的一個條件，並未消除載入速率、標距及機臺的影響。合理對照應保留各組實際施力速率，並核對儀器及其他條件，而非預先把差別歸給任一因素。",
+    "explanation": "密度級相同只是比較材料的一個條件，並未消除載入速率、標距及機臺的影響。合理對照應保留各組實際施力速率，並核對儀器及其他條件，而非預先把差別歸給任一因素。",
+    "optionExplanations": [
+      "仍須查儀器狀態",
+      "時間或速率對部分試件可能有影響",
+      "正確：須辨認速率與量測誤差的影響",
+      "密度級不能定出全曲線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4648",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4648,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "試驗在非常小的壓縮變形下估計模數，但每一級位移幾乎和感測器最小可辨增量同大。這時首先要改善的是什麼？",
+    "options": [
+      "只因載重感測器精密就省略位移品質檢查",
+      "直接把小應變變化四捨五入成零",
+      "多報幾位小數即可增加儀器可辨細度",
+      "核對位移解析度與有效標距"
+    ],
+    "answer": 3,
+    "solution": "小應變曲線的斜率同時依賴力與變形精度。若位移改變接近儀器解析度，讀值離散會明顯影響斜率。應先核對標距、可辨的最小變形及力量精度，不能由表格位數彌補。",
+    "explanation": "小應變曲線的斜率同時依賴力與變形精度。若位移改變接近儀器解析度，讀值離散會明顯影響斜率。應先核對標距、可辨的最小變形及力量精度，不能由表格位數彌補。",
+    "optionExplanations": [
+      "單項力精度不能取代位移精度",
+      "把小變化歸零會扭曲斜率",
+      "增加顯示精度不增加儀器資訊",
+      "正確：觀測能力須匹配比較的應變級距"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4649",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4649,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "室內小應變試驗有兩組同密度試件。甲由兩個相對位移計取平均；乙只有其中一側位移。若乙同側受壓時壓頭稍轉，最妥判讀方式為何？",
+    "options": [
+      "壓頭稍轉也不會影響單側讀取高度",
+      "把乙的讀值乘二可直接模擬相對兩側平均",
+      "檢查轉動分量，補對側讀值再比較",
+      "單側量測一定等於整個截面平均變形"
+    ],
+    "answer": 2,
+    "solution": "壓頭轉動會使兩側局部位移可能一大一小。成對觀測有助辨識共同壓縮與轉角；只有一側時，無法確定該側是否等同平均。比較兩組曲線應先使用相近的感測定義與邊界。",
+    "explanation": "壓頭轉動會使兩側局部位移可能一大一小。成對觀測有助辨識共同壓縮與轉角；只有一側時，無法確定該側是否等同平均。比較兩組曲線應先使用相近的感測定義與邊界。",
+    "optionExplanations": [
+      "轉角可改變同一截面兩側位置",
+      "乘二不能得到缺失側的讀值",
+      "正確：辨識單側可能含不同分量",
+      "單側不一定代表全截面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4650",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4650,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜小應變及量測基準",
+    "question": "小試片以壓縮控制取得最初一段斜率，報告後面把它用到不同密度及較大應變的所有曲線。如何評價？",
+    "options": [
+      "任何試驗最初的斜率都能用於全部應變範圍",
+      "只要材料名稱相同，就可用一條曲線涵蓋所有密度",
+      "小試片數據因此不能供任何力學比較",
+      "應說明適用的密度及應變區間，不宜無條件外推"
+    ],
+    "answer": 3,
+    "solution": "初期斜率描述受測試條件下很小變形區域的反應。泡孔材料在不同密度或應變水準可以出現不同反應機制，因此需明確列其適用範圍；有條件的結果仍可用於同類測試的比較。",
+    "explanation": "初期斜率描述受測試條件下很小變形區域的反應。泡孔材料在不同密度或應變水準可以出現不同反應機制，因此需明確列其適用範圍；有條件的結果仍可用於同類測試的比較。",
+    "optionExplanations": [
+      "更大應變未必仍線性",
+      "密度差可能有力學意義",
+      "不能外推不代表資料完全無用",
+      "正確：保留初期量測和限定條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4651",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4651,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "兩個土木用發泡聚苯乙烯試件保持力不變。甲在保持開始前已壓縮較多，乙起始壓縮較少。若要量「保持期間另增加的縮短」，應如何計算？",
+    "options": [
+      "以甲的起始讀值同時扣在甲和乙的結果",
+      "各自扣除保持起點的縮短量再比增量",
+      "只比兩個試件在結束時的全歷程位移",
+      "只取兩個起始位移的差作保持期結果"
+    ],
+    "answer": 1,
+    "solution": "保持階段的新增變形需相對同一工序的起點。不同的起始壓縮若未另外列出，會被混當成後續潛變；應保存各自總量與保持起點，再分別計算在固定荷載期間出現的增量。",
+    "explanation": "保持階段的新增變形需相對同一工序的起點。不同的起始壓縮若未另外列出，會被混當成後續潛變；應保存各自總量與保持起點，再分別計算在固定荷載期間出現的增量。",
+    "optionExplanations": [
+      "不同起始值不可共用一個扣除量",
+      "正確：配合保持期的起算事件",
+      "終點總位移包含前一階段",
+      "只提供起始差而非時間內的變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4652",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4652,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "輕量填材在標稱固定壓力下觀察到壓縮逐步增加，但另有力感測器資料顯示保持段壓力其實逐步上升。如何修改報告較嚴謹？",
+    "options": [
+      "只要初始壓力相同便視為全程相同",
+      "按實際壓力歷程，列為變壓觀測",
+      "壓力漸增可忽略，因橫軸標示時間即可",
+      "全部增量一律按標稱程序算為定壓潛變"
+    ],
+    "answer": 1,
+    "solution": "定壓潛變要求觀測區段的外加壓力保持相同。實際壓力如果逐步增加，位移也可能含外力增量的即時或歷時反應。應交代真實載荷歷史，避免以名義控制名稱取代測力證據。",
+    "explanation": "定壓潛變要求觀測區段的外加壓力保持相同。實際壓力如果逐步增加，位移也可能含外力增量的即時或歷時反應。應交代真實載荷歷史，避免以名義控制名稱取代測力證據。",
+    "optionExplanations": [
+      "起始相同不能說明整個區間",
+      "正確：核對實際控制量的時序",
+      "時間橫軸不代表外力保持",
+      "標稱值無法改變真正載入歷程"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4653",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4653,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "一組假想EPS輕量填材在保持力期間總縮短由二毫米增至三毫米。另外同時空載的獨立位移參考組在相同讀取方向漂移正零點三毫米。若題設共同漂移可直接扣除，該段試件新增縮短多少？",
+    "options": [
+      "一毫米",
+      "二點七毫米",
+      "一點三毫米",
+      "零點七毫米"
+    ],
+    "answer": 3,
+    "solution": "先由三毫米減二毫米取得表觀增量一毫米。依題設參考儀器在同一時段同方向飄移零點三毫米，這部分已經加進表觀變化，所以要扣掉而不是補加，得到材料段的新增縮短。",
+    "explanation": "先由三毫米減二毫米取得表觀增量一毫米。依題設參考儀器在同一時段同方向飄移零點三毫米，這部分已經加進表觀變化，所以要扣掉而不是補加，得到材料段的新增縮短。",
+    "optionExplanations": [
+      "仍包含共同的漂移",
+      "扣的是終點絕對讀值，而不是變化量",
+      "把漂移方向弄反",
+      "正確：一減零點三為零點七"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4654",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4654,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "試驗設計要比較EPS不同密度試件的保持變形。一組保持壓應力相同做對照，另一組將壓力設定為各自短期強度的相同百分比。這兩份結果時程可直接合併嗎？",
+    "options": [
+      "不宜，等應力與等強度份額不同",
+      "不宜，因此任一方案都沒有比較價值",
+      "可以，相同份額保證絕對壓力相同",
+      "可以，兩試驗都保持外力就完全等義"
+    ],
+    "answer": 0,
+    "solution": "相同的絕對應力與相同的相對強度比例是兩種控制基準。不同試片短期強度不相同，相同份額可對應不同壓力。報告須標明控制基準，分別討論哪些變因固定，不能在不換算前直接合併。",
+    "explanation": "相同的絕對應力與相同的相對強度比例是兩種控制基準。不同試片短期強度不相同，相同份額可對應不同壓力。報告須標明控制基準，分別討論哪些變因固定，不能在不換算前直接合併。",
+    "optionExplanations": [
+      "正確：兩種控制量對不同材料不一定相同",
+      "兩者均可回答各自的對照問題",
+      "基準強度不一定等值",
+      "同為保持試驗不決定壓力數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4655",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4655,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "一份輕量填塊試驗在固定壓力下只持續觀測一日。研究者想由該結果直接宣布多年後的變形。如何說明限制？",
+    "options": [
+      "不應報告一日試驗，因任何短期記錄都無用",
+      "僅能描述當天，長期外推須另驗證",
+      "只要量測連續便保證曲線可不限時間外推",
+      "一日時程便可確定多年後產生相同比例變形"
+    ],
+    "answer": 1,
+    "solution": "有限時程只給出觀測期間反應，多年變形可能受密度、壓力、溫度與時間關係影響。若要外推，須說明採用哪種模型及是否有對應的驗證證據，而不能將一日試驗寫成多年實測。",
+    "explanation": "有限時程只給出觀測期間反應，多年變形可能受密度、壓力、溫度與時間關係影響。若要外推，須說明採用哪種模型及是否有對應的驗證證據，而不能將一日試驗寫成多年實測。",
+    "optionExplanations": [
+      "短期仍可支援同範圍比較",
+      "正確：區分觀測期間和外推預測",
+      "連續取樣不能延長實際觀測期",
+      "未證明時間關係固定比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4656",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4656,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "教學中EPS保持試驗估出試驗前兩小時總新增應變百分之零點六，而第二個兩小時新增百分之零點二。若比較兩區平均應變變化速率，後段是前段幾倍？",
+    "options": [
+      "三倍",
+      "三分之一",
+      "二分之一",
+      "等於前段"
+    ],
+    "answer": 1,
+    "solution": "兩段皆持續兩小時，平均速率是各段的應變增量除以同樣時間。因此比值只需比較兩段的增量，零點二除零點六為三分之一；第一段與第二段不可直接合成在同段分母。",
+    "explanation": "兩段皆持續兩小時，平均速率是各段的應變增量除以同樣時間。因此比值只需比較兩段的增量，零點二除零點六為三分之一；第一段與第二段不可直接合成在同段分母。",
+    "optionExplanations": [
+      "分子與分母的順序顛倒",
+      "正確：同長時段可直接比較各增量之比",
+      "兩段增量的比例不是一比二",
+      "等時不代表相同增量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4657",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4657,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "EPS小試體在保持段有軸向局部縮短資料，也有側向應變資料；研究者擬用某一時刻的總側向應變除以最初瞬時的總軸應變，當作保持段的新增變形比例。首要修正是什麼？",
+    "options": [
+      "先將兩個不同時刻的應變值均改寫成正數",
+      "改用保持段同一時間區間的側向和軸向應變增量",
+      "只要試片同一支，任選時刻的兩項應變均可直接取比",
+      "把保持段末的側向應變全部視為初加載反應"
+    ],
+    "answer": 1,
+    "solution": "若問題關心保持段的新增變形，側向和軸向必須取自同一保持區間。總應變可能包含早期施力造成的變形，且兩者時點不同；改以同一區段的兩項增量計算，才符合所要比較的歷程。",
+    "explanation": "若問題關心保持段的新增變形，側向和軸向必須取自同一保持區間。總應變可能包含早期施力造成的變形，且兩者時點不同；改以同一區段的兩項增量計算，才符合所要比較的歷程。",
+    "optionExplanations": [
+      "更換符號不能使時間對齊",
+      "正確：對齊增量區間及物理定義",
+      "同一試件仍須匹配時段",
+      "把兩階段反應混在一起"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4658",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4658,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜定壓保持與時間歷程",
+    "question": "全塊EPS試驗比較保持階段，在相同料號下兩組的室溫不一樣。報告欲把反應差單獨歸給密度，最需要補何者？",
+    "options": [
+      "核對實際密度、溫度和載入條件",
+      "只在圖上把時間軸改成相同顏色",
+      "由試件色澤推定兩組溫度本來相同",
+      "只留試件平均密度而移除室溫資料"
+    ],
+    "answer": 0,
+    "solution": "不同環境溫度可影響材料的時間反應，不能只看料號和密度就把變化單獨歸因。宜使溫度和載入條件可比較，記錄試片密度及實測溫度，再評估兩組反應差是否可歸到所問因素。",
+    "explanation": "不同環境溫度可影響材料的時間反應，不能只看料號和密度就把變化單獨歸因。宜使溫度和載入條件可比較，記錄試片密度及實測溫度，再評估兩組反應差是否可歸到所問因素。",
+    "optionExplanations": [
+      "正確：核對可能的混淆變因",
+      "圖面格式不控制實驗環境",
+      "色澤不量試片溫度",
+      "會喪失溫度比較線索"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4659",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4659,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "EPS輕量填充塊在軸壓循環中，上下限一直維持為壓應力。報告說它是正負全反向的拉壓循環。為何不對？",
+    "options": [
+      "應力在壓縮區內增減，未必越過零點",
+      "相同形狀的波形一定可代表全反向試驗",
+      "有上下兩個值就可不必紀錄符號",
+      "只要稱為循環就必定要發生正負拉壓轉換"
+    ],
+    "answer": 0,
+    "solution": "循環只表示荷載反覆增減，不必在每回合由壓縮變成拉伸。當整個試驗的最低與最高值都表為壓縮，那是帶有壓縮平均應力的循環，不能以全反向名稱省去符號和荷載上下限。",
+    "explanation": "循環只表示荷載反覆增減，不必在每回合由壓縮變成拉伸。當整個試驗的最低與最高值都表為壓縮，那是帶有壓縮平均應力的循環，不能以全反向名稱省去符號和荷載上下限。",
+    "optionExplanations": [
+      "正確：未跨越零力就不同於拉壓全反向",
+      "波形外形無法說明是否跨零",
+      "符號會影響載入型態的分類",
+      "「循環」描述重複，不決定符號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4660",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4660,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "教學上兩組EPS循環壓應力上下限分別為一至五與三至七，單位相同且以正值代表壓縮。何者可描述兩組載況？",
+    "options": [
+      "兩組平均應力相同，第二組應力幅較大",
+      "第二組應力幅為七，第一組幅為五",
+      "兩組都是繞零的完整拉壓全反向",
+      "兩組應力幅相同，第二組平均應力較大"
+    ],
+    "answer": 3,
+    "solution": "每圈振幅為上下限之差的一半，所以兩組皆為二。每圈平均為上下限的平均，兩組分別為三及五。也就是同幅循環對試件維持不同平均壓縮，不能將上限當成振幅。",
+    "explanation": "每圈振幅為上下限之差的一半，所以兩組皆為二。每圈平均為上下限的平均，兩組分別為三及五。也就是同幅循環對試件維持不同平均壓縮，不能將上限當成振幅。",
+    "optionExplanations": [
+      "把平均與振幅混為同一量",
+      "誤把循環上限取作振幅",
+      "兩上下限皆表壓縮",
+      "正確：上、下限差同為四但中點不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4661",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4661,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "課堂比較EPS兩組循環：甲每一圈在最低壓力有短暫停留，乙同樣的上、下限與宣稱的頻率，但整圈不特別停留。若結果不同，哪個敘述合理？",
+    "options": [
+      "頻率一樣必保證每一時刻的壓應力都相同",
+      "停在最低壓力時自動等於完全卸載",
+      "週期同長，分段載入速率可不同",
+      "上下限相同即決定在每一壓力附近逗留時間"
+    ],
+    "answer": 2,
+    "solution": "頻率對應完成整圈所需的時間，不能給出週期內每一段如何安排。停留於低點可更動其他升降段速度及材料所經過的時間條件，因此即使相同上下值和總週期，也要另核對實際壓力時間史。",
+    "explanation": "頻率對應完成整圈所需的時間，不能給出週期內每一段如何安排。停留於低點可更動其他升降段速度及材料所經過的時間條件，因此即使相同上下值和總週期，也要另核對實際壓力時間史。",
+    "optionExplanations": [
+      "週期不能唯一指定波形",
+      "最低壓力未必為零",
+      "正確：總長相同不代表分段歷程一樣",
+      "上下界限沒有停留時間資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4662",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4662,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "兩組EPS反覆壓縮在同一上、下應力界線且同頻率，第一組先施加一個壓縮初始荷重，第二組則沒有那段預先使用歷程。比較循環累積應變前應留意什麼？",
+    "options": [
+      "先核對起始狀態及前段載重歷程",
+      "相同循環頻率可自動抹去初始變形",
+      "同上下限證明試件在每圈前的歷史相同",
+      "要比較循環只需記試件重量，其他皆可略"
+    ],
+    "answer": 0,
+    "solution": "循環的上下限及頻率只描述所設的往復過程；在循環開始前，試件可能已因預載改變初始應變及材料狀態。報告宜同時交代控制歷程、起算零點及循環中讀值，才能比較後續累積量。",
+    "explanation": "循環的上下限及頻率只描述所設的往復過程；在循環開始前，試件可能已因預載改變初始應變及材料狀態。報告宜同時交代控制歷程、起算零點及循環中讀值，才能比較後續累積量。",
+    "optionExplanations": [
+      "正確：要分開定義循環程序及初始條件",
+      "頻率不會消除已發生的變形",
+      "沒有交代預載便不足證明相同歷史",
+      "重量不足以描述受力史"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4663",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4663,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "EPS在反覆壓載每圈的最低應力仍大於零。試件在此時有明顯壓縮，能否稱這個讀值是「零力後的永久壓縮」？",
+    "options": [
+      "不能，因此在任何情況下完全卸載也一定沒有剩餘變形",
+      "可以，因最低值都等同零力",
+      "不能，低點仍有壓力，須另量完全卸載後的位移",
+      "可以，最低點的位移必全部永久保留"
+    ],
+    "answer": 2,
+    "solution": "最低應力若仍有壓力，所量壓縮仍可能包含外力下可回復的部分。要定義零力後的殘餘量，須另指明卸載到零的時刻與量測基準，不能把任意循環低點直接代入。",
+    "explanation": "最低應力若仍有壓力，所量壓縮仍可能包含外力下可回復的部分。要定義零力後的殘餘量，須另指明卸載到零的時刻與量測基準，不能把任意循環低點直接代入。",
+    "optionExplanations": [
+      "資料不能推出任何情況均完全回復",
+      "最低值未等於零",
+      "正確：量測時仍有外力不符零力定義",
+      "可能仍含可回復變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4664",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4664,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "課堂試片在每圈最高壓力值保持不變時，第一圈高點應變為百分之二、第五圈高點為百分之三。僅憑這兩筆高點資料，可以說何者？",
+    "options": [
+      "可以完整求得兩圈各自的耗散能量",
+      "第五圈的最高應力必比第一圈大百分之五十",
+      "永久應變確定恰等於第五圈最高應變",
+      "高點增加一個百分點，未量得殘餘值"
+    ],
+    "answer": 3,
+    "solution": "兩圈在同一最高應力時的應變差為一個百分點，表示循環過程中高點讀值有變化。若要辨識卸載後殘餘、完整的剛度或耗能，還需要低點、卸載段或閉合循環的其他觀測。",
+    "explanation": "兩圈在同一最高應力時的應變差為一個百分點，表示循環過程中高點讀值有變化。若要辨識卸載後殘餘、完整的剛度或耗能，還需要低點、卸載段或閉合循環的其他觀測。",
+    "optionExplanations": [
+      "耗能需完整的應力應變路徑",
+      "題設兩次最高應力相同",
+      "高點仍處受力不代表永久應變",
+      "正確：只描述已量到的同應力高點變化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4665",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4665,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "外部循環壓力相同，EPS試體的軸向位移已有局部資料。研究者想解讀其各圈的橫向變形，只有固定架上量得的壓力與軸向曲線，應補什麼？",
+    "options": [
+      "同一時點同一試件上沿橫向取得的局部資料",
+      "直接以軸向應變作橫向應變，兩者永遠相同",
+      "只報密度並抄用任意條件下的單一比例",
+      "把量測壓力除以試片直徑作橫向應變"
+    ],
+    "answer": 0,
+    "solution": "循環的橫向變化是不同方向的量測，外壓與軸向讀值並不直接提供它。若需比較兩種應變的相對關係，宜在同一試樣、同一階段取得局部橫向訊號，否則容易把材料方向或時程混在一起。",
+    "explanation": "循環的橫向變化是不同方向的量測，外壓與軸向讀值並不直接提供它。若需比較兩種應變的相對關係，宜在同一試樣、同一階段取得局部橫向訊號，否則容易把材料方向或時程混在一起。",
+    "optionExplanations": [
+      "正確：補充所要比較的另一方向觀測",
+      "兩個分量不能直接當相等",
+      "密度不保證各載程共用固定比例",
+      "壓力除長度並非應變"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4666",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4666,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "EPS 輕量填充塊壓縮試驗｜重複壓縮與循環控制",
+    "question": "EPS循環試驗原始文章在某個密度級、某種壓力歷程下測得穩定的重複曲線。若準備報告「這證明實地填塊在所有載況皆可視作相同彈性反應」，應如何修正？",
+    "options": [
+      "以同一材料名稱即可推知所有密度反應一致",
+      "只要循環曲線穩定就可涵蓋現場任何壓力與年限",
+      "結果限於受測組和載入區間，不宜直接外推",
+      "應把實驗得到的所有觀測都視為沒有價值"
+    ],
+    "answer": 2,
+    "solution": "循環穩定性是特定試件與載入歷程下的觀測，並未描述不同密度、應力水準、環境或長期條件。報告可概括已試範圍內的結果，若要連結到現地配置則須另外核對假設及適用性。",
+    "explanation": "循環穩定性是特定試件與載入歷程下的觀測，並未描述不同密度、應力水準、環境或長期條件。報告可概括已試範圍內的結果，若要連結到現地配置則須另外核對假設及適用性。",
+    "optionExplanations": [
+      "名稱不能決定各密度反應",
+      "超出實驗範圍的外推未驗證",
+      "正確：說明觀察及適用的上限",
+      "限定適用不代表抹去試驗價值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "EPS 輕量填塊小應變、局部變形與重複壓縮的原始實驗",
+        "url": "https://www.jstage.jst.go.jp/article/sandf/48/1/48_1_61/_article/-char/en"
+      },
+      {
+        "title": "EPS 輕量填塊保持壓縮潛變的原始實驗",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/19386362.2016.1155260"
+      },
+      {
+        "title": "EPS 輕量填塊應力控制循環壓縮的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0266114410000038"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
