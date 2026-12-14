@@ -7399,5 +7399,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 21241) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5980",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5980,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：圖說缺口補足",
+    "question": "題設採水利署03210，設計圖未畫鋼筋組立的局部細節，監造已認為需補施工圖。哪種時序符合題設？",
+    "options": [
+      "先完成組立再據實補畫報備",
+      "施工前送監造認可後再施作",
+      "隱蔽完畢再請現場照片核可",
+      "先用其他工地圖擋案再進場"
+    ],
+    "answer": 1,
+    "solution": "規範並非僅為完工留圖，對設計未示明且監造要求的部分，須由施工前提交加工、組立或續接資料。該階段審認是為確認做法，不能靠封模後補拍取代。",
+    "explanation": "規範並非僅為完工留圖，對設計未示明且監造要求的部分，須由施工前提交加工、組立或續接資料。該階段審認是為確認做法，不能靠封模後補拍取代。",
+    "optionExplanations": [
+      "先作後審無法控制原組立",
+      "正確：符合規範施工前的審認時序",
+      "照片不替代事前施工圖",
+      "未建立本案適用性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5981",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5981,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：設廠與產品證據",
+    "question": "題設依03210，進料資料只有鋼筋廠公司登記及工廠登記，未附產品符合CNS 560的證明。怎麼核對二者功能？",
+    "options": [
+      "應另核產品符合證明",
+      "公司有登記即能代替產品試驗",
+      "以價格單證明各材料均符合",
+      "工廠地址與產品規格等效"
+    ],
+    "answer": 0,
+    "solution": "廠商登記證明可以確認生產主體，但不能判斷某批採用產品是否滿足適用標準。就題設送審仍須補獨立產品符合文件並對照料件，不因廠址正確就免查。",
+    "explanation": "廠商登記證明可以確認生產主體，但不能判斷某批採用產品是否滿足適用標準。就題設送審仍須補獨立產品符合文件並對照料件，不因廠址正確就免查。",
+    "optionExplanations": [
+      "正確：兩者分別證明廠身分與產品",
+      "查廠不能證明到料品質",
+      "價格資料沒有試驗內容",
+      "地點不表示材料符合規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5982",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5982,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：運送整捆辨識",
+    "question": "進場鋼筋捆用顏色分區，但兩種尺寸都貼相同色帶，送貨與加工人員無法區分。依第03210章何種補充對準章意？",
+    "options": [
+      "查卸貨前後是否同一台吊具",
+      "查當日人員出席和養護水量",
+      "補核鋼種、尺寸與廠商捆標",
+      "查堆場朝向及地板漆色差異"
+    ],
+    "answer": 2,
+    "solution": "以顏色分區可做輔助，但原章要求捆標包括製造廠商或商標、鋼種、長度、直徑或標示代號。應先保留可回查的資料，再依各批料聯單辨認，不讓單一顏色作為認料依據。",
+    "explanation": "以顏色分區可做輔助，但原章要求捆標包括製造廠商或商標、鋼種、長度、直徑或標示代號。應先保留可回查的資料，再依各批料聯單辨認，不讓單一顏色作為認料依據。",
+    "optionExplanations": [
+      "吊具不載明材料屬性",
+      "人員與材料規格無關",
+      "正確：標籤具規格及來源的資料",
+      "場地姿態不辨尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5983",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5983,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：覆蓋與離地",
+    "question": "工地鋼筋已有防雨覆蓋，但下層仍直接放於地面。採第03210章判讀，是否可用帆布補掉此缺失？",
+    "options": [
+      "可以，只要上層鋼筋不接地",
+      "不能，須取消覆蓋只留墊高",
+      "可以，覆蓋會代替地面隔離",
+      "不行，仍須墊高不接地"
+    ],
+    "answer": 3,
+    "solution": "鋼筋儲存要拋開只防雨的單一做法，題設還要求墊高並避免油泥等污染。帆布覆蓋適用於上方，卻不會使最底層與地面自動分開。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "鋼筋儲存要拋開只防雨的單一做法，題設還要求墊高並避免油泥等污染。帆布覆蓋適用於上方，卻不會使最底層與地面自動分開。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "只查上層漏掉底層狀態",
+      "兩措施不是互相排除",
+      "防雨不排除地面接觸",
+      "正確：擋上方污染與隔地需同時查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5984",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5984,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：堆場排水巡查",
+    "question": "鋼筋堆置兼加工區已有平整硬鋪面，但周邊未做排水且雨後積水。依03210準備工作怎樣查比只看坪面正確？",
+    "options": [
+      "改用隔離色漆線替代四周排水",
+      "只核對材料型號不需看加工場地",
+      "地面既平整即已同時達排水要求",
+      "另查工區周邊排水"
+    ],
+    "answer": 3,
+    "solution": "原章的鋼筋堆置加工場地需平整而且四周有良好排水，目的不同而且可同時查。遇到周圍積水，不能把場地平整的好結果複寫到排水欄。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "原章的鋼筋堆置加工場地需平整而且四周有良好排水，目的不同而且可同時查。遇到周圍積水，不能把場地平整的好結果複寫到排水欄。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "色線無排水功能",
+      "場地準備本來就在要求中",
+      "平整不保證不積水",
+      "正確：兩項場地條件應各查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5985",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5985,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：圖算量交接",
+    "question": "定案契約鋼筋數量表與依設計圖核算結果不同。依水利署03210，承包商應先留下哪項程序證據？",
+    "options": [
+      "立即以書面向監造提出修正",
+      "依工場較方便數量自行訂料",
+      "先塗掉圖上的材料標註",
+      "把數量差封存在實作後才告知"
+    ],
+    "answer": 0,
+    "solution": "規範要求依圖核算，若與契約數量有異就立即書面回報監造。差量的證明應保留計量基準，以便設計和施工共同核對，而不是等澆置後才能追溯變更。",
+    "explanation": "規範要求依圖核算，若與契約數量有異就立即書面回報監造。差量的證明應保留計量基準，以便設計和施工共同核對，而不是等澆置後才能追溯變更。",
+    "optionExplanations": [
+      "正確：規範列書面修正途徑",
+      "擅改會脫離設計項目",
+      "刪標註不修資訊衝突",
+      "事後才說不符及時要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5986",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5986,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：續接報告型號比對",
+    "question": "送審的機械續接器性能報告在三年內且由同一家工廠製造，但報告型號與預定用料不同。依第03210章如何判斷？",
+    "options": [
+      "同廠任一型號均能互用證據",
+      "須有同型號的有效報告",
+      "同型號可換其他廠的同色套件",
+      "報告時間符合即可以不查型號"
+    ],
+    "answer": 1,
+    "solution": "近期試驗報告能否代表即將交貨的產品，需同時核對製造者、型號及有效期限。三年內只能通過時間條件，不能用不同型號的報告替代計畫使用的這一款。",
+    "explanation": "近期試驗報告能否代表即將交貨的產品，需同時核對製造者、型號及有效期限。三年內只能通過時間條件，不能用不同型號的報告替代計畫使用的這一款。",
+    "optionExplanations": [
+      "忽略產品規格差異",
+      "正確：原章同時限定製造廠和型號",
+      "同色並不證實相同製造",
+      "日期不是唯一條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5987",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5987,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：續接器增附證據",
+    "question": "題設03210，送審續接器包含鍛造元件，已有降伏、抗拉和極限伸長率結果。原章對此元件還列哪一組材料檢驗？",
+    "options": [
+      "樓層偏差與保護層量測",
+      "材料外觀與施工位置標號",
+      "單件運輸重量與裝箱大小",
+      "化學成分分析與硬度試驗"
+    ],
+    "answer": 3,
+    "solution": "續接性能報告有其基本試驗欄，鍛造或鑄造元件另外還需了解化學成分和硬度。兩類證據不是同一份拉力數值可包辦，應在送審清單分開核對。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "續接性能報告有其基本試驗欄，鍛造或鑄造元件另外還需了解化學成分和硬度。兩類證據不是同一份拉力數值可包辦，應在送審清單分開核對。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "構件配置不是元件試驗",
+      "外觀非指定材料試驗",
+      "物流資料無法驗材料性質",
+      "正確：均是鍛造鑄造元件另附檢項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5988",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5988,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：組立品質責任",
+    "question": "鋼筋排紮完成，監造下午會抽查。班組打算取消自身查驗，理由是監造已來。依03210兩者關係為何？",
+    "options": [
+      "監造到場即可免除廠商自主查驗",
+      "兩者擇一即可形成同一份紀錄",
+      "自主查過後監造不得再抽查",
+      "先自主檢查，監造另抽查"
+    ],
+    "answer": 3,
+    "solution": "鋼筋完成組立後，施工廠商照章仍要自行檢查，監造得另作抽查。抽查只能在選定範圍核對資料，不是逐項代做承包商的驗查，也不是只有一方負責。",
+    "explanation": "鋼筋完成組立後，施工廠商照章仍要自行檢查，監造得另作抽查。抽查只能在選定範圍核對資料，不是逐項代做承包商的驗查，也不是只有一方負責。",
+    "optionExplanations": [
+      "沒有以抽查取消自主",
+      "執行者與範圍不必相同",
+      "抽查仍可進行",
+      "正確：章節分列兩種責任"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5989",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5989,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：隔墊的兩處距離",
+    "question": "板筋查驗只量鋼筋到模板距離合格，沒有查上下兩層筋能否維持其間距。依03210排紮要求，哪個查項尚未完成？",
+    "options": [
+      "把兩層筋距相加當作單一量測",
+      "各層鋼筋之間的隔墊及定位",
+      "只有拌和物到工地的時間",
+      "只有模板到外表的厚度"
+    ],
+    "answer": 1,
+    "solution": "支墊要固定鋼筋與模板，也要確保各層鋼筋之間距離。只查到最外層滿足模板距離，不能同時證明上、下鋼筋組的相對位置會在澆置後保持。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "支墊要固定鋼筋與模板，也要確保各層鋼筋之間距離。只查到最外層滿足模板距離，不能同時證明上、下鋼筋組的相對位置會在澆置後保持。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "兩處是不同幾何參照",
+      "正確：明列板層間和模間各須隔墊",
+      "與排紮定位無關",
+      "重複已查的另一介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5990",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5990,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：臨時停看非任意焊固",
+    "question": "某整組鋼筋已按圖說定位，班組擬用點焊代替綁絲；題設不屬場鑄樁、圖說無註記且監造未許可。03210怎麼看？",
+    "options": [
+      "尺寸符合即可把固定方式省略",
+      "只要同鋼種就可照用",
+      "仍不得用焊接代替綁紮",
+      "點焊少於三處即可替代"
+    ],
+    "answer": 2,
+    "solution": "綁紮的目標是固定位置，不是因此可任選接合手段。題設明確排除條文所列情況，故應遵循核准方式，不能因定位正確就無審修改固定手段。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "綁紮的目標是固定位置，不是因此可任選接合手段。題設明確排除條文所列情況，故應遵循核准方式，不能因定位正確就無審修改固定手段。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "結合方式是獨立查項",
+      "鋼種相同仍缺明確核准",
+      "正確：規範原則禁止且題設無例外",
+      "沒有數量較少就許可條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5991",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5991,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：間隔綁紮前提",
+    "question": "依03210，某區交叉點相距 18 cm，工班想直接隔點綁紮。光憑間距低於20cm，是否具備所有條件？",
+    "options": [
+      "須防移位並經監造同意",
+      "小於二十反而不許任何例外",
+      "低於二十即自動都可隔點",
+      "只要使用同色鐵絲就可採用"
+    ],
+    "answer": 0,
+    "solution": "十八公分只滿足條文提到的距離部分。還必須有不會移動變位的證據並取得同意，所以班組不能單憑一個測得的小間距就改變既定綁紮操作。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "十八公分只滿足條文提到的距離部分。還必須有不會移動變位的證據並取得同意，所以班組不能單憑一個測得的小間距就改變既定綁紮操作。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "正確：距離、穩固及同意是不同條件",
+      "規範有條件地容許",
+      "少了另外兩項",
+      "色澤不保證穩定或核可"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5992",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5992,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：保護層量測起點",
+    "question": "測試圖上外層為箍筋、內側為縱向主筋。題設03210查外露混凝土完成面之保護層，應從何處測淨距？",
+    "options": [
+      "最外側箍筋外表",
+      "縱向主筋中心線",
+      "構件斷面幾何中心",
+      "箍筋內緣向內一個直徑"
+    ],
+    "answer": 0,
+    "solution": "保護層量的是最外層鋼筋外面到混凝土表面，不是主筋中心到完成面的距離。若最外面實際是箍筋，跳過箍筋會高估尺寸，本題並非自行選定設計厚度。",
+    "explanation": "保護層量的是最外層鋼筋外面到混凝土表面，不是主筋中心到完成面的距離。若最外面實際是箍筋，跳過箍筋會高估尺寸，本題並非自行選定設計厚度。",
+    "optionExplanations": [
+      "正確：最外一層筋的外表面是起點",
+      "主筋不在最外且中心非淨距",
+      "中心不是被保護鋼材表面",
+      "內緣會把箍筋厚度多算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5993",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5993,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：支墊強度核對",
+    "question": "題設03210規定混凝土支墊塊強度至少等於所澆置混凝土。兩個標示分別為墊塊 26 MPa、澆置 28 MPa，單就此條何者正確？",
+    "options": [
+      "兩者可視為同一級且相等",
+      "短二兆帕，不滿足該條",
+      "相差二兆帕但由厚度抵銷",
+      "以兩值平均的二十七作基準"
+    ],
+    "answer": 1,
+    "solution": "要比較的是已指定澆置混凝土強度與擬用支墊的標示，墊塊數值不能較低。二十六比二十八少二兆帕，不能以墊塊較厚或視覺相近抵銷材料差額。",
+    "explanation": "要比較的是已指定澆置混凝土強度與擬用支墊的標示，墊塊數值不能較低。二十六比二十八少二兆帕，不能以墊塊較厚或視覺相近抵銷材料差額。",
+    "optionExplanations": [
+      "數據不相等且題意無允差",
+      "正確：二十八減二十六等於二",
+      "尺寸不是材料強度替代",
+      "應分別比較非取平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5994",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5994,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：露天近表面支墊",
+    "question": "題設03210，室外構造物支墊的一部分位在混凝土完成面內10 mm，距面15 mm範圍另有材料規範。哪項須查？",
+    "options": [
+      "把全構件室外條件改記為室內",
+      "只要十毫米不是鋼筋保護層就不用查",
+      "該近表面支墊的抗腐蝕或防腐處理",
+      "只看墊塊可見面顏色一致"
+    ],
+    "answer": 2,
+    "solution": "規範針對完成後曝露室外的混凝土，將近表面的支墊材料列為抗腐蝕或須防腐處理。題設十毫米位在十五毫米範圍內，所以選材證據不能省略。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "規範針對完成後曝露室外的混凝土，將近表面的支墊材料列為抗腐蝕或須防腐處理。題設十毫米位在十五毫米範圍內，所以選材證據不能省略。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "更改描述不改暴露環境",
+      "這是支墊本身的不同條款",
+      "正確：十毫米落在近表面檢核範圍",
+      "顏色不能證明防腐"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5995",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5995,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：預留外露筋防護",
+    "question": "等下一期才使用的延伸筋會在本期完工後外露。依第03210章如何在本期移交時留下防護？",
+    "options": [
+      "事先核可保護方式並覆蓋防鏽",
+      "假設日後一澆置就不用本期保護",
+      "刪除這批外露筋的交接記號",
+      "用標籤代替任何覆蓋物"
+    ],
+    "answer": 0,
+    "solution": "供日後擴建續用的筋在本期仍是要維護的成件，章節要求用適當覆蓋保護並事先取得同意。不能把未來會包進混凝土的情況當成目前可放任裸露的理由。",
+    "explanation": "供日後擴建續用的筋在本期仍是要維護的成件，章節要求用適當覆蓋保護並事先取得同意。不能把未來會包進混凝土的情況當成目前可放任裸露的理由。",
+    "optionExplanations": [
+      "正確：題設另有保護與預先同意要求",
+      "長時間裸露不因未來施工改善",
+      "移除記號不能減少鏽蝕",
+      "識別標籤不提供防蝕"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5996",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5996,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：規格核對時點",
+    "question": "出廠鋼筋證明在第一次進貨時已審，第二車材料交接人希望免查。依第03210章表4對進場鋼筋規格的檢查頻率為何？",
+    "options": [
+      "每三十批才隨機核對一次",
+      "待組立結束後整案一次",
+      "同一工程只需最初一次",
+      "每次材料進場卸貨時核對"
+    ],
+    "answer": 3,
+    "solution": "進場規格查驗與某項試體的抽樣頻率不是同一項。每次進場卸貨仍要核對該車憑據及規格，即使供應廠相同也不能借用首車報告代替。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "進場規格查驗與某項試體的抽樣頻率不是同一項。每次進場卸貨仍要核對該車憑據及規格，即使供應廠相同也不能借用首車報告代替。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "並不是大批量抽查頻率",
+      "先進場後使用前應核對",
+      "不同到貨仍需查",
+      "正確：表4按每次材料進場"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5997",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5997,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：材料狀態放行",
+    "question": "某到場鋼筋標籤都完整，但規範試驗尚未完成，班組已貼「檢驗合格」。依03210哪項狀態記錄有問題？",
+    "options": [
+      "廠牌相符就足以用合格標籤",
+      "送貨單和顏色合格貼紙無須區分",
+      "合格標示應在該批檢驗通過後",
+      "先貼合格能替代取樣程序"
+    ],
+    "answer": 2,
+    "solution": "進料標籤只提供材料身分和追溯資訊，試驗合格標示則表示該批完成查驗。兩者分清可避免尚等待檢驗的鋼筋被誤認為已可依核准程序使用。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "進料標籤只提供材料身分和追溯資訊，試驗合格標示則表示該批完成查驗。兩者分清可避免尚等待檢驗的鋼筋被誤認為已可依核准程序使用。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "品牌與本批受檢是不同事項",
+      "聯單及合格狀態用途不同",
+      "正確：標示能代表試驗結果才可放行",
+      "貼紙不會形成試驗證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5998",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5998,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：同規格餘數抽樣",
+    "question": "題設依第03210章表4作鋼筋外觀試驗，同一規格進料 110 公噸，每50公噸取一、餘數達10公噸再增一次。按題示要幾個取樣單位？",
+    "options": [
+      "一個",
+      "三個",
+      "四個",
+      "兩個"
+    ],
+    "answer": 1,
+    "solution": "一百一十公噸分成兩個完整五十和餘十。餘十已達增加條件所以是三次，不能因最後一段不滿五十而略過，也不可以把其他規格的資料合併抵掉。",
+    "explanation": "一百一十公噸分成兩個完整五十和餘十。餘十已達增加條件所以是三次，不能因最後一段不滿五十而略過，也不可以把其他規格的資料合併抵掉。",
+    "optionExplanations": [
+      "只套各規格最低量",
+      "正確：二個完整五十加尾數十一次",
+      "多算一個區段",
+      "忽略十公噸含等號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5999",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5999,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：剪切與彎起偏差",
+    "question": "同一驗收表載剪切長及梁內彎起高度。題設03210許可差剪切長±25mm，彎起高度+0/−12mm。兩項同為實測高於設計5mm，何者判對？",
+    "options": [
+      "兩項都不通過，因沒有給正偏差",
+      "兩項都通過，因都未到二十五",
+      "只彎起高度通過，長度不合格",
+      "剪切長通過；彎起高度超正偏差"
+    ],
+    "answer": 3,
+    "solution": "同樣是偏差五毫米，應分項查是否允許設計值以上。剪切長本題正偏五在正負二十五內，彎起高度不容許正偏，因此不能以某欄的合格帶過另一欄。",
+    "explanation": "同樣是偏差五毫米，應分項查是否允許設計值以上。剪切長本題正偏五在正負二十五內，彎起高度不容許正偏，因此不能以某欄的合格帶過另一欄。",
+    "optionExplanations": [
+      "剪切長有正偏差容許",
+      "誤把長度範圍搬到高度",
+      "對調容許條件",
+      "正確：兩項的容許方向不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6000",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6000,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：深度分帶",
+    "question": "依題設03210，某梁構材深度恰60 cm，查頂層鋼筋排置的許可差。按分帶條文應用哪組？",
+    "options": [
+      "正負二十五毫米",
+      "不分深度一律五十毫米",
+      "正負十二毫米",
+      "正負六毫米"
+    ],
+    "answer": 2,
+    "solution": "應以構材深度選頂層筋允差，不能把鋼筋直徑或其他方向替代。條文中六十公分屬於「不超過六十」的上端，所以查正負十二毫米這個級距。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "應以構材深度選頂層筋允差，不能把鋼筋直徑或其他方向替代。條文中六十公分屬於「不超過六十」的上端，所以查正負十二毫米這個級距。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "此級須大於六十",
+      "混用其他定位類別",
+      "正確：大於二十且不超過六十",
+      "只適用二十以下"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6001",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6001,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：加工與定位資料分離",
+    "question": "現場成品鋼筋每根剪切長度都通過，但放樣表缺了梁內橫向定位偏差測查。應如何登錄？",
+    "options": [
+      "位置查驗應在拆模後才開始",
+      "按材料打包號代替位置資料",
+      "加工可合格，定位另待查",
+      "剪切長合格即登定位也合格"
+    ],
+    "answer": 2,
+    "solution": "加工查的是單根鋼筋如何做成規定長度或形狀，排置則查整組在構材內的實際位置。加工合格不能外推成組立位置合格，尤其應在位置被混凝土遮蔽前收集證據。",
+    "explanation": "加工查的是單根鋼筋如何做成規定長度或形狀，排置則查整組在構材內的實際位置。加工合格不能外推成組立位置合格，尤其應在位置被混凝土遮蔽前收集證據。",
+    "optionExplanations": [
+      "錯過可見筋位的查點",
+      "包號只用於追溯",
+      "正確：兩者是不同施工層次",
+      "直長不決定組裝位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6002",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6002,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：避管需報認可",
+    "question": "現場 D16 某筋因與已定位套管衝突擬移 24 mm。只看題設03210第3.4款移位與鋼筋直徑的觸發條件，怎麼處理？",
+    "options": [
+      "套管已定位而鋼筋位移免提報",
+      "位移逾筋徑，變更須報監造",
+      "小於三公分可自行移動",
+      "只要移動後色澤一致便合格"
+    ],
+    "answer": 1,
+    "solution": "遇到埋件衝突可先計畫協調，但本條明列超過鋼筋直徑或相關允差的變更要報准。二十四毫米已超過題設直徑，不能因另一系統先固定就讓鋼筋自行退位。",
+    "explanation": "遇到埋件衝突可先計畫協調，但本條明列超過鋼筋直徑或相關允差的變更要報准。二十四毫米已超過題設直徑，不能因另一系統先固定就讓鋼筋自行退位。",
+    "optionExplanations": [
+      "衝突不是許免審條件",
+      "正確：二十四大於十六",
+      "原章沒有三公分一律可移規則",
+      "色澤不能辨定位變更可否"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6003",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6003,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：搭接長與損耗分項",
+    "question": "按題設03210一般計量，依設計圖核算鋼筋量時，承商把核准搭接長與加工耗損都加報獨立實作量。哪個登法符合本章？",
+    "options": [
+      "搭接與損耗都不列也不含在價內",
+      "計入核准搭接，損耗含單價",
+      "搭接與損耗都按現場鋼筋件數計",
+      "損耗獨立報量但搭接一律不計"
+    ],
+    "answer": 1,
+    "solution": "可以依圖量得的搭接長是構件實際用筋的一部分，和加工下腳等損耗不同。題設規範將搭接納入計量，損耗已在單價中，不能以使用量相近混為兩項增列。",
+    "explanation": "可以依圖量得的搭接長是構件實際用筋的一部分，和加工下腳等損耗不同。題設規範將搭接納入計量，損耗已在單價中，不能以使用量相近混為兩項增列。",
+    "optionExplanations": [
+      "兩者各有規範歸屬",
+      "正確：符合4.1.2區分",
+      "鋼筋本體通常按重量計量",
+      "把方向調換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6004",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6004,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：續接實作計量",
+    "question": "按03210計量、假定同直徑，供應商送達100個續接器，經核可且實際使用96個，剩四個備品未裝。依此節申報多少個實作？",
+    "options": [
+      "九十六個",
+      "一百個",
+      "四個",
+      "一百零四個"
+    ],
+    "answer": 0,
+    "solution": "所列件數依該直徑的實際核可使用數量，而不是到貨箱數。四個留作備品不能加到實作請款，應仍保存庫存紀錄，以便未來有正式核定使用時另行追查。",
+    "explanation": "所列件數依該直徑的實際核可使用數量，而不是到貨箱數。四個留作備品不能加到實作請款，應仍保存庫存紀錄，以便未來有正式核定使用時另行追查。",
+    "optionExplanations": [
+      "正確：依核可實作數量",
+      "送貨含未裝備品",
+      "四個是未使用數",
+      "多計備品而非實做"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6005",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6005,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：工序前已埋筋",
+    "question": "一段鋼筋已部分灌埋，餘下外露端因對位失誤想現場再彎。按題設03210若無監造准許，應如何列處置？",
+    "options": [
+      "先將圖紙轉向當作不須彎修",
+      "因只動外露段即可以略過核可",
+      "沿用未埋材料製作步驟直接改形",
+      "先不再彎，將偏差提報審查"
+    ],
+    "answer": 3,
+    "solution": "局部埋入後，外露端與已成混凝土為一體，原章不許現場任意再彎。應先留存位置偏差並請監造審查，而非用未埋新料的通常加工流程套用。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "局部埋入後，外露端與已成混凝土為一體，原章不許現場任意再彎。應先留存位置偏差並請監造審查，而非用未埋新料的通常加工流程套用。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "改圖示不能修實際位置",
+      "外露並未使整筋脫離已成混凝土",
+      "未埋和已埋狀態差異重要",
+      "正確：原章對部分埋入筋另設限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6006",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6006,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：受力用料識別",
+    "question": "題設水利署第03210章2.1.4，鋼筋直徑在D10含以上應用竹節鋼筋。若供應品是D10光面，單就這一條應如何查？",
+    "options": [
+      "D10已達下限，光面不符",
+      "光面和竹節不需分辨只看長度",
+      "D10等於界值，故不受條件限制",
+      "只有超過D10才須查表面"
+    ],
+    "answer": 0,
+    "solution": "條文寫的是直徑在D10含以上，故正好在下限者也受要求。此處只查是否為該條要求的竹節型式，不依長度或其他外觀相近就放行材料。此處應回到該工程契約採用的規範版面核對。",
+    "explanation": "條文寫的是直徑在D10含以上，故正好在下限者也受要求。此處只查是否為該條要求的竹節型式，不依長度或其他外觀相近就放行材料。此處應回到該工程契約採用的規範版面核對。",
+    "optionExplanations": [
+      "正確：包含D10而不能用光面替代",
+      "材料型式是這條的目的",
+      "誤將含等號排除",
+      "把含以上讀成大於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-6007",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 6007,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鋼筋工程現場品管：最小間距允差語義",
+    "question": "依03210許可差，某題設圖的「最小間距」40 mm，工班用條文−6 mm讀成所有位置都有±6 mm尺寸誤差。這條應如何理解？",
+    "options": [
+      "負六就是給任何測點正負各六",
+      "只要平均不小於四十就不必查局部",
+      "只限最小間距的負偏差",
+      "最小間距表示大於設計就永遠違反"
+    ],
+    "answer": 2,
+    "solution": "最小間距的查核避免局部太窄，表列負偏差是相對該最小值的比較方向。某處較大是否另受其他圖說要求，須在適用項目判定，不能把這欄改寫為雙向容許。",
+    "explanation": "最小間距的查核避免局部太窄，表列負偏差是相對該最小值的比較方向。某處較大是否另受其他圖說要求，須在適用項目判定，不能把這欄改寫為雙向容許。",
+    "optionExplanations": [
+      "添加規範未列的正向值",
+      "平均不能證明最小處合格",
+      "正確：原欄只有最小值的負偏差",
+      "此欄沒有給資料判定所有上側限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件9 第03210章鋼筋（官方網頁最後異動民國115年10月20日）",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4516",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4516,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜邊界量",
+    "question": "做外牆夏季冷房負荷估算，氣象站記錄外氣為 33°C，日照牆面另算出日射等效外氣溫 49°C。後一個數字在不透明外牆熱平衡中代表什麼？",
+    "options": [
+      "牆面在所有時間都應達到的實測溫度",
+      "室內機組出風須設定的等效控制溫度",
+      "納入短波與長波交換的等效邊界溫度",
+      "將測風站讀值改成同樓層的真實外氣"
+    ],
+    "answer": 2,
+    "solution": "日射等效外氣溫是表達外表面入熱的計算量。把太陽短波吸收、與天空周圍的長波交換和外氣傳熱放在同一個等效邊界，才能用溫差型式算入熱。這個數值並不是空氣溫度實測、牆表面量測結果，也不提供機組送風的設定點。",
+    "explanation": "日射等效外氣溫是表達外表面入熱的計算量。把太陽短波吸收、與天空周圍的長波交換和外氣傳熱放在同一個等效邊界，才能用溫差型式算入熱。這個數值並不是空氣溫度實測、牆表面量測結果，也不提供機組送風的設定點。",
+    "optionExplanations": [
+      "真正表面溫度另由熱平衡決定。",
+      "本量不是室內送風控制參數。",
+      "正確：把多項外表面交換等效為單一邊界。",
+      "等效值不是氣象或現地溫度計讀值。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4517",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4517,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜短波與長波",
+    "question": "某水平屋面外氣 30°C，入射日射 600 W/m²，表面吸收率 0.60，外表面傳熱係數 18 W/(m²·K)。題定淨長波散失 54 W/m²。等效外氣溫為何？",
+    "options": [
+      "47°C",
+      "53°C",
+      "33°C",
+      "50°C"
+    ],
+    "answer": 0,
+    "solution": "將吸收日射六百乘零點六，得到向內的三百六十瓦每平方公尺，再扣除題設向外的長波五十四。用同一外表面係數十八換成十七度的等效溫差，加到三十度外氣溫度即四十七度。長波散失是熱離開表面，不可以和吸收日射同號相加。",
+    "explanation": "將吸收日射六百乘零點六，得到向內的三百六十瓦每平方公尺，再扣除題設向外的長波五十四。用同一外表面係數十八換成十七度的等效溫差，加到三十度外氣溫度即四十七度。長波散失是熱離開表面，不可以和吸收日射同號相加。",
+    "optionExplanations": [
+      "正確：短波淨長波後除係數，加回外氣。",
+      "把長波向外散失當成額外入熱。",
+      "只把長波三度加進外氣。",
+      "忽略題目已給的長波散失。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4518",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4518,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜無日射的夜間",
+    "question": "晴朗夜間的不透明屋面，短波日射為零，題設屋面向天空仍有淨長波散失，外表面傳熱係數為正。只比較模型邊界，日射等效外氣溫和實際外氣溫有何關係？",
+    "options": [
+      "較高，因屋面仍向外散熱",
+      "較低，因仍有淨長波散失",
+      "必相同，因短波為零",
+      "無法比較，因未給室內溫度"
+    ],
+    "answer": 1,
+    "solution": "即使沒有短波，外表面仍可透過長波向天空失熱。題目已給長波淨向外且表面傳熱係數為正，因此外氣溫扣去正的等效散失溫差，得到更低的等效邊界。未給室內溫度不能求穿牆負荷，卻不妨礙比較這兩個室外模型溫度。",
+    "explanation": "即使沒有短波，外表面仍可透過長波向天空失熱。題目已給長波淨向外且表面傳熱係數為正，因此外氣溫扣去正的等效散失溫差，得到更低的等效邊界。未給室內溫度不能求穿牆負荷，卻不妨礙比較這兩個室外模型溫度。",
+    "optionExplanations": [
+      "散失使邊界往低溫而非高溫修正。",
+      "正確：負的淨輻射項壓低等效邊界。",
+      "夜間短波為零不會抹去長波交換。",
+      "只比較邊界不需知道室溫。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4519",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4519,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜外表面係數",
+    "question": "同時同地兩個不透明面，外氣均為 34°C，短波吸收減淨長波散失皆為 +240 W/m²。題設甲、乙的外表面傳熱係數分別為 12 和 24 W/(m²·K)。甲、乙的等效外氣溫差為何？",
+    "options": [
+      "甲比乙高20°C",
+      "甲比乙高10°C",
+      "兩面相同",
+      "乙比甲高10°C"
+    ],
+    "answer": 1,
+    "solution": "題定相同的輻射淨入熱需分別除以各自外表面係數，換為外氣上的溫差。甲增二十度至五十四度，乙增十度至四十四度，因此甲高出十度。比較的不是牆體整體傳熱係數或室內冷房負荷；兩面的真實導熱量尚須更多資料。",
+    "explanation": "題定相同的輻射淨入熱需分別除以各自外表面係數，換為外氣上的溫差。甲增二十度至五十四度，乙增十度至四十四度，因此甲高出十度。比較的不是牆體整體傳熱係數或室內冷房負荷；兩面的真實導熱量尚須更多資料。",
+    "optionExplanations": [
+      "二十只是甲相對外氣的提升。",
+      "正確：淨輻射除各自係數後取差。",
+      "同淨熱量但使用的係數並不同。",
+      "在正的輻射入熱下方向顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4520",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4520,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜逆算入射",
+    "question": "受日照外牆的等效外氣溫比實際外氣高 12 K，已知外表面係數 20 W/(m²·K)、短波吸收率 0.50，向外淨長波為 20 W/m²。按題定模型推回入射日射多少？",
+    "options": [
+      "520 W/m²",
+      "260 W/m²",
+      "480 W/m²",
+      "440 W/m²"
+    ],
+    "answer": 0,
+    "solution": "把十二度乘外側係數得到淨輻射二百四十瓦每平方公尺。先加回二十的向外長波，短波實際吸收量為二百六十，再用二百六十除以表面吸收率零點五，得到五百二十。不能直接用淨輻射除以吸收率，因其中包含向外長波的抵銷。",
+    "explanation": "把十二度乘外側係數得到淨輻射二百四十瓦每平方公尺。先加回二十的向外長波，短波實際吸收量為二百六十，再用二百六十除以表面吸收率零點五，得到五百二十。不能直接用淨輻射除以吸收率，因其中包含向外長波的抵銷。",
+    "optionExplanations": [
+      "正確：依淨量、吸收量、入射量還原。",
+      "只有吸收量，尚沒除吸收率。",
+      "未把被扣除的長波加回。",
+      "加回長波時用了反號。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4521",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4521,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "外表面熱平衡｜零差邊界",
+    "question": "某遮陽外牆模型中，短波吸收量數值恰與向外長波淨散失相同。只問此小時的等效外氣溫與實際外氣溫，下列何者正確？",
+    "options": [
+      "等效外氣必比實際外氣高",
+      "必須先求出牆內表面溫度",
+      "這小時兩種外氣溫相同",
+      "等效外氣必比實際外氣低"
+    ],
+    "answer": 2,
+    "solution": "在這個時點，向內的短波和向外的長波修正正好抵銷，外熱邊界就回到實際外氣溫度。這只表示兩個輻射修正相消，不代表牆體進出室內的熱量為零；室內外仍可有溫差，牆內也仍可暫存並延後釋出熱量。",
+    "explanation": "在這個時點，向內的短波和向外的長波修正正好抵銷，外熱邊界就回到實際外氣溫度。這只表示兩個輻射修正相消，不代表牆體進出室內的熱量為零；室內外仍可有溫差，牆內也仍可暫存並延後釋出熱量。",
+    "optionExplanations": [
+      "題設不允許只保留向內短波。",
+      "比較兩個邊界量不需牆內面溫度。",
+      "正確：淨輻射修正項在此筆為零。",
+      "題設不允許只保留向外長波。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4522",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4522,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜外側傳導輸入",
+    "question": "題設房間維持 25°C，屋面 U 值 0.50 W/(m²·K)、面積 80 m²，目前外氣實測 32°C，屋面等效外氣溫 45°C。尚未施加傳導時間序列，本小時的外部傳導輸入是多少？",
+    "options": [
+      "800 W",
+      "280 W",
+      "600 W",
+      "1,600 W"
+    ],
+    "answer": 0,
+    "solution": "外部傳導輸入使用整體傳熱係數乘面積及等效外氣溫與室內設定的差。溫差二十度，面積與傳熱係數相乘為每度四十瓦，因此輸入八百瓦。這只是該小時給傳導序列的邊界輸入，還不能直接稱為此小時進房間的冷房負荷。",
+    "explanation": "外部傳導輸入使用整體傳熱係數乘面積及等效外氣溫與室內設定的差。溫差二十度，面積與傳熱係數相乘為每度四十瓦，因此輸入八百瓦。這只是該小時給傳導序列的邊界輸入，還不能直接稱為此小時進房間的冷房負荷。",
+    "optionExplanations": [
+      "正確：按題給的三項量計得八百瓦。",
+      "用實測外氣取代了屋面等效外氣。",
+      "不是二十度乘每度四十瓦。",
+      "把面積乘溫差，漏乘傳熱係數。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4523",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4523,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜權重時標",
+    "question": "一道牆的教學傳導模型權重依本小時、一小時前、二小時前為 0.2、0.5、0.3，其他滯後係數為零。對應傳導輸入依序為 300、800、200 W。此時室內側的傳導得熱為何？",
+    "options": [
+      "560 W",
+      "520 W",
+      "480 W",
+      "410 W"
+    ],
+    "answer": 1,
+    "solution": "按係數指定的滯後順序相乘再相加。現在的三百瓦給六十，一小時前的八百瓦給四百，二小時前的二百瓦再給六十，共五百二十瓦。題給係數表示穿越牆體後的逐時反應，不可按輸入大小重新排序，這一步也還未區分房間的對流與輻射。",
+    "explanation": "按係數指定的滯後順序相乘再相加。現在的三百瓦給六十，一小時前的八百瓦給四百，二小時前的二百瓦再給六十，共五百二十瓦。題給係數表示穿越牆體後的逐時反應，不可按輸入大小重新排序，這一步也還未區分房間的對流與輻射。",
+    "optionExplanations": [
+      "同一方程未得此總和。",
+      "正確：三個對應乘積合計正確。",
+      "低估了一個加權項。",
+      "時間索引不依題目給定。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4524",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4524,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜峰值不共時",
+    "question": "教學牆的傳導輸入只在 14 時有一個正的脈衝，其餘各時為零。傳導係數對應本小時、過去一小時、過去二小時分別為 0.10、0.35、0.55。室內側傳導得熱峰值在哪時？",
+    "options": [
+      "15時",
+      "14時",
+      "13時",
+      "16時"
+    ],
+    "answer": 3,
+    "solution": "邊界入熱只在十四時出現，但傳導反應會依題設的概念序列分配給十四至十六時。最大的響應係數是滯後兩小時的零點五五，因此此例在十六時取得室內側傳導得熱峰值。這只適用題給單次輸入，不代表實際牆體每日固定延後兩小時。",
+    "explanation": "邊界入熱只在十四時出現，但傳導反應會依題設的概念序列分配給十四至十六時。最大的響應係數是滯後兩小時的零點五五，因此此例在十六時取得室內側傳導得熱峰值。這只適用題給單次輸入，不代表實際牆體每日固定延後兩小時。",
+    "optionExplanations": [
+      "滯後一小時小於滯後兩小時。",
+      "當時係數不是最大。",
+      "不會在輸入之前得到這個反應。",
+      "正確：最高權重對應滯後兩個小時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4525",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4525,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜持續相同輸入",
+    "question": "一組完整且已歸一的傳導時間係數總和為 1；模型起算前的歷史也已填入與當下相同的外側傳導輸入 420 W。題定各時始終不變，室內側傳導得熱何值？",
+    "options": [
+      "不足資料，因未逐項列係數",
+      "固定低於420 W，因牆體吸熱",
+      "固定高於420 W，因牆體累積",
+      "420 W，因完整權重總和為一"
+    ],
+    "answer": 3,
+    "solution": "當每個滯後時段的邊界輸入都同為四百二十瓦，可以把它從加權和中提出。完整係數的和等於一，所以室內側同為四百二十瓦。時間序列可以移動或攤開隨時間改變的輸入；在題定無啟動暫態和歷史恆定的情況，不會永久減掉或加上一筆得熱。",
+    "explanation": "當每個滯後時段的邊界輸入都同為四百二十瓦，可以把它從加權和中提出。完整係數的和等於一，所以室內側同為四百二十瓦。時間序列可以移動或攤開隨時間改變的輸入；在題定無啟動暫態和歷史恆定的情況，不會永久減掉或加上一筆得熱。",
+    "optionExplanations": [
+      "同值乘完整權重時已知總和便足夠。",
+      "把暫態儲熱當作永久扣除。",
+      "模型不會長期額外創造得熱。",
+      "正確：恆定輸入乘係數總和一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4526",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4526,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜不同構造等 U",
+    "question": "兩道牆的 U 值、面積、室內溫度和外側逐時邊界完全相同，但有效熱容量及各層配置不同。要判定兩道牆進入房間的逐時傳導得熱是否重合，還需核對哪項？",
+    "options": [
+      "兩牆戶外氣溫是否用同一資料",
+      "兩牆是否掛相同型式的送風口",
+      "各牆組件的傳導時間係數",
+      "各牆的總面積是否取相同數字"
+    ],
+    "answer": 2,
+    "solution": "相同傳熱係數可固定某溫差下的穩態尺度，不能把不同牆體的儲熱和釋熱時間變化視為相同。要比逐時的室內側傳導得熱，須按兩構造的傳導時間係數分別處理同一外側輸入，再比較時間序列。題設面積與戶外邊界已同，不是待確認差異。",
+    "explanation": "相同傳熱係數可固定某溫差下的穩態尺度，不能把不同牆體的儲熱和釋熱時間變化視為相同。要比逐時的室內側傳導得熱，須按兩構造的傳導時間係數分別處理同一外側輸入，再比較時間序列。題設面積與戶外邊界已同，不是待確認差異。",
+    "optionExplanations": [
+      "外側逐時邊界亦題定一致。",
+      "送風口不是不透明牆內的傳導係數。",
+      "正確：可表現不同構造的遞延分配。",
+      "面積是題目已說相同的量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4527",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4527,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "傳導時間序列｜歷史輸入缺值",
+    "question": "需要估牆在上午八時的傳導得熱；資料只從當天七時起，題用序列包含前晚時段的非零權重。若沒有另設初始化假定，最適當的是？",
+    "options": [
+      "補齊前晚輸入或標示估算限制",
+      "以八時外表面輸入等分各滯後",
+      "刪掉欠缺的權重並將其餘歸一",
+      "把所有缺值填零並稱已核實"
+    ],
+    "answer": 0,
+    "solution": "傳導時間序列是歷史輸入的加權和，晚間外側邊界仍可影響次日上午的內側得熱。有非零權重的時段缺值時，不能把缺漏誤作零或重配權重後稱同一算法。應補算需要的歷史輸入，若改用週期或其他假定，應把假定及其限制寫明。",
+    "explanation": "傳導時間序列是歷史輸入的加權和，晚間外側邊界仍可影響次日上午的內側得熱。有非零權重的時段缺值時，不能把缺漏誤作零或重配權重後稱同一算法。應補算需要的歷史輸入，若改用週期或其他假定，應把假定及其限制寫明。",
+    "optionExplanations": [
+      "正確：維持歷史索引及如實表達資料限制。",
+      "當時值不必等於所有歷史值。",
+      "歸一會改變模型的時間反應。",
+      "零是已知輸入值，不能代替未量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4528",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4528,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "房間冷房負荷｜對流與輻射",
+    "question": "用逐時法分析同一時點的設備顯熱，已分成對流 210 W 與長波輻射 490 W。冷房負荷的處理哪組正確？",
+    "options": [
+      "對流即時列入，輻射逐時分配",
+      "輻射在該房間的冷房項完全剔除",
+      "全數先當作對流，按設備功率入帳",
+      "全數先當作輻射，只算下一小時"
+    ],
+    "answer": 0,
+    "solution": "對流得熱直接進入室內空氣，在此顯熱模型計入當時的冷房需求。輻射主要先與表面交換，由表面吸收、儲熱再經對流影響空氣，因此用輻射時間係數分配，當時仍可有非零份額。這裡問的是得熱轉成負荷的時間，並沒有刪減能量。",
+    "explanation": "對流得熱直接進入室內空氣，在此顯熱模型計入當時的冷房需求。輻射主要先與表面交換，由表面吸收、儲熱再經對流影響空氣，因此用輻射時間係數分配，當時仍可有非零份額。這裡問的是得熱轉成負荷的時間，並沒有刪減能量。",
+    "optionExplanations": [
+      "正確：依不同傳遞機制使用不同處理。",
+      "輻射仍可轉為房間負荷。",
+      "抹去已知的輻射儲熱。",
+      "抹去已知的即時對流，且輻射不只下一小時。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4529",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4529,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "房間冷房負荷｜本時及先前貢獻",
+    "question": "某類非太陽輻射得熱本時 500 W、一小時前 300 W，其他時段為零。該房分配係數本時 0.30、滯後一小時 0.45，其餘權重不作用於有輸入的時段。本時另有 180 W 的直接對流。問本時這兩類合計冷房負荷？",
+    "options": [
+      "680 W",
+      "465 W",
+      "345 W",
+      "285 W"
+    ],
+    "answer": 1,
+    "solution": "當時的輻射得熱只用本時份額，五百乘零點三為一百五十瓦；前一小時的輻射輸入則以滯後一小時係數給一百三十五瓦。這兩項合計二百八十五，再加當時直接進入空氣的對流一百八十，所得為四百六十五瓦。",
+    "explanation": "當時的輻射得熱只用本時份額，五百乘零點三為一百五十瓦；前一小時的輻射輸入則以滯後一小時係數給一百三十五瓦。這兩項合計二百八十五，再加當時直接進入空氣的對流一百八十，所得為四百六十五瓦。",
+    "optionExplanations": [
+      "已把現時全額得熱當成立即負荷。",
+      "正確：兩筆輻射分配及本時對流皆列入。",
+      "低算本時或歷史輻射的作用。",
+      "只加上了輻射引起的兩項。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4530",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4530,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "房間冷房負荷｜停用後殘餘",
+    "question": "兩小時前室內照明關掉，關掉後對流及輻射輸入均為零。當時房間曾吸收輻射，題設正的兩至四小時滯後係數依然存在。只看這項照明所引起的當前顯熱冷房負荷，可否直接填零？",
+    "options": [
+      "可，輻射熱全部消失",
+      "不可，燈具關閉仍必維持原電功率",
+      "可，關閉即清除一切負荷",
+      "不可，表面仍可能釋熱"
+    ],
+    "answer": 3,
+    "solution": "設備關閉讓新的得熱輸入停止，不會把之前已儲存在室內表面的熱瞬間清空。此例在具有非零歷史輸入及正的滯後響應時，先前的輻射仍可轉成當前負荷。保留殘餘負荷不代表設備仍耗電，也不表示其卸載後還維持同一負荷。",
+    "explanation": "設備關閉讓新的得熱輸入停止，不會把之前已儲存在室內表面的熱瞬間清空。此例在具有非零歷史輸入及正的滯後響應時，先前的輻射仍可轉成當前負荷。保留殘餘負荷不代表設備仍耗電，也不表示其卸載後還維持同一負荷。",
+    "optionExplanations": [
+      "輻射先入表面，未必當場全排除。",
+      "殘餘負荷與設備當下功率是兩回事。",
+      "混淆新增得熱停止與蓄熱消散。",
+      "正確：先前熱量可在停用後繼續釋回。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4531",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4531,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "房間冷房負荷｜兩次物理遞延",
+    "question": "逐時試算先把屋面外側輸入以傳導係數轉為室內表面的得熱，然後再把其中的輻射份額用房間係數轉為冷房負荷。有人主張兩次加權必定重複。哪個判斷合理？",
+    "options": [
+      "兩次都要用同一傳導係數",
+      "全部只能保留房間輻射加權",
+      "兩次都須移除並用本時外氣",
+      "兩步處理的是不同熱傳階段"
+    ],
+    "answer": 3,
+    "solution": "第一步描述熱怎麼從屋面外側穿越構造到達房間側，第二步描述室內側的輻射得熱有多少先進入室內表面並延後形成負荷。只對第一步結果的輻射份額作第二步，不是用同一物理過程重算。室內側對流部分本來就不應再套輻射序列。",
+    "explanation": "第一步描述熱怎麼從屋面外側穿越構造到達房間側，第二步描述室內側的輻射得熱有多少先進入室內表面並延後形成負荷。只對第一步結果的輻射份額作第二步，不是用同一物理過程重算。室內側對流部分本來就不應再套輻射序列。",
+    "optionExplanations": [
+      "屋面傳導與室內輻射使用不同係數。",
+      "會漏掉屋面構造本身的遲滯。",
+      "會捨棄兩個物理過程。",
+      "正確：分別代表構造傳導與室內蓄放熱。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4532",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4532,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "房間冷房負荷｜移動熱源位置",
+    "question": "兩間面積、U 值與設備功率相同的房間，採同一機組控制假定；設備直接對流比例相同，且兩間的輻射得熱序列相同。若估計輻射負荷逐時結果會不會相同，至少還要確認哪項資料？",
+    "options": [
+      "是否填用同一批號與同樣色相的設備外殼",
+      "兩間機電設備的名義輸入功率及發熱量",
+      "兩房與該得熱型態相應的輻射時間係數",
+      "屋頂不透明構造所用的短波日射吸收率"
+    ],
+    "answer": 2,
+    "solution": "題目已給相同設備功率、對流比例和輻射得熱輸入，但房間的熱蓄積表面、覆材或質量不同，輻射輸入變成冷房負荷的時間分配可不同。要比逐時結果，剩下應比對兩房所採同類輻射得熱的時間係數；屋面輸入或設備外觀並非此比較所需。",
+    "explanation": "題目已給相同設備功率、對流比例和輻射得熱輸入，但房間的熱蓄積表面、覆材或質量不同，輻射輸入變成冷房負荷的時間分配可不同。要比逐時結果，剩下應比對兩房所採同類輻射得熱的時間係數；屋面輸入或設備外觀並非此比較所需。",
+    "optionExplanations": [
+      "設備外殼批次並非房間熱容量資訊。",
+      "功率與輸入已由題目給定。",
+      "正確：相同輸入須配合相應權重再作比較。",
+      "外部屋面短波不是本題的室內設備輻射。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4533",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4533,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷房尖峰｜共用設備同時性",
+    "question": "假設兩區共用設備，無風機等附加熱。本日只有三個小時可能為尖峰，其中甲區依序為 6、9、7 kW，乙區為 8、4、6 kW。依同一小時相加，兩區合計尖峰多少？",
+    "options": [
+      "17 kW",
+      "13 kW",
+      "14 kW",
+      "15 kW"
+    ],
+    "answer": 2,
+    "solution": "共用設備在某一時刻同時面對兩區當時的負荷，須先對齊小時再相加。三個小時合計依序為十四、十三、十三千瓦，其中最大為十四。若把甲區峰值九與乙區峰值八直接相加，就是將不同時間的需求假成同時發生，並非題設要求的設備峰值。",
+    "explanation": "共用設備在某一時刻同時面對兩區當時的負荷，須先對齊小時再相加。三個小時合計依序為十四、十三、十三千瓦，其中最大為十四。若把甲區峰值九與乙區峰值八直接相加，就是將不同時間的需求假成同時發生，並非題設要求的設備峰值。",
+    "optionExplanations": [
+      "把兩區不共時的個別峰值相加。",
+      "不是這三小時的最大合值。",
+      "正確：第一個小時的合計值最高。",
+      "無任何對齊相加得十五。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4534",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4534,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷房尖峰｜增設同時性",
+    "question": "甲乙兩區各自冷房尖峰的大小不變。調整乙區營運排程後，已確認兩區的尖峰落在同一小時。只看兩區共同設備的尖峰，哪個描述符合逐時法？",
+    "options": [
+      "一定比調整前尖峰更低",
+      "一定與調整前完全相等",
+      "一定比乙區尖峰還小",
+      "可達兩區峰值之和"
+    ],
+    "answer": 3,
+    "solution": "改變營業時刻可能只改變尖峰的同時性而不改變各區峰值的高度。兩區恰在同一小時各自達到最大時，合計在那一小時會等於各區最大值之和，其他小時不可能超過它。合計是否比以前提高，還要確認以前是否已有另一個共同達峰時刻。",
+    "explanation": "改變營業時刻可能只改變尖峰的同時性而不改變各區峰值的高度。兩區恰在同一小時各自達到最大時，合計在那一小時會等於各區最大值之和，其他小時不可能超過它。合計是否比以前提高，還要確認以前是否已有另一個共同達峰時刻。",
+    "optionExplanations": [
+      "同一時點對齊不會使最大合值低於原值。",
+      "同時性改變可能使尖峰提高。",
+      "此時是兩個區的峰值相加。",
+      "正確：共時的個別達峰成立即達此總量。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4535",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4535,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "冷房尖峰｜障礙資料誤用",
+    "question": "設備表只列兩房各自的單日最大顯熱冷房負荷與各自峰值時刻，沒有兩房完整的逐時曲線。兩區各自峰值時刻不同。能否精確算出共用設備在該日的最大同時顯熱負荷？",
+    "options": [
+      "可以，用兩房峰值時間取平均",
+      "不能，還需兩房對齊時序的負荷",
+      "可以，直接取較大房間的最大值",
+      "可以，直接把兩房最大值加總"
+    ],
+    "answer": 1,
+    "solution": "個別峰值資料只能知道某一時房間到過該最大量，並不知道另一房在同時有多少負荷，也不知道其他時點兩者中度同時偏高的程度。共用設備峰值必須比較同時相加後的逐時結果；個別峰值相加可形成總量上界，卻不一定是實際某時的需求。",
+    "explanation": "個別峰值資料只能知道某一時房間到過該最大量，並不知道另一房在同時有多少負荷，也不知道其他時點兩者中度同時偏高的程度。共用設備峰值必須比較同時相加後的逐時結果；個別峰值相加可形成總量上界，卻不一定是實際某時的需求。",
+    "optionExplanations": [
+      "時間的平均不能推回負荷。",
+      "正確：缺少對齊時間的負荷無法取正確峰值。",
+      "忽略了另一房當時可能相當大的負荷。",
+      "只給上界，不能視同實際發生。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ASHRAE 2025 Handbook—Fundamentals (SI), Chapter 18: Nonresidential Cooling and Heating Load Calculations, Radiant Time Series Method",
+        "url": "https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch18/f25_ch18_si.aspx"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5898",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5898,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜通達避難層",
+    "question": "新建六層辦公室規劃唯一一般昇降機，只停二至六樓，一樓是獨立通達地面的避難層。限第55條第一項第一款，審查何項？",
+    "options": [
+      "六層尚未達一般昇降機的設置門檻",
+      "至少一機須通達避難層",
+      "已提供一座昇降機，不必到達避難層",
+      "只將最頂層改稱避難層即可維持原設計"
+    ],
+    "answer": 1,
+    "solution": "這裡的基本要求有設置數量與通達位置，不是兩者擇一。六層已屬條文適用範圍，而唯一一座昇降機沒有抵達題設的避難層，故即使機器數目足夠，服務樓層仍未滿足條件。避難層也不是只由圖上名稱決定。",
+    "explanation": "這裡的基本要求有設置數量與通達位置，不是兩者擇一。六層已屬條文適用範圍，而唯一一座昇降機沒有抵達題設的避難層，故即使機器數目足夠，服務樓層仍未滿足條件。避難層也不是只由圖上名稱決定。",
+    "optionExplanations": [
+      "將六層以上錯讀成超過六層",
+      "正確：保留一座以上且通達避難層兩項條件",
+      "忽略通達要求",
+      "只改名稱並不改變實際通達關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5899",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5899,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜機廂尺寸擇一觸發",
+    "question": "固定昇降機機廂面積0.98平方公尺、淨高1.25公尺。僅依第55條第一項第二款，何項正確？",
+    "options": [
+      "兩個尺度須同時超過，題示不適用",
+      "面積未超過1平方公尺，所以直接排除",
+      "應先將高與面積相乘，比較一個體積門檻",
+      "淨高單項超過門檻，仍適用本規則"
+    ],
+    "answer": 3,
+    "solution": "面積和淨高兩項條件是擇一觸發，並無以一項不足抵換另一項的方法。本題設備不是經認可的臨時用途，雖然面積零點九八未超過一，淨高一點二五仍超過一點二，故不能整體排除規則。",
+    "explanation": "面積和淨高兩項條件是擇一觸發，並無以一項不足抵換另一項的方法。本題設備不是經認可的臨時用途，雖然面積零點九八未超過一，淨高一點二五仍超過一點二，故不能整體排除規則。",
+    "optionExplanations": [
+      "條文用或，不是且",
+      "只查面積漏掉淨高",
+      "原條文沒有體積值",
+      "正確：超過淨高一項即觸發"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5900",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5900,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜每層出入口",
+    "question": "升降機廂有前後側開門。建築師另畫同一樓層第三處機廂出入口。就第55條的出入口數，如何檢核？",
+    "options": [
+      "整棟只能有兩處，同一出入口不能跨樓層重複",
+      "每層可以三處，只要三處朝不同方向",
+      "只限制每一處出入口寬度，不限制處數",
+      "同一樓層出入口不得超過兩處，須減一處"
+    ],
+    "answer": 3,
+    "solution": "條款的計算單位是同一機廂在每一個樓層的出入口處數，而非將整棟所有停靠層加總。題設同一層已有前後兩處，再增設第三處便超過兩處上限；朝向不同並不改變在這一層的處數。",
+    "explanation": "條款的計算單位是同一機廂在每一個樓層的出入口處數，而非將整棟所有停靠層加總。題設同一層已有前後兩處，再增設第三處便超過兩處上限；朝向不同並不改變在這一層的處數。",
+    "optionExplanations": [
+      "把逐層上限當成整棟總數",
+      "沒有不同朝向例外",
+      "漏掉明文的處數限制",
+      "正確：以每層計且上限為兩處"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5901",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5901,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜既有五層門檻",
+    "question": "既有五層建築於101年12月完成建造執照申請，102年後完工並領使用執照。增設昇降機時如何理解第55條第二項時間條件？",
+    "options": [
+      "比較申請建照日，另須已取得使照",
+      "只看新昇降機完工日期，與原建照申請無關",
+      "使照也必須於102年1月1日前核發，否則一概不符本項",
+      "應以七十一年七月十五日後申請為唯一基準"
+    ],
+    "answer": 0,
+    "solution": "五層以下途徑以原建物是否在一百零二年一月一日修正生效前申請建造執照為核心時間條件，並要求該建物興建完成後領得使用執照。題意先申請而後取得使照，兩個要件各自成立；使照日期不必提前到原申請截止日。",
+    "explanation": "五層以下途徑以原建物是否在一百零二年一月一日修正生效前申請建造執照為核心時間條件，並要求該建物興建完成後領得使用執照。題意先申請而後取得使照，兩個要件各自成立；使照日期不必提前到原申請截止日。",
+    "optionExplanations": [
+      "正確：區分原建照申請日與事後領使照",
+      "錯用新增設備的完工時間",
+      "條文未要求兩事件均發生在102年界線以前",
+      "七十一年日期屬另一種六層以上途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5902",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5902,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜高層舊案的面積界線",
+    "question": "某舊有六層建築在71年7月15日修正生效前已領得使用執照，總樓地板面積恰1000平方公尺。限第55條第三項，能否沿用前項增設昇降機安排？",
+    "options": [
+      "符合，恰1000平方公尺屬「未達」",
+      "未符，須未達1000平方公尺",
+      "符合，只要使照時間及層數滿足即免查面積",
+      "不符合，第三項限定五層以下"
+    ],
+    "answer": 1,
+    "solution": "本項用的是同時檢查使照時點、建物層數及總樓地板面積的嚴格組合。題設六層與使照日期符合，但面積相等並不構成未達一千平方公尺，不能適用這個特定途徑；結論不涉及是否有別的合法途徑。",
+    "explanation": "本項用的是同時檢查使照時點、建物層數及總樓地板面積的嚴格組合。題設六層與使照日期符合，但面積相等並不構成未達一千平方公尺，不能適用這個特定途徑；結論不涉及是否有別的合法途徑。",
+    "optionExplanations": [
+      "把未達誤當不超過",
+      "正確：正確將等於排除於未達",
+      "把合取錯讀成部分達標即可",
+      "第三項針對六層以上"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5903",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5903,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜每層面積兩門檻",
+    "question": "五層既有建築已符合第55條第二項時間及使照前提；某增設樓層的昇降機間5.5平方公尺、機道6.2平方公尺。只問第一款面積，何項正確？",
+    "options": [
+      "合計未達12即可，機道無另一上限",
+      "機道6.2已逾個別上限",
+      "機道可逾6，只需把機間再縮至4.8",
+      "合計與機道各自均達其上限要求"
+    ],
+    "answer": 1,
+    "solution": "第一款同時限制每層昇降機間與機道的合計面積，且機道面積另有單獨上限。合計十一點七沒有超過十二，但機道六點二高於六，不能靠縮小機間來抵換。兩個限制都必須通過，才具本款所說的免計條件。",
+    "explanation": "第一款同時限制每層昇降機間與機道的合計面積，且機道面積另有單獨上限。合計十一點七沒有超過十二，但機道六點二高於六，不能靠縮小機間來抵換。兩個限制都必須通過，才具本款所說的免計條件。",
+    "optionExplanations": [
+      "忽略機道另有6平方公尺上限",
+      "正確：正確分別核計面積和機道數值",
+      "不改機道面積就無法補正",
+      "機道仍超過規定0.2平方公尺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5904",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5904,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜屋頂突出之不同量",
+    "question": "符合既有建物增設昇降機規定；屋頂新增凸出機間以容納設備，擬依第55條第二項第三款。哪項高度與投影判讀正確？",
+    "options": [
+      "投影面積可免計，因此凸出高度也必然無上限",
+      "投影面積須計入，但其樓面高度不受任何限制",
+      "高度仍受檢討，投影按指定項免計",
+      "只核對地面各層面積，屋頂突出物沒有專項條件"
+    ],
+    "answer": 2,
+    "solution": "限此項新增昇降機所需的屋頂突出物，規則刻意將高度控制與投影面積的合計分開。高度須遵守所引的條文，而該突出物的投影面積可不納入該目所指的總和。免計特定面積不等於鬆綁另一項高度限制。",
+    "explanation": "限此項新增昇降機所需的屋頂突出物，規則刻意將高度控制與投影面積的合計分開。高度須遵守所引的條文，而該突出物的投影面積可不納入該目所指的總和。免計特定面積不等於鬆綁另一項高度限制。",
+    "optionExplanations": [
+      "把投影免計錯誤延伸到高度",
+      "兩項適用效果顛倒",
+      "正確：兩項效果分開描述正確",
+      "忽略第三款的特別規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5905",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5905,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "昇降機設置｜空間尺度例外",
+    "question": "符合第55條第二項的既有五層建物增設昇降機。設計說明欲援引第二款，哪組是此款明列不受限制的項目？",
+    "options": [
+      "園藝、外觀色彩、地籍界線及設備安全檢查",
+      "昇降機道面積、頂部高度、前後院及道路寬度",
+      "鄰棟間隔、前院、後院及開口距離",
+      "全部現有消防條件、用地分區及開口距離"
+    ],
+    "answer": 2,
+    "solution": "先決條件都已由題意確立，因此此處要讀清楚條文特別列出的四項空間限制。其他款仍分別管理面積、屋頂高度與出入口等事項，第二款不能擴張解讀為增設昇降機就能排除全部的建築或設備設計審查。",
+    "explanation": "先決條件都已由題意確立，因此此處要讀清楚條文特別列出的四項空間限制。其他款仍分別管理面積、屋頂高度與出入口等事項，第二款不能擴張解讀為增設昇降機就能排除全部的建築或設備設計審查。",
+    "optionExplanations": [
+      "不是條文列舉的四個條件",
+      "混入第一、三款另行檢核事項",
+      "正確：四項均是第二款列舉項目",
+      "未有全面免除消防及分區效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條110/07/19修正發布並定自當日施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第55條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=55"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5906",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5906,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "垃圾排除設備｜垃圾導管圓形截面",
+    "question": "垃圾導管採圓形，其竣工內徑為0.58公尺，其他條件均達標。只按第56條，何者正確？",
+    "options": [
+      "淨內徑58公分已超過法定的30公分內徑",
+      "淨半徑僅29公分，比最小值少1公分",
+      "圓管必須換成方管，所有圓形均不允許",
+      "淨半徑58公分，較下限多28公分"
+    ],
+    "answer": 1,
+    "solution": "圓形導管在表列要求中用的是淨空半徑而非直徑。現況五十八公分的一半為二十九公分，小於三十公分，因此直徑至少要增加到六十公分；選用圓形不違反型式，只是題示實際尺寸所欠缺。",
+    "explanation": "圓形導管在表列要求中用的是淨空半徑而非直徑。現況五十八公分的一半為二十九公分，小於三十公分，因此直徑至少要增加到六十公分；選用圓形不違反型式，只是題示實際尺寸所欠缺。",
+    "optionExplanations": [
+      "誤用三十公分作直徑",
+      "正確：正確換算內徑和半徑",
+      "方形並非唯一准用形狀",
+      "把直徑直接當半徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5907",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5907,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "垃圾排除設備｜頂端通風開口",
+    "question": "垃圾導管屋頂突出高度合格且設有頂蓋；一個矩形通風口實際淨開口寬22公分、高22公分，未計遮擋。僅依第56條頂端通風口面積，何者正確？",
+    "options": [
+      "484平方公分乘頂蓋高度即可達標",
+      "484平方公分已達所需480平方公分",
+      "至少600平方公分，所以還差116",
+      "淨484平方公分，尚差16"
+    ],
+    "answer": 3,
+    "solution": "垃圾導管的屋頂端高度、頂蓋及通風開口是不同檢核項。本題既已說前兩者合格，只須以實際淨寬乘淨高求通風口面積，二十二乘二十二是四百八十四，與法定五百相比仍少十六平方公分。",
+    "explanation": "垃圾導管的屋頂端高度、頂蓋及通風開口是不同檢核項。本題既已說前兩者合格，只須以實際淨寬乘淨高求通風口面積，二十二乘二十二是四百八十四，與法定五百相比仍少十六平方公分。",
+    "optionExplanations": [
+      "面積不乘不相關的高度",
+      "下限是500不是480",
+      "將不同構造尺寸混為600平方公分",
+      "正確：面積乘算及差額均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5908",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5908,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "垃圾排除設備｜投入口量測起點",
+    "question": "投入口淨尺寸30公分見方，實測自完成樓地板至投入口上緣92公分，另有可密閉的門。第56條表列定位應如何查？",
+    "options": [
+      "表列90公分是下緣的最小高度，落在下緣90就合格",
+      "上緣只須低於1.2公尺，題示92合格",
+      "應以投入口中心量90公分，上緣92可直接通過",
+      "表列量到上緣為90公分，題示92不是指定定位"
+    ],
+    "answer": 3,
+    "solution": "題意已敘明開口的淨空尺寸和門扇狀態，因此剩下量測基準要對照表內欄名。法定表以完成樓地板往開口上緣量，載明九十公分，不是量到門洞中心或下緣；一點二公尺屬不同構件的要求。",
+    "explanation": "題意已敘明開口的淨空尺寸和門扇狀態，因此剩下量測基準要對照表內欄名。法定表以完成樓地板往開口上緣量，載明九十公分，不是量到門洞中心或下緣；一點二公尺屬不同構件的要求。",
+    "optionExplanations": [
+      "欄名不是開口下緣",
+      "混入垃圾箱底的另一規定",
+      "欄名不是開口中心",
+      "正確：量測基準及表列數值均吻合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5909",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5909,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "垃圾排除設備｜垃圾箱底排水",
+    "question": "垃圾箱的材料與尺寸均達第56條要求，箱底高於地板且已設清除口。施工圖還缺哪一道本條列舉的水路及坡向？",
+    "options": [
+      "箱底向內傾斜，只有門扇軟密封",
+      "箱底向外傾斜，設排水孔接排水溝",
+      "箱底向外傾斜，不得設置排水孔",
+      "箱底維持水平，向上風口兼收液體"
+    ],
+    "answer": 1,
+    "solution": "法規同時處理垃圾箱內容物清除及箱底液體排除。既已滿足材料、尺寸及清除口等題示條件，仍應把箱底坡向和液體出口畫出來。箱底朝外傾斜，排水孔須接到排水溝，兩者不能任擇其一。",
+    "explanation": "法規同時處理垃圾箱內容物清除及箱底液體排除。既已滿足材料、尺寸及清除口等題示條件，仍應把箱底坡向和液體出口畫出來。箱底朝外傾斜，排水孔須接到排水溝，兩者不能任擇其一。",
+    "optionExplanations": [
+      "坡向錯誤且缺排水連接",
+      "正確：方向、排水孔及連接對象齊備",
+      "漏掉明文設置及接通排水溝",
+      "通風口不取代箱底排水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5910",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5910,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "垃圾排除設備｜外部收運接通",
+    "question": "垃圾箱擬置於封閉內院，能由人行室內走道抵達，但既不接通都市道路也不接通指定建築線的既成巷路。限第56條第二款如何審查？",
+    "options": [
+      "只要室內人員可到內院即符合道路項",
+      "一般內院有清除口便可免道路接通",
+      "須接通條文所列道路之一",
+      "都市道路與既成巷路兩種必須同時接通"
+    ],
+    "answer": 2,
+    "solution": "垃圾箱的定位不只看住戶能否接觸或清潔人員可否走進去。第二款專門要求其位置能接通都市道路或指定建築線的既成巷路，任一類成立即可；只有室內人行走道的描述未證明可接通其中一類。",
+    "explanation": "垃圾箱的定位不只看住戶能否接觸或清潔人員可否走進去。第二款專門要求其位置能接通都市道路或指定建築線的既成巷路，任一類成立即可；只有室內人行走道的描述未證明可接通其中一類。",
+    "optionExplanations": [
+      "內部走道未證明端點是指定道路",
+      "清除口另屬箱體構造",
+      "正確：補上法定明列的連接條件",
+      "「或」表示不要求兩者同時存在"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第56條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=56"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5911",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5911,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "騎樓｜人行道與無人行道",
+    "question": "指定騎樓所在的道路已有人行道，圖說卻把騎樓地面抬高15公分並在交界加台階。就第57條第二款，哪項是正解？",
+    "options": [
+      "可保留台階，只要邊緣貼警示線",
+      "抬高15公分符合任何情況下的10至20公分",
+      "應比人行道高20公分，才能滿足洩水要求",
+      "應與既有人行道齊平且不加阻礙通行的台階"
+    ],
+    "answer": 3,
+    "solution": "先判斷現況有人行道還是只有道路邊界。只有無人行道才使用高於道路邊界十至二十公分的條件；已有時，騎樓鋪面要和它齊平並保持平整，不能用警示線把條文不允許的台階正當化。",
+    "explanation": "先判斷現況有人行道還是只有道路邊界。只有無人行道才使用高於道路邊界十至二十公分的條件；已有時，騎樓鋪面要和它齊平並保持平整，不能用警示線把條文不允許的台階正當化。",
+    "optionExplanations": [
+      "警示不取代去除台階",
+      "把無人行道的尺度用到已有者",
+      "洩水坡度不靠強制在邊界抬高20公分",
+      "正確：使用正確的有人行道分支及通行條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第57條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5912",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5912,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "騎樓｜地坪坡向和落差",
+    "question": "指定騎樓地面至道路境界線的水平坡長4.0公尺，無其他特例。依第57條第二款，該水平長度對應瀉水坡度與高差為何？",
+    "options": [
+      "向道路境界線下降0.16公尺",
+      "向道路境界線下降0.40公尺",
+      "向道路境界線下降0.10公尺",
+      "向建物內部下降0.10公尺"
+    ],
+    "answer": 2,
+    "solution": "本條的瀉水坡從建物側向道路境界線作成四十分之一，不是用沿道路平行的方向，也不是反向排入室內。四公尺的水平坡長除以四十得到零點一公尺的高差，因此低邊應設在道路境界線方向。",
+    "explanation": "本條的瀉水坡從建物側向道路境界線作成四十分之一，不是用沿道路平行的方向，也不是反向排入室內。四公尺的水平坡長除以四十得到零點一公尺的高差，因此低邊應設在道路境界線方向。",
+    "optionExplanations": [
+      "所報高差並非四十分之一",
+      "0.40相當於十分之一，不是此款坡度",
+      "正確：方向和4÷40＝0.10皆正確",
+      "高差對但方向反了"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第57條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5913",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5913,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "騎樓｜柱面與淨通行",
+    "question": "騎樓柱正面離道路界線18公分，柱後所得騎樓淨寬2.48公尺。單就第57條第四款，哪項結論正確？",
+    "options": [
+      "柱面退距達標，淨寬仍不足2公分",
+      "柱面與淨寬皆須和騎樓總寬3.5公尺相同",
+      "柱面退距達標，淨寬可縮至2.48公尺",
+      "淨寬達標，柱面尚少2公分"
+    ],
+    "answer": 0,
+    "solution": "此款把柱正面退縮和可實際通過的淨寬列為兩個同時檢核項。十八公分已達至少十五公分，但二點四八小於二點五，還少零點零二公尺；不能用柱面多退三公分抵銷淨寬不足。",
+    "explanation": "此款把柱正面退縮和可實際通過的淨寬列為兩個同時檢核項。十八公分已達至少十五公分，但二點四八小於二點五，還少零點零二公尺；不能用柱面多退三公分抵銷淨寬不足。",
+    "optionExplanations": [
+      "正確：分別判兩尺度並換算正確",
+      "總跨距不是這兩個門檻",
+      "柱面多退不放寬淨寬",
+      "兩項達標狀態顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第57條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5914",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5914,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "騎樓｜特殊寬度權限",
+    "question": "指定騎樓接續既有騎樓，建物設計確不妨害市容。設計人主張可自行決定少於常規的寬度。依第57條第一款，何項正確？",
+    "options": [
+      "條件一出現，起造人即可自行決定改為任何寬度",
+      "寬度依法絕對不能增或減，不存在例外",
+      "僅由鄰接騎樓住戶同意，不用主管機關程序",
+      "例外須經主管機關酌定公布"
+    ],
+    "answer": 3,
+    "solution": "指定騎樓的常規有其寬度標準，但接連原有騎樓且不妨害市容時，條文的語氣是主管機關得視需要酌調並公布。它沒有把同一選擇交給起造人或鄰居作私人約定，也不是說任何情況中都不能更動。",
+    "explanation": "指定騎樓的常規有其寬度標準，但接連原有騎樓且不妨害市容時，條文的語氣是主管機關得視需要酌調並公布。它沒有把同一選擇交給起造人或鄰居作私人約定，也不是說任何情況中都不能更動。",
+    "optionExplanations": [
+      "主體錯誤且沒有任意改寬權",
+      "忽略條文明列的例外",
+      "私人同意不能替代法定程序",
+      "正確：正確保留主管機關裁量及公布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第57條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=57"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5915",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5915,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜法定表適用序",
+    "question": "都市計畫書對題設新建商場已有具體停車設置標準，與第59條附表不同。就第59條的適用順序應如何選？",
+    "options": [
+      "都市計畫書優先，未定依附表",
+      "只要是新建商場，附表必定優先於都市計畫書",
+      "起造人可自行從兩者選車位需求較小者",
+      "把兩者車位數全部相加才是應設數"
+    ],
+    "answer": 0,
+    "solution": "表列的分級定額不是所有基地的第一順位。條文本身要求先依都市計畫法令或都市計畫書的規定，只有未規定時才落入中央附表。因此在題示已有明確商場標準的前提下，不能以附表取代或與其疊加。",
+    "explanation": "表列的分級定額不是所有基地的第一順位。條文本身要求先依都市計畫法令或都市計畫書的規定，只有未規定時才落入中央附表。因此在題示已有明確商場標準的前提下，不能以附表取代或與其疊加。",
+    "optionExplanations": [
+      "正確：符合本條明列的適用順序",
+      "把補充表誤作優先強制表",
+      "不是任選較寬鬆",
+      "沒有重複計數的規定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5916",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5916,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜面積分母排除",
+    "question": "適用第59條附表的單一辦公室，圖面總樓地板1230平方公尺含室內停車220、機房80、無牆外廊30，互不重疊。計停車用的表列樓地板面積為何？",
+    "options": [
+      "900平方公尺",
+      "1010平方公尺",
+      "980平方公尺",
+      "930平方公尺"
+    ],
+    "answer": 0,
+    "solution": "附表的面積基礎不會把室內停車、設備機房或沒有牆壁的外廊算進來。題示三類面積不重複，因此由一千二百三十各扣一次二百二十、八十和三十，得九百平方公尺；這只是表列面積，不是已直接得到的應設車位數。",
+    "explanation": "附表的面積基礎不會把室內停車、設備機房或沒有牆壁的外廊算進來。題示三類面積不重複，因此由一千二百三十各扣一次二百二十、八十和三十，得九百平方公尺；這只是表列面積，不是已直接得到的應設車位數。",
+    "optionExplanations": [
+      "正確：1230減220、80、30得900",
+      "只扣室內停車",
+      "漏扣機房",
+      "漏扣沒有牆的外廊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5917",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5917,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜國際旅館大客車",
+    "question": "適用第59條附表的國際觀光旅館有119間客房；依附表原須設18輛停車位，並將大客車泊位按規定設於地面層。按說明第四點結果何者正確？",
+    "options": [
+      "設1大客車位，附表原計車位減至15",
+      "設2大客車位，附表原計車位減至12",
+      "設3大客車位，附表原計車位減至9",
+      "設2大客車位，附表原計車位仍18"
+    ],
+    "answer": 1,
+    "solution": "大客車按每滿五十間計，不以一般車位的小數進位邏輯取整。題示客房共有兩個完整的五十間，剩十九不再新增；每配置一個大客車泊位從附表原計數減三輛，因此由十八減六而得十二。",
+    "explanation": "大客車按每滿五十間計，不以一般車位的小數進位邏輯取整。題示客房共有兩個完整的五十間，剩十九不再新增；每配置一個大客車泊位從附表原計數減三輛，因此由十八減六而得十二。",
+    "optionExplanations": [
+      "漏計第二個完整的五十間",
+      "正確：兩個完整級距，減6後為12",
+      "把客房餘數進位成第三個級距",
+      "漏掉每大客車位可減3的效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5918",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5918,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜公有用途及交通審查",
+    "question": "都市計畫區內公有辦公建築，基地1500平方公尺，附表基準10位；交通影響評估已獲地方交通機關同意，分析需求12位。僅按附表說明第五點，何項正確？",
+    "options": [
+      "仍可降到8位，因評估同意即可不限下限",
+      "可依審查同意的需求設12，且不低於附表基準",
+      "因基地恰1500未到啟動門檻，直接設10即可",
+      "一律必須20，不論交通評估是否符合例外"
+    ],
+    "answer": 1,
+    "solution": "公有第一類辦公建物且基地達一千五百平方公尺，原則加倍。題目已具交通主管機關審查同意，且分析的十二位高於原附表十位，符合例外之一，因此可依分析結果。例外不是把最低的附表基準拿掉。",
+    "explanation": "公有第一類辦公建物且基地達一千五百平方公尺，原則加倍。題目已具交通主管機關審查同意，且分析的十二位高於原附表十位，符合例外之一，因此可依分析結果。例外不是把最低的附表基準拿掉。",
+    "optionExplanations": [
+      "原附表數仍是此例外的最低限",
+      "正確：符合已同意且不少於原表的雙重條件",
+      "「達」包含等於門檻",
+      "忽略明定交通評估例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5919",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5919,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜鄰接騎樓緩衝起點",
+    "question": "地下停車汽車坡道口鄰接騎樓。設計將坡道前2公尺緩衝帶從道路側起算，包含整段騎樓通行面。按第59條之一第二款，怎麼更正？",
+    "options": [
+      "從車道中心線橫向量1公尺即可",
+      "改從坡道最底端向上坡量，不論出入口位置",
+      "自騎樓內側境界線留2公尺",
+      "仍從道路外側起量，騎樓寬度可整段包含"
+    ],
+    "answer": 2,
+    "solution": "地下室坡道出入口原須保留至少兩公尺深的緩衝車道；當其鄰接騎樓或人行道時，法規再指定從該通行空間的內側境界線起算。故不是從道路開始把既有騎樓通行區直接算成自己基地內的緩衝深度。",
+    "explanation": "地下室坡道出入口原須保留至少兩公尺深的緩衝車道；當其鄰接騎樓或人行道時，法規再指定從該通行空間的內側境界線起算。故不是從道路開始把既有騎樓通行區直接算成自己基地內的緩衝深度。",
+    "optionExplanations": [
+      "把縱深誤作橫向尺寸",
+      "錯以坡底作起點",
+      "正確：符合法定起點與兩公尺深度",
+      "把騎樓通行面誤列為出入口退讓"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5920",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5920,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜跨基地集中設置",
+    "question": "同一街廓兩宗基地的起造人同意集中留設車位，但其中一宗已領建照，另一宗才首次申請。單按第59條之一第一款，何者正確？",
+    "options": [
+      "未同時請領建照，不適用",
+      "同街廓且兩方同意即足，不必同時請領",
+      "只要管理機關相同，是否同街廓及時點均無關",
+      "即使同時請照且同意，也永遠不能集中留設"
+    ],
+    "answer": 0,
+    "solution": "一般義務是將停車留在自己基地。跨宗集中留設有同街廓或相鄰街廓、同時請領建照及起造人同意等前提。題目雖然同街廓亦有合意，但兩個建照不是同時請領，因此不能單靠同意就擴張使用這款例外。",
+    "explanation": "一般義務是將停車留在自己基地。跨宗集中留設有同街廓或相鄰街廓、同時請領建照及起造人同意等前提。題目雖然同街廓亦有合意，但兩個建照不是同時請領，因此不能單靠同意就擴張使用這款例外。",
+    "optionExplanations": [
+      "正確：完整區分已達和未達的條件",
+      "遺漏同時申請要件",
+      "另造無關條件並省略法定前提",
+      "忽略條文確設例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第59-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=59-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5921",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5921,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜縮減車位布置",
+    "question": "室內共25個普通車位，擬選5個可縮減位置。現提案五個均不鄰牆，但其中兩格縮減格相連。限第60條第一項第二款，哪項處理正確？",
+    "options": [
+      "可把相鄰縮減格之一改到長邊緊鄰牆的位置",
+      "維持原案，數量符合便不再查排列",
+      "數量可，位置須改為不連續",
+      "五格全不得縮減，規則不許任何室內格降低寬度"
+    ],
+    "answer": 2,
+    "solution": "二十五的五分之一為五，表示數量沒有超過可寬減的限額。但縮減格不能連續，且車位長邊鄰牆者不能縮減。現況問題在配置而非份額，調位時仍應保留不鄰牆和不相連這兩個獨立條件。",
+    "explanation": "二十五的五分之一為五，表示數量沒有超過可寬減的限額。但縮減格不能連續，且車位長邊鄰牆者不能縮減。現況問題在配置而非份額，調位時仍應保留不鄰牆和不相連這兩個獨立條件。",
+    "optionExplanations": [
+      "長邊鄰牆本身禁止縮減",
+      "尺寸及數量達標不能免除相鄰限制",
+      "正確：保留份額，補正違反的相連排列",
+      "條文明定室內部分位置可寬減"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條102/01/17修正發布，102/07/01施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第60條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5922",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5922,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜服務數不是整層總數",
+    "question": "同層停車共64格，兩段雙向車道依法分別只服務其中28與36格，沒有重疊；題目不判斷兩段下游的共用出口或其他限制。只就各段依第60條第一項第六款比較，何項正確？",
+    "options": [
+      "各段均未達50格，可按本款採單車道寬度",
+      "兩段都不能採單車道，因雙向通行本身就禁止",
+      "兩段皆須雙車道，因所在樓層共有64格",
+      "28格段可採單車道，36格段已須雙車道"
+    ],
+    "answer": 0,
+    "solution": "此款把雙向路段的寬度和它所服務的席位數連結，不能單以樓層車位總額決定每個支段。題設已固定兩個段落分別服務的車位數且均未達五十，因此這兩段就本款可採單車道；若另有共用下游，仍須另行核計。",
+    "explanation": "此款把雙向路段的寬度和它所服務的席位數連結，不能單以樓層車位總額決定每個支段。題設已固定兩個段落分別服務的車位數且均未達五十，因此這兩段就本款可採單車道；若另有共用下游，仍須另行核計。",
+    "optionExplanations": [
+      "正確：按題示個別服務量檢查，未擴大到共用段",
+      "條文明列雙向但服務未達門檻的選項",
+      "錯把全層總量直接分配給每一段",
+      "36仍小於50"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條102/01/17修正發布，102/07/01施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第60條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5923",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5923,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜室內側門到車道",
+    "question": "供公眾使用建物的室內停車層，某非居室出入口鄰接車位，規劃直接從出入口到車道的通道淨寬72公分。只問第60條之一，應如何辦？",
+    "options": [
+      "須增為至少75公分，還差3公分",
+      "無須調整，非居室的門一律不適用",
+      "須增為至少1.2公尺，因它是汽車本身的車道",
+      "須增為至少90公分，其他法規也不必查"
+    ],
+    "answer": 0,
+    "solution": "此條同時適用鄰接停車位的居室及非居室出入口，處理的是出入口到停車車道的步行連接，不是拿汽車車道寬來套用。淨寬七十二較最低七十五少三公分，並且該值只代表本條，有其他規則時仍須另外符合。",
+    "explanation": "此條同時適用鄰接停車位的居室及非居室出入口，處理的是出入口到停車車道的步行連接，不是拿汽車車道寬來套用。淨寬七十二較最低七十五少三公分，並且該值只代表本條，有其他規則時仍須另外符合。",
+    "optionExplanations": [
+      "正確：區分動線對象及正確下限",
+      "錯把非居室出入口排除",
+      "把供人連接通道當作汽車行駛通道",
+      "本條是75，並明示遵循其他法規"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條101/03/13增訂發布，101/07/01施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第60-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5924",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5924,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜六十度界限",
+    "question": "停車格設置方向的角度經量測恰為60度。只問第61條第一款第三目關於格前6公尺深與5公尺寬條件是否由角度觸發？",
+    "options": [
+      "所有角度都觸發本目，無須辨認界限",
+      "恰60度已觸發本目，因規定用60度以上",
+      "未觸發本目，其他條件另查",
+      "未觸發本目即代表可取消格前一切行車空間"
+    ],
+    "answer": 2,
+    "solution": "這一目明寫超過六十度才有指定的格前長寬尺度，恰等於門檻不是超過。題目只問條件是否在該目啟動，就此未觸發；但車道寬度、實際通行需求及其他條文不會因本目未適用而一併消失。",
+    "explanation": "這一目明寫超過六十度才有指定的格前長寬尺度，恰等於門檻不是超過。題目只問條件是否在該目啟動，就此未觸發；但車道寬度、實際通行需求及其他條文不會因本目未適用而一併消失。",
+    "optionExplanations": [
+      "無視條文明定角度門檻",
+      "把超過錯讀成以上",
+      "正確：能區分嚴格超過且保留其他要求",
+      "擴大誤解為完全免設車前通行空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第61條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=61"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5925",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5925,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "停車空間｜當層通風分母",
+    "question": "停車樓層共1500平方公尺，其中確定供停車使用900平方公尺，未設機械通風，且只問第62條第二款對外開口面積。應至少多少？",
+    "options": [
+      "5平方公尺",
+      "75平方公尺",
+      "90平方公尺",
+      "45平方公尺"
+    ],
+    "answer": 3,
+    "solution": "以對戶外開口作為通風方式時，條文面積的基準是該層供停車使用的部分，而不是把所有不相關的空間加進去。題意指定供停車九百平方公尺，乘百分之五得到四十五平方公尺，不能改用整個樓層的一千五百。",
+    "explanation": "以對戶外開口作為通風方式時，條文面積的基準是該層供停車使用的部分，而不是把所有不相關的空間加進去。題意指定供停車九百平方公尺，乘百分之五得到四十五平方公尺，不能改用整個樓層的一千五百。",
+    "optionExplanations": [
+      "把比例數字當面積",
+      "錯將整樓層面積當分母",
+      "錯用停車區百分之十",
+      "正確：900乘百分之五為45"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設計施工編；115/12/14官方現行條文。全編115/02/23修正部分自115/07/01施行，未及本條。本條108/05/29修正發布，108/07/01施行。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設計施工編第62條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=62"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5051",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5051,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜增量與初值",
+    "question": "用均質彈性半空間估算地表載重所引起的應力。公式得到地中增加 25 kPa，載前該點總垂直應力 70 kPa。載後總垂直應力為何？",
+    "options": [
+      "95 kPa",
+      "70 kPa",
+      "25 kPa",
+      "45 kPa"
+    ],
+    "answer": 0,
+    "solution": "載重分布公式算的是由題設附加地表載重造成的應力增量，不包含土層本身在載重前既有的垂直應力。若要找同一點的載後總應力，需在原有總應力上加該增量，不能把增量當總值。",
+    "explanation": "載重分布公式算的是由題設附加地表載重造成的應力增量，不包含土層本身在載重前既有的垂直應力。若要找同一點的載後總應力，需在原有總應力上加該增量，不能把增量當總值。",
+    "optionExplanations": [
+      "正確：七十加二十五",
+      "忽略附加外載",
+      "這只是外載造成的增量",
+      "誤把正增加量扣除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5052",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5052,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜起算界面",
+    "question": "某基礎底面位於地面下兩公尺。題設將均布荷載直接置於基礎底面，並把它當成彈性半空間的受載平面。模型的深度坐標是自何處算起？",
+    "options": [
+      "自題設載面即基礎底面起算",
+      "壓縮土層的底面",
+      "現場自然地表",
+      "基礎混凝土的頂面"
+    ],
+    "answer": 0,
+    "solution": "此類半空間解的深度是由外加壓力所在的參考面往下量。若模型已把力視為作用在基礎底面，便不宜拿自然地表作零深度；自然地面的標高可以供定位，卻不能直接代入底面起算的解。",
+    "explanation": "此類半空間解的深度是由外加壓力所在的參考面往下量。若模型已把力視為作用在基礎底面，便不宜拿自然地表作零深度；自然地面的標高可以供定位，卻不能直接代入底面起算的解。",
+    "optionExplanations": [
+      "正確：深度從施加均布力的平面起算",
+      "壓縮層底面不是題設的荷載平面",
+      "把天然地面當作另一個載重面",
+      "荷載壓力是在混凝土底面傳至土層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5053",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5053,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜矩形角下分割",
+    "question": "均布矩形載面只由角下解查表。要按疊加求矩形中心正下方的增量，應用哪一組分塊？",
+    "options": [
+      "一塊原尺寸矩形，以原角應力直接代用",
+      "兩塊半長全寬矩形，中心仍視為各塊的角",
+      "一塊半長半寬矩形，以角值作全區結果",
+      "四塊半長、半寬矩形，各以中心為角"
+    ],
+    "answer": 3,
+    "solution": "角下解的坐標原點必須放在被分析位置的垂直投影。這裡從中心沿兩個方向切開原矩形，得到四塊長寬各減半的載面，每塊都以該中心為一角，然後才可把四塊對同一點的貢獻相加。",
+    "explanation": "角下解的坐標原點必須放在被分析位置的垂直投影。這裡從中心沿兩個方向切開原矩形，得到四塊長寬各減半的載面，每塊都以該中心為一角，然後才可把四塊對同一點的貢獻相加。",
+    "optionExplanations": [
+      "原角與所求中心不是同位置",
+      "只切一條中心線會形成邊上的點",
+      "單塊只覆蓋總載面的四分之一",
+      "正確：四塊都共享正確的角且覆蓋全區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5054",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5054,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜四區數值疊加",
+    "question": "同一深度、同一均布強度，四個對查算點呈對稱的區塊各有角下影響係數 0.14。若均布強度為 80 kPa，中心下增量是多少？",
+    "options": [
+      "11.2 kPa",
+      "22.4 kPa",
+      "44.8 kPa",
+      "56.0 kPa"
+    ],
+    "answer": 2,
+    "solution": "每個區塊的影響係數以同一查算點和深度定義，單塊貢獻為均布壓力乘該係數。四份相同且在均質彈性模型中可疊加，故將單塊值乘四；單塊係數本身不代表全區。",
+    "explanation": "每個區塊的影響係數以同一查算點和深度定義，單塊貢獻為均布壓力乘該係數。四份相同且在均質彈性模型中可疊加，故將單塊值乘四；單塊係數本身不代表全區。",
+    "optionExplanations": [
+      "只取一塊載面的值",
+      "只算其中兩塊",
+      "正確：四乘零點一四乘八十",
+      "不符合所給係數的四倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5055",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5055,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜域外空帶消去",
+    "question": "以角下矩形表運算，查算投影點在載重矩形外、與其一側的延伸線對齊。若以共同角畫包覆全區的較大矩形，如何扣除查算點與真實載面間的空白條帶？",
+    "options": [
+      "只算空白條帶的係數，再取相反號",
+      "先從大矩形總面積扣條帶面積，再按比例折減係數",
+      "將條帶視為加載區並與大矩形相加",
+      "大矩形與條帶各自查係數後相減"
+    ],
+    "answer": 3,
+    "solution": "均質彈性解可做代數疊加，因此以同一壓力假想載滿大矩形，再消去本來未加載的條帶即可。角下係數取決於相對於查算點的平面尺度，扣除的是條帶的應力貢獻，不能只用面積比取代。",
+    "explanation": "均質彈性解可做代數疊加，因此以同一壓力假想載滿大矩形，再消去本來未加載的條帶即可。角下係數取決於相對於查算點的平面尺度，扣除的是條帶的應力貢獻，不能只用面積比取代。",
+    "optionExplanations": [
+      "漏掉假想的大矩形正貢獻",
+      "同面積不代表同一位置就有同樣貢獻",
+      "會把未載區多計一次",
+      "正確：相減才保留真實的非零載面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5056",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5056,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜部分卸載",
+    "question": "兩棟小型載重模型對同一地中點分別貢獻 21、13 kPa 的垂直應力增量。第二棟的載重後來移除，在兩荷載可線性疊加的假設下，該點相對雙載時變化多少？",
+    "options": [
+      "減少 13 kPa",
+      "減少 21 kPa",
+      "減少 34 kPa",
+      "增加 13 kPa"
+    ],
+    "answer": 0,
+    "solution": "雙載狀況的應力增量是各載區在同一點的貢獻相加，卸除其中一區相當於移除該區原有的貢獻。第一區的假設壓力及位置都沒有變動，因此不能把兩區的合計量一起扣除。",
+    "explanation": "雙載狀況的應力增量是各載區在同一點的貢獻相加，卸除其中一區相當於移除該區原有的貢獻。第一區的假設壓力及位置都沒有變動，因此不能把兩區的合計量一起扣除。",
+    "optionExplanations": [
+      "正確：移除的第二區原貢獻為十三",
+      "誤扣未卸除的第一區",
+      "將兩載區都視為卸除",
+      "將卸載錯作加載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5057",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5057,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜等值線解讀",
+    "question": "有人把應力分布圖的等值線當成土中真實且鋒利的傳力邊界。何者是較正確說法？",
+    "options": [
+      "代表指定的等應力增量位置",
+      "線外一定完全沒有地表荷載效應",
+      "等值線同時就是等沉陷線",
+      "線內每一點的應力增量都相同"
+    ],
+    "answer": 0,
+    "solution": "彈性半空間的垂直應力增量隨深度和水平距離連續變化，圖上描出的線只是把同一算值的位置連起來。畫面選取的最外條線，不代表載重不再影響外側，亦不能在不考慮壓縮性的情況下讀作沉陷值。",
+    "explanation": "彈性半空間的垂直應力增量隨深度和水平距離連續變化，圖上描出的線只是把同一算值的位置連起來。畫面選取的最外條線，不代表載重不再影響外側，亦不能在不考慮壓縮性的情況下讀作沉陷值。",
+    "optionExplanations": [
+      "正確：等值線是場量的圖示",
+      "彈性場不以圖示最外線截斷",
+      "沉陷需積分各層應變",
+      "相等僅是該線上的點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5058",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5058,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜幾何相似",
+    "question": "某圖表的影響係數只取載面長深比及寬深比。若矩形的長寬與評估深度都同比放大，均布壓力仍相同，理論增量如何？",
+    "options": [
+      "相同，兩個無因次幾何比例不變",
+      "依變形模數大小決定放大或縮小",
+      "同比縮小，因評估深度變大",
+      "同比放大，因載面面積變大"
+    ],
+    "answer": 0,
+    "solution": "在題設均質半空間的幾何相似案例中，應力增量等於均布壓力乘由兩個無因次比例決定的係數。長度、寬度與深度同比改變不影響比例，因此即使總載重變大，對應位置的增量仍相同。",
+    "explanation": "在題設均質半空間的幾何相似案例中，應力增量等於均布壓力乘由兩個無因次比例決定的係數。長度、寬度與深度同比改變不影響比例，因此即使總載重變大，對應位置的增量仍相同。",
+    "optionExplanations": [
+      "正確：壓力及無因次係數皆不變",
+      "該查表規則不以變形模數區分",
+      "忽略載面尺度同時變大",
+      "忽略深度也按相同比例增加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5059",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5059,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜點力軸下衰減",
+    "question": "集中載重的正下方，由模型給 Δσ=3P/(2πz²)。在深度二公尺的增量是 48 kPa，那麼深度六公尺的增量最接近何值？",
+    "options": [
+      "16.00 kPa",
+      "144.00 kPa",
+      "8.00 kPa",
+      "5.33 kPa"
+    ],
+    "answer": 3,
+    "solution": "位置限制在載重正下方，所以不用另外考慮水平偏距。因為深度進入分母的平方，六公尺是二公尺的三倍，故應力增量縮為九分之一，不能只用深度倍數去按一次比例縮放。",
+    "explanation": "位置限制在載重正下方，所以不用另外考慮水平偏距。因為深度進入分母的平方，六公尺是二公尺的三倍，故應力增量縮為九分之一，不能只用深度倍數去按一次比例縮放。",
+    "optionExplanations": [
+      "只除以深度的三倍",
+      "深度增大時錯誤放大應力",
+      "直接除以新深度而未取比值平方",
+      "正確：四十八除以九"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5060",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5060,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜徑向對稱",
+    "question": "集中載重公式的偏距折減項是 [1+(r/z)²]⁻⁵ᐟ²。對同一正深度，若把平面坐標由距載點東三公尺改為北三公尺，何者成立？",
+    "options": [
+      "北側等於東側應力的平方根",
+      "垂直應力增量相同",
+      "只有正下方才能求垂直應力",
+      "北側必然比東側較小"
+    ],
+    "answer": 1,
+    "solution": "在指定的均質、各向同性半空間與單一垂直集中載重中，平面位置的影響只經由到載重投影的徑向距離進入公式。同樣的徑向距離和深度給出同樣的垂直應力，方位不同不改變這個標量。",
+    "explanation": "在指定的均質、各向同性半空間與單一垂直集中載重中，平面位置的影響只經由到載重投影的徑向距離進入公式。同樣的徑向距離和深度給出同樣的垂直應力，方位不同不改變這個標量。",
+    "optionExplanations": [
+      "方向改變不帶來平方根運算",
+      "正確：徑向距離和深度皆相同",
+      "公式含偏距，並不限於軸上",
+      "模型沒有使東北不同的材料方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5061",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5061,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜力深相互縮放",
+    "question": "同樣的集中力正下方，點甲的深度為 z；點乙在不同案例中承受 4 倍集中力且深度為 2z。哪點垂直應力增量較大？",
+    "options": [
+      "乙是甲的四倍",
+      "甲是乙的兩倍",
+      "兩點相同",
+      "乙是甲的兩倍"
+    ],
+    "answer": 2,
+    "solution": "軸下的垂直應力增量與集中力成正比、與深度平方成反比。乙雖施加四倍荷重，但深度加倍恰使分母變為四倍，兩項比例完全抵銷。這不表示兩案例在固定絕對深度時也會有相同應力。",
+    "explanation": "軸下的垂直應力增量與集中力成正比、與深度平方成反比。乙雖施加四倍荷重，但深度加倍恰使分母變為四倍，兩項比例完全抵銷。這不表示兩案例在固定絕對深度時也會有相同應力。",
+    "optionExplanations": [
+      "只考慮集中力增加",
+      "無法由題設比例得到甲較大",
+      "正確：四倍的力除以四倍的深度平方",
+      "把深度作用只按一次反比算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5062",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5062,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜有限載面近場",
+    "question": "某分析以總力 P 取代小載面，想直接求離載面中心很近且位於地表下極淺的應力。何者是合理的限制提醒？",
+    "options": [
+      "縮小深度會增加集中化的適用性",
+      "只要 P 相同，距離多近都能精確等效",
+      "須檢查能否以點載代替有限載面",
+      "集中載重解的正下方在深度零仍有限"
+    ],
+    "answer": 2,
+    "solution": "集中載重忽略了施力區的面積和各面積元與查算點的相對位置。當距離遠大於載面尺度，總力可能提供有用近似；距載面極近則分布差異不能省略，集中解於載點亦有奇異性。",
+    "explanation": "集中載重忽略了施力區的面積和各面積元與查算點的相對位置。當距離遠大於載面尺度，總力可能提供有用近似；距載面極近則分布差異不能省略，集中解於載點亦有奇異性。",
+    "optionExplanations": [
+      "越接近越需要知道力怎麼分布",
+      "同一合力不能保證近場應力相同",
+      "正確：有限接觸區近場應力和點力模型不同",
+      "點力平方反比在深度趨零時發散"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5063",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5063,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜圓載半徑趨勢",
+    "question": "某均布圓形載面，在正下方計算 Δσ=q[1−(1+(a/z)²)⁻³ᐟ²]。若 z 固定、q 固定，半徑 a 增大時，應力增量趨勢為何？",
+    "options": [
+      "固定為 q 的一半",
+      "增加並向 q 靠近",
+      "減小並向零靠近",
+      "超過 q 且可無限增加"
+    ],
+    "answer": 1,
+    "solution": "增大載面半徑會增大括號內次方的底數，取負次方後該項反而越小。用一減這個正分數會使全式朝均布壓力靠近，但在有限半徑與正深度下不會超過該壓力。",
+    "explanation": "增大載面半徑會增大括號內次方的底數，取負次方後該項反而越小。用一減這個正分數會使全式朝均布壓力靠近，但在有限半徑與正深度下不會超過該壓力。",
+    "optionExplanations": [
+      "沒有固定為半數的理由",
+      "正確：負次方衰減使折減量減少",
+      "把負次方的增減方向讀反",
+      "括號在零與一之間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5064",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5064,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜圓載精確係數",
+    "question": "同一均布圓形載面公式可寫 I=1−[1+(a/z)²]⁻³ᐟ²。當深度固定為 a/√3，影響係數是多少？",
+    "options": [
+      "0.750",
+      "0.125",
+      "0.875",
+      "0.500"
+    ],
+    "answer": 2,
+    "solution": "把題設深度代入後，半徑與深度比是根號三，平方再加一得到四。計算四的負二分之三時，先開平方得到二，再將二的三次方取倒數，最後從一減去八分之一得到八分之七。",
+    "explanation": "把題設深度代入後，半徑與深度比是根號三，平方再加一得到四。計算四的負二分之三時，先開平方得到二，再將二的三次方取倒數，最後從一減去八分之一得到八分之七。",
+    "optionExplanations": [
+      "相當於把負次方誤當負一次方",
+      "只是最後要扣掉的部分",
+      "正確：一減八分之一等於八分之七",
+      "相當於僅對底數開平方後取倒數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5065",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5065,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜圓面偏軸限制",
+    "question": "對同壓力的均布圓載，若直接將軸下式套在離軸的查算點，哪一個關鍵資訊沒有進入公式？",
+    "options": [
+      "圓的均布壓力",
+      "查算投影點到圓心的水平偏距",
+      "圓載面的半徑",
+      "查算點與作用面間的垂直深度"
+    ],
+    "answer": 1,
+    "solution": "軸下式是利用查算投影與圓心重合的對稱性把各載面微元積分而得。一般離軸點到圓周不同部分的水平距離並不相同，因此僅有作用面深度、圓半徑和壓力不足以直接得出離軸解。",
+    "explanation": "軸下式是利用查算投影與圓心重合的對稱性把各載面微元積分而得。一般離軸點到圓周不同部分的水平距離並不相同，因此僅有作用面深度、圓半徑和壓力不足以直接得出離軸解。",
+    "optionExplanations": [
+      "壓力已在式中",
+      "正確：離軸位置增加了額外幾何參數",
+      "半徑已藉半徑深度比進入",
+      "深度明列在軸下公式中"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-1-1904, Settlement Analysis, Appendix C: Boussinesq Solutions",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-1-1904.pdf#page=140"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5066",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5066,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜壓力差反算",
+    "question": "已知均布載面的軸下影響係數 0.6。要在相同幾何位置，以線彈性模型將垂直應力增量從 30 調到 42 kPa，需要將面壓增加多少？",
+    "options": [
+      "7.2 kPa",
+      "12 kPa",
+      "70 kPa",
+      "20 kPa"
+    ],
+    "answer": 3,
+    "solution": "在相同的載面尺寸與評估位置，影響係數不會因題設均布面壓的大小而變。因此所需應力增量的差十二，須除以零點六得到面壓增加量。把目標應力直接除係數得到的是新的絕對面壓，而不是追加量。",
+    "explanation": "在相同的載面尺寸與評估位置，影響係數不會因題設均布面壓的大小而變。因此所需應力增量的差十二，須除以零點六得到面壓增加量。把目標應力直接除係數得到的是新的絕對面壓，而不是追加量。",
+    "optionExplanations": [
+      "把需要除係數誤作乘係數",
+      "直接用地中應力差當面壓差",
+      "是達到目標所需的面壓總值",
+      "正確：差十二除以零點六"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5067",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5067,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜影響圖原點",
+    "question": "用 Newmark 應力影響圖放置不規則載面平面圖時，哪一個平面點要放在圖心？",
+    "options": [
+      "距載邊最遠的邊角",
+      "地中查算點的平面投影",
+      "載面的面積形心",
+      "載面的最大壓力點"
+    ],
+    "answer": 1,
+    "solution": "影響圖以待求地中位置的垂直投影為共同中心，每個圖格表示相對這個點的幾何貢獻。載重面形心與最大壓力點都可能和欲評估的位置不同，不能為了便於描圖而把它們當成圖心。",
+    "explanation": "影響圖以待求地中位置的垂直投影為共同中心，每個圖格表示相對這個點的幾何貢獻。載重面形心與最大壓力點都可能和欲評估的位置不同，不能為了便於描圖而把它們當成圖心。",
+    "optionExplanations": [
+      "最遠邊角不是評估點的替代",
+      "正確：圖格從查算點投影定義距離",
+      "面積形心是載面的特徵點而非任意查算點",
+      "高壓區是載入資料而非座標原點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2902, §2-3 Load Distribution and Newmark Influence Charts",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2902.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5068",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5068,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜部分格折算",
+    "question": "影響圖每完整格係數為 0.005，載面覆蓋完整格 30 格、等效半格 4 格，均布面壓 100 kPa。應力增量為何？",
+    "options": [
+      "17 kPa",
+      "16 kPa",
+      "20 kPa",
+      "15 kPa"
+    ],
+    "answer": 1,
+    "solution": "不是只數整格或將所有部分格無條件算整格。四個半格等效為兩個完整格，所以總數三十二格，乘每格零點零零五後得到總影響係數零點一六，再乘均布面壓得到十六千帕。",
+    "explanation": "不是只數整格或將所有部分格無條件算整格。四個半格等效為兩個完整格，所以總數三十二格，乘每格零點零零五後得到總影響係數零點一六，再乘均布面壓得到十六千帕。",
+    "optionExplanations": [
+      "把四個半格均算整格",
+      "正確：三十二格逐格等效後乘係數及面壓",
+      "格數與每格權重換算錯誤",
+      "漏掉全部半格"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2902, §2-3 Load Distribution and Newmark Influence Charts",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2902.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5069",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5069,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜分區面壓加權",
+    "question": "同一影響圖的甲區覆蓋 12 格、壓力 80 kPa，乙區覆蓋 6 格、壓力 40 kPa。每格係數 0.01，兩區不重疊，增量是多少？",
+    "options": [
+      "7.2 kPa",
+      "10.8 kPa",
+      "14.4 kPa",
+      "12.0 kPa"
+    ],
+    "answer": 3,
+    "solution": "影響圖的圖格係數利用線性模型可加，但兩區的面壓不同，必須先各自乘其面壓。甲區貢獻九點六，乙區貢獻二點四，兩者合計十二。若將兩區壓力直接取不加權平均會改變載入配置。",
+    "explanation": "影響圖的圖格係數利用線性模型可加，但兩區的面壓不同，必須先各自乘其面壓。甲區貢獻九點六，乙區貢獻二點四，兩者合計十二。若將兩區壓力直接取不加權平均會改變載入配置。",
+    "optionExplanations": [
+      "把全部十八格都採用乙區壓力",
+      "把全部十八格都採用六十的未加權平均",
+      "把全部十八格都採用甲區壓力",
+      "正確：兩區個別加權後相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2902, §2-3 Load Distribution and Newmark Influence Charts",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2902.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5070",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5070,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜深度定尺",
+    "question": "以同一 Newmark 圖卡判讀同一真實載面，但改算更深處，同一圖卡上載面描圖比例應怎麼變？",
+    "options": [
+      "尺寸不變，但每格係數按深度加倍",
+      "深度增大，描圖縮小",
+      "描得更大，因為土中反應範圍變廣",
+      "尺寸不變，只移動影響圖圓心"
+    ],
+    "answer": 1,
+    "solution": "圖卡長度標尺代表所求深度，需依實際深度把真實載面的水平尺寸轉為圖卡尺寸。當評估深度變大，固定載面的長深比與寬深比都縮小，在同一張圖卡上載面實際占用的圖幅也縮小。",
+    "explanation": "圖卡長度標尺代表所求深度，需依實際深度把真實載面的水平尺寸轉為圖卡尺寸。當評估深度變大，固定載面的長深比與寬深比都縮小，在同一張圖卡上載面實際占用的圖幅也縮小。",
+    "optionExplanations": [
+      "每格係數固定，調整的是描圖尺度",
+      "正確：固定水平尺寸相對更大的深度縮小",
+      "把可能廣布的應力場誤作載面變大",
+      "同一投影評估點無須為深度改圖心"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "USACE EM 1110-2-2902, §2-3 Load Distribution and Newmark Influence Charts",
+        "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-2902.pdf#page=12"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5071",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5071,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜非均勻載面",
+    "question": "單片均布載面邊緣與地中查算點投影不變，只替換為有相同總力但不同分布壓力的載面。角下疊加時能否只沿用單一影響係數乘平均壓力？",
+    "options": [
+      "能，總力相同等於任何點的應力都相同",
+      "能，只要載面外框沒有改變",
+      "不能，因為彈性應力完全不允許疊加",
+      "應按位置及壓力分區加總"
+    ],
+    "answer": 3,
+    "solution": "應力增量在彈性模型中可以疊加，但不同位置的面積元具有不同影響力。同樣總力和外框無法確定各區面壓與係數如何配對；要保留壓力分布，就應按分區各乘對應的係數。",
+    "explanation": "應力增量在彈性模型中可以疊加，但不同位置的面積元具有不同影響力。同樣總力和外框無法確定各區面壓與係數如何配對；要保留壓力分布，就應按分區各乘對應的係數。",
+    "optionExplanations": [
+      "同一總力不包含完整分布資訊",
+      "外輪廓一樣仍可能有不同載入場",
+      "線彈性疊加本身是可用的",
+      "正確：局部壓力分布與位置共同影響應力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5072",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5072,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜均質假設",
+    "question": "地層資料顯示土是明顯分層且同一深度含硬層旁的軟穴。使用均質半空間應力圖的合理定位是什麼？",
+    "options": [
+      "只能按均質假設簡化估算",
+      "不調整條件即可讀出最終位移",
+      "把圖上的應力等值線當成分層界面",
+      "可視為完整分層解析結果，因總壓力已知"
+    ],
+    "answer": 0,
+    "solution": "均質半空間解以材料屬性在空間一致為建立前提，圖表未獨立描述軟穴和硬層產生的應力再分布。可在清楚說明適用範圍下比較數值，但不能以該圖單獨替代分層材料模型或沉陷分析。",
+    "explanation": "均質半空間解以材料屬性在空間一致為建立前提，圖表未獨立描述軟穴和硬層產生的應力再分布。可在清楚說明適用範圍下比較數值，但不能以該圖單獨替代分層材料模型或沉陷分析。",
+    "optionExplanations": [
+      "正確：保留假設與使用限制",
+      "位移需考慮壓縮性與整體變形",
+      "等值線不是地層分界",
+      "外壓已知不代表材料幾何已被納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5073",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5073,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜應力百分比標示",
+    "question": "工程師比較兩張同深度的影響圖，一張的等值線以新增應力 20 kPa 標示，另一張以地表均布壓力的 20% 標示。在面壓 80 kPa 時，兩條線描述的應力門檻有何關係？",
+    "options": [
+      "兩者門檻完全相同",
+      "前者門檻比後者高 16 kPa",
+      "前者門檻比後者高 4 kPa",
+      "前者門檻比後者低 4 kPa"
+    ],
+    "answer": 2,
+    "solution": "百分比標示要先辨認參考量，題設後一張圖的基準是地表均布壓力八十千帕，因此百分之二十只相當於十六千帕。前者則是一個直接標示的應力量，兩條線不能只因數字二十相同就視為同一門檻。",
+    "explanation": "百分比標示要先辨認參考量，題設後一張圖的基準是地表均布壓力八十千帕，因此百分之二十只相當於十六千帕。前者則是一個直接標示的應力量，兩條線不能只因數字二十相同就視為同一門檻。",
+    "optionExplanations": [
+      "百分比並不是以一百千帕作基準",
+      "十六是後者本身，不是兩者之差",
+      "正確：二十與十六相差四",
+      "大小方向恰好顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-5074",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 5074,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "地表載重應力分布｜新舊孔壓基準",
+    "question": "同一深度的初始總垂直應力 100 kPa、初始孔壓 40 kPa。新增垂直總應力已算得 25 kPa，且另有長期地下水位調整造成平衡孔壓增加 5 kPa，求新平衡狀態的有效應力。",
+    "options": [
+      "125 kPa",
+      "65 kPa",
+      "80 kPa",
+      "85 kPa"
+    ],
+    "answer": 2,
+    "solution": "應力圖只供新增總應力，不能替代題設的新平衡孔壓。新總應力是一百二十五，孔壓則為四十五，兩者相減得到八十；也可由原有效應力六十加上總應力增量與孔壓增量之差得到同樣的答案。",
+    "explanation": "應力圖只供新增總應力，不能替代題設的新平衡孔壓。新總應力是一百二十五，孔壓則為四十五，兩者相減得到八十；也可由原有效應力六十加上總應力增量與孔壓增量之差得到同樣的答案。",
+    "optionExplanations": [
+      "仍然是總應力尚未扣孔壓",
+      "只把孔壓或總應力中的一部分用錯",
+      "正確：以新總應力扣掉新孔壓",
+      "保留舊孔壓而未更新水位效果"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "FHWA GEC No. 6, Shallow Foundations §5.3.2 Vertical Stress Distribution",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-SA-02-054.pdf#page=87"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
