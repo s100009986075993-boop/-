@@ -26,6 +26,8 @@ finishes. Do not treat the repository link as a running website URL.
 
 ## Later updates
 
+Maintenance branches are review-only. Do not merge into `main`, push `gh-pages`, or run publication scripts without explicit release authorization.
+
 Run `npm test` in this checkout. Commit reviewed changes to `main`, then push
 `main`. Run `python3 scripts/publish_pages.py` to update the static branch. The
 script uses a temporary index and a fast-forward push; it preserves the main
