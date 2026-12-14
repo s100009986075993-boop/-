@@ -7647,5 +7647,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 19641) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5532",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5532,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：膠網界面",
+    "question": "Karndean KD7035GLO 美加版做法 1 的圖在輕流量、非商業且室內氣候穩定的區間鋪膠；平面只畫窗邊內網。圖上還應列到哪些邊處？",
+    "options": [
+      "僅兩個長邊各留膠而不要門檻",
+      "改以每塊板縫背點膠，不留周界",
+      "只在牆中央選一橫條及一豎條",
+      "牆邊與門檻照指定補膠帶"
+    ],
+    "answer": 3,
+    "solution": "這個做法的網格不是只在室內畫幾條膠線。原廠要求先確認周邊實在，於周邊牆線和門檻施作規定寬度的條狀區，再由與牆平行的內網分格。遺漏入口或周邊，不能因為中間仍有膠而視為相同施工法。",
+    "explanation": "這個做法的網格不是只在室內畫幾條膠線。原廠要求先確認周邊實在，於周邊牆線和門檻施作規定寬度的條狀區，再由與牆平行的內網分格。遺漏入口或周邊，不能因為中間仍有膠而視為相同施工法。",
+    "optionExplanations": [
+      "留下短邊及門檻未處理",
+      "點膠不是此區塊膠網",
+      "內線不能代替周邊",
+      "正確：兩個薄弱界面都列在標準膠體安排"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5533",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5533,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：膠網界面",
+    "question": "Karndean KD7035GLO 的第一種網格固定用於適合該做法的試樣，尚未鋪板。膠剛刮完，尚未完全轉為可用的黏著狀態。怎麼放行板材？",
+    "options": [
+      "等膠完全達規定的黏著狀態後再鋪",
+      "當場放厚紙隔住膠便可立即鋪",
+      "趁仍未起黏立即置板當濕黏工法",
+      "只要摸起來仍可流動就開始整面鋪"
+    ],
+    "answer": 0,
+    "solution": "指定網格法要求膠層經過完整等候，使之達到該用途的起黏狀態再定位。這門檻不能以濕面較容易推動板材取代；若採另一套硬固或其他膠法，則應當重新查其應用文件，而不是在同一案自行混用。",
+    "explanation": "指定網格法要求膠層經過完整等候，使之達到該用途的起黏狀態再定位。這門檻不能以濕面較容易推動板材取代；若採另一套硬固或其他膠法，則應當重新查其應用文件，而不是在同一案自行混用。",
+    "optionExplanations": [
+      "正確：保留指定膠法的轉黏條件",
+      "隔紙阻斷板背與膠的接觸",
+      "把特定工序改成未核准濕鋪",
+      "可流動不是允許開始的依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5534",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5534,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：膠網界面",
+    "question": "美加 Karndean 做法 1 的試驗房間固定膠帶狀區寬 0.10 m。本題指定只算互相十字交叉、長各 3.00 m 的兩條，兩者等寬，中間相交一次，不計周邊。實際施膠面積？",
+    "options": [
+      "0.59 m²",
+      "0.60 m²",
+      "0.58 m²",
+      "0.30 m²"
+    ],
+    "answer": 0,
+    "solution": "每條長乘寬得零點三平方公尺，兩條相加原本是零點六。交叉處同一小正方形被算兩次，須扣一次零點一乘零點一，即零點零一；所以實際範圍零點五九。這只算指定兩條，不是原廠的總用料或耗率。",
+    "explanation": "每條長乘寬得零點三平方公尺，兩條相加原本是零點六。交叉處同一小正方形被算兩次，須扣一次零點一乘零點一，即零點零一；所以實際範圍零點五九。這只算指定兩條，不是原廠的總用料或耗率。",
+    "optionExplanations": [
+      "正確：扣一次單一重疊小方塊",
+      "未扣交叉面積",
+      "將重疊面積扣了兩遍",
+      "少算一根方向不同的帶狀區"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5535",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5535,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：使用分級",
+    "question": "卡上把 Karndean 美加版「一般步行、輕型商用、室內氣候穩定」房間標成做法 1 網格。只在 1 與 2 中選，何者合該版？",
+    "options": [
+      "只在進門第一排局部點膠",
+      "完全無膠，因產品系列寫鬆鋪",
+      "做法 2：全幅可再掀型黏著安排",
+      "做法 1：只有周圍與內網的條狀膠"
+    ],
+    "answer": 2,
+    "solution": "該版把輕足流、非商業與一般人流、輕商業的情況區分；前者才是指定第一式，後者採第二式全幅黏著型。全幅這個詞描述施作覆蓋，不等於一定永久硬固，也不表示所有地板都可依單一名稱決定。",
+    "explanation": "該版把輕足流、非商業與一般人流、輕商業的情況區分；前者才是指定第一式，後者採第二式全幅黏著型。全幅這個詞描述施作覆蓋，不等於一定永久硬固，也不表示所有地板都可依單一名稱決定。",
+    "optionExplanations": [
+      "入口一排不能代替全幅做法",
+      "名稱不能取代用途及方法",
+      "正確：相符一般人流與輕商用的第二式",
+      "首項選用條件不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5536",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5536,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：使用分級",
+    "question": "Karndean 美加版把預期室內在任何 24 小時內變化達 15°C 的房間劃為氣候不穩。三個乾間監看溫差 14.9、15.0、15.1°C。應列入不穩定的最小一個讀值？",
+    "options": [
+      "三個皆低於門檻",
+      "15.0°C",
+      "14.9°C",
+      "15.1°C"
+    ],
+    "answer": 1,
+    "solution": "原廠文字是十五攝氏度或更多，等於就進入限制，不需要四捨五入到十六。十四點九低於，十五點零與十五點一均達，但最小是十五點零。現場紀錄比較的是同一時間窗口的溫差，而非看其中最高的絕對攝氏數。",
+    "explanation": "原廠文字是十五攝氏度或更多，等於就進入限制，不需要四捨五入到十六。十四點九低於，十五點零與十五點一均達，但最小是十五點零。現場紀錄比較的是同一時間窗口的溫差，而非看其中最高的絕對攝氏數。",
+    "optionExplanations": [
+      "其中兩個不低於門檻",
+      "正確：碰到含等號門檻，且是最低合項",
+      "嚴格小於十五，不列不穩",
+      "符合但不是最小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5537",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5537,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：既有面材",
+    "question": "一室既有襯泡彈性卷材，壓載試樣出現明顯凹陷但仍黏牢。依 Karndean 美加版，想在上面加鋪 LooseLay 做法 1 應怎麼審？",
+    "options": [
+      "只要固定牢，墊層凹陷無須再看",
+      "在軟面上另鋪一層軟襯以平均壓痕",
+      "軟基面按限制處理，不直接放行",
+      "把做法 1 改周邊壓條即可補硬度"
+    ],
+    "answer": 2,
+    "solution": "原廠允許某些既有油氈或塑膠卷材留用的前提，是其抗凹陷、固定及清潔條件符合；具襯泡的軟性塑膠明列為不可接受的例子。原面不鬆動只是部分事實，不能消除承載後可見變形或相容性問題。",
+    "explanation": "原廠允許某些既有油氈或塑膠卷材留用的前提，是其抗凹陷、固定及清潔條件符合；具襯泡的軟性塑膠明列為不可接受的例子。原面不鬆動只是部分事實，不能消除承載後可見變形或相容性問題。",
+    "optionExplanations": [
+      "把固定狀態誤當成抗壓凹性",
+      "增加軟襯沒有證據可消除缺失",
+      "正確：保留軟底及壓痕的材質限制",
+      "壓條不能提升整面抗凹陷"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5538",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5538,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：既有面材",
+    "question": "翻新房原有 SPC 浮鋪地板及其襯墊，承包商計畫將鬆鋪式 Karndean 直接加在上方，以保留舊地板。該版怎麼判？",
+    "options": [
+      "兩組皆是模組板，故直接放行",
+      "移除浮鋪舊層後查基底",
+      "保留浮鋪原板只剪去周邊襯墊",
+      "先將舊板與原襯墊一併穿釘固定"
+    ],
+    "answer": 1,
+    "solution": "美加資料明確說明浮鋪式層板、複合板或其他該類產品要連同襯墊移除，再重新評估及處理真正承接新鋪面的基面。舊面看起來平整不能證明兩層浮鋪疊合獲准，也不應隨意穿釘改變原剖面。",
+    "explanation": "美加資料明確說明浮鋪式層板、複合板或其他該類產品要連同襯墊移除，再重新評估及處理真正承接新鋪面的基面。舊面看起來平整不能證明兩層浮鋪疊合獲准，也不應隨意穿釘改變原剖面。",
+    "optionExplanations": [
+      "同為模組不代表可疊設",
+      "正確：符合資料指明兩層都移除的介面範圍",
+      "仍留下未核可的浮鋪主層",
+      "擅自穿釘不是廠商方案"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5539",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5539,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：軟面修整",
+    "question": "Karndean 擬鋪於舊陶瓷磚上，磚體牢固，乾開放區只有原磚縫凹痕。樣板顯示縫線可能透出。鋪前哪個準備符合原廠？",
+    "options": [
+      "保留原縫深度，讓新地磚縫與它對齊",
+      "只洗洗面層，溝槽用板厚補足",
+      "以相容材料填平既有磚縫再核基面",
+      "每條原縫壓薄棉條再覆板"
+    ],
+    "answer": 2,
+    "solution": "廠商要求牢固的舊陶瓷面先適當處理，將填縫溝填整平，不讓基面凹谷映出新完成面。若只是為了讓版面看起來一致而對縫，舊縫本身仍低；加一條可壓的棉料也不能建立指定平整支持。",
+    "explanation": "廠商要求牢固的舊陶瓷面先適當處理，將填縫溝填整平，不讓基面凹谷映出新完成面。若只是為了讓版面看起來一致而對縫，舊縫本身仍低；加一條可壓的棉料也不能建立指定平整支持。",
+    "optionExplanations": [
+      "重合位置並未去掉凹線",
+      "新地板厚不等於基底已填補",
+      "正確：針對會透印的既有縫處理",
+      "棉條是軟弱且不明相容的填物"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5540",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5540,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：品項差異",
+    "question": "樣品桌一片 Tarkett iD Inspiration Loose-Lay 背面呈有人字花的凹凸，另一片 iD Inspiration Click 邊緣有扣榫。前者靠哪個構造抗滑？",
+    "options": [
+      "外側踢腳板的上下夾持",
+      "底部的人字形防滑紋",
+      "相鄰兩片側向鎖扣傳遞定位",
+      "已鋪板最上側的木紋圖樣"
+    ],
+    "answer": 1,
+    "solution": "同一品牌的鬆鋪產品與扣式產品有不同的安裝機理。原廠指出 iD Inspiration Loose-Lay 的人字紋位於材料背面用來提高抗滑，其作用不是靠側邊互扣。上側裝飾的木紋即使相同，仍應從邊截面和背面檢查品項。",
+    "explanation": "同一品牌的鬆鋪產品與扣式產品有不同的安裝機理。原廠指出 iD Inspiration Loose-Lay 的人字紋位於材料背面用來提高抗滑，其作用不是靠側邊互扣。上側裝飾的木紋即使相同，仍應從邊截面和背面檢查品項。",
+    "optionExplanations": [
+      "並非該產品構造機理",
+      "正確：原廠明示的人字背面有抗滑作用",
+      "這是另一種扣式品項",
+      "面層圖案並不接觸基層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett 歐洲：iD Inspiration Loose-Lay 構造與建議",
+        "url": "https://professionals.tarkett.com/en_EU/node/id-inspiration-loose-lay-the-easy-lay-vinyl-floor-tiles-4657"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5541",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5541,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：使用分級",
+    "question": "Tarkett iD Inspiration Loose-Lay 歐洲產品頁對面積大於 16 m² 建議用增黏劑。兩連續區 A 為 4.00×4.00 m，B 為 4.00×4.10 m。只核此建議何區觸發？",
+    "options": [
+      "A 與 B 皆觸發",
+      "A 區才觸發",
+      "兩區皆不觸發",
+      "B 區才觸發"
+    ],
+    "answer": 3,
+    "solution": "按分別計算，A 等於十六平方公尺並非大於，B 為十六點四，才落入產品頁的這個建議條件。本題只問指定門檻的判讀，不表示 A 在各種負載或基材條件下都能不使用固定材料，也不能套其他型號。",
+    "explanation": "按分別計算，A 等於十六平方公尺並非大於，B 為十六點四，才落入產品頁的這個建議條件。本題只問指定門檻的判讀，不表示 A 在各種負載或基材條件下都能不使用固定材料，也不能套其他型號。",
+    "optionExplanations": [
+      "把等於算入門檻",
+      "判斷反向，A 不大於",
+      "漏掉十六點四已超過",
+      "正確：嚴格大於而非大於等於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett 歐洲：iD Inspiration Loose-Lay 構造與建議",
+        "url": "https://professionals.tarkett.com/en_EU/node/id-inspiration-loose-lay-the-easy-lay-vinyl-floor-tiles-4657"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5542",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5542,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：裁量驗查",
+    "question": "iD Inspiration Loose-Lay 數據表列 60×60 cm 單塊、八塊一箱。送去長凳下局部替換 11 塊獨立同型損壞片，不另拼餘料且必須整箱領。領出面積與剩片何者對？",
+    "options": [
+      "5.76 m²，剩 3 塊",
+      "2.88 m²，剩 5 塊",
+      "4.32 m²，剩 1 塊",
+      "5.76 m²，剩 5 塊"
+    ],
+    "answer": 3,
+    "solution": "十一塊需要兩箱，兩箱十六塊，扣去十一塊剩五塊。每一塊零點六米乘零點六米為零點三六平方公尺，十六塊面積五點七六。這是領料所含面積，不是已實施的維修範圍。",
+    "explanation": "十一塊需要兩箱，兩箱十六塊，扣去十一塊剩五塊。每一塊零點六米乘零點六米為零點三六平方公尺，十六塊面積五點七六。這是領料所含面積，不是已實施的維修範圍。",
+    "optionExplanations": [
+      "兩箱面積對，剩料數不對",
+      "只算一箱的總量",
+      "不對應八塊整箱及實際剩料",
+      "正確：先以整箱進位後按十六塊面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Inspiration Loose-Lay 國際產品數據表",
+        "url": "https://media.tarkett.com/docs/DS_INT_iD_Inspiration_Looselay.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5543",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5543,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：產品標示",
+    "question": "Tarkett iD Inspiration Loose-Lay 材料表有總厚 4.5 mm、耐磨層 0.55 mm。承商宣稱 4.5 mm 都是耐磨層，不需另核。哪項更正？",
+    "options": [
+      "分別列總厚和耐磨層，不用前者代替後者",
+      "把兩數相加變成全幅的總厚",
+      "耐磨層是 4.5，總厚應是 0.55",
+      "總厚就是耐磨層，兩欄可以合併"
+    ],
+    "answer": 0,
+    "solution": "產品表用兩個不同標準項目分開列總截面厚度與耐磨層厚度。四點五是全厚，零點五五是其中的耐磨層，不能把全厚當成外露耐磨部分或把兩個數重複相加。規格審查要對到圖說所要求的那個物性項目。",
+    "explanation": "產品表用兩個不同標準項目分開列總截面厚度與耐磨層厚度。四點五是全厚，零點五五是其中的耐磨層，不能把全厚當成外露耐磨部分或把兩個數重複相加。規格審查要對到圖說所要求的那個物性項目。",
+    "optionExplanations": [
+      "正確：兩種物性按原廠表分開核",
+      "相加會重複計入耐磨層",
+      "兩個標示對調",
+      "耐磨層只是總厚的一部分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Inspiration Loose-Lay 國際產品數據表",
+        "url": "https://media.tarkett.com/docs/DS_INT_iD_Inspiration_Looselay.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5544",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5544,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：排版覆核",
+    "question": "iD Square Acoustic 指定依 Tarkett 2015 安裝說明作方塊交替方向排版。工人將每塊背面方向箭頭畫成同向，如何在下料前改？",
+    "options": [
+      "以表面淺深決定方向，忽略原廠標示",
+      "保持箭頭全同向，不再翻任何方塊",
+      "相鄰板依箭頭交替轉九十度",
+      "每塊改一百八十度交替形成同軸縫"
+    ],
+    "answer": 2,
+    "solution": "該型方塊背面壓有方向箭頭，手冊要求棋盤式鋪設。要按背面方位將相鄰片的方向以四分之一轉交替，不能僅靠面色推斷，或以沿同一軸反轉冒充正交排列。先在平面圖核清楚可降低現場換片。",
+    "explanation": "該型方塊背面壓有方向箭頭，手冊要求棋盤式鋪設。要按背面方位將相鄰片的方向以四分之一轉交替，不能僅靠面色推斷，或以沿同一軸反轉冒充正交排列。先在平面圖核清楚可降低現場換片。",
+    "optionExplanations": [
+      "色差不足以確認規定鋪設方位",
+      "同向不構成指定交替格",
+      "正確：保留原廠背向標示和棋盤排法",
+      "半轉仍沿同軸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5545",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5545,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：用量核對",
+    "question": "iD Square Acoustic 2015 手冊指定平地 tackifier 至少 120 g/m²。實鋪區 37.5 m²，施工員已備 4.2 kg，不計耗損。至少再補多少？",
+    "options": [
+      "0.03 kg",
+      "0.45 kg",
+      "0.30 kg",
+      "0.75 kg"
+    ],
+    "answer": 2,
+    "solution": "最低需三十七點五乘一百二十，即四千五百克；備料四點二公斤相當四千二百克，正短三百克，也就是零點三公斤。這是有效施作的理論缺口，若工具、桶底等另有損耗仍應再列，不能減少最低實塗量。",
+    "explanation": "最低需三十七點五乘一百二十，即四千五百克；備料四點二公斤相當四千二百克，正短三百克，也就是零點三公斤。這是有效施作的理論缺口，若工具、桶底等另有損耗仍應再列，不能減少最低實塗量。",
+    "optionExplanations": [
+      "把克到公斤的小數位錯移",
+      "不是指定用量和庫存的差值",
+      "正確：換成同單位計得差三百克",
+      "多出的數值並非最低必要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5546",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5546,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：場景界線",
+    "question": "依 Tarkett iD Square Acoustic 2015 說明，室內模型同有平地及一座短斜坡，工場打算同批全部採一般 tackifier。依文件，斜坡要怎麼核？",
+    "options": [
+      "用指定硬固型壓克力膠",
+      "斜坡改用固定在下方的平地薄墊",
+      "平地及斜坡均不需任何黏著材",
+      "斜坡只加厚一般可再掀型膠"
+    ],
+    "answer": 0,
+    "solution": "手冊把平地的增黏方式和特定斜坡、平台高臺及階級的處理分開。斜坡在列出的情況中需要完全硬固型的壓克力黏料；不能只藉加大同一種可再掀增黏劑便認定等效。這不代表所有同類板在坡面都有相同許可。",
+    "explanation": "手冊把平地的增黏方式和特定斜坡、平台高臺及階級的處理分開。斜坡在列出的情況中需要完全硬固型的壓克力黏料；不能只藉加大同一種可再掀增黏劑便認定等效。這不代表所有同類板在坡面都有相同許可。",
+    "optionExplanations": [
+      "正確：按原廠特別場景的膠型界線",
+      "底墊不是此界面指定的用膠替代",
+      "本款兩種場景都有指定黏著條件",
+      "厚度無法把不同膠型改為硬固"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5547",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5547,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：用量核對",
+    "question": "Tarkett iD Square Acoustic 2015 指定斜坡用硬固膠 320–350 g/m²；本案 8 m²，檢核秤重記錄 2.74 kg。哪項判讀正確？",
+    "options": [
+      "320 g/m²，恰好下限",
+      "342.5 g/m²，合案定範圍",
+      "365 g/m²，比上限大",
+      "274 g/m²，比下限小"
+    ],
+    "answer": 1,
+    "solution": "應將二點七四公斤乘千轉為二千七百四十克，再除實際八平方公尺得每平方公尺三百四十二點五克，介於三百二十與三百五十。這裡只判讀實塗量而非產品相容性或施工品質總驗收。",
+    "explanation": "應將二點七四公斤乘千轉為二千七百四十克，再除實際八平方公尺得每平方公尺三百四十二點五克，介於三百二十與三百五十。這裡只判讀實塗量而非產品相容性或施工品質總驗收。",
+    "optionExplanations": [
+      "下限不是本次計出的結果",
+      "正確：除以實際面積，結果在範圍內",
+      "所列數字與秤重不符",
+      "未按題設八平方公尺折算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5548",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5548,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：襯底相容",
+    "question": "iD Square Acoustic 的基面已清潔，但木基材過於吸收，試樣增黏劑很快失去原應有黏性。依 Tarkett 文件，先改善何處？",
+    "options": [
+      "查適用底劑並複核增黏性",
+      "把增黏膠多稀釋一次以延長流平",
+      "把整組換成免膠扣榫品但不送審",
+      "加泡棉隔開黏膠與基底"
+    ],
+    "answer": 0,
+    "solution": "在過於吸收的基底上，膠的水分或有效成分會被不合宜地吸收，手冊指示以相配底劑調節吸收性，讓指定增黏劑能維持其黏著特徵。基底清潔只是前提，還須分別確認底劑的用途和黏膠的實作效果。",
+    "explanation": "在過於吸收的基底上，膠的水分或有效成分會被不合宜地吸收，手冊指示以相配底劑調節吸收性，讓指定增黏劑能維持其黏著特徵。基底清潔只是前提，還須分別確認底劑的用途和黏膠的實作效果。",
+    "optionExplanations": [
+      "正確：對應文件的吸收調節方法",
+      "另行稀釋不是指定修正",
+      "更換系統未經核可",
+      "泡棉會隔開需固定的界面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5549",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5549,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：移交管理",
+    "question": "iD Square Acoustic 依 2015 文件已完成，別的工種想在 40 小時後搬家具入場。只依手冊寫的 48–72 小時禁期，先怎麼回應？",
+    "options": [
+      "只有人不能進，家具不在禁期內",
+      "已超過一個日曆日，可以放行",
+      "未滿四十八小時，不可放行",
+      "空間看似乾燥就可提前開放家具"
+    ],
+    "answer": 2,
+    "solution": "該份安裝文件把開放通行和搬入家具都放在完工後四十八至七十二小時的等待指示下。四十小時尚未到最低界線，不應只憑外觀看似乾燥放行。實際選用的時間點仍應按合格施工條件及該型資料確認。",
+    "explanation": "該份安裝文件把開放通行和搬入家具都放在完工後四十八至七十二小時的等待指示下。四十小時尚未到最低界線，不應只憑外觀看似乾燥放行。實際選用的時間點仍應按合格施工條件及該型資料確認。",
+    "optionExplanations": [
+      "明文同時包含搬入家具",
+      "一天不是文件的最短兩天",
+      "正確：先按最短期限保守排程",
+      "表面觀察不足以提前開放"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5550",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5550,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：尺寸例外",
+    "question": "住宅輕人流穩定氣候原以 Karndean 2022 網格樣板核准小型板，採購改送 1 m×1 m 同系列板。施工卡可否直接沿用網格法？",
+    "options": [
+      "可沿用，僅要小空間就不受尺寸約束",
+      "可沿用，把單片每角補一點膠即可",
+      "可沿用，因矩形房間可畫出膠網",
+      "不可逕用，該法明列排除此尺寸"
+    ],
+    "answer": 3,
+    "solution": "原廠在第一種網格方式後另註不適用一米乘一米的地板，即使空間用途與室內變動都合原條件，換成這個板幅仍會超出適用範圍。不能依上一塊小板的核准免審新尺寸；須使用已確認的合適做法。",
+    "explanation": "原廠在第一種網格方式後另註不適用一米乘一米的地板，即使空間用途與室內變動都合原條件，換成這個板幅仍會超出適用範圍。不能依上一塊小板的核准免審新尺寸；須使用已確認的合適做法。",
+    "optionExplanations": [
+      "空間小不能取消產品排除條件",
+      "局部加點並非原廠允許的改法",
+      "能畫網格不代表允許該板幅",
+      "正確：正確辨識板幅例外且不強指替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5551",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5551,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：版面陰影",
+    "question": "Karndean LooseLay 同一款內有些板紋較重、有些較淡，工人卻按每箱各自鋪一區。樣板出現一整塊深紋集中，未見色批不符。按該版首先核什麼？",
+    "options": [
+      "一律按箱分區，畫線加強色塊邊",
+      "不確認原板紋理，先刷同色補漆",
+      "跨箱混排，分散深淺紋樣",
+      "把深紋集中在房中作出整個色塊"
+    ],
+    "answer": 2,
+    "solution": "原廠說同款紋樣隨板隨機分布，有些較重、有些較淺。各箱形成獨立區可能讓這個差異集中成不想要的陰影帶，拆箱後混合試排才可在正式就位之前看出整體色調分布。這與不同製造批次替換不是一件事。",
+    "explanation": "原廠說同款紋樣隨板隨機分布，有些較重、有些較淺。各箱形成獨立區可能讓這個差異集中成不想要的陰影帶，拆箱後混合試排才可在正式就位之前看出整體色調分布。這與不同製造批次替換不是一件事。",
+    "optionExplanations": [
+      "按箱分割助長同區紋理集中",
+      "塗裝不是該問題的指定工法",
+      "正確：透過混排避免深淺集中",
+      "反而保留不要求的規則色塊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5552",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5552,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：基面相容",
+    "question": "一房的基底實測為 94% RH，擬做 Karndean 美加版需要膠的第二式。送件只引「無膠鬆鋪時的 95%」便要簽。哪個修正符合文件？",
+    "options": [
+      "另核這款黏著材對實際基底濕度的相容性",
+      "一律提高到 100% 當作帶膠的判準",
+      "黏著材否可用只需要看環境室溫",
+      "94 小於 95，所有第一與第二式都放行"
+    ],
+    "answer": 0,
+    "solution": "美加說明把無黏著材應用的九十五相對濕度條件和使用黏著材的案例分開，後者要取得黏著材方對實際基底濕度的相容指示。不能因讀值低於無膠門檻就自動放行另一個工作體系；不同規範的試驗也要照正確方法。",
+    "explanation": "美加說明把無黏著材應用的九十五相對濕度條件和使用黏著材的案例分開，後者要取得黏著材方對實際基底濕度的相容指示。不能因讀值低於無膠門檻就自動放行另一個工作體系；不同規範的試驗也要照正確方法。",
+    "optionExplanations": [
+      "正確：同一數字不會跨用到不同黏著系統",
+      "沒有一百的泛用准許",
+      "只查室溫不回答基底含濕相容",
+      "忽略九十五的無膠範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5553",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5553,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：區域版本",
+    "question": "指定採 Karndean KD2246GLO 澳紐 2016，單一小房 4.20×3.10 m，非高流量，牆最長超過 4 m。即使總面積 13.02 m²，原文怎麼判？",
+    "options": [
+      "任一牆逾四米，採膠網法",
+      "面積低於十四，牆長完全不列入",
+      "不用膠網，兩面都大於四米才要",
+      "只需門口局部處理，面積低於十六"
+    ],
+    "answer": 0,
+    "solution": "在這份區域指南，從緊配及門口增黏轉到膠網的觸發是任一牆長超過四米，而不是另一產品的十六平方公尺建議。題內一邊四點二已符合；房間乘積很小不能改變長邊觸發。這個判定不跨用到後續版本的商用分級。",
+    "explanation": "在這份區域指南，從緊配及門口增黏轉到膠網的觸發是任一牆長超過四米，而不是另一產品的十六平方公尺建議。題內一邊四點二已符合；房間乘積很小不能改變長邊觸發。這個判定不跨用到後續版本的商用分級。",
+    "optionExplanations": [
+      "正確：直接按指定文件的任一牆門檻",
+      "面積非此版觸發量",
+      "誤將任一牆改成兩面",
+      "混用其他文件或產品的面積值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：澳紐 LooseLay 安裝，KD2246GLO 2016",
+        "url": "https://www.karndean.com/globalassets/karndean/downloads/residential/pdfs/installation-guides/pdfs/aus/aus_nz_looselayinstallation_guide.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5554",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5554,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：既有面材",
+    "question": "翻新房的已黏著非襯泡塑膠卷材，依 Karndean KD7035GLO 原可按第一或第二式考慮覆蓋。使用情境改為明定第三式硬固全面黏結。既有層如何審？",
+    "options": [
+      "只要舊材硬就可照第三式直接覆蓋",
+      "全幅黏著一律比點膠黏強，無須審舊基面",
+      "先保留舊卷材，待新面變形才處理",
+      "限定第一、二式，不得延伸第三式"
+    ],
+    "answer": 3,
+    "solution": "原廠列出某些牢固且抗凹陷的既有卷材，僅限其第一或第二式的可覆蓋討論，不等於第三式硬固的基底已核。用途改變要重新檢查保留條件及相應工法，不能把原本的材料結論隨施工強度一路推廣。",
+    "explanation": "原廠列出某些牢固且抗凹陷的既有卷材，僅限其第一或第二式的可覆蓋討論，不等於第三式硬固的基底已核。用途改變要重新檢查保留條件及相應工法，不能把原本的材料結論隨施工強度一路推廣。",
+    "optionExplanations": [
+      "只看硬度而漏掉工法限制",
+      "塗布範圍大小不代表基材相容",
+      "等缺陷出現才處理會失去前置查驗",
+      "正確：正確分清既有面材核可的用途範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5555",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5555,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：材料過渡",
+    "question": "指定 Tarkett iD Square Acoustic 區使用底劑和調平材，產品指南附有可詢問的其他品牌列表。承包商稱「列在表裡即可由 Tarkett 保證在本基面相容」。如何審？",
+    "options": [
+      "列表等於替每種狀況做完適用測試",
+      "只要同一店鋪購買就自動有相容性",
+      "換用毯背防滑紋即可代替材料搭配驗證",
+      "另依底劑及調平材技術資料確認"
+    ],
+    "answer": 3,
+    "solution": "文件明說列表不是完整即時清單，也不保證其他廠牌材料可在任何情境正常施作。必須由實際材料的製造商及施工方確認如何使用於該位基底，依各自指示完成。最後應留下材料批次和確認資料，而非只存某頁的廠商名。",
+    "explanation": "文件明說列表不是完整即時清單，也不保證其他廠牌材料可在任何情境正常施作。必須由實際材料的製造商及施工方確認如何使用於該位基底，依各自指示完成。最後應留下材料批次和確認資料，而非只存某頁的廠商名。",
+    "optionExplanations": [
+      "製造商沒有對列名產品作這種承諾",
+      "購買地點不是工程相容性證據",
+      "板背花紋不會改變調平材的化學相容",
+      "正確：在本案條件核證而不誤讀列表"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5556",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5556,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：安裝界面",
+    "question": "iD Square Acoustic 平面試鋪依指定增黏劑完成，施工者以手壓平每片後即擬報驗，不打算再壓輥走面。原廠把兩動作如何安排？",
+    "options": [
+      "只要手壓平就不要使用壓輥",
+      "先手壓就位，再整面壓輥",
+      "先對空白基底壓輥再放片，不壓其上",
+      "先留開縫，再讓壓輥將所有板擠緊"
+    ],
+    "answer": 1,
+    "solution": "文件把邊對邊密放、當下用手壓平、再用重型壓輥確保黏合寫成依序工作。手壓是放置時的局部控制而不是最後整面壓實的替代。先滾空白底面或留下可見縫後強推，都不是已列出的組合工序。",
+    "explanation": "文件把邊對邊密放、當下用手壓平、再用重型壓輥確保黏合寫成依序工作。手壓是放置時的局部控制而不是最後整面壓實的替代。先滾空白底面或留下可見縫後強推，都不是已列出的組合工序。",
+    "optionExplanations": [
+      "遺漏原廠列出的後一道",
+      "正確：保留局部就位與整面壓合兩階段",
+      "壓基底不代表地板接觸已形成",
+      "手冊規定先緊接，不以後擠壓修正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5557",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5557,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：前置保護",
+    "question": "Karndean 美加版同一室調適完成前一直有直射光灑入一半空間，但室內空調正常。怎樣改比較符合材料調適規則？",
+    "options": [
+      "完成後才調遮光，調適時全放著",
+      "改把半區板材放到窗下加強受光",
+      "只要空調正常，無須在調適期處理日曬",
+      "於調適及鋪設期間用臨時遮光減少直曬"
+    ],
+    "answer": 3,
+    "solution": "說明書要求在材料調適和安裝期間避開直接日照，可用遮窗或臨時措施。全室平均空氣溫度正常不能當作某半區未受直射的證據；這項措施目的是讓不同板片及位置在安裝前後按同一工序受到控制。",
+    "explanation": "說明書要求在材料調適和安裝期間避開直接日照，可用遮窗或臨時措施。全室平均空氣溫度正常不能當作某半區未受直射的證據；這項措施目的是讓不同板片及位置在安裝前後按同一工序受到控制。",
+    "optionExplanations": [
+      "完成後才處理為時過晚",
+      "集中曬板反而升高差異",
+      "空調不能證明局部沒有直射",
+      "正確：在兩個重要期間皆採原廠建議措施"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5558",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5558,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：前置協調",
+    "question": "依 Karndean 美加版空調存在時的排程，施工從週三 08:00 開始並於週三 16:00 完成；空調以最小規定連續保持多久、由何時開始？",
+    "options": [
+      "週一 16:00 至週三 16:00，共 48 小時",
+      "週一 08:00 至週四 16:00，共 80 小時",
+      "週二 08:00 至週四 08:00，共 48 小時",
+      "週一 08:00 至週三 16:00，共 56 小時"
+    ],
+    "answer": 1,
+    "solution": "原廠的控制條件是開工之前至少四十八小時，包含整個安裝時段，完工後再至少二十四小時。週三上午八點往前推至週一上午八點，完工至週四下午四點。合計四十八加八加二十四，共八十小時。",
+    "explanation": "原廠的控制條件是開工之前至少四十八小時，包含整個安裝時段，完工後再至少二十四小時。週三上午八點往前推至週一上午八點，完工至週四下午四點。合計四十八加八加二十四，共八十小時。",
+    "optionExplanations": [
+      "向前未足且漏後段運轉",
+      "正確：三段都納入並從正確時點計",
+      "開工前只有二十四，完工後不足一天",
+      "漏掉完工後二十四小時"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Karndean：美加 LooseLay 安裝，KD7035GLO 2022",
+        "url": "https://www.karndean.com/globalassets/karndean/pdfs/usa_ca_install-guide_looselay.pdf?uniqueHash=4a2b21#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5559",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5559,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "鬆鋪式模組地板：前置樣板",
+    "question": "Tarkett iD Square Acoustic 2015 試料會放在庫中調適，現場堆六箱高，承包商說滿 24 小時就不需改。依資料應另外看什麼？",
+    "options": [
+      "每堆至少六箱，才能維持所需最低溫",
+      "平放至多五箱；另遵守調適時間",
+      "所有箱受同品牌管理，不存在堆高條件",
+      "箱子應全部直立，空間不夠就另靠牆"
+    ],
+    "answer": 1,
+    "solution": "製造商文件除規定時間與室溫外，還要求方塊裝箱平放，小堆每堆最多五箱。達到時間並不會使六箱堆疊符合要求，安排庫位時要同時標出姿態及最大疊放量，避免用管理便利性改掉產品條件。",
+    "explanation": "製造商文件除規定時間與室溫外，還要求方塊裝箱平放，小堆每堆最多五箱。達到時間並不會使六箱堆疊符合要求，安排庫位時要同時標出姿態及最大疊放量，避免用管理便利性改掉產品條件。",
+    "optionExplanations": [
+      "五箱是上限，非六箱下限",
+      "正確：同時遵守平放和每堆上限",
+      "同品牌不影響明示的堆高限制",
+      "直立與平放規定相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Tarkett：iD Square Acoustic 鬆鋪方塊施工說明，2015",
+        "url": "https://media.tarkett.com/docs/ID_EN_iD_Square.pdf#page=2"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4196",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4196,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜光通量與輸出邊界",
+    "question": "某校廣場夜間燈具在原安裝角度下總光通量 5,000 lm，其中直接向上比例 2%。只算燈具直接射到水平線以上的光通量，是多少？",
+    "options": [
+      "100 lm",
+      "2 lm",
+      "4,900 lm",
+      "250 lm"
+    ],
+    "answer": 0,
+    "solution": "題目給的百分比是以整盞燈的輸出作分母，只計算直接向上的部分，所以是五千乘以百分之二，等於一百流明。地面反射形成的間接向上光、鄰近建築的外溢光都不在這個數字內，也不能把流明直接當成觀測到的夜空亮度。",
+    "explanation": "題目給的百分比是以整盞燈的輸出作分母，只計算直接向上的部分，所以是五千乘以百分之二，等於一百流明。地面反射形成的間接向上光、鄰近建築的外溢光都不在這個數字內，也不能把流明直接當成觀測到的夜空亮度。",
+    "optionExplanations": [
+      "正確：總量乘直接向上占比",
+      "把百分比誤作流明",
+      "這是扣掉直接向上後的量",
+      "比例及分母不符"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4197",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4197,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜分波段暗視比較",
+    "question": "教學模型只取等寬甲乙兩個波段。未加權兩個方案的夜空輻射量分別為 A：(6,2)、B：(3,5)。同一暗視尺度給甲波段 0.9 權重、乙波段 0.2。何者成立？",
+    "options": [
+      "兩案未加權皆 8，暗視加權 B 較高",
+      "未加權 A 較高，加權後兩案相等",
+      "未加權 B 較高，加權後兩案相等",
+      "兩案未加權皆 8，暗視加權 A 較高"
+    ],
+    "answer": 3,
+    "solution": "未加權按波段直接相加，兩案皆為八。暗視加權時要逐波段先相乘再合計，A 得五點八、B 得三點七；甲波段對題設暗視尺度的權重較大，因此總輻射量相等也可能有不同加權結果。這兩組權重只是題設值，不是燈具合格的判準。",
+    "explanation": "未加權按波段直接相加，兩案皆為八。暗視加權時要逐波段先相乘再合計，A 得五點八、B 得三點七；甲波段對題設暗視尺度的權重較大，因此總輻射量相等也可能有不同加權結果。這兩組權重只是題設值，不是燈具合格的判準。",
+    "optionExplanations": [
+      "忽略甲波段的較大權重",
+      "未加權部分及加權部分均不相等於此敘述",
+      "B 的總輻射量未高於 A",
+      "正確：未加權相等，但權重使 A 較高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4198",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4198,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜固定變數",
+    "question": "研究要比較兩種夜間光譜對夜空散射的影響，並只讓光譜形狀不同。哪個是一組適當的控制條件？",
+    "options": [
+      "固定光通量、配光、天況與觀測位置",
+      "固定色溫，只改變鋪面與燈具高度",
+      "固定輸入電力，任由光通量與角度改變",
+      "維持燈具數，讓上射及天況自由變動"
+    ],
+    "answer": 0,
+    "solution": "在固定光視輸出與空間分布時，換不同的光譜能比較其相對影響；大氣及視線位置也要固定才不會引入散射路徑的差異。用功率或燈數相等替代光通量相等，會把發光效率、瞄準角度或條件的差異一併帶入比較。",
+    "explanation": "在固定光視輸出與空間分布時，換不同的光譜能比較其相對影響；大氣及視線位置也要固定才不會引入散射路徑的差異。用功率或燈數相等替代光通量相等，會把發光效率、瞄準角度或條件的差異一併帶入比較。",
+    "optionExplanations": [
+      "正確：安排單因子對照所需的條件",
+      "所改因素不是光譜",
+      "同瓦數不保證同輸出或配光",
+      "同數量無法限制其他變因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4199",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4199,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜暗視權重",
+    "question": "同一組夜空光譜被做成兩份圖，一份對各波段不加視覺權重，另一份乘暗視的波長效率再加總。這兩張圖的差異正確如何解讀？",
+    "options": [
+      "暗視權重只是把相同數字改成 ln",
+      "未加權一圖必然描述人眼感受",
+      "分別為物理量與暗視加權量",
+      "兩者都直接量到相同的地面照度"
+    ],
+    "answer": 2,
+    "solution": "未加權的結果保留研究所選輻射量，不以眼睛波長敏感度作折算。暗視結果則對不同波段乘不同權重後再加總，呈現另一種比較口徑。譬如不同燈的結果改用暗視權重後，差距可能放大或縮小，所以圖表應標清楚單位與權重。",
+    "explanation": "未加權的結果保留研究所選輻射量，不以眼睛波長敏感度作折算。暗視結果則對不同波段乘不同權重後再加總，呈現另一種比較口徑。譬如不同燈的結果改用暗視權重後，差距可能放大或縮小，所以圖表應標清楚單位與權重。",
+    "optionExplanations": [
+      "波長權重不是一般對數換算",
+      "不含暗視敏感度就不是那種感知評估",
+      "正確：區分物理量與暗視條件下的加權量",
+      "兩張都不是直接量到地面明視照度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4200",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4200,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜同色溫異光譜",
+    "question": "兩款庭園燈標稱相同相關色溫且總流明相同。測試者希望只據這兩欄，判定兩者夜空散射的估計值必相同。最必要補看哪項？",
+    "options": [
+      "只需比較燈罩外觀顏色",
+      "保固期間及換燈工時",
+      "有效配光資料與完整光譜",
+      "只需再確認耗電量相同"
+    ],
+    "answer": 2,
+    "solution": "相關色溫是光色的摘要，並不唯一確定各波長能量。總流明也只給整體光視量，沒有告訴光往哪裡射。兩燈即使這兩欄相同，光譜及配光仍可能不同；要預估夜空貢獻，應再用實際有效角度的配光和光譜資料並設定觀測條件。",
+    "explanation": "相關色溫是光色的摘要，並不唯一確定各波長能量。總流明也只給整體光視量，沒有告訴光往哪裡射。兩燈即使這兩欄相同，光譜及配光仍可能不同；要預估夜空貢獻，應再用實際有效角度的配光和光譜資料並設定觀測條件。",
+    "optionExplanations": [
+      "外觀顏色不是光源的光譜分布",
+      "維護規格不提供這兩項物理量",
+      "正確：補足所缺的方向資訊及波段資訊",
+      "同耗電不保證同波段或方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4201",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4201,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜光源歸因",
+    "question": "燈具改造前後，控制了月相與天候後，量到整個區域的夜空觀測值幾乎不變。但個別街燈的向上輸出減少。兩結果能否同時成立？",
+    "options": [
+      "可以，因此可斷定個別燈沒有任何改善",
+      "不能，街燈直接上射等於整體夜空亮度",
+      "不能，區域照度必與上射量相同比例減少",
+      "可以，其他來源和反射會共同貢獻"
+    ],
+    "answer": 3,
+    "solution": "地區夜空亮度包含城市內多種照明外溢，且受反射與大氣分布影響。特定街燈的直接上射降低，不能要求它在長距離觀測中的占比或整體合計也依相同比例改變。應分開列示燈具層和區域層結果，不用其中一種資料抹去另一種效果。",
+    "explanation": "地區夜空亮度包含城市內多種照明外溢，且受反射與大氣分布影響。特定街燈的直接上射降低，不能要求它在長距離觀測中的占比或整體合計也依相同比例改變。應分開列示燈具層和區域層結果，不用其中一種資料抹去另一種效果。",
+    "optionExplanations": [
+      "未分離區域成分，不能否定局部變化",
+      "局部一個成分不等於總量",
+      "地面照度是另一指標",
+      "正確：兩次量測邊界不同，可同時成立"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4202",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4202,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜光通調降的模型假設",
+    "question": "簡化比較中，所有燈具的光通量均調成原來的 60%，光譜形狀、上射比例和反射條件不變。模型假設來自這些燈的夜空訊號與它們的輸出成正比。該分量相對原值如何？",
+    "options": [
+      "剩下 60%",
+      "減少 60%",
+      "增加 60%",
+      "剩下 40%"
+    ],
+    "answer": 0,
+    "solution": "這個題目已指定該分量與輸出成正比。在方向、光譜與環境不變時，把輸出乘以零點六，同燈群的估計貢獻也乘以零點六，亦即減少四成。這個結論只適用題定線性模型與燈群，不應照搬為整個城市的夜空可觀察比例。",
+    "explanation": "這個題目已指定該分量與輸出成正比。在方向、光譜與環境不變時，把輸出乘以零點六，同燈群的估計貢獻也乘以零點六，亦即減少四成。這個結論只適用題定線性模型與燈群，不應照搬為整個城市的夜空可觀察比例。",
+    "optionExplanations": [
+      "正確：仍保留原分量的六成",
+      "把剩餘比例誤作減少比例",
+      "輸出降低不會在題設下增加",
+      "四成是減少量而非剩餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4203",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4203,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜同配光不同總量",
+    "question": "甲燈 3,000 lm、2% 直接向上；乙燈 6,000 lm、1.5% 直接向上。先不計地面反射。兩者的直接向上光通量如何？",
+    "options": [
+      "兩者各 60 lm",
+      "乙 90 lm，大於甲",
+      "乙 45 lm，少於甲",
+      "甲 90 lm，等於乙"
+    ],
+    "answer": 1,
+    "solution": "先用每盞燈自身的總流明當分母換算，甲為六十流明，乙為九十流明。只看到乙的百分比較低，並不足以得出直接向上量較小，因為乙的總光通量加倍。比較改造方案時，至少要同時列絕對上射與上射百分比。",
+    "explanation": "先用每盞燈自身的總流明當分母換算，甲為六十流明，乙為九十流明。只看到乙的百分比較低，並不足以得出直接向上量較小，因為乙的總光通量加倍。比較改造方案時，至少要同時列絕對上射與上射百分比。",
+    "optionExplanations": [
+      "兩盞總量與比率乘積不相同",
+      "正確：乙比例雖低，絕對值較大",
+      "乙的基數為六千，而非三千",
+      "甲的正確值是六十流明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4204",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4204,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜面積與背景量",
+    "question": "一個教學模型設總觀測訊號等於改造路燈的訊號加其他固定背景。舊路燈貢獻 40 單位，背景 60；新路燈貢獻 20。總訊號改變多少？",
+    "options": [
+      "減少 50%",
+      "減少 20%",
+      "減少 80%",
+      "減少 40%"
+    ],
+    "answer": 1,
+    "solution": "改造前總訊號為一百，改造後仍包含六十背景，所以為八十。差二十除以原總量等於百分之二十；路燈分量自己則降一半，兩個百分比的分母不同。加法成立是題設前提，實際報告也應避免分別用不同基準的百分比直接相加。",
+    "explanation": "改造前總訊號為一百，改造後仍包含六十背景，所以為八十。差二十除以原總量等於百分之二十；路燈分量自己則降一半，兩個百分比的分母不同。加法成立是題設前提，實際報告也應避免分別用不同基準的百分比直接相加。",
+    "optionExplanations": [
+      "百分之五十是路燈分量降幅",
+      "正確：合計由一百降到八十",
+      "八十是改造後總訊號的數值",
+      "把舊路燈貢獻當作減少量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4205",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4205,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜大氣條件",
+    "question": "社區拿晴夜改造前的數據，對比低雲夜改造後的數據。僅依後者較亮，就判改造使天空變亮。怎樣修正最合理？",
+    "options": [
+      "把低雲夜值直接除以二",
+      "按相近天況做配對比較",
+      "只改寫燈具的相關色溫欄",
+      "認為雲只會降低數值而不用控管"
+    ],
+    "answer": 1,
+    "solution": "低雲可改變散射、反射與遮蔽，基準天況不同時，亮度變化混入了大氣因素。應以相近雲量、大氣與自然背景進行配對量測，或按天況分層。雲的效應依地點及光路而異，不能在沒有證據下使用固定倍率或預設其影響必同向。",
+    "explanation": "低雲可改變散射、反射與遮蔽，基準天況不同時，亮度變化混入了大氣因素。應以相近雲量、大氣與自然背景進行配對量測，或按天況分層。雲的效應依地點及光路而異，不能在沒有證據下使用固定倍率或預設其影響必同向。",
+    "optionExplanations": [
+      "沒有量測支持這種固定比例",
+      "正確：用相近條件比較才較能辨認改造差",
+      "色溫欄不能消去雲的變化",
+      "雲的作用不宜設一個固定方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4206",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4206,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜觀測朝向",
+    "question": "甲觀察點的紀錄對準天頂，乙對準鄰近城區地平線上方。想用兩個讀值判斷同燈群的改造效應。什麼做法最能提高可比性？",
+    "options": [
+      "將兩方位混為全景平均",
+      "由較亮方位代表整個半球",
+      "只要同晚，方位不需記錄",
+      "同點前後用一致視角"
+    ],
+    "answer": 3,
+    "solution": "不同方位各自跨過不同光路，並看到不同方向的天空，人為發光的散射不一定在整片天空均勻。若要比同一點改造前後，應保存儀器的仰角、方位及視場，採相同設定；跨點比較也要說明朝向不同，而不把兩數字當成同一位置的時間序列。",
+    "explanation": "不同方位各自跨過不同光路，並看到不同方向的天空，人為發光的散射不一定在整片天空均勻。若要比同一點改造前後，應保存儀器的仰角、方位及視場，採相同設定；跨點比較也要說明朝向不同，而不把兩數字當成同一位置的時間序列。",
+    "optionExplanations": [
+      "兩點的不等視場不能當全景",
+      "局部極值不代表全半球",
+      "同晚不保證不同方位可直接比",
+      "正確：先固定觀測位置及所見天空範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4207",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4207,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜近遠位置",
+    "question": "某報告只有改造範圍附近的夜空亮度評估，讀者想把同百分比套用到十多公里外的天文觀察點。理由是燈具沒有改變型號。哪個審查意見恰當？",
+    "options": [
+      "距離影響直射照度，但不影響夜空散射",
+      "遠近光路不同，應另帶入觀測條件",
+      "只要知道地面照度，可代替遠方觀察資料",
+      "同燈具就能沿用任何距離的百分比"
+    ],
+    "answer": 1,
+    "solution": "天空散射不是簡單把燈具各方向的流明傳到眼睛；光先經過環境再進視線。距離及觀察方向不同，所涵蓋的散射體積、大氣透過和有效光源區域也可能不同。近端的估計可作比較參考，不能不經遠端情境驗證就當成同樣降幅。",
+    "explanation": "天空散射不是簡單把燈具各方向的流明傳到眼睛；光先經過環境再進視線。距離及觀察方向不同，所涵蓋的散射體積、大氣透過和有效光源區域也可能不同。近端的估計可作比較參考，不能不經遠端情境驗證就當成同樣降幅。",
+    "optionExplanations": [
+      "散射光路與距離、方位均有關",
+      "正確：按另一個觀測環境重估更有依據",
+      "地面照度與遠處夜空不同",
+      "現有資料不足以支持這種外推"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4208",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4208,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜鋪面情境",
+    "question": "教材用公式「地面收到的光通量乘反射比例」估一個概化反射總通量。兩案同樣有 900 lm 到達等面積鋪面，甲反射比 0.20、乙 0.35，其他條件相等。哪項正確？",
+    "options": [
+      "乙多反射 15 lm，兩者夜空亮度亦差 15",
+      "甲較亮，因其吸收的通量較多",
+      "到達通量相同，反射量必相同",
+      "乙多反射 135 lm，不表示夜空亮度多 135"
+    ],
+    "answer": 3,
+    "solution": "這裡乙比甲多反射九百乘零點一五，即一百三十五流明。其數值是題設鋪面的反射光通量差，不是某觀測方向的天空亮度。後者還涉及空間角度、反射配光、散射和接收視場，不能把數字或單位直接移用到天空讀值。",
+    "explanation": "這裡乙比甲多反射九百乘零點一五，即一百三十五流明。其數值是題設鋪面的反射光通量差，不是某觀測方向的天空亮度。後者還涉及空間角度、反射配光、散射和接收視場，不能把數字或單位直接移用到天空讀值。",
+    "optionExplanations": [
+      "十五是百分點差，不是流明差",
+      "吸收不會在本題增加反射量",
+      "兩者到達相同但反射係數不同",
+      "正確：反射總量差及量測邊界均正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4209",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4209,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜絕對量與比值",
+    "question": "同觀察條件下，模型報告新方案對基準的夜空分量比是 0.72；讀者想知道改造後的絕對夜空分量。還必須知道什麼？",
+    "options": [
+      "基準的色溫而非量值",
+      "新方案的燈具數就足夠",
+      "基準的同口徑絕對值",
+      "把零點七二視為絕對值即可"
+    ],
+    "answer": 2,
+    "solution": "比值說的是新方案為既定基準的百分之七十二，是無單位的相對表達。欲得到同口徑絕對量，應以基準的原量值相乘，並保存原單位以及波長權重或觀察視場；知道燈數、色溫等輸入並不能單獨補上報告省略的基準數字。",
+    "explanation": "比值說的是新方案為既定基準的百分之七十二，是無單位的相對表達。欲得到同口徑絕對量，應以基準的原量值相乘，並保存原單位以及波長權重或觀察視場；知道燈數、色溫等輸入並不能單獨補上報告省略的基準數字。",
+    "optionExplanations": [
+      "色溫不提供原量值",
+      "燈數是輸入而非求值的基準",
+      "正確：相乘後才能得到原有單位的絕對量",
+      "比值未帶絕對量單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4210",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4210,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜感測器的光譜響應",
+    "question": "兩次夜空量測換了不同機型。兩原始讀值都標相同名稱，但儀器對短波與長波的相對感度不同，改造也確實換了光譜。如何處理才不把儀器差異當實驗效果？",
+    "options": [
+      "直接相減，因兩欄名稱一致",
+      "只除以兩台紀錄時間長度",
+      "校核儀器響應再比並留底",
+      "只依儀器尺寸加權取平均"
+    ],
+    "answer": 2,
+    "solution": "同名欄位只是資料標籤，沒有保證儀器對各波長的加權一致。光譜改變時，感度差可能使兩次讀值偏移不一；可用同一儀器、做適當的交叉校核，或採共同比較口徑並陳述限制，原始數據則保留下來供追查。",
+    "explanation": "同名欄位只是資料標籤，沒有保證儀器對各波長的加權一致。光譜改變時，感度差可能使兩次讀值偏移不一；可用同一儀器、做適當的交叉校核，或採共同比較口徑並陳述限制，原始數據則保留下來供追查。",
+    "optionExplanations": [
+      "名稱相同不足以保證數值可比",
+      "時間正規化不能校正波長差",
+      "正確：校核並保留紀錄可分辨量測差異",
+      "外形與光譜量測轉換沒有已知關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4211",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4211,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜跨時段開燈時數",
+    "question": "題定來自同一燈群的夜空分量，前 2 小時每小時平均為 9，後 3 小時平均為 4。報告要整段的時間平均分量，不含其他燈群。答案為何？",
+    "options": [
+      "6.0",
+      "5.0",
+      "6.5",
+      "30.0"
+    ],
+    "answer": 0,
+    "solution": "時間平均先將每一段的平均分量乘上該段時長，再除以五小時。分子是十八加十二等於三十分量小時，所以平均為六。兩段長度不同，不能拿九和四做等權平均；三十是時間累積而非報告所問的平均分量。",
+    "explanation": "時間平均先將每一段的平均分量乘上該段時長，再除以五小時。分子是十八加十二等於三十分量小時，所以平均為六。兩段長度不同，不能拿九和四做等權平均；三十是時間累積而非報告所問的平均分量。",
+    "optionExplanations": [
+      "正確：三十除以五小時等於六",
+      "沒有使用前後兩段加權合計",
+      "把長短不同的時段各算同一權重",
+      "是累積量而非時間平均"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4212",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4212,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜大角度上射分布",
+    "question": "同一作業區的甲乙燈具，總流明、光譜及上半球直射合計均相同。甲的上射角度靠近水平，乙主要接近天頂。能否據合計數值斷言某遠方視線亮度相同？",
+    "options": [
+      "可以，只須上射總量相同",
+      "不能，因兩燈的額定瓦數必不同",
+      "可以，因兩燈同光譜",
+      "不能，同總量可有不同上射角"
+    ],
+    "answer": 3,
+    "solution": "上半球合計將多個方向壓成一個數值，未保留光束往哪一個角度離開。對指定遠方觀測點，方向不同可能改變有效入射的散射區域與穿越大氣的距離，所以同合計不足以保證同觀測結果。需保留實際瞄準下的光度分布。",
+    "explanation": "上半球合計將多個方向壓成一個數值，未保留光束往哪一個角度離開。對指定遠方觀測點，方向不同可能改變有效入射的散射區域與穿越大氣的距離，所以同合計不足以保證同觀測結果。需保留實際瞄準下的光度分布。",
+    "optionExplanations": [
+      "合計未含角度細節",
+      "不須假定瓦數不同便能說明",
+      "同光譜不能排除配光差異",
+      "正確：同上射總量仍可能分布不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4213",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4213,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜數量與各燈光通加總",
+    "question": "一個庭園有 4 盞甲類燈，每盞直射向上 60 lm，另有 6 盞乙類，每盞直射向上 20 lm。所有燈同時開啟。該批燈具的總直接上射多少？",
+    "options": [
+      "360 lm",
+      "80 lm",
+      "400 lm",
+      "480 lm"
+    ],
+    "answer": 0,
+    "solution": "用每一型的單盞直射量乘以所用數量：甲合計二百四十流明，乙一百二十，所以合起來是三百六十流明。若把不同型燈各算一盞，會大幅低估整片園區的總輸出；這仍不包含鋪面反射，也不是大氣散射亮度。",
+    "explanation": "用每一型的單盞直射量乘以所用數量：甲合計二百四十流明，乙一百二十，所以合起來是三百六十流明。若把不同型燈各算一盞，會大幅低估整片園區的總輸出；這仍不包含鋪面反射，也不是大氣散射亮度。",
+    "optionExplanations": [
+      "正確：分型乘燈數後合計",
+      "只將兩個單盞讀值相加",
+      "與兩組資料乘積不符",
+      "把較高的值套到不相符的燈數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4214",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4214,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜改造試驗的歸因層級",
+    "question": "改造案同時降低總流明、調整上半球配光且更換光譜。新案的模型結果較低。若要判斷其中一項改變的單獨影響，可增加哪種比較？",
+    "options": [
+      "只再呈現新案的較低總值",
+      "安排只換該因子的配對情境",
+      "把總改變平均分配給三項",
+      "把所有輸入改回基準再宣布原因"
+    ],
+    "answer": 1,
+    "solution": "改造前後差值包含同時調整的多項輸入，甚至可能有交互作用。可另外建一組固定其餘變數、只交換欲分析因子的情境，報告得到的條件式差異；若想辨識交互作用，還要比較多個因子組合，不能從一次總差直接平分給不同項。",
+    "explanation": "改造前後差值包含同時調整的多項輸入，甚至可能有交互作用。可另外建一組固定其餘變數、只交換欲分析因子的情境，報告得到的條件式差異；若想辨識交互作用，還要比較多個因子組合，不能從一次總差直接平分給不同項。",
+    "optionExplanations": [
+      "重播總值無法分離因子",
+      "正確：配對情境能提供條件式單因子比較",
+      "沒有等分的因果依據",
+      "沒有只改一個因子的對照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4215",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4215,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "夜間光環境｜天空輝光實測與模型｜場址與來源邊界",
+    "question": "一份公開技術報告的算例只包括道路照明，沒有建築窗戶及廣告燈箱的貢獻。把研究方法用在都市街區前，最恰當的第一項說明是？",
+    "options": [
+      "認定未納入的來源當地不存在",
+      "假定單一街燈可代表天空全部方位",
+      "先說明來源邊界，再核對本地場址資料",
+      "把算例直接列為所有城市的總量"
+    ],
+    "answer": 2,
+    "solution": "道路照明算例能比較該類燈的影響，但沒有替特定案場提供完整來源盤點。先說明哪些光源被納入與排除，再依場址收集其他照明、反射、天況和觀測資料，才能合理解釋模型適用性。研究案例的相對效果不等於城市工程的保證值。",
+    "explanation": "道路照明算例能比較該類燈的影響，但沒有替特定案場提供完整來源盤點。先說明哪些光源被納入與排除，再依場址收集其他照明、反射、天況和觀測資料，才能合理解釋模型適用性。研究案例的相對效果不等於城市工程的保證值。",
+    "optionExplanations": [
+      "排除於模型不等於現場不存在",
+      "視線與不同來源共同影響結果",
+      "正確：先交代邊界，再建立場址資料",
+      "算例不支持全來源估計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "PNNL-26411｜LED 路燈對夜空輝光的模型研究",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26411.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5450",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5450,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜轄區與申請主體",
+    "question": "臺中某建物的非土地所有權人擬就土地編定錯誤申請更正。題設其他法定文件已備，只問受理處所與應否另附同意書。何項正確？",
+    "options": [
+      "向稅捐機關申請，附房屋稅籍即可取代所有權人同意",
+      "向土地所在地建管單位申請，附建物所有權人同意即可",
+      "向申請人戶籍所在地地政事務所送件，免土地所有權人同意",
+      "向土地所在地地政事務所送件，檢附土地所有權人同意書"
+    ],
+    "answer": 3,
+    "solution": "要點的受理管轄與土地坐落連結，不以申請者戶籍或持有建物的位置任意替換。第三點另規定非土地所有權人提出時，應附土地所有權人更正編定同意書；這項土地權利文件不能用稅籍或者僅有建物所有權人同意取代。",
+    "explanation": "要點的受理管轄與土地坐落連結，不以申請者戶籍或持有建物的位置任意替換。第三點另規定非土地所有權人提出時，應附土地所有權人更正編定同意書；這項土地權利文件不能用稅籍或者僅有建物所有權人同意取代。",
+    "optionExplanations": [
+      "稅籍與土地同意書功能不同",
+      "建管不是受理機關，建物所有人也不必然是地主",
+      "戶籍不是受理管轄且不免同意",
+      "正確：處所及土地所有權人同意皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5451",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5451,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜合法房屋歷史證明",
+    "question": "臺中某非都市土地更正編定案中，申請人有合於指定期間且確對應該房屋的房屋稅籍證明，沒有建物使用執照。只問證明文件類型，而非能否准案，何者正確？",
+    "options": [
+      "每一種列舉文件都要一次備齊才可審查",
+      "沒有使用執照即沒有任何其他可送審文件",
+      "稅籍文件只能證明土地同意，不可作房屋證明",
+      "可用所列稅籍證明送審，仍核實質要件"
+    ],
+    "answer": 3,
+    "solution": "第三點對編定公告前合法房屋的證明採列舉擇一，房屋稅憑證或稅籍證明在清單內，不以使用執照為唯一類型。能送進證據審查與已獲准是兩回事，還須確認房屋、期間、用途及其他相關條件。",
+    "explanation": "第三點對編定公告前合法房屋的證明採列舉擇一，房屋稅憑證或稅籍證明在清單內，不以使用執照為唯一類型。能送進證據審查與已獲准是兩回事，還須確認房屋、期間、用途及其他相關條件。",
+    "optionExplanations": [
+      "條文要求其中之一，不是每項必備",
+      "使用執照只是替代項目之一",
+      "稅籍可作為房屋情形的證明類型",
+      "正確：屬明列證據且未把證據等同核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5452",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5452,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜共有地整筆與局部分割",
+    "question": "共有的一筆臺中非都市土地，測得只有局部可更正為建築用地，需切出子地號。承辦稱共有土地更正一概與土地法第三十四條之一無關。依要點何者正確？",
+    "options": [
+      "局部案件可直接改全筆地目，再以戶籍註記保留原範圍",
+      "局部更正涉及土地分割，仍應符合該條規定",
+      "整筆與局部申請都改由建管承辦，無須地政分割",
+      "只要共有即無須檢視分割或相關同意規則"
+    ],
+    "answer": 1,
+    "solution": "要點先說明一般共有土地更正編定本身與土地法第三十四條之一無涉，但又明訂不更正整筆時，為辦理土地分割，仍應符合該條規定。因此應分辨單純更正地類與另有分割需要，不能把整筆情形的理解套到局部。",
+    "explanation": "要點先說明一般共有土地更正編定本身與土地法第三十四條之一無涉，但又明訂不更正整筆時，為辦理土地分割，仍應符合該條規定。因此應分辨單純更正地類與另有分割需要，不能把整筆情形的理解套到局部。",
+    "optionExplanations": [
+      "改整筆超過部分合法範圍",
+      "正確：適用題設所符合的局部更正例外",
+      "仍由地政辦理分割與更正",
+      "忽略因分割而須檢核的明文"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5453",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5453,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜疑義文件查證與影本切結",
+    "question": "某非都市土地申請以影本證據送件，證件歸屬另有疑義。怎樣同時處理影本與疑義？",
+    "options": [
+      "只要影本簽章，機關不可以再查文件真偽",
+      "只要以航照驗證，就可以省略影本切結程序",
+      "影本切結相符並簽章，疑義再查證",
+      "證據有疑義即退件，不可透過原機關或航照確認"
+    ],
+    "answer": 2,
+    "solution": "要點把證件形式與可信度分開規定：影本須作與正本相符的切結並簽章；所附證明有疑義時仍應向相關機關或配合航照查證。查證並不是把證據一律排除，也不會因有簽章就禁止查證。",
+    "explanation": "要點把證件形式與可信度分開規定：影本須作與正本相符的切結並簽章；所附證明有疑義時仍應向相關機關或配合航照查證。查證並不是把證據一律排除，也不會因有簽章就禁止查證。",
+    "optionExplanations": [
+      "簽章處理影本形式而非排除查證",
+      "航照查證不代替影本形式要求",
+      "正確：兩項義務彼此獨立，均需辦理",
+      "有疑義應按明定查證途徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5454",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5454,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜歷史田等則與證明期間",
+    "question": "題設某臺中縣改制地區在規則中只落入十三至二十六等則的田地目，非其餘指定類型。第四點以哪天作該類合法房屋的認定界點？",
+    "options": [
+      "民國六十三年五月二十八日",
+      "民國六十二年十二月二十四日",
+      "民國六十九年六月一日",
+      "民國六十五年一月一日"
+    ],
+    "answer": 3,
+    "solution": "第四點按舊地目、地區及用地狀況區別數個歷史認定界點。題設刻意排除另外三款，十三至二十六等則的田地目應對應六十五年一月一日；不能把前段田等則、指定農地重劃區或剩餘類的日期相互套用。",
+    "explanation": "第四點按舊地目、地區及用地狀況區別數個歷史認定界點。題設刻意排除另外三款，十三至二十六等則的田地目應對應六十五年一月一日；不能把前段田等則、指定農地重劃區或剩餘類的日期相互套用。",
+    "optionExplanations": [
+      "屬指定農地重劃區農田",
+      "屬另一批田等則與明列建管地區",
+      "是未落入前三款的剩餘類",
+      "正確：與該款田地目等則的界點一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5455",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5455,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜申請中標示登記",
+    "question": "地政事務所受理臺中某非都市土地更正編定後，在案件尚未核准時，要先在登記簿如何反映狀態？",
+    "options": [
+      "直接更新建築用地類別，核定後再補註",
+      "在所有權部把原所有權暫改為市政府",
+      "在他項權利部暫設定更正編定擔保",
+      "在標示部其他登記事項欄註記更正編定中"
+    ],
+    "answer": 3,
+    "solution": "這一階段只是案件已受理，尚未完成土地類別異動。要點指定在土地登記簿的標示部其他登記事項欄註記辦理中並列日期，以便辨識程序狀態；它不是所有權移轉、擔保設定，也不等同事先核定土地編定。",
+    "explanation": "這一階段只是案件已受理，尚未完成土地類別異動。要點指定在土地登記簿的標示部其他登記事項欄註記辦理中並列日期，以便辨識程序狀態；它不是所有權移轉、擔保設定，也不等同事先核定土地編定。",
+    "optionExplanations": [
+      "尚未核准，不能先改土地類別",
+      "受理不改所有權",
+      "案件進行不創造他項權利",
+      "正確：正確對應指定欄位和程序的暫時性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5456",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5456,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜辦理中註記終止",
+    "question": "更正編定案因故依法撤回，土地標示部原有辦理中的註記。依要點，下一步應如何處理該註記？",
+    "options": [
+      "隨即塗銷該辦理中註記",
+      "只在內部檔案加註撤回，不動登記簿",
+      "留存註記直到另案獲准辦理",
+      "改成永久不准再申請的註記"
+    ],
+    "answer": 0,
+    "solution": "登記簿的辦理中註記只反映有程序進行，撤回後不應持續呈現未終結。要點規定辦理異動更正完畢、程序終結駁回或撤回時，該註記均隨即塗銷；此動作不表示整筆土地曾獲准更改類別。",
+    "explanation": "登記簿的辦理中註記只反映有程序進行，撤回後不應持續呈現未終結。要點規定辦理異動更正完畢、程序終結駁回或撤回時，該註記均隨即塗銷；此動作不表示整筆土地曾獲准更改類別。",
+    "optionExplanations": [
+      "正確：撤回終結程序，應塗銷暫時註記",
+      "內部結案不能替代登記簿塗銷",
+      "不得讓已撤回案件仍顯示進行中",
+      "撤回不等於永久禁止再申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5457",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5457,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜後設農舍套繪的次序",
+    "question": "臺中一筆非都市土地編定公告後曾建農舍並辦套繪；另經審認已符更正為建築用地要件。依要點，如何區分更正編定與解除套繪？",
+    "options": [
+      "得先更正，再通知申請解除套繪",
+      "只要提出解除套繪意向，即視全部更正要件具備",
+      "更正核准會自動解除套繪，不必另辦",
+      "既有套繪永遠禁止辦理更正，即使其他要件俱足"
+    ],
+    "answer": 0,
+    "solution": "對於公告後建農舍並經套繪的案型，要點未將套繪列作絕對不得更正之障礙。已審認符合更正要件時可辦理，完成後另通知申請人依農舍辦法解除套繪。題設假定已審認，不可反解為證明後設農舍即可更正。",
+    "explanation": "對於公告後建農舍並經套繪的案型，要點未將套繪列作絕對不得更正之障礙。已審認符合更正要件時可辦理，完成後另通知申請人依農舍辦法解除套繪。題設假定已審認，不可反解為證明後設農舍即可更正。",
+    "optionExplanations": [
+      "正確：依條文次序處理兩項分開程序",
+      "解除意向不替代更正編定的實質審查",
+      "要點要求完成後通知另辦，而非自動解除",
+      "已有合格要件之題設不受絕對禁止"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5458",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5458,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜公地放領後房屋",
+    "question": "某臺中農地由早期公地放領取得，已繳清並完成所有權移轉，之後才於非都市土地編定公告前建成合法非農舍房屋。其後土地被編為農牧用地。在其他條件另核下，何項正確？",
+    "options": [
+      "房屋在移轉前後建成都相同，繳清地價便自動更正",
+      "不因曾放領或編為農牧用地就一律排除，仍得依法申辦更正",
+      "日後編為農牧用地後，一律不能使用任何既往合法房屋證明",
+      "只要曾經放領，公告後合法興建的任何房屋都適用同一情況"
+    ],
+    "answer": 1,
+    "solution": "規定特別處理早期放領或耕者有田的農地：在繳清地價並完成移轉後、編定公告前已為非農舍的合法房屋，後來即使編成農牧用地仍可依法提出更正。不應省略取得、建成及公告的次序，也不是自動更正。",
+    "explanation": "規定特別處理早期放領或耕者有田的農地：在繳清地價並完成移轉後、編定公告前已為非農舍的合法房屋，後來即使編成農牧用地仍可依法提出更正。不應省略取得、建成及公告的次序，也不是自動更正。",
+    "optionExplanations": [
+      "不能忽略移轉完成才建成的時序",
+      "正確：題設正符合古早土地取得後至編定前的次序",
+      "要點對此類案型留有申辦途徑",
+      "公告後的新屋不符合本題時間邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5459",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5459,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜合法面積證據優先",
+    "question": "更正編定案的文件足以認定原合法建物並明載其合法面積九十平方公尺；另無新增建疑義或特別情況。只問認定基礎，何項最符第六點？",
+    "options": [
+      "由申請者在會勘現場聲明希望採計的面積",
+      "只依今房屋稅單上包括其他附屬空間的面積",
+      "凡文件載有面積就必須取文件與租約中較大值",
+      "依已足採認文件所載九十平方公尺辦理"
+    ],
+    "answer": 3,
+    "solution": "實勘須審認公告或實施建築管理之前是否已有合法建物、是否有編定錯誤。文件證據已足認定合法、又載有面積時，應按該面積辦理；本題排除新疑義，不應擅引其他計價或承租範圍作為較大數字。",
+    "explanation": "實勘須審認公告或實施建築管理之前是否已有合法建物、是否有編定錯誤。文件證據已足認定合法、又載有面積時，應按該面積辦理；本題排除新疑義，不應擅引其他計價或承租範圍作為較大數字。",
+    "optionExplanations": [
+      "希望採計的數字無法建立事實",
+      "稅務附屬面積非本題確認的合法範圍",
+      "要點沒有取較大值的選擇",
+      "正確：符合證據已足且明載面積的規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5460",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5460,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜疑似增建與聯合會勘",
+    "question": "臺中一處房屋申請更正編定，現況某翼顯為後增建，且其合法性有疑義。地政實勘後如何處理？",
+    "options": [
+      "地政現勘看到材質不同即可直接核定全部不合格",
+      "請建物承租人簽名認可，代替相關機關會勘",
+      "標示疑增建範圍，請相關機關會勘",
+      "只要主體已合法，即把疑增建全數納入"
+    ],
+    "answer": 2,
+    "solution": "發現部分顯係新增建、有合法性疑義時，應先具體標出疑似範圍，並函請建管、稅務等機關共同會勘確認，再依結果處理。既有主體的合法證據不直接擴及後增部分，也不因此必然讓全部案件失效。",
+    "explanation": "發現部分顯係新增建、有合法性疑義時，應先具體標出疑似範圍，並函請建管、稅務等機關共同會勘確認，再依結果處理。既有主體的合法證據不直接擴及後增部分，也不因此必然讓全部案件失效。",
+    "optionExplanations": [
+      "材質差異不是可直接全案否定的程序",
+      "承租人簽認不能替代跨機關確認",
+      "正確：依明文標示及共同會勘逐步確認",
+      "原有主體合法不代表新增部分合法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5461",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5461,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜修繕改建後證據評價",
+    "question": "臺中某既存合法房屋曾修繕，現況牆體材質和早期證件記載不同；調查已確認相應管制前確實存在合法建物。其餘條件無疑，何項正確？",
+    "options": [
+      "修繕後須把合法建物時間改採最近一次修繕日",
+      "材質不同不當然排除，仍得辦理更正",
+      "只要曾修繕便可省略確認早期是否有合法建物",
+      "外觀或材料規格不同即一律不能辦理更正"
+    ],
+    "answer": 1,
+    "solution": "該要點容許保留證據判斷的彈性：修繕或改建使構造材質和早期原貌不一致時，若查明確實在建管實施前或編定公告前已有合法建物，仍得辦理。不能只由現況材料變化切斷時間脈絡，也不能因修繕而免查原合法性。",
+    "explanation": "該要點容許保留證據判斷的彈性：修繕或改建使構造材質和早期原貌不一致時，若查明確實在建管實施前或編定公告前已有合法建物，仍得辦理。不能只由現況材料變化切斷時間脈絡，也不能因修繕而免查原合法性。",
+    "optionExplanations": [
+      "修繕日不重設過去合法性的判斷界點",
+      "正確：符合既有合法性已查明的特別規定",
+      "仍須查明管制前曾有合法建物",
+      "忽略條文保留可能更正的情形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5462",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5462,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜災損例外所需證據",
+    "question": "某臺中非都市土地上的早年合法屋因天然災害全毀，實勘不見現存建物。假設題設要依天然災害例外查證，何種資料及程序符合？",
+    "options": [
+      "只要地方災情早已公告就省略本筆房屋的範圍認定",
+      "提出政府毀損及合法建物位置面積證明，交會勘比對",
+      "僅以私下拍攝的災後照片直接核准",
+      "只附土地所有權狀與災損口述即可"
+    ],
+    "answer": 1,
+    "solution": "通常須有現存合法建物以判斷早期使用、位置及範圍；天然災害造成實地不存在時，還是需要政府毀損證明和包含原屋位置、面積範圍的合法房屋證明，並經相關機關會勘，參考災損影像等證據。",
+    "explanation": "通常須有現存合法建物以判斷早期使用、位置及範圍；天然災害造成實地不存在時，還是需要政府毀損證明和包含原屋位置、面積範圍的合法房屋證明，並經相關機關會勘，參考災損影像等證據。",
+    "optionExplanations": [
+      "區域災情無法代替個案位置及面積",
+      "正確：兼有例外前提、個案證明及會勘",
+      "災後影像不能單獨替代政府與合法屋證明",
+      "權狀不能證明建物毀損及合法範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5463",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5463,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜舊建地目例外",
+    "question": "臺中一筆土地能證明在編定公告前已奉准變更為建地目，現況沒有合法建築物。只判斷現存建物的前提，何項最貼合要點？",
+    "options": [
+      "可適用建地目例外，不因目前無建物就一定排除",
+      "只有現況重新興建才能使舊建地目生效",
+      "舊地目只對都市土地等比例換算，不發生本例效果",
+      "只有災損例外，舊建地目時一律須有現存合法建物"
+    ],
+    "answer": 0,
+    "solution": "實地須有合法建物是通常要求，但編定公告前已是建地目或已經奉准變更為建地目，屬另一個明列的例外事由。這不等於全案當然准許，只表示不能以未有現存合法建物一項理由將符合該情形的案件通通退回。",
+    "explanation": "實地須有合法建物是通常要求，但編定公告前已是建地目或已經奉准變更為建地目，屬另一個明列的例外事由。這不等於全案當然准許，只表示不能以未有現存合法建物一項理由將符合該情形的案件通通退回。",
+    "optionExplanations": [
+      "正確：建地目成立在公告前並可適用例外",
+      "現況重建不是使用該例外的先決條件",
+      "題設屬本要點的非都市土地辦理範圍",
+      "要點另列建地目，不限災損一種"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5464",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5464,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜更正範圍反推",
+    "question": "某臺中非都市土地個案已確定依甲種百分之六十計算，合法建物用於計算的水平面積為一百二十平方公尺，其他因素先不計。應留的法定空地是多少？",
+    "options": [
+      "四十八平方公尺",
+      "七十二平方公尺",
+      "八十平方公尺",
+      "二百平方公尺"
+    ],
+    "answer": 2,
+    "solution": "以合法建物水平面積除以百分之六十，求得包含合法建物及空地的基地範圍二百平方公尺，再扣除已有一百二十的建物面積，得到空地八十平方公尺。不能把百分之四十直接乘在建物面積上，也不可把全部推算基地當成空地。",
+    "explanation": "以合法建物水平面積除以百分之六十，求得包含合法建物及空地的基地範圍二百平方公尺，再扣除已有一百二十的建物面積，得到空地八十平方公尺。不能把百分之四十直接乘在建物面積上，也不可把全部推算基地當成空地。",
+    "optionExplanations": [
+      "四十八是誤以建物面積乘空地比例",
+      "七十二是對建物面積再乘建蔽率",
+      "正確：一百二十除以零點六再扣一百二十等於八十",
+      "二百是基地範圍而非空地"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5465",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5465,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜出入通道及空地配置",
+    "question": "一案預為分割時，法定空地需要保留到達合法建物的出入通道。依要點在更正範圍核對時應如何處理？",
+    "options": [
+      "通道計入法定空地，其餘空地宜集中並避免細碎畸零",
+      "通道另加在法定空地外，空地仍可任意分散",
+      "只要安排通道就可把既有合法建物局部留在範圍外",
+      "通道從面積計算完全刪除，再把所有空地拆為數個零星區塊"
+    ],
+    "answer": 0,
+    "solution": "要點容許因地形或實際需要配置通道，並明定通道面積計入法定空地；其餘空地以集中及避免畸零為原則，且更正範圍應涵蓋既有合法建物。因此不能把通道另算或因留通道而割裂合法建物。",
+    "explanation": "要點容許因地形或實際需要配置通道，並明定通道面積計入法定空地；其餘空地以集中及避免畸零為原則，且更正範圍應涵蓋既有合法建物。因此不能把通道另算或因留通道而割裂合法建物。",
+    "optionExplanations": [
+      "正確：正確處理通道及空地整體形狀",
+      "通道不得重算在法定空地外",
+      "更正範圍要涵蓋原合法建物",
+      "明文須計入且不宜細碎化"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5466",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5466,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜更正後餘地免再分割",
+    "question": "臺中一案依法算出更正範圍後，整筆土地剩餘正好五十平方公尺。僅就第八點所列剩餘面積例外，何項正確？",
+    "options": [
+      "應把法定空地排除在更正範圍後，按新餘地判斷",
+      "五十平方公尺剛好不算在內，一律應分割",
+      "達到得併同更正免再辦分割的面積條件",
+      "可併同更正的門檻是剩餘原筆面積的百分之五十"
+    ],
+    "answer": 2,
+    "solution": "條文以更正範圍之外的剩餘面積判別，五十平方公尺以內得併同更正免再分割。以內包括恰等於五十，且規則用的是絕對面積，不是土地比例。符合面積條件是容許採此例外，不等同排除其他審認要求。",
+    "explanation": "條文以更正範圍之外的剩餘面積判別，五十平方公尺以內得併同更正免再分割。以內包括恰等於五十，且規則用的是絕對面積，不是土地比例。符合面積條件是容許採此例外，不等同排除其他審認要求。",
+    "optionExplanations": [
+      "法定空地屬更正範圍，不能藉此改算",
+      "把以內誤讀成未滿",
+      "正確：恰為上限仍落在以內",
+      "將絕對面積誤換為比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5467",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5467,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜缺面積原住民保留地上限",
+    "question": "某原住民保留地符合當地更正編定要點所定證據條件，但證明無面積；實勘合法建物面積加應留法定空地試算三百四十平方公尺。就此方式的上限何項正確？",
+    "options": [
+      "上限為五十平方公尺的全筆餘地面積",
+      "不直接採三百四十，依三百三十平方公尺上限",
+      "上限三百三十只限制建物足印，法定空地一律另計",
+      "三百四十可全採，因實勘加總排除所有面積上限"
+    ],
+    "answer": 1,
+    "solution": "對原住民保留地而證件未載面積者，可依實地會勘建物面積加應留法定空地辦理，但所核更正範圍不得超過三百三十平方公尺。題設三百四十超出十，不能直接按初算全數辦理，也不是把法定空地排除在限額外。",
+    "explanation": "對原住民保留地而證件未載面積者，可依實地會勘建物面積加應留法定空地辦理，但所核更正範圍不得超過三百三十平方公尺。題設三百四十超出十，不能直接按初算全數辦理，也不是把法定空地排除在限額外。",
+    "optionExplanations": [
+      "五十平方公尺為另一餘地處理規則",
+      "正確：明確核對本特例的整體上限",
+      "上限是整體範圍不是只限建物",
+      "實測加空地的可用方法仍有上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5468",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5468,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜分割後的地號與原編定",
+    "question": "一塊非都市土地須分割才可就局部更正，且不適用餘地併同的例外。子地號涵蓋原合法建物及應留空地。如何登載較符合要點？",
+    "options": [
+      "只更正母地號，包含合法建物的子地號保留舊類",
+      "母地號與子地號均一併更正，原編定全面消失",
+      "只對分割出的子地號更正，母地號維持原編定",
+      "只在地籍圖上繪線，兩個地號均不需辦更正編定"
+    ],
+    "answer": 2,
+    "solution": "部分更正須依實際範圍處理。要點指定對分割出的子地號辦理更正，未獲更正的母地號維持原編定。題設排除微小餘地可併同的例外，不能因有建築證據就把更正效果擴張到不在此次核准範圍的土地。",
+    "explanation": "部分更正須依實際範圍處理。要點指定對分割出的子地號辦理更正，未獲更正的母地號維持原編定。題設排除微小餘地可併同的例外，不能因有建築證據就把更正效果擴張到不在此次核准範圍的土地。",
+    "optionExplanations": [
+      "顛倒符合範圍與保留範圍",
+      "會把未准更正餘地也改成新類",
+      "正確：處理對象與核准範圍一致",
+      "繪示分割不能替代編定異動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5469",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5469,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜預分割首次申請期限",
+    "question": "一筆臺中非都市土地只有部分可更正。申請人已接獲辦理分割函文，並非已接到補正通知。依要點應在多久內向地政事務所申請預為分割複丈？",
+    "options": [
+      "登記完畢後十日內",
+      "函文到達後十五日內",
+      "函文到達後十日內",
+      "最終核准後三十日內"
+    ],
+    "answer": 2,
+    "solution": "本題所問是首次通知預為分割後的申請期限，明文是接獲分割函文後十日內。未按期限辦時才依另點進入補正及後續程序，因此不能把一般補正的十五日提前當作第一次預為分割通知的期限。",
+    "explanation": "本題所問是首次通知預為分割後的申請期限，明文是接獲分割函文後十日內。未按期限辦時才依另點進入補正及後續程序，因此不能把一般補正的十五日提前當作第一次預為分割通知的期限。",
+    "optionExplanations": [
+      "登記完成已超過預分割所處節點",
+      "十五日是後續補正程序的時限",
+      "正確：準確辨明本階段的十日時限",
+      "此步驟不是等待更正最終核定後才開始"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5470",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5470,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜國有林地解除計畫的編定證據",
+    "question": "一案確實屬林業主管機關國有林地暫准放租的指定解除林地計畫。題設已確認適用計畫，關於更正編定所據材料何項正確？",
+    "options": [
+      "須先按正常途徑證明公告前房屋合法，不容許特殊證據",
+      "不論有無正式計畫，國有林地全部自動改建築用地",
+      "依林業管理機關圖冊辦理，得不受一般限制",
+      "只提供自製位置圖就不須官方圖冊"
+    ],
+    "answer": 2,
+    "solution": "本點是對特定中央林地解除計畫的證據途徑，按林業管理機關提供的圖冊辦理，可不受常態公告前合法建物的限制。它仍須確認土地屬計畫、由申請人先查有無農舍使用或建造執照，不是所有國有林地自動轉更。",
+    "explanation": "本點是對特定中央林地解除計畫的證據途徑，按林業管理機關提供的圖冊辦理，可不受常態公告前合法建物的限制。它仍須確認土地屬計畫、由申請人先查有無農舍使用或建造執照，不是所有國有林地自動轉更。",
+    "optionExplanations": [
+      "忽略要點允許的時間條件例外",
+      "條文僅適用特定解除計畫",
+      "正確：符合特定計畫的官方圖冊及狹窄例外",
+      "自製圖不能取代正式圖冊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第9點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5471",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5471,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜既定事業用途持續性",
+    "question": "申請人能證明某地在編定前早供特定目的事業使用，但實勘發現已改作無關用途。依要點第十點，能否只憑歷史證明更正為特定目的事業用地？",
+    "options": [
+      "不能，尚須確認現況仍作編定前該特定目的事業用途",
+      "可以，歷史文件一有即無須看現況",
+      "不能，只因要點一概不允許更正為特定目的事業用地",
+      "可以，只要現在任何營業用途持續存在"
+    ],
+    "answer": 0,
+    "solution": "要點容許提出編定前事業使用的證據或主管機關合法證明，但又要求經實勘確認現況仍作編定前既定的特定目的事業用途。原用途既不持續，歷史文件本身不充分；規定也並非完全禁止此種更正。",
+    "explanation": "要點容許提出編定前事業使用的證據或主管機關合法證明，但又要求經實勘確認現況仍作編定前既定的特定目的事業用途。原用途既不持續，歷史文件本身不充分；規定也並非完全禁止此種更正。",
+    "optionExplanations": [
+      "正確：兼顧歷史證明與現況持續性",
+      "歷史文件不免除現況調查",
+      "條件具足時規定仍容許此類更正",
+      "別種營業不等於既定事業用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5472",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5472,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜會勘後報核文書",
+    "question": "臺中地政事務所初審更正編定合規，也完成會勘與複丈。按要點應如何進入核定？",
+    "options": [
+      "備表、紀錄及複丈圖報府，公文載理由與意見",
+      "只由申請人自行把複丈圖送市議會核定",
+      "以口頭告知主管局結果，等竣工再補文件",
+      "由初審人員只附土地謄本直接更正，不報市府"
+    ],
+    "answer": 0,
+    "solution": "地政事務所是證件審查、會勘與提出具體意見的承辦機關；合規案件須備妥情形表、會勘紀錄、複丈成果圖及相關文件報市府核定。書面案情、依據與意見使核定可追溯，不因初審已認定符合就免去。",
+    "explanation": "地政事務所是證件審查、會勘與提出具體意見的承辦機關；合規案件須備妥情形表、會勘紀錄、複丈成果圖及相關文件報市府核定。書面案情、依據與意見使核定可追溯，不因初審已認定符合就免去。",
+    "optionExplanations": [
+      "正確：備查核材料、提出意見並報核",
+      "市議會不是要點指定的核定者",
+      "口頭告知不足以交代所需材料",
+      "初審承辦人不是條文所指最終核定層級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5473",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5473,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜核准後分割登記連辦",
+    "question": "某臺中非都市土地部分更正編定案已由市府核准。地政事務所通知申請人時，後續應如何接續？",
+    "options": [
+      "不需分割登記，先把整筆土地類別變更",
+      "通知分割登記，連件辦理編定異動",
+      "先報補辦使用執照再決定是否通知地政",
+      "只辦分割登記，編定異動無須辦理"
+    ],
+    "answer": 1,
+    "solution": "當市府核准部分土地更正，仍須完成把核准範圍反映到地籍的後續程序。地政事務所應通知申請人申請分割登記，並連件辦理編定異動；這不同於審查前預為分割複丈，也不會因核准而自動改整筆。",
+    "explanation": "當市府核准部分土地更正，仍須完成把核准範圍反映到地籍的後續程序。地政事務所應通知申請人申請分割登記，並連件辦理編定異動；這不同於審查前預為分割複丈，也不會因核准而自動改整筆。",
+    "optionExplanations": [
+      "未獲准整筆，不能逕行全改",
+      "正確：將兩項登載作業連件處理",
+      "要點未將補辦使用執照列為此階段前置",
+      "只分割不能呈現核准的編定差異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5474",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5474,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜補正不完整的駁回程序",
+    "question": "臺中更正編定案已通知補正，期限結束時申請人提交的材料仍未完成指定補正事項。依要點後續程序為何？",
+    "options": [
+      "報請市府核定後駁回",
+      "自動視為申請人已書面撤回",
+      "讓承辦人不經報核自行口頭駁回",
+      "因已交部分材料，應直接全部准許"
+    ],
+    "answer": 0,
+    "solution": "提交某些資料不等同完成通知指明的補正事項。要點列逾期未補正或未照補正事項完成等情形，須報請市府核定後駁回；程序上也不是申請人書面撤回的情形，不能由承辦人以口頭通知跳過核定。",
+    "explanation": "提交某些資料不等同完成通知指明的補正事項。要點列逾期未補正或未照補正事項完成等情形，須報請市府核定後駁回；程序上也不是申請人書面撤回的情形，不能由承辦人以口頭通知跳過核定。",
+    "optionExplanations": [
+      "正確：未完整補正的效果及核定層級均正確",
+      "撤回要以申請人書面意思表示為準",
+      "須先報市府核定，不可自行口頭駁回",
+      "部分送件不能推定補正完成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5475",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5475,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜書面撤回之返還及副知",
+    "question": "非都市土地更正編定登記尚未完成，申請人以書面撤回。只問地政事務所對申請文件和市府聯繫應如何處理？",
+    "options": [
+      "繼續辦完登記，再寄副本向市府備查",
+      "發還申請書與附件，並副知市府",
+      "申請書及附件全部銷毀，無須通知市府",
+      "只退申請書，不退附件，改通知所轄稅務單位"
+    ],
+    "answer": 1,
+    "solution": "依要點，更正編定登記完成前可以書面撤回。此時地政事務所應將申請書及附件發還申請人並副知市府，確保受理及核定側都知悉程序終結；這是文件的退還流程，不是重做調查或仍辦妥登記。",
+    "explanation": "依要點，更正編定登記完成前可以書面撤回。此時地政事務所應將申請書及附件發還申請人並副知市府，確保受理及核定側都知悉程序終結；這是文件的退還流程，不是重做調查或仍辦妥登記。",
+    "optionExplanations": [
+      "書面撤回後不應繼續完成原登記",
+      "正確：同時滿足書件返還與副知規定",
+      "沒有銷毀且略過市府的處理",
+      "返還範圍包含附件且副知對象是市府"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5476",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5476,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜跨鄰地建物的測量及通知",
+    "question": "依法會勘後進行現況測量，發現一棟資料足以認定的合法建物部分坐落鄰地。何者符合作業程序？",
+    "options": [
+      "其全體建物面積都算在最早申請的一筆，不通知鄰地主",
+      "地政所直接替鄰地主辦更正，無須曾通知申請",
+      "跨界部分不許記錄，直接從合法建物面積刪除",
+      "分筆量測可證明範圍，留合理空地並通知鄰地主"
+    ],
+    "answer": 3,
+    "solution": "第十三點要求按證明文件可認定範圍或面積一起測量建物分別坐落各筆土地的面積，並顧及土地利用完整性安排法定空地位置。另應通知鄰地主得在通知到達後十日內辦理，不能當成鄰地已自動更正。",
+    "explanation": "第十三點要求按證明文件可認定範圍或面積一起測量建物分別坐落各筆土地的面積，並顧及土地利用完整性安排法定空地位置。另應通知鄰地主得在通知到達後十日內辦理，不能當成鄰地已自動更正。",
+    "optionExplanations": [
+      "錯誤混合物理坐落面積且漏通知",
+      "替地主直接更正不符合先通知的設計",
+      "跨界面積應依證據而非一律刪除",
+      "正確：測量留設與給鄰地主申辦機會均合規"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5477",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5477,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "非都市土地更正編定｜鄰地主未於期間申請",
+    "question": "跨鄰地案件中，鄰地所有人收到通知後未在期間內申請。於主件核准更正時，地政事務所如何保存與鄰地有關的面積資訊？",
+    "options": [
+      "不再通知，消除鄰地量測紀錄",
+      "默示視鄰地已申請，直接改掉它的編定",
+      "只在主件的申請書備註未回覆，毋須保留面積數字",
+      "告知鄰地主兩種面積，並在編定清冊備註欄加註"
+    ],
+    "answer": 3,
+    "solution": "鄰地主未按期申請不等於其土地已完成更正，也不表示可抹去量測成果。規則要求核准主件時，告知鄰地主建物坐落面積及可更正為建築用地的面積，並在編定清冊備註欄留存兩種面積。",
+    "explanation": "鄰地主未按期申請不等於其土地已完成更正，也不表示可抹去量測成果。規則要求核准主件時，告知鄰地主建物坐落面積及可更正為建築用地的面積，並在編定清冊備註欄留存兩種面積。",
+    "optionExplanations": [
+      "要點要求保留並告知面積",
+      "未申請不生當然異動效果",
+      "應備註具體兩種面積，而非只記未回覆",
+      "正確：正確照顧告知和清冊紀錄兩方面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府地政局辦理非都市土地更正編定作業要點；115年1月23日中市地編字第11500011221號函修正；第十四點載奉局長核定後實施，官方沿革未另載該次核定實施日，不作實施日考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府地政局辦理非都市土地更正編定作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003675"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4667",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4667,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "斜向層積木板的標籤寫正四十五度，但未寫量測基準。要在試驗圖辨認該層木紋，還須知道什麼？",
+    "options": [
+      "同批板的塗裝顏色",
+      "板邊的包裝條碼",
+      "試驗室地面標高",
+      "板面參考軸及旋向"
+    ],
+    "answer": 3,
+    "solution": "層片方位角必須從指定平面軸沿某一旋向量起。若缺少這兩項，正四十五度可能對應不同實體方向；因此不同板的配置不能單憑角度數字比較，應以可追溯的圖例重新核對。",
+    "explanation": "層片方位角必須從指定平面軸沿某一旋向量起。若缺少這兩項，正四十五度可能對應不同實體方向；因此不同板的配置不能單憑角度數字比較，應以可追溯的圖例重新核對。",
+    "optionExplanations": [
+      "色彩不能確定角度",
+      "不提供方位",
+      "高程不是平面方向",
+      "正確：確定角度的幾何定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4668",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4668,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "一份斜向層積木板報告以板長向為角度零點，另一份改以短向為零點。兩份都寫同向逆時針量三十度。可否因此判為同一層紋方向？",
+    "options": [
+      "可以，只要板厚相同",
+      "不可，先換成同一角度座標",
+      "不能，所以兩份都必量錯",
+      "可以，數字相等即表示木紋平行"
+    ],
+    "answer": 1,
+    "solution": "同樣的角度讀數可能是從不同的方向開始量。長邊和短邊並不是同一參考，應將兩個方向轉到共同坐標再核對；資料不等同，也不代表原來各自的局部定義有錯。",
+    "explanation": "同樣的角度讀數可能是從不同的方向開始量。長邊和短邊並不是同一參考，應將兩個方向轉到共同坐標再核對；資料不等同，也不代表原來各自的局部定義有錯。",
+    "optionExplanations": [
+      "板厚不能對齊坐標",
+      "正確：基準不同時須轉換",
+      "不同定義可各自正確",
+      "忽略起始方位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4669",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4669,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "設層片沿板長正方向逆時針轉六十度，板長與短軸正向也相差逆時針九十度。若改從短軸正向按同一旋向記帶號角，其讀值為何？",
+    "options": [
+      "正一百五十度",
+      "正三十度",
+      "負三十度",
+      "負六十度"
+    ],
+    "answer": 2,
+    "solution": "由長軸正向量到機械層片的原角為六十度，而短軸位在九十度。改用短軸時，相對其方位要用六十扣九十，所以所得負三十度表示木紋在短軸的順時針一側。",
+    "explanation": "由長軸正向量到機械層片的原角為六十度，而短軸位在九十度。改用短軸時，相對其方位要用六十扣九十，所以所得負三十度表示木紋在短軸的順時針一側。",
+    "optionExplanations": [
+      "錯將兩方位角直接相加",
+      "忘了帶號方向",
+      "正確：六十減九十等於負三十",
+      "沿用了錯誤的角度差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4670",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4670,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "同樣兩塊斜向木板都含有正負四十五度層片。比較扭曲反應時，甲的斜層靠近面層，乙的斜層靠近中央。為何僅記角度列表還不夠？",
+    "options": [
+      "中央和面層位置一定能互換",
+      "須保存每個角度對應的厚度位置",
+      "兩板外觀相同便不需查分層",
+      "同角度列表已能決定全部板力學"
+    ],
+    "answer": 1,
+    "solution": "層片位置不同，變形時參與彎曲或扭曲的方式也可能不同。角度列表只給木紋的方位，不保留每一層所處深度。需用剖面或層序紀錄，才可解讀兩塊板是否具有相近的變形模式。",
+    "explanation": "層片位置不同，變形時參與彎曲或扭曲的方式也可能不同。角度列表只給木紋的方位，不保留每一層所處深度。需用剖面或層序紀錄，才可解讀兩塊板是否具有相近的變形模式。",
+    "optionExplanations": [
+      "兩處相對中面距離有別",
+      "正確：層序是另一項設計與量測資訊",
+      "外觀不提供內部層序",
+      "同角度集合並未控制位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4671",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4671,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "材料清冊將斜向層積板稱 DLT，另一篇試驗也稱 DLT，但指木銷組合板。若要合併資料，何者可靠？",
+    "options": [
+      "刪去原文材料名稱只保留縮寫",
+      "按板材重量排列後再當同類",
+      "核對縮寫所指板材構造",
+      "只按相同縮寫直接合併"
+    ],
+    "answer": 2,
+    "solution": "同樣的英文字母可表示不同類型的板件；以斜向木紋鋪層和以木銷組合並不是同一定義。應先核對全名、連結機制及層片方位，才知道相同欄位在兩篇是否有相同物理意義。",
+    "explanation": "同樣的英文字母可表示不同類型的板件；以斜向木紋鋪層和以木銷組合並不是同一定義。應先核對全名、連結機制及層片方位，才知道相同欄位在兩篇是否有相同物理意義。",
+    "optionExplanations": [
+      "失去判讀全名所需線索",
+      "重量不能證明構造相同",
+      "正確：須由構造而非縮寫定義組別",
+      "會混入兩種系統"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4672",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4672,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "正負斜向層片各一，兩片厚度相同，但一片使用較剛木材。可否只由角度對稱宣稱其一切帶號耦合貢獻必相消？",
+    "options": [
+      "可以，相同厚度即可排除材料差",
+      "不可，尚受材性與層位影響",
+      "可以，角度相反必使各項力都相抵",
+      "不可，因此兩方向的貢獻必同號"
+    ],
+    "answer": 1,
+    "solution": "相反角度在特定模型下可讓某個耦合項換號，但是否抵消還取決於正負兩項的幅度。若兩層材性或位置不同，幅度並不一定相等，不能只憑角度表假定所有效果都消失。",
+    "explanation": "相反角度在特定模型下可讓某個耦合項換號，但是否抵消還取決於正負兩項的幅度。若兩層材性或位置不同，幅度並不一定相等，不能只憑角度表假定所有效果都消失。",
+    "optionExplanations": [
+      "材料差仍可能改變幅度",
+      "正確：抵消還需要等大小的對應項",
+      "只有對應反號的部分才可能抵消",
+      "不等幅不表示一定同號"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4673",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4673,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "研究用兩個木紋方向完全相同的斜層試片，卻把其中一片整體翻轉。報告欲核對相對於固定的試驗室坐標木紋方位，需保留什麼？",
+    "options": [
+      "只需知道使用同一種木材",
+      "記住試片完成重量不變",
+      "實際翻轉軸與原方位",
+      "將角度一律改寫成正值"
+    ],
+    "answer": 2,
+    "solution": "翻面是一個依轉軸及坐標定義的幾何變換。原試片的木紋仍附在材料上，但它在固定外部坐標中的投影方位可能改變。若要精確比較，須標記翻轉軸與板的正面、長短向。",
+    "explanation": "翻面是一個依轉軸及坐標定義的幾何變換。原試片的木紋仍附在材料上，但它在固定外部坐標中的投影方位可能改變。若要精確比較，須標記翻轉軸與板的正面、長短向。",
+    "optionExplanations": [
+      "材種並未給外部方位",
+      "重量不隨翻轉改變，但不是方位資料",
+      "正確：有足夠的方向變換條件",
+      "無符號會遺失朝向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4674",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4674,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜材料軸與層序",
+    "question": "兩張斜層試體圖一張呈現板平面木紋，另一張只畫厚度與每層材料名稱。若要核對是否為成對的正負斜向，哪張資料最直接？",
+    "options": [
+      "只含各層厚度的剖面",
+      "具板軸及各層木紋方向的圖",
+      "列出木材批號的出廠貼紙",
+      "只有板重的試驗表"
+    ],
+    "answer": 1,
+    "solution": "正負斜向是木紋相對板平面參考軸的幾何關係，直接可從附有各層箭頭與坐標定義的圖核對。厚度圖能提供層位，卻沒有完整方位；重量或批號更不能用來確認角度方向。",
+    "explanation": "正負斜向是木紋相對板平面參考軸的幾何關係，直接可從附有各層箭頭與坐標定義的圖核對。厚度圖能提供層位，卻沒有完整方位；重量或批號更不能用來確認角度方向。",
+    "optionExplanations": [
+      "只交代厚度不夠",
+      "正確：平面方位直接表達所需資訊",
+      "批號不是木紋方向圖",
+      "板重不包含方位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4675",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4675,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "斜向層積木板在四角支承下做扭曲試驗，只量中央升降而沒有角點讀值。能否據此得到各角的相對翹曲？",
+    "options": [
+      "不能，因此四角一定保持原位",
+      "能，板重不變即可重建各角",
+      "不能，平均升降可與翹曲同時出現",
+      "能，中央位移必等於各角間距變化"
+    ],
+    "answer": 2,
+    "solution": "單一中央位移可同時包含整體移動及局部板形變化，不能知道各角彼此如何移動。應以同一時刻的多點讀數描述板形，並交代支承處和實驗室參考的相對運動，才不會混淆。",
+    "explanation": "單一中央位移可同時包含整體移動及局部板形變化，不能知道各角彼此如何移動。應以同一時刻的多點讀數描述板形，並交代支承處和實驗室參考的相對運動，才不會混淆。",
+    "optionExplanations": [
+      "資料不足無法推論零變形",
+      "重量不給幾何變位",
+      "正確：單點不足以描述角部的相對形狀",
+      "兩者不是同一物理量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4676",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4676,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "兩片斜向木板的扭曲試驗，一片用角點力偶施力，另一片施加邊緣連續力矩。兩者標示的扭矩大小一樣。如何比較較妥？",
+    "options": [
+      "先核載重分布與量測位置",
+      "將兩試驗的彈性模數一律改成相同即可",
+      "兩種裝置的每點位移必相同",
+      "只要扭矩合值相同即可忽略支承"
+    ],
+    "answer": 0,
+    "solution": "合扭矩是外力系統的一個整體量，並不描述力的實際作用區域或支承限制。兩種載入形式可能產生不同板面分布和邊部反應，應保留各自的邊界及匹配的觀測點後再比較。",
+    "explanation": "合扭矩是外力系統的一個整體量，並不描述力的實際作用區域或支承限制。兩種載入形式可能產生不同板面分布和邊部反應，應保留各自的邊界及匹配的觀測點後再比較。",
+    "optionExplanations": [
+      "正確：整體量相同不等於分布相同",
+      "更改材料參數不能使載入一致",
+      "沒有全場量測證明同量",
+      "支承仍參與變形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4677",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4677,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "一個假想配對中，板甲在相同扭矩下轉角三毫弧度，板乙為兩毫弧度。若單一載入區間內按正比估計，問乙的等效扭轉剛度為甲幾倍？",
+    "options": [
+      "相同",
+      "兩倍",
+      "三分之二倍",
+      "一點五倍"
+    ],
+    "answer": 3,
+    "solution": "本題只在指定的近似比例區間內，以扭矩除相應轉角定義等效剛度。兩者扭矩相同，因此剛度比是轉角比的倒數；乙轉角較小，故用甲的三除以乙的二，而非相反。",
+    "explanation": "本題只在指定的近似比例區間內，以扭矩除相應轉角定義等效剛度。兩者扭矩相同，因此剛度比是轉角比的倒數；乙轉角較小，故用甲的三除以乙的二，而非相反。",
+    "optionExplanations": [
+      "同扭矩但位移反應不同",
+      "兩個轉角並不相差一倍",
+      "直接使用錯序轉角比",
+      "正確：相同力矩下剛度與轉角成反比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4678",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4678,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "斜向木板報告說「一支板厚方向的位移計」量得扭轉角。這項說法至少還需要什麼資訊？",
+    "options": [
+      "增加板材重量即可換算轉角",
+      "只要位移計顯示毫米便足以得角度",
+      "須有參考點或幾何換算",
+      "把位移欄補上弧度單位即可"
+    ],
+    "answer": 2,
+    "solution": "位移是長度，角度要由相對運動與相應幾何長度定義。單一位移計沒有自行指定另一點及作用距離；若要以它推角度，需說明額外的參考邊與換算，並核對可能的共同移動。",
+    "explanation": "位移是長度，角度要由相對運動與相應幾何長度定義。單一位移計沒有自行指定另一點及作用距離；若要以它推角度，需說明額外的參考邊與換算，並核對可能的共同移動。",
+    "optionExplanations": [
+      "質量不能轉成轉角",
+      "毫米和角度不可直接等同",
+      "正確：需要長度比或直接角度觀測",
+      "更換單位字樣不是換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4679",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4679,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "同一角部試驗比對斜層板甲乙。甲的角部轉動接近試驗值，但對邊位移偏差大；乙的兩項皆接近。若要驗證全板反應，如何解讀？",
+    "options": [
+      "將偏差較大的輸出刪去即完成驗證",
+      "角部吻合即證明甲的全板反應已正確",
+      "同一木種即可假定兩項偏差都為零",
+      "分別核對角部與板身輸出"
+    ],
+    "answer": 3,
+    "solution": "不同測點及反應分量可以用來檢驗模型的不同部分。角部轉動吻合不會自動使對邊位移準確；保留兩個輸出及對應位置，才能了解模型對全板變形模式的支持範圍。",
+    "explanation": "不同測點及反應分量可以用來檢驗模型的不同部分。角部轉動吻合不會自動使對邊位移準確；保留兩個輸出及對應位置，才能了解模型對全板變形模式的支持範圍。",
+    "optionExplanations": [
+      "刪除不會改善預測",
+      "單點吻合不足",
+      "材種相同不保證量測相符",
+      "正確：多個獨立觀測讓驗證更具代表性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4680",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4680,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "一批對照中使用同樣平面尺寸的板，卻讓斜層板和正交板的支承點位置不同。如果只想確認鋪層方向的影響，何種做法合理？",
+    "options": [
+      "同尺規試片足以證明量測條件相同",
+      "比對支承位置並另記其差異",
+      "直接把兩板的差值全歸給鋪層",
+      "只改報告圖線顏色就能排除差別"
+    ],
+    "answer": 1,
+    "solution": "支承位置會改變板的有效跨度及轉動條件，也可能改變扭曲量。若兩組同時改鋪層與支點，就不能把觀測差分成只有材料方向的效應，需要保持對應的邊界或另作對照。",
+    "explanation": "支承位置會改變板的有效跨度及轉動條件，也可能改變扭曲量。若兩組同時改鋪層與支點，就不能把觀測差分成只有材料方向的效應，需要保持對應的邊界或另作對照。",
+    "optionExplanations": [
+      "名義尺寸不能保證同支承",
+      "正確：避免把支承差當作層向差",
+      "同時改變兩項條件，無法唯一歸因",
+      "顏色沒有力學作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4681",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4681,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "假想斜層板與正交板的軟體試算，在兩個同位置的測點各給一筆位移。斜層板為一和五毫米，正交板為二和四毫米，方向都正。若取兩點之差代表非均勻程度，哪句成立？",
+    "options": [
+      "正交板的差值四，且平均大於斜層板",
+      "斜層差三、正交差四，兩板平均不同",
+      "兩板平均同為三，所以各點都一致",
+      "斜層差四、正交差二，兩板平均相同"
+    ],
+    "answer": 3,
+    "solution": "每組平均都由兩讀值相加再除以二，所以同為三毫米。兩點差則分別為五減一、四減二，故平均相同不代表變形分布相同，報告應保留各自的測點資訊。",
+    "explanation": "每組平均都由兩讀值相加再除以二，所以同為三毫米。兩點差則分別為五減一、四減二，故平均相同不代表變形分布相同，報告應保留各自的測點資訊。",
+    "optionExplanations": [
+      "正交差二且平均一致",
+      "沒有匹配兩組讀值",
+      "同平均允許原始點不同",
+      "正確：平均三而兩點差各四與二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4682",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4682,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜扭曲試驗與量測邊界",
+    "question": "報告在斜向板載入時量得板邊支座轉角，但未量到板面任何其他位置。若要聲稱板材本身扭曲已完整得到，還差什麼？",
+    "options": [
+      "相對邊界的板面幾何量測或足夠的驗證",
+      "缺少板材的運送時間",
+      "再用不同格式保存同一筆角度即可",
+      "支座有轉角就一定是全板都以同量扭曲"
+    ],
+    "answer": 0,
+    "solution": "支座角度可能反映夾具或邊界運動，也可能是板的一部分反應。若要量化板材自身扭曲，須另看不同板面位置相對支承的變形，不能把單一支承轉動直接當成完整板形。",
+    "explanation": "支座角度可能反映夾具或邊界運動，也可能是板的一部分反應。若要量化板材自身扭曲，須另看不同板面位置相對支承的變形，不能把單一支承轉動直接當成完整板形。",
+    "optionExplanations": [
+      "正確：將板自身變形與支承變形分開",
+      "運送時間不是局部變形讀值",
+      "重存數字不增加空間資訊",
+      "一個角度不能指定全板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4683",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4683,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "原始研究比較數種斜向鋪層與正交鋪層的有效扭轉剛度。若發現受測斜層板某項數據較高，能否直接說它在任意軸向彎曲、剪切和長期反應都較優？",
+    "options": [
+      "可以，只要將所有性能稱為剛度",
+      "可以，不同力學輸出都隨同一數字排序",
+      "不能，因此原扭轉試驗沒有任何用途",
+      "不能，扭轉比較不會自動驗證其他載況"
+    ],
+    "answer": 3,
+    "solution": "扭轉試驗對應指定的變形模式、支承及材料配置。彎曲、剪切或長期荷載使用的物理量或歷程並不相同；原試驗仍可支援受測範圍內的比較，但不能直接推廣到所有反應。",
+    "explanation": "扭轉試驗對應指定的變形模式、支承及材料配置。彎曲、剪切或長期荷載使用的物理量或歷程並不相同；原試驗仍可支援受測範圍內的比較，但不能直接推廣到所有反應。",
+    "optionExplanations": [
+      "名稱相近不使物理量等效",
+      "不同機制的排序可以不同",
+      "範圍有限不代表沒有價值",
+      "正確：按研究實際量測限制結論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4684",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4684,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "若一個斜層板模型用層片方向性輸入，卻把每一層的順紋和橫紋模數都設為同一值。報告又想探討旋轉層角對各向異性有何影響，怎樣評價？",
+    "options": [
+      "只要改層角名稱即能補回所有方向性",
+      "等模數保證模型會把木紋影響放大",
+      "可能消去欲研究的方向差",
+      "相同模數會讓試板厚度跟著改變"
+    ],
+    "answer": 2,
+    "solution": "將本來有方向差的模數固定相等，會移除這部分本構差異。若研究正是要追蹤層角相對材料方向的效果，應確認輸入是否保留所需方向性，並解釋哪些機制在簡化後不再呈現。",
+    "explanation": "將本來有方向差的模數固定相等，會移除這部分本構差異。若研究正是要追蹤層角相對材料方向的效果，應確認輸入是否保留所需方向性，並解釋哪些機制在簡化後不再呈現。",
+    "optionExplanations": [
+      "文字不會新增材料參數",
+      "取消模數差不保證放大",
+      "正確：模型假設需配合研究目標",
+      "厚度由幾何資料另定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4685",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4685,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "教學層板模型中，正向斜層對一個指定的帶號反應項貢獻正六，負向斜層貢獻負四，另有一個模擬設定能將這兩項都反號。原本淨貢獻與反號後淨貢獻各為何？",
+    "options": [
+      "正二與負二",
+      "零與零",
+      "正十與負十",
+      "正六與負四"
+    ],
+    "answer": 0,
+    "solution": "先依題設定義加總原帶號貢獻，六減四為正二。兩個貢獻若各自反號，總值成負六加四，也就是負二。此例刻意給定線性疊加，只說明指定項的加總，不代表整板所有耦合符合此例。",
+    "explanation": "先依題設定義加總原帶號貢獻，六減四為正二。兩個貢獻若各自反號，總值成負六加四，也就是負二。此例刻意給定線性疊加，只說明指定項的加總，不代表整板所有耦合符合此例。",
+    "optionExplanations": [
+      "正確：帶號相加並保留反號",
+      "反號項大小不等不能全消",
+      "把兩項大小誤取同號",
+      "是個別項，並非兩狀態淨值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4686",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4686,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "一份斜層板計算資料將「試驗所得有效扭轉剛度」和「輸入單層木材的剪力模數」列在一起。可直接用第一個值取代第二個值嗎？",
+    "options": [
+      "不可，構件等效量和單層材性不是同一量",
+      "可，只要板的長短向尺寸完整",
+      "不可，因此該扭轉試驗不能用於任何模型核對",
+      "可，凡與扭轉有關都必同單位同定義"
+    ],
+    "answer": 0,
+    "solution": "構件的有效反應可含厚度、鋪層、邊界及各層應力分布。單層剪力模數則是材料本構量，須有相應方向和變形定義；構件試驗可以用於驗證組合模型，不能直接代換單層輸入。",
+    "explanation": "構件的有效反應可含厚度、鋪層、邊界及各層應力分布。單層剪力模數則是材料本構量，須有相應方向和變形定義；構件試驗可以用於驗證組合模型，不能直接代換單層輸入。",
+    "optionExplanations": [
+      "正確：個別材料與組合輸出有不同尺度",
+      "有尺寸仍需材料辨識",
+      "可以驗證構件模型而非直接代參數",
+      "概念相關不代表可互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4687",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4687,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "試驗比較兩種斜向鋪層，甲只公布一次加載、乙公布多次。若要主張觀察到的差可在材料組中重現，何者重要？",
+    "options": [
+      "有對應配置的重複試件與離散紀錄",
+      "一次試驗讀值較大就足夠",
+      "把乙多個測值視為甲已有的觀測",
+      "兩組達到相同力級即可忽略重複資料"
+    ],
+    "answer": 0,
+    "solution": "單一觀測可以提供特定試件的曲線，但無法說明同配置下的自然材料變異。若要談再現性，應在兩個比較組都有對應條件的重複，並說明離散程度，不能把某一組的多測轉算給另一組。",
+    "explanation": "單一觀測可以提供特定試件的曲線，但無法說明同配置下的自然材料變異。若要談再現性，應在兩個比較組都有對應條件的重複，並說明離散程度，不能把某一組的多測轉算給另一組。",
+    "optionExplanations": [
+      "正確：重複量測支援穩健比較",
+      "單筆不給組內散布",
+      "乙的資料不是甲的額外試件",
+      "同力級不足以證明結果重現"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4688",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4688,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "一套斜向板模型先用板中央撓度校正疊層性質，研究另有未參與調參的兩條對角變形線。若要查模型是否重現扭曲形狀，怎麼使用對角資料？",
+    "options": [
+      "在兩條對角線上再調參後稱它們仍是獨立資料",
+      "鎖住校正值，再比較兩對角",
+      "把兩條對角線合併成一個重量指標",
+      "只以中央撓度的名稱代替兩條對角線的觀測"
+    ],
+    "answer": 1,
+    "solution": "模型能符合用於校正的一點，並不表示已能預測其他板面位置。保留未用於校正的兩條對角量測，固定參數後比較同位置的變形，有助分辨模型是否能重現更多空間特徵。",
+    "explanation": "模型能符合用於校正的一點，並不表示已能預測其他板面位置。保留未用於校正的兩條對角量測，固定參數後比較同位置的變形，有助分辨模型是否能重現更多空間特徵。",
+    "optionExplanations": [
+      "再次使用已非獨立驗證",
+      "正確：比較真正未使用的證據",
+      "重量不代表對角變形",
+      "中央量不能代替其他位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4689",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4689,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "教學模型將斜層板的可能扭曲反應拆成兩部分。模型甲用同向貢獻正三及正二得到五，模型乙用正七及負二也得五。哪個說法正確？",
+    "options": [
+      "總值相同足以證明兩個分項完全一樣",
+      "只要兩模型總值一樣就應刪去原分項",
+      "模型乙必無負向分量，因合計為正",
+      "總值吻合仍須另辨各內部貢獻"
+    ],
+    "answer": 3,
+    "solution": "兩個模型都得到五，只顯示被選擇的整體輸出相同。內部分項仍有正負及幅度差；若研究需要驗證原因或層間貢獻，就必須增加對應位移或應變量，而不是只比較合值。",
+    "explanation": "兩個模型都得到五，只顯示被選擇的整體輸出相同。內部分項仍有正負及幅度差；若研究需要驗證原因或層間貢獻，就必須增加對應位移或應變量，而不是只比較合值。",
+    "optionExplanations": [
+      "實際已給不同分項",
+      "分項能說明模型的具體假設",
+      "合值為正而仍可含負項",
+      "正確：同一輸出可以由多組分項形成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4690",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4690,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "斜向層積木板扭曲｜模型假設及證據範圍",
+    "question": "斜層板足尺研究在一種支承配置下估算有效扭轉剛度。想把結果套到新板不同支座和尺寸，最可靠的提醒是什麼？",
+    "options": [
+      "核對層序、支承與量測定義",
+      "原研究因此不能比較受測試件",
+      "試驗足尺便涵蓋任一尺寸",
+      "同為木板就不須查各層及邊界"
+    ],
+    "answer": 0,
+    "solution": "足尺資料能支援所測試體的實際反應，但換尺寸或邊界後，構件的等效扭曲響應亦可能改變。應把材料輸入、層序參數及支承差異分開核對，而不把原試驗結果當作新配置的保證。",
+    "explanation": "足尺資料能支援所測試體的實際反應，但換尺寸或邊界後，構件的等效扭曲響應亦可能改變。應把材料輸入、層序參數及支承差異分開核對，而不把原試驗結果當作新配置的保證。",
+    "optionExplanations": [
+      "正確：適用範圍應有對應證據",
+      "原研究仍有對照價值",
+      "足尺不代表所有尺寸",
+      "材料名稱不定義幾何與邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "KIT：斜向層積木板扭轉剛度的原始實驗、分析與數值研究",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000142655"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
