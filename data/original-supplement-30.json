@@ -11354,5 +11354,4085 @@
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5448",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5448,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：固定剖面",
+    "question": "住宅樓梯指定依 CRI 105 採張設式瀑布工法。樣階只在水平踏面畫出抓釘條，級面完全未畫。如何修正剖面？",
+    "options": [
+      "只在兩側緣配置縱向抓釘條",
+      "只保留踏面條，級面全部省略",
+      "踏面與垂直級面均列抓釘條",
+      "由級面條取代原設踏面條"
+    ],
+    "answer": 2,
+    "solution": "瀑布式的毯面連續跨過階鼻，但這不表示垂直級面沒有固定要求。CRI 的住宅張設作法要求每踏面設抓釘條，瀑布式還須在級面設條。這項檢查只適用題定工法，若改包覆輪廓型則級面的做法不同。",
+    "explanation": "瀑布式的毯面連續跨過階鼻，但這不表示垂直級面沒有固定要求。CRI 的住宅張設作法要求每踏面設抓釘條，瀑布式還須在級面設條。這項檢查只適用題定工法，若改包覆輪廓型則級面的做法不同。",
+    "optionExplanations": [
+      "側緣補條不能代替題設兩面固定",
+      "省略瀑布式要求的級面條",
+      "正確：同時保留踏面固定並加級面條",
+      "踏面條不能被垂直條取代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5449",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5449,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：固定方向",
+    "question": "依 CRI 105 驗查瀑布式樣階的兩根抓釘條，從踏面升到相鄰級面。哪一針尖方向串正確？",
+    "options": [
+      "踏面指向級面；級面向上指階鼻",
+      "踏面指向級面；級面向下指踏面",
+      "踏面指向階鼻；級面向上指階鼻",
+      "踏面指向階鼻；級面向下指踏面"
+    ],
+    "answer": 1,
+    "solution": "兩根釘條相對面的方向要看階背內角的所在。水平踏面針尖朝鄰接直立級面，級面針尖向下指向踏面，並非任意套用平地靠邊安裝方向。即使地毯尚未鋪上，這項方向也應於樣階檢驗時先看清楚。",
+    "explanation": "兩根釘條相對面的方向要看階背內角的所在。水平踏面針尖朝鄰接直立級面，級面針尖向下指向踏面，並非任意套用平地靠邊安裝方向。即使地毯尚未鋪上，這項方向也應於樣階檢驗時先看清楚。",
+    "optionExplanations": [
+      "級面方向仍是錯的",
+      "正確：正確配合踏面和級面的兩個方向",
+      "兩件都背向題定應指的方向",
+      "踏面方向仍是錯的"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5450",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5450,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：黏貼剖面",
+    "question": "設計用 CRI 105 黏貼式住宅樓梯地毯，階鼻有向內回折的輪廓。核對哪份裁片圖？",
+    "options": [
+      "上半段用整片，下半段逐級貼",
+      "每級只裁踏面，級面不另畫",
+      "踏面與級面一片跨過回折",
+      "踏面與級面分別裁成獨立片"
+    ],
+    "answer": 3,
+    "solution": "標準的黏貼式做法把有階鼻回折和沒有回折的樓梯分開。沒有回折可用一片覆過踏面與級面；有回折時應分別裁片及就位。不能把其他拉張工法的一片跨階作法當成此處的黏貼允許條件。",
+    "explanation": "標準的黏貼式做法把有階鼻回折和沒有回折的樓梯分開。沒有回折可用一片覆過踏面與級面；有回折時應分別裁片及就位。不能把其他拉張工法的一片跨階作法當成此處的黏貼允許條件。",
+    "optionExplanations": [
+      "裁法取決於回折不是段落位置",
+      "級面仍在要求覆貼範圍內",
+      "整片做法僅適用無回折條件",
+      "正確：有回折時必須分片的指定作法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5451",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5451,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：側緣翻收",
+    "question": "依 CRI 105，翻收邊樣板規定抓釘條和分離襯墊寬均比 700 mm 毯幅少約 38 mm；假定均置中。每側留給翻邊的幾何差約多少？",
+    "options": [
+      "9.5 mm",
+      "76 mm",
+      "19 mm",
+      "38 mm"
+    ],
+    "answer": 2,
+    "solution": "三十八毫米指毯幅與抓釘條及襯墊之間的整體寬差，不是單側的幅差。在置中條件下兩側各分一半，也可先用七百扣三十八得到六百六十二，再相減除二。該值用來檢查相對裁幅，而不是規定外露木踏步的寬度。",
+    "explanation": "三十八毫米指毯幅與抓釘條及襯墊之間的整體寬差，不是單側的幅差。在置中條件下兩側各分一半，也可先用七百扣三十八得到六百六十二，再相減除二。該值用來檢查相對裁幅，而不是規定外露木踏步的寬度。",
+    "optionExplanations": [
+      "同一總寬差重複對分",
+      "將總寬差乘二而非對分",
+      "正確：整體寬差對分得到單側約十九毫米",
+      "把總寬差當成單側"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5452",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5452,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：襯墊剖面",
+    "question": "樓梯採分離式襯墊，地毯正要鋪。襯墊在踏面到階鼻轉折前即終止，階鼻上方無襯墊。依 CRI 105 應怎樣處理？",
+    "options": [
+      "改在級面中線貼一條襯墊",
+      "讓襯墊延伸跨過階鼻",
+      "保留前端缺口另增兩側襯墊",
+      "只把毯面搭得比階鼻更長"
+    ],
+    "answer": 1,
+    "solution": "標準對分離式襯墊特別要求延伸覆過階鼻。驗收要看毯與襯墊兩層穿過轉折的實際剖面，而不是只看最外層是否已蓋住踏步。毯面延長或在其他地方補條，都不能使缺失的階鼻界面得到原指定的襯層。",
+    "explanation": "標準對分離式襯墊特別要求延伸覆過階鼻。驗收要看毯與襯墊兩層穿過轉折的實際剖面，而不是只看最外層是否已蓋住踏步。毯面延長或在其他地方補條，都不能使缺失的階鼻界面得到原指定的襯層。",
+    "optionExplanations": [
+      "級面中央不能替代轉折覆襯",
+      "正確：修正指定位置的襯墊覆蓋",
+      "側面補厚與正面階鼻無關",
+      "毯延長不會補到下層襯墊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5453",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5453,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：材料方向",
+    "question": "樓梯毯送審表僅註「面絨向下」，沒標實際卷材裁下時的機向。依 CRI 105 另應核對什麼？",
+    "options": [
+      "只量條紋重複尺寸，不看實際機向",
+      "將機向一律橫向，靠面絨向下補足",
+      "核機向是否沿梯段長向，另標面絨",
+      "把進場卷材軸向視作所有裁片方向"
+    ],
+    "answer": 2,
+    "solution": "標準分別談卷材機向和面絨倒向。原則建議機向沿梯段長向；多數廠商建議面絨朝下，但不能用面絨箭頭替代製造方向紀錄。訂料與排圖必須清楚標示，轉平台時也有不同段的方向需要確認。",
+    "explanation": "標準分別談卷材機向和面絨倒向。原則建議機向沿梯段長向；多數廠商建議面絨朝下，但不能用面絨箭頭替代製造方向紀錄。訂料與排圖必須清楚標示，轉平台時也有不同段的方向需要確認。",
+    "optionExplanations": [
+      "花紋重複尺寸不能顯示機向",
+      "橫向正好違反所述建議",
+      "正確：保留兩種資料並做機向放樣檢查",
+      "分切方向可能與卷材軸向有別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5454",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5454,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：護面與固著",
+    "question": "樣階的釘線上有一列小凹點，翻面觀察是多束絨紗被釘件壓住，基底沒有凹坑。依 CRI 105 最符合缺陷原因？",
+    "options": [
+      "梯段色批不一致形成界線",
+      "固定時未將絨紗分開而被夾住",
+      "裁切路徑穿過梯段最短踏深",
+      "襯墊突出階鼻造成整排透印"
+    ],
+    "answer": 1,
+    "solution": "軟包式固定若未把絨紗分開，固定件可能把絨束連同背層壓入，表面就會沿固定線出現變形。既已看到絨紗被釘件夾住，不能先把局部同位置凹點判成底板缺陷或色批不均；應在樣階先改正工序。",
+    "explanation": "軟包式固定若未把絨紗分開，固定件可能把絨束連同背層壓入，表面就會沿固定線出現變形。既已看到絨紗被釘件夾住，不能先把局部同位置凹點判成底板缺陷或色批不均；應在樣階先改正工序。",
+    "optionExplanations": [
+      "色差不能對應機械夾束",
+      "正確：符合釘件夾束及局部凹點證據",
+      "最短踏深不是題示凹點機制",
+      "襯墊透印不會夾住可見絨紗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5455",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5455,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：欄杆界面",
+    "question": "住宅樓梯地毯需在豎直欄杆小柱周圍裁開，樣板圖標出可見裁口沒有封邊且接縫斜穿柱列。依 CRI 105 哪一修正能同時處理兩項缺失？",
+    "options": [
+      "順欄杆小柱方向分縫並封接縫和露邊",
+      "所有接縫往外拉直到不接觸欄杆",
+      "保留斜穿接縫，靠襯墊遮蓋露邊",
+      "順踏階斜線切同樣開口，只封外角"
+    ],
+    "answer": 0,
+    "solution": "該標準要求欄杆小柱處分縫沿小柱方向，所有接合處及外露切口亦要做對應封邊，不應留下未處理的毛邊。這兩件事分別處理排縫和端面完整性，不能因為其中一項已完成就放行整個樓梯樣板。",
+    "explanation": "該標準要求欄杆小柱處分縫沿小柱方向，所有接合處及外露切口亦要做對應封邊，不應留下未處理的毛邊。這兩件事分別處理排縫和端面完整性，不能因為其中一項已完成就放行整個樓梯樣板。",
+    "optionExplanations": [
+      "正確：同時修正方向及接縫露邊",
+      "移除接縫的說法沒有解決柱根裁入",
+      "襯墊不會封閉毯的裁口",
+      "仍斜切且未處理全段露邊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5456",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5456,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：曲階放樣",
+    "question": "平織長條毯要沿扇形階轉向，估料者只沿靠近轉向內側的短徑量水平段，且未列級面。依 Roger Oates 估料圖先修哪兩點？",
+    "options": [
+      "改沿中央行走線量而不加級面",
+      "改沿外周走線量並加入級面用量",
+      "沿內側原線量，但把踏階數加倍",
+      "取平面半徑兩倍當每級展開長度"
+    ],
+    "answer": 1,
+    "solution": "扇形階各徑向位置的平面長度不一，估料應按製造商圖所示沿外周，並保留跨級面的尺寸，不能只量較短內弧。這是規劃材料長度的方法；實際排圖仍應依所選平織樣式和轉折形狀逐階確認。",
+    "explanation": "扇形階各徑向位置的平面長度不一，估料應按製造商圖所示沿外周，並保留跨級面的尺寸，不能只量較短內弧。這是規劃材料長度的方法；實際排圖仍應依所選平織樣式和轉折形狀逐階確認。",
+    "optionExplanations": [
+      "沒有照外周且漏級面",
+      "正確：符合外周及垂直段兩項量法",
+      "加倍級數不能糾正基準與方向",
+      "平面直徑不代表逐級展開路線"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5457",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5457,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：裁幅計算",
+    "question": "指定 Roger Oates 平織條毯，案定直梯成品最窄 89 cm，置中且每側至少留實測 5 cm。倉庫三幅樣實測 60、70、85 cm，求可用的最大幅。",
+    "options": [
+      "85 cm",
+      "60 cm",
+      "三幅均不合",
+      "70 cm"
+    ],
+    "answer": 3,
+    "solution": "置中後每邊要留五公分，從八十九公分扣掉兩側共十公分，最大可接受幅寬是七十九公分。七十與六十都合格，但最大為七十。用實測是因原廠所列標準寬為近似值；本題另把留邊轉為案定硬條件。",
+    "explanation": "置中後每邊要留五公分，從八十九公分扣掉兩側共十公分，最大可接受幅寬是七十九公分。七十與六十都合格，但最大為七十。用實測是因原廠所列標準寬為近似值；本題另把留邊轉為案定硬條件。",
+    "optionExplanations": [
+      "八十五只剩單側兩公分",
+      "六十可用但不符最大",
+      "已有兩幅是七十九以下",
+      "正確：七十小於七十九且比六十寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5458",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5458,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：裁幅計算",
+    "question": "兩個獨立梯段依 Roger Oates 估料。每段已逐級量含階鼻與級面等的展開長 4.20 m 與 3.75 m，另有未計的最終級面 0.18 m 與 0.17 m；每梯段依指南另加 0.50 m。未含平台共需多少？",
+    "options": [
+      "8.30 m",
+      "8.80 m",
+      "9.30 m",
+      "8.95 m"
+    ],
+    "answer": 2,
+    "solution": "先加逐級量得的七點九五米，再補尚未包含的兩片最終級面共零點三五米。本案有兩梯段，每段另加零點五米，合計九點三米。不可只加一次全案餘量，也不能已算的位置再重複列入平台。",
+    "explanation": "先加逐級量得的七點九五米，再補尚未包含的兩片最終級面共零點三五米。本案有兩梯段，每段另加零點五米，合計九點三米。不可只加一次全案餘量，也不能已算的位置再重複列入平台。",
+    "optionExplanations": [
+      "未加兩個梯段餘量",
+      "只加一次零點五米餘量",
+      "正確：逐級、最終級面與兩次餘量均列入",
+      "只加兩次餘量但漏最終級面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5459",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5459,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：伸展固定",
+    "question": "選用 Roger Oates 平織條毯，樣階設裝飾橫桿，圖說擬完全取消毯的專用抓持件。根據其指南哪項修改正確？",
+    "options": [
+      "把橫桿加密後可不列抓持件",
+      "恢復指定專用抓持件，橫桿只作飾件",
+      "保留橫桿即足，抓持件反而多餘",
+      "只靠襯墊與橫桿夾住各級毯面"
+    ],
+    "answer": 1,
+    "solution": "製造商說明其樓梯條毯由專用抓持方式固定，橫桿用於視覺收飾而非代替主要固定。採購清單若只保留容易看見的橫桿會漏掉實際功能件；樣階驗收應各自核對固定與外觀要求。",
+    "explanation": "製造商說明其樓梯條毯由專用抓持方式固定，橫桿用於視覺收飾而非代替主要固定。採購清單若只保留容易看見的橫桿會漏掉實際功能件；樣階驗收應各自核對固定與外觀要求。",
+    "optionExplanations": [
+      "加密外觀件無法轉換成指定固定",
+      "正確：正確保留兩種構件各自功能",
+      "將純裝飾件錯當抓持",
+      "襯墊與橫桿不是原廠指定替代"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5460",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5460,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：材系對照",
+    "question": "工區有一段已固定平織階梯條毯，另有樓層平台上的活動條毯。依 Roger Oates 指引，哪一個襯墊核對表符合兩者差異？",
+    "options": [
+      "兩者只配抓條，皆不需襯墊區分",
+      "兩者通用光面布，不考慮是否活動",
+      "固定平織只配防滑型，活動毯只配碎粒與氈類",
+      "固定平織依橡膠碎粒與氈類，活動毯依防滑型"
+    ],
+    "answer": 3,
+    "solution": "指定供應商把安裝後固定的平織型材與放置在地板或地毯上的活動條毯分開，前者推薦碎橡膠與氈襯墊並有抓持要求，後者建議防滑襯墊。不能只以兩者同色或同一品牌當作襯墊共用的授權。",
+    "explanation": "指定供應商把安裝後固定的平織型材與放置在地板或地毯上的活動條毯分開，前者推薦碎橡膠與氈襯墊並有抓持要求，後者建議防滑襯墊。不能只以兩者同色或同一品牌當作襯墊共用的授權。",
+    "optionExplanations": [
+      "抓條不能代替活動毯襯墊判斷",
+      "未依兩種界面的要求核對",
+      "把兩種襯墊的建議對調",
+      "正確：兩個使用型態各對應指引的建議"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：安裝與襯墊常見問題",
+        "url": "https://www.rogeroates.com/faqs/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5461",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5461,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：曲階放樣",
+    "question": "九十度轉向的樓梯只有兩個扇形踏步，供應商對指定平織條毯說多數情況至少三階有機會讓條紋在折角對合。監造可寫下什麼結論？",
+    "options": [
+      "90 度相同，故兩階必定與三階一樣",
+      "少於三階表示任何斜接都禁止",
+      "只要放寬襯墊，兩階保證對花",
+      "兩階不得引用該條件保證，先逐階試排"
+    ],
+    "answer": 3,
+    "solution": "廠商的敘述有至少三個轉階和多數情況等條件，並不保證所有轉曲都對花。兩階超出這段說明能支撐的範圍，仍可依具體形狀用樣板或斜接研究。不能因此推定必然成功，也不能推定所有做法必然失敗。",
+    "explanation": "廠商的敘述有至少三個轉階和多數情況等條件，並不保證所有轉曲都對花。兩階超出這段說明能支撐的範圍，仍可依具體形狀用樣板或斜接研究。不能因此推定必然成功，也不能推定所有做法必然失敗。",
+    "optionExplanations": [
+      "忽略踏階數與轉折實形",
+      "廠商沒有作絕對禁止的陳述",
+      "襯厚不能保證幾何圖案對位",
+      "正確：將條件限制及現場確認分清楚"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5462",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5462,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：圖案轉折",
+    "question": "平織條毯在四分之一平台需要精準轉九十度，有方向性邊條且方案明定保留可讀的折角。Roger Oates 示範支持何者？",
+    "options": [
+      "用斜接規劃轉向並在平台先對邊條",
+      "照直線鋪至牆面，轉出處不再覆毯",
+      "以另一種純色邊條遮掉原轉折",
+      "以同向直碰接後把邊條切除"
+    ],
+    "answer": 0,
+    "solution": "平織材料的斜接可使條毯在平台轉向，原廠案例清楚展示邊條沿新方向轉出的效果。要在試排確認條紋與斜線相對位置，不能只對準中線卻犧牲既定的外邊。此例並非要求任何平台一律採同一斜接。",
+    "explanation": "平織材料的斜接可使條毯在平台轉向，原廠案例清楚展示邊條沿新方向轉出的效果。要在試排確認條紋與斜線相對位置，不能只對準中線卻犧牲既定的外邊。此例並非要求任何平台一律採同一斜接。",
+    "optionExplanations": [
+      "正確：斜接與需保留有方向性的邊條吻合",
+      "轉出區斷毯不符合連續覆設",
+      "遮掉折角換了設計目標",
+      "切掉邊條違反原設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯與平台斜接圖例，手冊頁 134–135",
+        "url": "https://www.rogeroates.com/app/uploads/2023/09/roger-oates-runners-brochure-2023.pdf#page=69"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5463",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5463,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：估料與核量",
+    "question": "Brintons 住宅初估表已有直階長與寬，樓梯改成帶半平台與轉向踏步，地毯採有方向絨而且場地不變更。追加料要支持哪項？",
+    "options": [
+      "配合轉向分片仍維持各段絨向",
+      "用增加毯幅代替所有分片排圖",
+      "增加觸感較硬的襯墊而不增材料",
+      "只把同一原段任意旋轉鋪過轉角"
+    ],
+    "answer": 0,
+    "solution": "廠商指出帶轉向階或中間平台需留用料以處理絨向改變。平面面積即使近似不變，也不能把不同方向的裁片自由拼回原方案，因為同一片捲材的自然絨向不會跟著圖面自行改變。應重新分段、標向及排料。",
+    "explanation": "廠商指出帶轉向階或中間平台需留用料以處理絨向改變。平面面積即使近似不變，也不能把不同方向的裁片自由拼回原方案，因為同一片捲材的自然絨向不會跟著圖面自行改變。應重新分段、標向及排料。",
+    "optionExplanations": [
+      "正確：綁定實際方向與裁片安排",
+      "加寬不能自動解決轉向的材料基準",
+      "襯墊不是處理絨向的用料",
+      "任意旋轉可能讓絨向相較相鄰段錯誤"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brintons Carpets：樓梯及平台量料",
+        "url": "https://www.brintons.co.uk/how-to-measure-your-room"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5464",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5464,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：估料與核量",
+    "question": "按 Brintons 初估法，9 級相同直階，踏深 27 cm、級高 17 cm、每級另加題定 5 cm。淨階寬 100 cm，整幅寬另加一次 5 cm；不含平台。裁片的估算長與寬是？",
+    "options": [
+      "441×110 cm",
+      "441×105 cm",
+      "396×105 cm",
+      "401×105 cm"
+    ],
+    "answer": 1,
+    "solution": "每級先將二十七、十七與五公分相加得四十九公分，再乘九級得到四百四十一公分。寬度的五公分在這個假設是整個毯幅只加一次，得到百零五公分。它是初估裁片範圍，不是實際多段分切的完工量。",
+    "explanation": "每級先將二十七、十七與五公分相加得四十九公分，再乘九級得到四百四十一公分。寬度的五公分在這個假設是整個毯幅只加一次，得到百零五公分。它是初估裁片範圍，不是實際多段分切的完工量。",
+    "optionExplanations": [
+      "把整幅餘量誤成每側各加五",
+      "正確：長度逐級計餘量，寬度計一次",
+      "完全漏了九級的縱向餘量",
+      "只把長向餘量加了一次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Brintons Carpets：樓梯及平台量料",
+        "url": "https://www.brintons.co.uk/how-to-measure-your-room"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5465",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5465,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：排縫查核",
+    "question": "住宅樣梯的兩邊花紋在轉向平台接縫處很難對，監造要施工交底圖先補一項，符合 CRI 105 花紋材排縫要求的是？",
+    "options": [
+      "只在欄杆立面標記地毯色號",
+      "在接縫圖標每段預定圖案的方向",
+      "標平台四角高程，不註同底紋朝向",
+      "每個裁片只編流水號，方向不填"
+    ],
+    "answer": 1,
+    "solution": "地毯接縫圖不只是列長寬或施作順序，還包括預定的花紋方向，平台轉折尤其需要清楚紀錄不同段落對應關係。流水號可以用來點收，但不能替代方向箭號及接縫幾何，否則即使同款同色也可能排錯向。",
+    "explanation": "地毯接縫圖不只是列長寬或施作順序，還包括預定的花紋方向，平台轉折尤其需要清楚紀錄不同段落對應關係。流水號可以用來點收，但不能替代方向箭號及接縫幾何，否則即使同款同色也可能排錯向。",
+    "optionExplanations": [
+      "色號不說明接合方向",
+      "正確：符合接縫圖需反映指定圖案方向",
+      "高程是別的資訊，不能代替圖案方向",
+      "流水號不等於能重建紋路方位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5466",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5466,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：固定剖面",
+    "question": "瀑布式樣階的兩道抓釘條之間，案定驗收帶為「略小於兩倍毯厚」，本案將略小定為比兩倍少 0.5–1.0 mm。毯厚 6.0 mm，哪個實測槽寬合案？",
+    "options": [
+      "12.0 mm",
+      "10.7 mm",
+      "11.3 mm",
+      "11.7 mm"
+    ],
+    "answer": 2,
+    "solution": "樓梯兩條抓釘條之間的控制原則，要依該樓梯做法所說略小於兩倍毯厚，而不是平牆邊條的條件。本案給了明確驗收幅度，兩倍六毫米為十二毫米，扣零點五至一毫米得十一至十一點五毫米，只有十一點三符合。",
+    "explanation": "樓梯兩條抓釘條之間的控制原則，要依該樓梯做法所說略小於兩倍毯厚，而不是平牆邊條的條件。本案給了明確驗收幅度，兩倍六毫米為十二毫米，扣零點五至一毫米得十一至十一點五毫米，只有十一點三符合。",
+    "optionExplanations": [
+      "等於兩倍，沒有指定扣量",
+      "比兩倍少一點三毫米，過窄",
+      "正確：差值零點七毫米在案定範圍內",
+      "比兩倍少零點三毫米，過寬"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5467",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5467,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：工法辨別",
+    "question": "兩種住宅樓梯樣階均有分段核准的軟包做法。現場把已指定無級面抓條的輪廓包覆工法，誤套另一梯段的瀑布式抓條圖。施工員應如何處理？",
+    "options": [
+      "沿用瀑布式級面條但去除踏面條",
+      "兩種做法一律改踏面及級面皆不設條",
+      "恢復輪廓包覆的級面不設抓條、踏面仍保留",
+      "級面保留預設條並以毯面遮住即可"
+    ],
+    "answer": 2,
+    "solution": "輪廓包覆或分踏級的作法在 CRI 標準裡不使用級面的抓釘條，這與瀑布式在級面也配置抓條明確不同。換用另一道剖面時不能把固定件當成外觀無關的小事，應依各梯段工法重新核對。",
+    "explanation": "輪廓包覆或分踏級的作法在 CRI 標準裡不使用級面的抓釘條，這與瀑布式在級面也配置抓條明確不同。換用另一道剖面時不能把固定件當成外觀無關的小事，應依各梯段工法重新核對。",
+    "optionExplanations": [
+      "既錯用級面條又誤刪踏面條",
+      "踏面條仍為張設基準",
+      "正確：符合輪廓式的級面排除與踏面基準",
+      "遮住不等於剖面就符合指定工法"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5468",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5468,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：圖案量測",
+    "question": "花紋地毯在裁入樓梯平台前，發現一整幅的橫列參考線中間形成弓形，並非單邊圖案整體超前。依 CRI 105 定義，哪個記錄正確？",
+    "options": [
+      "記長向累積差，先把地毯黏好",
+      "記斜偏，只量一處斜向花紋線",
+      "記色批錯誤，只用近照判定",
+      "記弓形偏差，於未安裝整幅量測"
+    ],
+    "answer": 3,
+    "solution": "跨整幅寬度的花紋線成彎曲弧形，是圖案弓形偏差；兩側一邊相對先行才是斜偏。標準要求這類四項狀態在未安裝的整幅查量，再與產品公差比較；完工前若先黏死，會缺少必要的原幅量測證據。",
+    "explanation": "跨整幅寬度的花紋線成彎曲弧形，是圖案弓形偏差；兩側一邊相對先行才是斜偏。標準要求這類四項狀態在未安裝的整幅查量，再與產品公差比較；完工前若先黏死，會缺少必要的原幅量測證據。",
+    "optionExplanations": [
+      "累積長向差不是橫跨幅面弓形",
+      "斜偏不是中部橫線彎曲",
+      "色批不能說明幾何彎曲",
+      "正確：缺陷形狀、量測工序皆正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5469",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5469,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：圖案量測",
+    "question": "樓梯平台兩塊有花紋的卷材擬做長接縫。工班要從接縫兩端先固定，再把中點擠合。按 CRI 105 圖案接合應如何調整？",
+    "options": [
+      "先對接縫中點，然後向兩端作業",
+      "先全幅固定，最後才標示圖案基準",
+      "先固定兩端，再強行修補中點紋樣",
+      "先固定一端，依序一路做到另一端"
+    ],
+    "answer": 0,
+    "solution": "這項作法將接縫中點當作最初的花紋對位基準，後續往兩端調整。若先鎖死兩端，能調的餘量容易集中在中間，不符合文件說明。它是對花工序，不是所有地毯裁切的方向規定，也不代表不用先驗查原幅的量測。",
+    "explanation": "這項作法將接縫中點當作最初的花紋對位基準，後續往兩端調整。若先鎖死兩端，能調的餘量容易集中在中間，不符合文件說明。它是對花工序，不是所有地毯裁切的方向規定，也不代表不用先驗查原幅的量測。",
+    "optionExplanations": [
+      "正確：對位起點與延伸方向均符合文件",
+      "全固定後才標基準失去調整機會",
+      "兩端先定正與指南相反",
+      "沿單方向沒有中點起算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5470",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5470,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：排料順序",
+    "question": "同一色批卷材要拼成住宅樓梯平台；廠商沒有提供排序，四幅量到的同一方向圖案重複長為 502、500、505、498 mm。依 CRI 105 的備用排序？",
+    "options": [
+      "502、500、505、498 mm",
+      "505、498、502、500 mm",
+      "498、500、502、505 mm",
+      "505、502、500、498 mm"
+    ],
+    "answer": 3,
+    "solution": "沒有產品的指定排序時，文件建議同一色批按實量圖案重複長由最大逐步排到最小，目的是管理相鄰接片的長向圖案差距。此排序不能跨不同色批逕用，也不是把花紋只按包裝編號或到貨先後排列。",
+    "explanation": "沒有產品的指定排序時，文件建議同一色批按實量圖案重複長由最大逐步排到最小，目的是管理相鄰接片的長向圖案差距。此排序不能跨不同色批逕用，也不是把花紋只按包裝編號或到貨先後排列。",
+    "optionExplanations": [
+      "照題列到貨順序，沒有大小排序",
+      "先排兩個極值，未逐步下降",
+      "這是從短到長",
+      "正確：實量值確實由大到小"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5471",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5471,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：圖案量測",
+    "question": "樓梯平台同花色卷材進場，廠商給特定款式的花紋公差。監工另擬寫「CRI 一律有單一數字，超過即可退所有品牌」。最合理的查核？",
+    "options": [
+      "用該款公差核未鋪整幅的量測證據",
+      "只用同一通用退貨數字核各品牌",
+      "部署另一品牌公差套到本款",
+      "取消偏差量測，只看竣工接縫"
+    ],
+    "answer": 0,
+    "solution": "製造花紋地毯可有斜偏、弓形、長向偏差與邊緣真直度等變化。CRI 105 指出沒有所有地毯共用的圖案偏差產業標準；各家可為指定產品出具公差。應按該款路徑做原幅測量，再分別處理工程所需接合。",
+    "explanation": "製造花紋地毯可有斜偏、弓形、長向偏差與邊緣真直度等變化。CRI 105 指出沒有所有地毯共用的圖案偏差產業標準；各家可為指定產品出具公差。應按該款路徑做原幅測量，再分別處理工程所需接合。",
+    "optionExplanations": [
+      "正確：產品公差與原幅測量都重要",
+      "產業文件沒有通用數值可逕退件",
+      "另品牌公差未證實適用",
+      "竣工接合不能代替進料狀態"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5472",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5472,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：圖案量測",
+    "question": "平台相接無斜偏，實測卷毯甲、乙各有 402 mm、399 mm 的規律縱向重複。先在同一花紋點對零，假定不拉伸，前進 7 個完整重複後的差距為何？",
+    "options": [
+      "18 mm",
+      "3 mm",
+      "21 mm",
+      "28 mm"
+    ],
+    "answer": 2,
+    "solution": "兩幅每個完整重複差三毫米，從同相位的零點前進七次，累積二十一毫米。可用兩個七次總長二千八百一十四與二千七百九十三互減來複算。此值只是題定不調整下的相位差，不是製造商容許值或終驗結果。",
+    "explanation": "兩幅每個完整重複差三毫米，從同相位的零點前進七次，累積二十一毫米。可用兩個七次總長二千八百一十四與二千七百九十三互減來複算。此值只是題定不調整下的相位差，不是製造商容許值或終驗結果。",
+    "optionExplanations": [
+      "誤算成六個完整重複",
+      "只是一組圖樣節距的差值",
+      "正確：每次差三毫米並累積七次",
+      "把單次三毫米誤作四毫米"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，花紋地毯 §16",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=32"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5473",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5473,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：曲階放樣",
+    "question": "一個扇形階比其他階深，條毯直過後外帶邊線歪出，核定施工允許在該階踏面設對稱斜接。哪個說法與 Roger Oates 實務圖例相符？",
+    "options": [
+      "斜接必須藏到扇形階的垂直級面",
+      "深階只能統一裁窄所有原有幅寬",
+      "不能在扇形階踏面出現斜接縫",
+      "可於該踏面用斜接改變條毯走向"
+    ],
+    "answer": 3,
+    "solution": "原廠圖例明示某些較深的扇形階可在踏面設斜接，使走向轉折更吻合。題設已允許在指定位置使用這種做法，不能從別處牆接地毯的慣例推定只能在級面藏縫。斜接也不等於任意改小整個梯段的條毯幅寬。",
+    "explanation": "原廠圖例明示某些較深的扇形階可在踏面設斜接，使走向轉折更吻合。題設已允許在指定位置使用這種做法，不能從別處牆接地毯的慣例推定只能在級面藏縫。斜接也不等於任意改小整個梯段的條毯幅寬。",
+    "optionExplanations": [
+      "原廠不是只允許在垂直級面",
+      "裁窄全梯並非處理單階轉向的必要措施",
+      "與示範案例相反",
+      "正確：深扇形階踏面是原廠列的可用位置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯與平台斜接圖例，手冊頁 134–135",
+        "url": "https://www.rogeroates.com/app/uploads/2023/09/roger-oates-runners-brochure-2023.pdf#page=69"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5474",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5474,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：估料與核量",
+    "question": "一段同寬直梯三個展開量分別為 42、44、49 cm，規劃者用第一級 42 cm 乘三。若只比逐級本體、未加最終面及容差，差了多少？",
+    "options": [
+      "少 9 cm",
+      "少 2 cm",
+      "少 7 cm",
+      "多 9 cm"
+    ],
+    "answer": 0,
+    "solution": "三階展開尺寸不同，應按製造商估料原則逐一記錄後相加，四十二加四十四加四十九為一百三十五公分。以第一階代表三階僅得一百二十六公分，少了九公分。這裡未加最終級面及施工容差，避免與本體誤差混在一起。",
+    "explanation": "三階展開尺寸不同，應按製造商估料原則逐一記錄後相加，四十二加四十四加四十九為一百三十五公分。以第一階代表三階僅得一百二十六公分，少了九公分。這裡未加最終級面及施工容差，避免與本體誤差混在一起。",
+    "optionExplanations": [
+      "正確：一百三十五減一百二十六等於九",
+      "只看到第二階，漏了第三階的七公分",
+      "只看到第三階，漏了第二階的二公分",
+      "方向反了，第一階是最短"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Roger Oates Design：樓梯長條地毯尺寸圖",
+        "url": "https://www.rogeroates.com/app/uploads/2025/09/Measuring-Guide-Download.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5475",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5475,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "樓梯地毯施工：材系對照",
+    "question": "住家樣品標成「樓梯可用地毯＋外購分離襯墊」，到貨截面卻是工廠已把襯墊永久貼合在毯背。對 CRI 105 的工法判讀何者正確？",
+    "options": [
+      "到貨屬附襯墊製品，不能直接照分離襯墊剖面放行",
+      "先假設原襯墊等同已列兩層，再一律加購一層",
+      "因已附襯墊，所有樓梯階鼻條件自動不適用",
+      "只要表面顏色相同就按原分離襯墊施工"
+    ],
+    "answer": 0,
+    "solution": "工廠永久貼在底背的襯墊，依標準術語是附襯墊品，不是現場獨立配置的襯墊。送審剖面中兩層接合關係已經改變，應確認該款實際適用的樓梯工法和附件，再核准替換，而不是在現場直接多疊一層。",
+    "explanation": "工廠永久貼在底背的襯墊，依標準術語是附襯墊品，不是現場獨立配置的襯墊。送審剖面中兩層接合關係已經改變，應確認該款實際適用的樓梯工法和附件，再核准替換，而不是在現場直接多疊一層。",
+    "optionExplanations": [
+      "正確：正確判別製品組合並保留工法確認",
+      "未核准疊層會改變整個剖面",
+      "工法差異不會自動取消所有條件",
+      "顏色相同不能推定底背構造相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "CRI 105：住宅地毯施工標準，樓梯 §15",
+        "url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-105-STANDARD-For-INSTALLATION-of-RESIDENTIAL-CARPET.pdf#page=31"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4136",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4136,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜光路與邊緣取光",
+    "question": "樣窗採發光型太陽集光板與窗框內的光電池。照到板面後，哪段路徑代表這款裝置的主要發電原理？",
+    "options": [
+      "吸收後再發光，部分光導至邊緣電池",
+      "板面先變成霧面，再靠透氣讓窗框產生電流",
+      "先讓入射光原封不動穿窗，再用室內燈光發電",
+      "整片板吸熱後單靠導熱在底框發電"
+    ],
+    "answer": 0,
+    "solution": "發光型太陽集光板會吸收部分入射波段後再次發光，能被侷限在板內的光可傳到邊緣，由光電池轉換。另有透射、反射、未放光及逃逸等路徑，因此板面接受的日照不會全到邊框，也不等於一般整面鋪有電池的玻璃。",
+    "explanation": "發光型太陽集光板會吸收部分入射波段後再次發光，能被侷限在板內的光可傳到邊緣，由光電池轉換。另有透射、反射、未放光及逃逸等路徑，因此板面接受的日照不會全到邊框，也不等於一般整面鋪有電池的玻璃。",
+    "optionExplanations": [
+      "正確：吸收、發光、導光、發電對應四個步驟",
+      "起霧和空氣流動不是這個發電機制",
+      "直接透射與邊框收集不是同一光路",
+      "此樣窗說明的是光電轉換而非熱電轉換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4137",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4137,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜外部與內部光子效率",
+    "question": "教具入射板面的光子計數為 20,000，材料吸收 8,000，四邊合計收出 2,000。以入射光子為母數的外部效率、以吸收光子為母數的內部效率依序為何？",
+    "options": [
+      "10%、40%",
+      "25%、10%",
+      "40%、10%",
+      "10%、25%"
+    ],
+    "answer": 3,
+    "solution": "兩個指標共同使用邊緣輸出的光子數，但外部效率以全部入射光子為分母，內部效率只以材料吸收的光子數為分母。代入兩個分母得到百分之十與百分之二十五；計數屬光子效率，不能直接稱為電能效率。",
+    "explanation": "兩個指標共同使用邊緣輸出的光子數，但外部效率以全部入射光子為分母，內部效率只以材料吸收的光子數為分母。代入兩個分母得到百分之十與百分之二十五；計數屬光子效率，不能直接稱為電能效率。",
+    "optionExplanations": [
+      "將吸收率誤當成內部輸出效率",
+      "把兩個效率的分母用反",
+      "百分之四十是吸收率，不是外部輸出效率",
+      "正確：用同一邊緣輸出值對各自分母計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4138",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4138,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜臨界角與全反射",
+    "question": "教具板折射率取 1.50，外側是折射率 1.00 的空氣。已知板內某光線相對板面法線成 50°，只問理想平整界面上的全反射。下列何者正確？",
+    "options": [
+      "折射率由高到低，所有入射方向均全反射",
+      "臨界角約 41.8°，此光線符合全反射條件",
+      "臨界角 60°，此光線必全部透射",
+      "臨界角 48.2°，而 50° 尚不足以全反射"
+    ],
+    "answer": 1,
+    "solution": "自高折射率板材朝低折射率空氣傳播，理想界面的臨界角取外側與板材折射率比的反正弦。二比三反正弦約四十一點八度；相對法線五十度比它大，符合全反射條件。這只分析這一條光線，不表示面板所有發光都被留在板內。",
+    "explanation": "自高折射率板材朝低折射率空氣傳播，理想界面的臨界角取外側與板材折射率比的反正弦。二比三反正弦約四十一點八度；相對法線五十度比它大，符合全反射條件。這只分析這一條光線，不表示面板所有發光都被留在板內。",
+    "optionExplanations": [
+      "只有入射角大於臨界角的光線符合",
+      "正確：折射率比和法線所量角度都符合題設",
+      "臨界角並非六十度，也不能宣稱必全透",
+      "用板面角而非法線角會錯讀臨界值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4139",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4139,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜面板與封裝邊界",
+    "question": "材料的發光量在兩組試片相同，一組原本在空氣中測量，另一組貼上與板材折射率很接近的透明保護層。對後者邊緣輸出最合適的推論為何？",
+    "options": [
+      "板面與其接觸層的界面變了，需再評估板內侷限與整組邊界",
+      "保護層增透視覺良好，因此邊緣輸出一定提高",
+      "透明且近折射率，所以仍可沿用獨立板的全反射比例",
+      "只有保護層的透光率需要重測，不必記錄貼合方式"
+    ],
+    "answer": 0,
+    "solution": "全反射由相鄰介質的折射率與角度共同決定。若板面不再直接接觸空氣，原先在板面可全反射的角度範圍會變，並可能進入外層、在整組外界面再重新分配。即使材料發光相同，原本單片的邊緣輸出也不能直接套用。",
+    "explanation": "全反射由相鄰介質的折射率與角度共同決定。若板面不再直接接觸空氣，原先在板面可全反射的角度範圍會變，並可能進入外層、在整組外界面再重新分配。即使材料發光相同，原本單片的邊緣輸出也不能直接套用。",
+    "optionExplanations": [
+      "正確：需分辨局部介面與整組外界面的作用",
+      "改善透視不等於更多光留在波導並抵達邊緣",
+      "最先遇到的介面已非原先板到空氣",
+      "貼合層會改變折射率過渡與光分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4140",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4140,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜有限邊緣取樣",
+    "question": "一塊偏長的集光窗只有一條短邊接儀器，設計者想把功率乘四當成四邊總輸出。為何應先暫停？",
+    "options": [
+      "短邊比長邊薄就一定完全沒有輸出",
+      "若未確認對稱，各邊輸出不能用一邊乘四",
+      "每邊輸出只能除四而不應乘四",
+      "只要四邊面積相加，任一邊的光譜都相同"
+    ],
+    "answer": 1,
+    "solution": "同一片板的邊緣輸出會受邊長、受光位置、內部路徑和非量測邊界影響。以單邊代表四邊必須有可證明的對稱條件，長方板更不可先假定各邊等效；應量各邊或提供獨立驗證及相應的合計方法。",
+    "explanation": "同一片板的邊緣輸出會受邊長、受光位置、內部路徑和非量測邊界影響。以單邊代表四邊必須有可證明的對稱條件，長方板更不可先假定各邊等效；應量各邊或提供獨立驗證及相應的合計方法。",
+    "optionExplanations": [
+      "題中未給各邊厚度，也不能由此斷定零輸出",
+      "正確：量測取樣有賴光學與幾何對稱才可放大",
+      "單邊推總量的重點是代表性而非固定運算",
+      "面積合計無法保證邊緣分光與路徑一致"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4141",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4141,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜窗面與電池面積基準",
+    "question": "一樣窗正面受光面積 0.60 m²，入射輻照為 650 W/m²；邊緣光電池合計輸出 7.8 W，電池面積 0.012 m²。若問以受光窗面作母數的光電功率效率，答案為何？",
+    "options": [
+      "2.0%",
+      "0.02%",
+      "50%",
+      "1.2%"
+    ],
+    "answer": 0,
+    "solution": "題目問的是整塊受光窗面收到多少太陽功率，再比較邊緣電池的電功率。入射為六百五十乘零點六，等於三百九十瓦；七點八除三百九十為零點零二，即百分之二。面積小的邊緣電池不另外作為這個效率的分母。",
+    "explanation": "題目問的是整塊受光窗面收到多少太陽功率，再比較邊緣電池的電功率。入射為六百五十乘零點六，等於三百九十瓦；七點八除三百九十為零點零二，即百分之二。面積小的邊緣電池不另外作為這個效率的分母。",
+    "optionExplanations": [
+      "正確：整窗受光功率作分母，得到百分之二",
+      "把零點零二誤寫成百分之零點零二",
+      "沒有證據支持一半入射光能轉成電",
+      "不能只把輸出除輻照度而不乘受光面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4142",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4142,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜吸收重疊與再吸收",
+    "question": "集光層吸收與再放光的波段顯著重疊。從小片換成更大的板後，要比較中部至邊框更長的路徑，下列哪項現象最值得檢查？",
+    "options": [
+      "較長路徑必讓所有光忘記發射波長",
+      "發出的光被再次吸收，引入再發射或損失",
+      "長路徑仍不會再碰到能吸收該波段的材料",
+      "只會改變建築的熱傳係數，不影響光路"
+    ],
+    "answer": 1,
+    "solution": "如果吸收和發光頻譜重疊，原本在板內傳播的發光可能再次被同類材料吸收。每經一輪不一定完整再發且可能改變方向，故長路徑可能損失更多，也可能出現光譜改變；應在代表性尺寸下量測，而非沿用小片結果。",
+    "explanation": "如果吸收和發光頻譜重疊，原本在板內傳播的發光可能再次被同類材料吸收。每經一輪不一定完整再發且可能改變方向，故長路徑可能損失更多，也可能出現光譜改變；應在代表性尺寸下量測，而非沿用小片結果。",
+    "optionExplanations": [
+      "光譜不會因距離而自動被重設",
+      "正確：重疊提供再吸收的條件，須納入光路損失",
+      "路徑加長不等於材料吸收機率消失",
+      "在此主要檢查的是材料與板內光路的交互作用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4143",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4143,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜幾何濃縮不等於效率",
+    "question": "集光窗的正面面積與邊緣收光面積比為 30。圖說直接標注「邊緣必取得入射功率的三十倍」，合理嗎？",
+    "options": [
+      "合理，只需把面積比改寫成 30%",
+      "合理，因幾何面積比已等於實際功率增益",
+      "不合理，面積比不是實測能量增益",
+      "不合理，所以幾何面積比完全不能比較樣板尺寸"
+    ],
+    "answer": 2,
+    "solution": "幾何比例說明接收面積與收光面積的相對大小，不含光譜、再吸收、界面逃逸和耦合等損失。邊緣可能在單位面積上有較高通量密度，但不能以面積比宣稱總功率變成入射的三十倍；應把面積與光學或電氣效率各別列示。",
+    "explanation": "幾何比例說明接收面積與收光面積的相對大小，不含光譜、再吸收、界面逃逸和耦合等損失。邊緣可能在單位面積上有較高通量密度，但不能以面積比宣稱總功率變成入射的三十倍；應把面積與光學或電氣效率各別列示。",
+    "optionExplanations": [
+      "百分比改寫不會修正所比較的物理量",
+      "面積比沒有描述實際保留與收集多少光",
+      "正確：區分幾何尺寸指標與能量效率",
+      "幾何比仍可說明相對面積和配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4144",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4144,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜光譜位置與光子能量",
+    "question": "題設單一光子從 480 nm 激發後再發出 600 nm 光，且只算一進一出兩光子的能量比。依 E＝hc/λ，再發出的能量是入射光子的多少？",
+    "options": [
+      "20%",
+      "52%",
+      "125%",
+      "80%"
+    ],
+    "answer": 3,
+    "solution": "單一光子能量與波長成反比，因此再發光子除以入射光子的能量比，等於四百八十除以六百，是零點八。這是指定波長事件的一進一出光子能量，不含未能發光的次數、板內逸漏或邊緣光電池的效率。",
+    "explanation": "單一光子能量與波長成反比，因此再發光子除以入射光子的能量比，等於四百八十除以六百，是零點八。這是指定波長事件的一進一出光子能量，不含未能發光的次數、板內逸漏或邊緣光電池的效率。",
+    "optionExplanations": [
+      "百分之二十是差額而非保留比例",
+      "題設沒有再乘其他損失因子",
+      "比值方向倒過來就誤成發光能量增大",
+      "正確：由反比關係，題設保留百分之八十能量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4145",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4145,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜混光條件可比",
+    "question": "兩份樣窗台架報告的板面輻照皆為 400 W/m²，但一份用藍光較強的光源，一份用光譜形狀不同的白色光源。比較數字以前先核對什麼？",
+    "options": [
+      "只看光源的總耗電瓦數，忽略玻璃上的入射條件",
+      "先算兩份報告的字體與印表對比度",
+      "兩光源的光譜和各樣品的吸收／發光區間",
+      "相同輻照度就可保證吸收的光子比例相同"
+    ],
+    "answer": 2,
+    "solution": "總輻照度是把各波段能量整合後的值，並不保證兩個光源在材料所吸收的波段有同樣光量。發光板的激發與再發光依波長而變，故應同時記錄入射光譜、樣品狀態及測量方式，再判斷是否適合比較。",
+    "explanation": "總輻照度是把各波段能量整合後的值，並不保證兩個光源在材料所吸收的波段有同樣光量。發光板的激發與再發光依波長而變，故應同時記錄入射光譜、樣品狀態及測量方式，再判斷是否適合比較。",
+    "optionExplanations": [
+      "設備用電不能替代試片上被量到的入射光",
+      "報告版式不是光譜條件",
+      "正確：兩者相對關係決定哪些入射光能激發再發光",
+      "同樣總瓦數可能是不同波段分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4146",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4146,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜非均勻照明區域",
+    "question": "研究者把相同光束依次照在板中央與靠近收光邊的位置，邊緣功率不同。哪種推論在兩次總入射功率一致時仍合理？",
+    "options": [
+      "材料的室內側傳熱係數因此必改變",
+      "整個樣窗全年發電應以功率高的測點為準",
+      "位置影響板內行進距離與損耗",
+      "光束總功率一樣即可視為整面均勻照射"
+    ],
+    "answer": 2,
+    "solution": "在相同總入射下，不同入射區域對收光邊的距離和可能的傳播路徑不同，散射、吸收或逃逸機會也未必相同。點照測量可建立位置敏感性，不能將一個高輸出的局部測點當成整面受光，更不能代替全年現場資料。",
+    "explanation": "在相同總入射下，不同入射區域對收光邊的距離和可能的傳播路徑不同，散射、吸收或逃逸機會也未必相同。點照測量可建立位置敏感性，不能將一個高輸出的局部測點當成整面受光，更不能代替全年現場資料。",
+    "optionExplanations": [
+      "光學局部試驗沒有量出熱傳係數",
+      "局部功率最大值無法外推成年度用能",
+      "正確：幾何位置可能影響光學傳播損失",
+      "局部受光不是均勻照亮整片板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      },
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4147",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4147,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜透視、色偏與採光",
+    "question": "兩種集光窗的標示可見光透射率相近，其中一種在透射後看白牆有明顯色偏。要檢查顏色表現，應更優先比對哪項資料？",
+    "options": [
+      "透射光的波長分布與同光源下的色度",
+      "只有白牆的反射率單值與窗外風速",
+      "只看兩窗的月產電量是否接近",
+      "窗框材質的抗拉強度與型材用量"
+    ],
+    "answer": 0,
+    "solution": "可見光透射率將多個波長按指定權重積分成單一比值，數值接近仍可能在藍、綠或紅波段有不同透射。要判斷室內白面偏色，應在共同光源下比較透射光譜或色度，保留光源和測點等條件，不由單值推定色彩一致。",
+    "explanation": "可見光透射率將多個波長按指定權重積分成單一比值，數值接近仍可能在藍、綠或紅波段有不同透射。要判斷室內白面偏色，應在共同光源下比較透射光譜或色度，保留光源和測點等條件，不由單值推定色彩一致。",
+    "optionExplanations": [
+      "正確：在同輸入光下比較分光和色度能檢查偏色",
+      "反射率單值與風速不能補足玻璃分光資料",
+      "電量相近不能證明穿窗光的顏色相同",
+      "機械強度不描述透射光的頻譜"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4148",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4148,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜邊框局部遮蔽",
+    "question": "發光集光窗擬加新的裝飾壓條。圖說同時有「遮住外露連接件」與「不改變發電」要求。如何查核才不混淆不同的遮蔽？",
+    "options": [
+      "如果受光窗面積不變，就可以略過邊緣構造",
+      "僅把壓條改黑色就一定不影響收光",
+      "分查入射遮擋和邊緣光路遮擋",
+      "只要窗外觀看不到電池即可判定光路沒變"
+    ],
+    "answer": 2,
+    "solution": "遮住外觀上的元件可能只影響可見外觀，也可能同時遮到入射區或阻斷窗板與邊緣電池的光耦合，兩者不是一回事。應在剖面和樣件上確認壓條、集光板與電池的相對位置，必要時配合改前改後的同條件測量。",
+    "explanation": "遮住外觀上的元件可能只影響可見外觀，也可能同時遮到入射區或阻斷窗板與邊緣電池的光耦合，兩者不是一回事。應在剖面和樣件上確認壓條、集光板與電池的相對位置，必要時配合改前改後的同條件測量。",
+    "optionExplanations": [
+      "輸出路徑也可能受影響",
+      "黑色壓條不保證任何遮蔽都不變",
+      "正確：區分總受光與邊緣耦合兩個環節",
+      "外觀遮藏不代表耦合仍完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4149",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4149,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜入射面尺寸一致化",
+    "question": "甲原型出電 6.0 W、有效受光面 0.50 m²；乙出電 7.0 W、有效受光面 0.70 m²。兩者同輻照條件。若只比較每平方米受光面的輸出，何者正確？",
+    "options": [
+      "乙較高，因總電輸出 7.0 W 大於 6.0 W",
+      "乙較高，14 W/m² 對 8.57 W/m²",
+      "兩者同樣，因輻照度相同",
+      "甲較高，12 W/m² 對 10 W/m²"
+    ],
+    "answer": 3,
+    "solution": "以各樣窗自身的受光面積作分母，六除零點五得十二，七除零點七得十。乙的總功率較多，但每平方米受光面輸出較小。比較時須同時保留總量和歸一化量，不能把較大的面積效應誤當成性能提高。",
+    "explanation": "以各樣窗自身的受光面積作分母，六除零點五得十二，七除零點七得十。乙的總功率較多，但每平方米受光面輸出較小。比較時須同時保留總量和歸一化量，不能把較大的面積效應誤當成性能提高。",
+    "optionExplanations": [
+      "只比較總功率忽略樣窗面積不同",
+      "把兩塊窗的面積交叉套用",
+      "入射條件相同不保證輸出密度相同",
+      "正確：兩者各按所屬有效面積計算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4150",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4150,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜樣件充電與時段能量",
+    "question": "題設小集光窗一小時維持 4.0 W，次兩小時維持 1.5 W。若不計其他損失，只求這三小時的產電量，答案為何？",
+    "options": [
+      "7.0 Wh",
+      "16.5 Wh",
+      "4.0 Wh",
+      "5.5 Wh"
+    ],
+    "answer": 0,
+    "solution": "產電量是功率對時間的積分，這間隔的輸出分兩段相加。第一段四瓦乘一小時，第二段一點五瓦乘兩小時，各得四瓦時與三瓦時，合計七瓦時；這並不含用電端或儲能端的轉換損失。",
+    "explanation": "產電量是功率對時間的積分，這間隔的輸出分兩段相加。第一段四瓦乘一小時，第二段一點五瓦乘兩小時，各得四瓦時與三瓦時，合計七瓦時；這並不含用電端或儲能端的轉換損失。",
+    "optionExplanations": [
+      "正確：以各段功率乘實際時數後加總",
+      "把兩個功率相加後套用總三小時",
+      "只計第一時段而未納入之後輸出",
+      "把不同時段的功率直接相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "發光太陽集光窗原型：室外量測及輸出能量（原論文全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11425244/"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4151",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4151,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜量測本體與系統邊界",
+    "question": "實驗甲報「裸集光片邊緣輸出的光功率」，實驗乙報「窗框光電池端的電功率」。要並列兩欄，哪項判讀合宜？",
+    "options": [
+      "將數值除以相同窗框周長就會是同一指標",
+      "把乙值加上透射率即可換成甲值",
+      "因皆可用瓦特，甲乙可直接比較窗戶發電能力",
+      "兩個瓦特是不同輸出端，需確認面積和轉換邊界"
+    ],
+    "answer": 3,
+    "solution": "瓦特可以描述能量每秒傳遞，但不表示兩個數值所量的是同一種能流。裸片邊緣測的是光流，電池端又包含耦合和光電轉換後的結果；只有把受光條件、量測範圍與輸出端交代清楚，才不會把光學證據當系統發電證據。",
+    "explanation": "瓦特可以描述能量每秒傳遞，但不表示兩個數值所量的是同一種能流。裸片邊緣測的是光流，電池端又包含耦合和光電轉換後的結果；只有把受光條件、量測範圍與輸出端交代清楚，才不會把光學證據當系統發電證據。",
+    "optionExplanations": [
+      "相同的周長歸一化仍不能把光變成電",
+      "透射率與功率不可直接相加",
+      "同量綱不消除光輸出與電輸出的差別",
+      "正確：明確區分儀器所在的光學及電氣端點"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4152",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4152,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜日射得熱與發電",
+    "question": "供應商提供發光集光窗的窗邊電功率，業主想直接用該電功率推得夏季太陽熱得係數。今日沒有完整熱光量測，最合理的計畫是什麼？",
+    "options": [
+      "先從輸出瓦數求室內所有熱流，不再量窗",
+      "另外評估完整組窗的直透與吸收後向內熱流",
+      "將發電瓦數原樣寫成無因次得熱係數",
+      "若電能轉換效率低，則室內得熱必為零"
+    ],
+    "answer": 1,
+    "solution": "太陽熱得係數關心入射太陽能進到室內的比例，包括直接透射與被構件吸收後向內流的部分。窗邊電功率是另一個端點，不能由它單獨還原各條能流；評估時應對完整組窗保留適用光熱資料與測試條件。",
+    "explanation": "太陽熱得係數關心入射太陽能進到室內的比例，包括直接透射與被構件吸收後向內流的部分。窗邊電功率是另一個端點，不能由它單獨還原各條能流；評估時應對完整組窗保留適用光熱資料與測試條件。",
+    "optionExplanations": [
+      "其他能流不能由此一電氣讀值直接求出",
+      "正確：按整窗熱光邊界求值，才能反映室內得熱",
+      "電功率不是無因次熱得比例",
+      "低發電不能排除透射及吸收後向內的熱流"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4153",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4153,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜參考背景反射",
+    "question": "集光窗放桌上量測。甲組用吸光黑色底，乙組把樣窗置於亮白反射背板前，其他條件不變。比較邊緣輸出以前何者合理？",
+    "options": [
+      "亮白背板和試片材料無接觸，不會改變光路",
+      "記錄背景差；背反射可能讓光再次進入樣片",
+      "背板無需記錄，因只比較邊框輸出",
+      "反射回板的光是兩組共同條件，必相同"
+    ],
+    "answer": 1,
+    "solution": "板後背景改變，即使沒有直接接觸，仍可能把原先向後透出或逸出的光反射回受測板面。背板的材料和幾何因此可能使量到的邊緣輸出不同，若目的在比樣品本身，應把兩組背景對齊或分開標註。",
+    "explanation": "板後背景改變，即使沒有直接接觸，仍可能把原先向後透出或逸出的光反射回受測板面。背板的材料和幾何因此可能使量到的邊緣輸出不同，若目的在比樣品本身，應把兩組背景對齊或分開標註。",
+    "optionExplanations": [
+      "空氣中的反射不需要實體接觸",
+      "正確：保留背景資料有助可重複與正確歸因",
+      "背景光可能參與第二次入射",
+      "吸光與高反射並非相同背板條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4154",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4154,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜老化試驗基線",
+    "question": "新窗的邊緣輸出初始很好，連續曝露後讀數掉了，但這次儀表也換到另一位置。何種處理較能分辨材料老化與量測差異？",
+    "options": [
+      "把初始和末次值取平均即可消除位置差",
+      "只要玻璃表面仍透明，就不用追蹤初末差",
+      "用較低讀數直接宣布窗材永久失效",
+      "先恢復與基線相同條件，並對照未曝露樣品"
+    ],
+    "answer": 3,
+    "solution": "老化前後的差值可能包含受光條件、量測位置、邊緣耦合變異及真正樣品變化。讓試片依共同條件重測並放入未曝露對照，可以檢查儀器或流程漂移；試驗期的結果仍要依曝露時間與條件詮釋，不等於永久壽命。",
+    "explanation": "老化前後的差值可能包含受光條件、量測位置、邊緣耦合變異及真正樣品變化。讓試片依共同條件重測並放入未曝露對照，可以檢查儀器或流程漂移；試驗期的結果仍要依曝露時間與條件詮釋，不等於永久壽命。",
+    "optionExplanations": [
+      "平均值不會移除兩次量測條件不同所致偏差",
+      "肉眼透明度不能替代邊緣輸出或光譜資料",
+      "量測位置不同不支持單因果結論",
+      "正確：同條件與未曝露對照有助控制混淆"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Debije 等：發光太陽集光器的量測與報告程序（原方法論文）",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/79a6a3b4-2f8f-49ec-bcc6-2205d7b99f4c/content"
+      },
+      {
+        "title": "Debije 等：光學損失與效率計算原補充資料",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6b40c7fb-2435-47f9-81bc-a93ede93ae02/content"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4155",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4155,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "發光型太陽集光窗｜原型外推的證據",
+    "question": "一組集光窗在短期原型測試中成功供應小型裝置。寫入建築設計評估時，最恰當的敘述為何？",
+    "options": [
+      "小裝置能用即可視同取得整棟節能正式認證",
+      "少量裝置能運作就足以抵銷全部照明與空調用電",
+      "測試期內支援該負載，年度效益仍須另行評估",
+      "原型結果已證明任何面向整年都可供應同樣電量"
+    ],
+    "answer": 2,
+    "solution": "原型證明的是當時場地、光照、用電型態與系統邊界下所觀察到的作用。若要推到全年、別的朝向或更大負載，需要另有同位置的氣象及遮蔭、能耗、效率與可靠度資料。不能把短期示範等同於整棟能量帳或合規文件。",
+    "explanation": "原型證明的是當時場地、光照、用電型態與系統邊界下所觀察到的作用。若要推到全年、別的朝向或更大負載，需要另有同位置的氣象及遮蔭、能耗、效率與可靠度資料。不能把短期示範等同於整棟能量帳或合規文件。",
+    "optionExplanations": [
+      "原型運作不是建築效能認證程序",
+      "低功率負載的結果不代表更大的建築設備",
+      "正確：清楚分隔已測範圍與年度估算",
+      "特定短期資料不覆蓋各朝向季節"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "發光太陽集光窗原型：室外量測及輸出能量（原論文全文）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11425244/"
+      },
+      {
+        "title": "Bernardoni 等：中性色發光太陽集光窗的設計與實測",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/solr.202400195"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5366",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5366,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜空餘定義",
+    "question": "某市立國中說一間依原教學計畫正常開放的教室，每週有一天下午無課，就是空餘校舍。盤點時何者較準確？",
+    "options": [
+      "正常使用不因個別空堂而變成空餘",
+      "設備基準只在租借契約到期後才參照",
+      "是否空餘單由外部申請者現勘判斷",
+      "教室有一段時間空著即可直接列入活化"
+    ],
+    "answer": 0,
+    "solution": "判斷標的是既有校園空間是否符合要點的空餘定義，不是某一天是否剛好沒人上課。應參考設備基準及要點辦理情形，檢視空間未依原計畫正常開放使用且尚可另作他用；仍在正常進行原教學用途的教室，不能只因局部時段空白便列入。",
+    "explanation": "判斷標的是既有校園空間是否符合要點的空餘定義，不是某一天是否剛好沒人上課。應參考設備基準及要點辦理情形，檢視空間未依原計畫正常開放使用且尚可另作他用；仍在正常進行原教學用途的教室，不能只因局部時段空白便列入。",
+    "optionExplanations": [
+      "正確：個別空堂不等於原計畫未正常開放",
+      "設備基準是認定階段的參考",
+      "外部申請者沒有單方認定權",
+      "單一閒置時段不是完整定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5367",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5367,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜校方權責",
+    "question": "兩所市立學校各有空餘教室。一個團體只向甲校申請使用乙校經管的房間，甲校也同意代乙校完成個案審核。依要點誰是該空間的管理審核單位？",
+    "options": [
+      "團體所在地區公所",
+      "場地媒合的民間社團",
+      "經管該房間的乙校",
+      "最先受理書件的甲校"
+    ],
+    "answer": 2,
+    "solution": "管理審核單位是經管該空餘校舍的市立學校，工作包含空間管理和個案審核。甲校先收到書件不會使乙校的經管地位改變；教育局另有監督及核准角色，但不可因有跨校申請而混同校方審核的責任。",
+    "explanation": "管理審核單位是經管該空餘校舍的市立學校，工作包含空間管理和個案審核。甲校先收到書件不會使乙校的經管地位改變；教育局另有監督及核准角色，但不可因有跨校申請而混同校方審核的責任。",
+    "optionExplanations": [
+      "所在地區公所不是本項管理單位",
+      "民間社團不能代為行使校方權責",
+      "正確：乙校經管空間，承擔校方審核",
+      "收件先後不移轉經管權責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5368",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5368,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜申請資格",
+    "question": "某公司登記營業，擬免費提供學生繪畫課並以公司自身名義借空餘校舍；公司不是登記有案的文教公益團體。只看申請人資格，何者正確？",
+    "options": [
+      "公司有一般商業登記即可符合主體條件",
+      "只要參與者是學生便可豁免主體限制",
+      "只要教育用途便與政府機關資格相同",
+      "免費提供課程不改變申請資格"
+    ],
+    "answer": 3,
+    "solution": "要點把申請主體限定在登記有案的文教公益團體和政府行政機關。課程是否免費、是否以學生為受益者，是活動內容的事實，不會把公司轉變成規定中的申請主體；判斷時應先分開檢視組織身分與用途。",
+    "explanation": "要點把申請主體限定在登記有案的文教公益團體和政府行政機關。課程是否免費、是否以學生為受益者，是活動內容的事實，不會把公司轉變成規定中的申請主體；判斷時應先分開檢視組織身分與用途。",
+    "optionExplanations": [
+      "一般商業登記不是文教公益資格",
+      "學生受益不能豁免申請主體條件",
+      "教育用途與機關身分分屬不同事項",
+      "正確：免費活動不取代限定的組織身分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5369",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5369,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜教學優先",
+    "question": "公益課程擬占用校方排定的正式期末活動場地，且兩者無法共用。校方評估活化時何者正確？",
+    "options": [
+      "公益活動報名較踴躍時改採外部排程",
+      "先允許借用，再由教師自行更換校內場地",
+      "優先維持原校方活動並另行檢討活化時段",
+      "以對外收費高低決定兩項活動優先順序"
+    ],
+    "answer": 2,
+    "solution": "公益並非可排擠原教學的理由。要點要求空餘校舍活化以教學優先，不影響教學或相關活動並維護學生權益；遇到無法共用的時間與空間，應先尊重校內既定活動，再考慮另排時段、替代空間或不提供。",
+    "explanation": "公益並非可排擠原教學的理由。要點要求空餘校舍活化以教學優先，不影響教學或相關活動並維護學生權益；遇到無法共用的時間與空間，應先尊重校內既定活動，再考慮另排時段、替代空間或不提供。",
+    "optionExplanations": [
+      "對外報名人數不是優先判準",
+      "不能把教學受影響的風險轉給教師",
+      "正確：符合不影響教學及相關活動原則",
+      "收費水準不能推翻教學優先"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5370",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5370,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜外借建物資格",
+    "question": "一處空房間有財產帳卡、也有初步安全評估，但未具使用執照。依空餘校舍外借原則，如何看這兩份資料？",
+    "options": [
+      "只要公益團體承諾負責即可替代使用執照",
+      "仍須有使用執照",
+      "有安全評估就可以略去使用執照",
+      "有財產帳卡即可視同取得使用執照"
+    ],
+    "answer": 1,
+    "solution": "對外租借的建物須具使用執照且沒有安全疑慮，兩項不是擇一。財產帳卡記載財產管理資訊，安全評估可供安全判斷，但即使兩種資料同時具備也不能替代使用執照；本題也沒有任何已核准例外的事實。",
+    "explanation": "對外租借的建物須具使用執照且沒有安全疑慮，兩項不是擇一。財產帳卡記載財產管理資訊，安全評估可供安全判斷，但即使兩種資料同時具備也不能替代使用執照；本題也沒有任何已核准例外的事實。",
+    "optionExplanations": [
+      "私人承諾不能取代行政證件",
+      "正確：兩份文書各有用途，均不等於使用執照",
+      "安全評估不消滅獨立的使照條件",
+      "帳卡不證明建築准予使用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5371",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5371,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜人員與活動介面",
+    "question": "學校研議外部日間活動，課程不衝突，但學童與外來使用者在同一處狹窄候場區同時聚集。要點要求校方考量什麼？",
+    "options": [
+      "確認不在同一教室即可不比較共同動線",
+      "按兩類人員及活動特性規劃出入與活動空間",
+      "把動線管理一律留給借用人自行決定",
+      "只需比較器材儲物位置，不需顧及候場"
+    ],
+    "answer": 1,
+    "solution": "人員特性和活動性質不同，就算沒有共用教室，也可能在進出及等候時彼此干擾。要點要求妥適規劃出入動線與活動空間，因此應把共享候場區和到達過程納入評估，而不是僅核對借用房號或課程日程。",
+    "explanation": "人員特性和活動性質不同，就算沒有共用教室，也可能在進出及等候時彼此干擾。要點要求妥適規劃出入動線與活動空間，因此應把共享候場區和到達過程納入評估，而不是僅核對借用房號或課程日程。",
+    "optionExplanations": [
+      "不同教室仍可能共用動線",
+      "正確：人員分流和空間配置都屬應評估事項",
+      "不能以借用人自治代替校方規劃",
+      "器材位置不能回答人員交會問題"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5372",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5372,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜產業用途邊界",
+    "question": "登記有案的公益團體擬以產業推廣為由借用空餘校舍，方案包括會議討論與現場收款售貨。僅按該類型的用途限制何者正確？",
+    "options": [
+      "可開會討論，不含商業售貨",
+      "只要售貨品項自己生產，就符合會議用途",
+      "只要收入再投入方案，便不必管活動性質",
+      "公益團體申請即可把售貨列入產業用途"
+    ],
+    "answer": 0,
+    "solution": "產業發展是用途類別之一，但規定將該類空間限定為會議討論且不得涉及商業營利。公益組織的身分不會改變實際售貨活動性質，款項用途也不能免除會議用途限制；因此不能把整個混合案按此類型直接認可。",
+    "explanation": "產業發展是用途類別之一，但規定將該類空間限定為會議討論且不得涉及商業營利。公益組織的身分不會改變實際售貨活動性質，款項用途也不能免除會議用途限制；因此不能把整個混合案按此類型直接認可。",
+    "optionExplanations": [
+      "正確：討論符合該項例示方向，售貨超過限制",
+      "自產商品銷售仍不是會議討論",
+      "收入去向不取代使用型態判斷",
+      "合格申請主體不能擴張用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5373",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5373,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜新增用途核准",
+    "question": "空餘校舍擬改為未列明的新型公益共學據點，題設與任一明列用途均不吻合。要點末款對這類用途設什麼門檻？",
+    "options": [
+      "具教育公益或公共性，並經市政府核准",
+      "申請單位自行宣告公益，即完成認定",
+      "只要空間目前閒置就可適用末款",
+      "校方排入課表即可當作其他用途已核准"
+    ],
+    "answer": 0,
+    "solution": "末款保留對新型案的彈性，不是讓明列清單完全失效。用途若不落入前面各款，仍須具教育性、公益性或公共性，並經市政府核准方能以其他相關用途納入；校方或團體的評語不等同此項核准。",
+    "explanation": "末款保留對新型案的彈性，不是讓明列清單完全失效。用途若不落入前面各款，仍須具教育性、公益性或公共性，並經市政府核准方能以其他相關用途納入；校方或團體的評語不等同此項核准。",
+    "optionExplanations": [
+      "正確：末款同時要求適當性質及市政府核准",
+      "申請者自評不是行政核准",
+      "閒置只涉及空間狀態，不決定新用途",
+      "課表是使用規劃，不是核准文件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5374",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5374,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜建物履歷",
+    "question": "校方曾連續兩年造冊，現只有用途及空間面積欄，沒有耐震評估及建使照資料。依要點應如何補正制度？",
+    "options": [
+      "等正式租出才建立履歷並補調建使照",
+      "只加列戶外使用時段，保留現有欄位即可",
+      "補評估與建使照履歷，並更新資料庫",
+      "只保留房號索引，讓評估單位自行找文件"
+    ],
+    "answer": 2,
+    "solution": "定期檢視活化利用、建立建物履歷與更新資料庫是校方工作。履歷須納入校舍安全耐震評估及建使照等資料，不是只做空間存量記錄；此類制度化資料有助摸清空間條件，不需等到租借個案已經成立才開始建立。",
+    "explanation": "定期檢視活化利用、建立建物履歷與更新資料庫是校方工作。履歷須納入校舍安全耐震評估及建使照等資料，不是只做空間存量記錄；此類制度化資料有助摸清空間條件，不需等到租借個案已經成立才開始建立。",
+    "optionExplanations": [
+      "建立履歷不是租出後才開始",
+      "戶外時段無法補足所缺履歷",
+      "正確：同時涵蓋建物履歷及資料庫更新",
+      "房號索引不能替代應保存的資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5375",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5375,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜集中調配",
+    "question": "新學年班級數調整，低年級需排在低樓層，校內亦有修建計畫。教育局要求校方盤點活化空間，何種作法符合要點？",
+    "options": [
+      "直接延用上一年度空餘位置，不重看班級或工程變動",
+      "保留所有分散空房，不做集中以便維持去年盤點結果",
+      "整合班額、低樓層安排及工程後集中",
+      "按外部申請先後各自切出房間，不先統整校內配置"
+    ],
+    "answer": 2,
+    "solution": "要點要求把年度班級數、教師員額、小學低年級低樓層安排及修建計畫一併考量，通盤檢視並調挪集中空餘校舍。集中配置是為使可釋出空間真正可運用，也避免先承諾外部使用才發現與教育需求重疊。",
+    "explanation": "要點要求把年度班級數、教師員額、小學低年級低樓層安排及修建計畫一併考量，通盤檢視並調挪集中空餘校舍。集中配置是為使可釋出空間真正可運用，也避免先承諾外部使用才發現與教育需求重疊。",
+    "optionExplanations": [
+      "沿用舊表不足以反映校況變更",
+      "維持分散與集中調配要求相反",
+      "正確：先整合校務限制再集中配置",
+      "先到者不足以凌駕校內通盤規劃"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5376",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5376,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜使用強度與量詞",
+    "question": "某學校特色課程規劃每週使用九次，全年上課日共一百八十日、其中七十二日會使用空間。只衡量規劃使用強度，何者正確？",
+    "options": [
+      "兩個數量門檻都要達成，所以強度不符",
+      "未達每週要求，但達全年上課日比例門檻",
+      "次數與占比相加後才知是否達到強度",
+      "不符，因上課日比例須以全年日曆日計算"
+    ],
+    "answer": 1,
+    "solution": "要點以每週至少十次或全學年上課日數的百分之四十以上作為替代門檻。九次不足十次，但七十二除以一百八十恰為百分之四十，等於門檻也算達成；此結論僅指使用強度，不能當作活化專案已核准。",
+    "explanation": "要點以每週至少十次或全學年上課日數的百分之四十以上作為替代門檻。九次不足十次，但七十二除以一百八十恰為百分之四十，等於門檻也算達成；此結論僅指使用強度，不能當作活化專案已核准。",
+    "optionExplanations": [
+      "兩門檻是擇一，不是並且",
+      "正確：年度比例恰達含等號的門檻",
+      "次數與比例不能相加",
+      "分母是全學年上課日數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5377",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5377,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜未核准專案釋出",
+    "question": "特色課程已排定每週十二次使用，學校沒有函報教育局審查，主張達標即可讓房間不釋出。應採何判斷？",
+    "options": [
+      "校務會議同意即可永遠保留該空間",
+      "先保留到全市完成媒合再考慮是否函報",
+      "達強度仍須函報核准，未核准的空餘校舍應釋出活化",
+      "排課次數超過十次已等同教育局核准"
+    ],
+    "answer": 2,
+    "solution": "是否達使用量和是否取得專案核准是不同層次。特色課程可以優先擬專案並載明經費需求，但即使每週規劃十二次達到使用量，仍須函報教育局審查；未報經核准的空餘校舍按規定應釋出活化。",
+    "explanation": "是否達使用量和是否取得專案核准是不同層次。特色課程可以優先擬專案並載明經費需求，但即使每週規劃十二次達到使用量，仍須函報教育局審查；未報經核准的空餘校舍按規定應釋出活化。",
+    "optionExplanations": [
+      "校務會議不能代替教育局權責",
+      "無須等其他案件媒合才啟動應辦程序",
+      "正確：量化門檻不替代個案核准",
+      "排課是一項事實，不是核准處分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5378",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5378,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜報送期限",
+    "question": "學校將核算空餘校舍與年底財產盤點排在同一日期，準備十二月底併報。只看空餘校舍例行報送期限，何者正確？",
+    "options": [
+      "每年十月底前提報教育局",
+      "一旦有外部借用才開始辦理年度報送",
+      "只須教育局隨機通知時核算並提報",
+      "只要同年十二月底前報即可"
+    ],
+    "answer": 0,
+    "solution": "學校對空餘校舍數的核算與提報有專屬年度期限，須在十月底前提送教育局彙整，不因其他財產盤點排到年底而展延。教育局另有不定期清查權，但不是校方履行例行提報責任的前置通知。",
+    "explanation": "學校對空餘校舍數的核算與提報有專屬年度期限，須在十月底前提送教育局彙整，不因其他財產盤點排到年底而展延。教育局另有不定期清查權，但不是校方履行例行提報責任的前置通知。",
+    "optionExplanations": [
+      "正確：例行提報歸教育局並有十月底期限",
+      "年度核算獨立於有無借用",
+      "不定期清查不取代年度提報",
+      "年底併報會晚於專屬期限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5379",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5379,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜局級清查與媒合",
+    "question": "數校資料已按期報送，教育局為掌握空間近況與媒合資訊，能否於學年中另行清查並公布彙整？",
+    "options": [
+      "應改由每所學校共同簽約、統一管理各校空餘空間",
+      "不能再清查，只能等次年例行提報更新",
+      "可清查但只能公布個別申請人的活動行程",
+      "可視需要不定期清查、公布結果及借用資訊並督導媒合"
+    ],
+    "answer": 3,
+    "solution": "例行提報是學校的基礎義務；教育局可視需求另行清查及檢討，並公布彙整結果、活化情形與相關租借訊息，督導空間與申請單位媒合。教育局的資訊及督導職能不等同接替各校成為實際經管機關。",
+    "explanation": "例行提報是學校的基礎義務；教育局可視需求另行清查及檢討，並公布彙整結果、活化情形與相關租借訊息，督導空間與申請單位媒合。教育局的資訊及督導職能不等同接替各校成為實際經管機關。",
+    "optionExplanations": [
+      "督導並不改變各校經管地位",
+      "年度提報不阻止學年中再檢視",
+      "公布事項是校舍彙整及租借資訊",
+      "正確：符合局級清查資訊管理與媒合職責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5380",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5380,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜局處引薦與現勘",
+    "question": "某局處因市政公益方案引薦符合資格的團體進駐，團體稱局處來文後不必和學校一起會勘。何者正確？",
+    "options": [
+      "引薦案直接交教育局簽約，不必學校審核",
+      "只要地方社區同意，可略過場地會勘",
+      "仍須與需求單位會勘，必要時跨局處",
+      "有引薦函件後，學校只須接受對方自備的照片"
+    ],
+    "answer": 2,
+    "solution": "一般案件由學校會同申請單位現勘並審核申請書；局處引薦是公共利益方案的取得途徑，不用以跳過一般現勘與審核。需要專案處理時，可由相關局處會同學校辦理，仍應辨清媒合與場地確認的不同階段。",
+    "explanation": "一般案件由學校會同申請單位現勘並審核申請書；局處引薦是公共利益方案的取得途徑，不用以跳過一般現勘與審核。需要專案處理時，可由相關局處會同學校辦理，仍應辨清媒合與場地確認的不同階段。",
+    "optionExplanations": [
+      "引薦不移轉校方個案審核責任",
+      "社區共識有價值但不是程序豁免",
+      "正確：引薦案仍依正式會勘審核程序",
+      "照片不能自行取代會同現勘"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5381",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5381,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜租借順位",
+    "question": "同一間空餘校舍有登記有案的文教公益團體與政府行政機關分別申請，均先假設適格並無其他特殊條件。只看要點明訂的對象優先，何者正確？",
+    "options": [
+      "二者相同，完全依租金出價擇高",
+      "政府行政機關因是公務體系無條件優先",
+      "沒有順位，由最早預付者排前",
+      "文教公益團體有優先，仍按契約化辦理"
+    ],
+    "answer": 3,
+    "solution": "第七點安排合格租借對象中的優先順序，以登記有案的文教公益團體為優先，並採契約化方式。第二點列政府行政機關為適格主體，不代表行政機關享有優先；取得優先亦非自動勝過所有審核要求。",
+    "explanation": "第七點安排合格租借對象中的優先順序，以登記有案的文教公益團體為優先，並採契約化方式。第二點列政府行政機關為適格主體，不代表行政機關享有優先；取得優先亦非自動勝過所有審核要求。",
+    "optionExplanations": [
+      "要點沒有以最高租金決定順位",
+      "政府機關適格但無此當然優先",
+      "付款先後不是要點給的排序規則",
+      "正確：正確區分適格範圍與合格者優先"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5382",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5382,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜預設契約終點",
+    "question": "某校辦理一般空餘校舍租借，沒有特殊情況或另有法令規定。擬定終止日時，應以何者為原則？",
+    "options": [
+      "每年八月三十一日",
+      "每年七月三十一日",
+      "每年六月三十日",
+      "每年十二月三十一日"
+    ],
+    "answer": 1,
+    "solution": "空餘校舍租借預設配合學校學年度規劃，契約終止日以每年七月三十一日為原則，不是依一般收支年度或自行推定。若有特殊情況或其他法令規定，才能循公共利益及公平合理原則議定；題設已排除該等情況。",
+    "explanation": "空餘校舍租借預設配合學校學年度規劃，契約終止日以每年七月三十一日為原則，不是依一般收支年度或自行推定。若有特殊情況或其他法令規定，才能循公共利益及公平合理原則議定；題設已排除該等情況。",
+    "optionExplanations": [
+      "暑假結束時點並非本項基準",
+      "正確：符合普通契約預設終止日",
+      "學期末常見日期不是法定原則日期",
+      "日曆年年底不是本要點所定日期"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5383",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5383,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜契約中變更用途",
+    "question": "團體與學校已簽空餘校舍契約，原核准公益課輔改為另一種用途，學校願意由雙方簽補充條款，但未報教育局。何者正確？",
+    "options": [
+      "借用範圍未擴大，可由借用人自行更新活動簡介",
+      "只要不更換房間，就不必將用途變更報核",
+      "原契約已合法成立，之後的用途變更可自行處理",
+      "不能以雙方同意代替教育局就變更用途的核准"
+    ],
+    "answer": 3,
+    "solution": "第七點把簽訂契約與變更用途都納入教育局核准限制。原契約曾依法簽訂，不代表後續用途自動獲批；即使位置面積不變或校方同意補約，仍須辨明這次變更內容是否取得規定的核准。",
+    "explanation": "第七點把簽訂契約與變更用途都納入教育局核准限制。原契約曾依法簽訂，不代表後續用途自動獲批；即使位置面積不變或校方同意補約，仍須辨明這次變更內容是否取得規定的核准。",
+    "optionExplanations": [
+      "自行更新簡介並非核准程序",
+      "位置不變不能排除用途變更",
+      "原始契約不涵蓋所有後續用途",
+      "正確：補約不替代主管局核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5384",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5384,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜違反原用途",
+    "question": "現場查核確認借用團體未經同意把核准空間改作非原訂用途；題設違反已確定，不是爭議未決。依要點校方應採何處理？",
+    "options": [
+      "終止契約並收回租借空餘校舍",
+      "等下一學年再決定是否補辦核准",
+      "改以追加場地費，維持違規使用",
+      "先按新用途登錄，無須終止契約"
+    ],
+    "answer": 0,
+    "solution": "租借對象若違反核准使用計畫、契約或原訂用途，第七點要求學校終止契約並收回空餘校舍。題設是已確認的用途違反，不是校方基於新公務提出收回事由，所以不可用後者的議定終止規則抵銷取代。",
+    "explanation": "租借對象若違反核准使用計畫、契約或原訂用途，第七點要求學校終止契約並收回空餘校舍。題設是已確認的用途違反，不是校方基於新公務提出收回事由，所以不可用後者的議定終止規則抵銷取代。",
+    "optionExplanations": [
+      "正確：照已確認違反情形終止並收回",
+      "要點未容許以等待新學年代替處理",
+      "追加費用不能代替明定處理",
+      "事後登錄不排除契約違反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5385",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5385,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜新增公務收回",
+    "question": "借用團體始終守約，但學校因新增教育公務需要收回，且確能增加校舍使用價值。依要點何種作法符合兩種收回事由的區分？",
+    "options": [
+      "等待團體先違約，才能因公務需要收回",
+      "按團體違反用途處理，逕改列其違約",
+      "基於公共利益與公平合理，與團體議定終止契約",
+      "只要增加使用價值，就無須任何終止協議"
+    ],
+    "answer": 2,
+    "solution": "借用方守約時，不能假稱違約終止。遇學校公務或業務確有需要且增加校舍或基地使用價值，必須收回做其他用途時，規則允許校方與借用單位議定契約終止，並以公共利益及公平合理為原則。",
+    "explanation": "借用方守約時，不能假稱違約終止。遇學校公務或業務確有需要且增加校舍或基地使用價值，必須收回做其他用途時，規則允許校方與借用單位議定契約終止，並以公共利益及公平合理為原則。",
+    "optionExplanations": [
+      "公務用途有自己的收回機制",
+      "違約應有事實，不得混列",
+      "正確：守約而公務收回屬議定終止情形",
+      "價值增加不能抹去議定及公平要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5386",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5386,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜借用衍生費用",
+    "question": "空餘校舍借用約定免收場地使用費，但核准方案實際產生可歸因於使用人的水電費。僅依要點原則，何者正確？",
+    "options": [
+      "場地和衍生費用分別判斷",
+      "只要活動具公益，水電由學校無條件全額吸收",
+      "場地費既免，所有租借衍生費用當然全免",
+      "是否收取應與公益性無關且要點一律不得減免"
+    ],
+    "answer": 0,
+    "solution": "要點以使用者付費為原則，並按所引規則就使用費、水電費等辦理減免或酌收，各費目不能概括混為一談。場地使用費已獲免，不足證明水電費也有免收依據，更不是把實際借用衍生費用無條件全轉給學校。",
+    "explanation": "要點以使用者付費為原則，並按所引規則就使用費、水電費等辦理減免或酌收，各費目不能概括混為一談。場地使用費已獲免，不足證明水電費也有免收依據，更不是把實際借用衍生費用無條件全轉給學校。",
+    "optionExplanations": [
+      "正確：按費目與個別適用規則確認",
+      "公益不代表用水用電無條件免費",
+      "免場地費沒有自動免除全部附隨費用",
+      "規定具有按相應規則減免餘地"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5387",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5387,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜文書角色",
+    "question": "校方收到擬使用空餘校舍的一頁意向書，就準備作成審核結論。依要點附件區分，何者是應辨明的文書組合？",
+    "options": [
+      "年度財產結算表與使用者付款證明",
+      "提供使用申請書與提供使用申請審核表",
+      "建造執照申請書與竣工勘驗報告",
+      "課程成果報告與下一年度預算總表"
+    ],
+    "answer": 1,
+    "solution": "第七點第八款對申請及審核分別指定附件格式，應區分申請者提出的提供使用申請書與處理個案的使用申請審核表。意向書只能表達興趣，不等同這兩類書件；其他工程或財務文書的功能也不同。",
+    "explanation": "第七點第八款對申請及審核分別指定附件格式，應區分申請者提出的提供使用申請書與處理個案的使用申請審核表。意向書只能表達興趣，不等同這兩類書件；其他工程或財務文書的功能也不同。",
+    "optionExplanations": [
+      "財產結算與收費佐證不是兩份指定書表",
+      "正確：分別對應申請端與審核端",
+      "工程文書無法替代借用程序書表",
+      "成果與預算遠離申請審核階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5388",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5388,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜教育政策配合",
+    "question": "一所學校主動釋出空餘空間供落實教育政策，活化成果顯著。依要點，誰以何種體系處理可能的獎勵？",
+    "options": [
+      "由區公所一律以租金比例回饋學校作為法定獎勵",
+      "由使用團體自行核給校方有法定拘束力的獎金",
+      "由學校自行變更班級數，不需教育局處理",
+      "由教育局專案依教育人員獎勵規定及附表從優敘獎"
+    ],
+    "answer": 3,
+    "solution": "釋出空餘校舍配合教育政策、學校特色或公共需求，且積極配合或績效顯著時，教育局可依該要點及附表所指的教育人員獎勵制度專案從優敘獎。此為行政獎勵機制，不能等同場地收入分配或民間團體自行授獎。",
+    "explanation": "釋出空餘校舍配合教育政策、學校特色或公共需求，且積極配合或績效顯著時，教育局可依該要點及附表所指的教育人員獎勵制度專案從優敘獎。此為行政獎勵機制，不能等同場地收入分配或民間團體自行授獎。",
+    "optionExplanations": [
+      "要點不是租金比例回饋辦法",
+      "借用團體不是法定敘獎者",
+      "調整班級數不是要點所列獎勵處理",
+      "正確：主管局按專案獎勵制度辦理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5389",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5389,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜隱匿與檢討",
+    "question": "盤點時學校確認有可釋出空餘校舍，卻刻意不報，也未提出足以拒絕配合的理由。依獎懲規定誰得如何處理？",
+    "options": [
+      "由民間申請單位決定學校處分",
+      "只由其他學校協助更新資料，不涉及責任",
+      "由區公所將空餘校舍立即列為一般場地公開出租",
+      "由教育局檢討其責任"
+    ],
+    "answer": 3,
+    "solution": "規則把有空餘校舍而隱匿不報，或無正當理由拒絕配合活化，列入教育局檢討責任的情形。本題先確認確有空餘且故意不報，不是對學校合理提出空間需求的懲罰；要點也未把責任決定交給申請人或區公所。",
+    "explanation": "規則把有空餘校舍而隱匿不報，或無正當理由拒絕配合活化，列入教育局檢討責任的情形。本題先確認確有空餘且故意不報，不是對學校合理提出空間需求的懲罰；要點也未把責任決定交給申請人或區公所。",
+    "optionExplanations": [
+      "申請單位不具此項監督權",
+      "更新資料不排除教育局檢討",
+      "直接公開出租不是此款規定的效果",
+      "正確：教育局是要點所列答責機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5390",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5390,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜社會教育空間定位",
+    "question": "文化團體提案把空餘校舍設為長期圖書館及文物陳列室，不提供展演，其主體與其他申請條件先假設沒有問題。依用途目錄，哪種分類最直接？",
+    "options": [
+      "學校宿舍用途",
+      "非校內教學用途之課後輔導",
+      "政府行政機關辦公場所用途",
+      "社會教育機構用途"
+    ],
+    "answer": 3,
+    "solution": "題目要求按要點的用途目錄分類，不是按申請團體名稱推定。圖書館與文物陳列室都在社會教育機構的列舉中；既非由校方辦理的教室課程，也沒有住宿或行政辦公事實。分類成立不會免除申請及核准。",
+    "explanation": "題目要求按要點的用途目錄分類，不是按申請團體名稱推定。圖書館與文物陳列室都在社會教育機構的列舉中；既非由校方辦理的教室課程，也沒有住宿或行政辦公事實。分類成立不會免除申請及核准。",
+    "optionExplanations": [
+      "題設沒有供住宿事實",
+      "課後輔導有不同的教學功能",
+      "營運圖書館不等於政府機關辦公",
+      "正確：兩種用途均在社會教育機構的例示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5391",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5391,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜行政機關儲存空間",
+    "question": "某政府行政機關擬把借用校舍規劃為公務檔案整理室，附設普通備品庫，並排除危險物品。就用途目錄何者較準確？",
+    "options": [
+      "得歸入政府行政機關場所的例示，仍須個案審核",
+      "政府行政用途只可設服務窗口，不可設檔案室",
+      "只要是政府機關，無須限制儲存物品或辦理審核",
+      "只要有儲藏內容，即一律排除在所列用途外"
+    ],
+    "answer": 0,
+    "solution": "第四點將政府行政機關的檔案室和不具危險性物品的儲藏室列為可評估用途，故題內兩種工作可歸於這類場所。這只是分類方向，機關身分不讓所有儲物內容都合法，也不免除個案會勘、審核及核准。",
+    "explanation": "第四點將政府行政機關的檔案室和不具危險性物品的儲藏室列為可評估用途，故題內兩種工作可歸於這類場所。這只是分類方向，機關身分不讓所有儲物內容都合法，也不免除個案會勘、審核及核准。",
+    "optionExplanations": [
+      "正確：兩項內容均合於該款列舉",
+      "檔案室與服務中心各為所舉用途",
+      "身分不解除內容限制及審核",
+      "條款確有普通物品儲藏例示"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5392",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5392,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜終止日期例外程序",
+    "question": "活化案因確有特殊情況，校方和需求單位規劃採不同於一般校務年度的契約終點。題設不問是否構成特殊情況，只問其議定標準。何者正確？",
+    "options": [
+      "按申請人自定日期，不用看學校或公共利益",
+      "由校方和需求單位以公共利益與公平合理為原則議定",
+      "由媒合單位以往年平均借用期指定終點",
+      "只要較有利於校方財務，得由學校單方排定"
+    ],
+    "answer": 1,
+    "solution": "特殊情況或法令另有規定時，第七點容許不同於一般終止日的契約安排，但仍要求校方與需求單位依公共利益、公平及合理原則議定。本題考例外程序而非預設日期，也沒有把媒合單位改成契約決定者。",
+    "explanation": "特殊情況或法令另有規定時，第七點容許不同於一般終止日的契約安排，但仍要求校方與需求單位依公共利益、公平及合理原則議定。本題考例外程序而非預設日期，也沒有把媒合單位改成契約決定者。",
+    "optionExplanations": [
+      "需求方不能單方設定終點",
+      "正確：符合例外情形的兩項實體原則及議定方式",
+      "媒合機關不代替契約當事人定期限",
+      "財務利益不能取代兩方議定"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5393",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5393,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "空餘校舍活化｜簽約前關鍵節點",
+    "question": "校方完成空餘校舍會勘並同意某團體，但教育局正在審查。為讓團體先安排師資，學校考慮立即完成正式契約。何者正確？",
+    "options": [
+      "校方同意後可先簽契約並事後送教育局備查",
+      "先報教育局核准，再簽正式租借契約",
+      "完成會勘紀錄即可成立正式契約",
+      "先收取使用費即可成立正式契約"
+    ],
+    "answer": 1,
+    "solution": "案件從會勘、申請審核到同意，仍未達可簽約的階段。要點規定學校同意的申請案應報經教育局核准才得簽訂契約，故不能用師資安排急迫性、付款或會勘紀錄當作跨越前置核准的依據。",
+    "explanation": "案件從會勘、申請審核到同意，仍未達可簽約的階段。要點規定學校同意的申請案應報經教育局核准才得簽訂契約，故不能用師資安排急迫性、付款或會勘紀錄當作跨越前置核准的依據。",
+    "optionExplanations": [
+      "事後備查顛倒明定程序",
+      "正確：正式契約須在教育局核准後",
+      "會勘只是前置證據和流程",
+      "收費不替代核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市立高級中等以下學校空餘校舍活化實施要點；官方沿革載105年1月26日中市教秘字第1050006101號函訂定，現行版未另標示生效日，不作日期考題。",
+    "explanationSources": [
+      {
+        "title": "臺中市立高級中等以下學校空餘校舍活化實施要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002465"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4595",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4595,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "蚵殼細骨材與天然砂在同一組篩網上的通過量相近。僅看這份級配，哪項不宜先認定相同？",
+    "options": [
+      "每個篩號使用的名義開孔",
+      "本次用來比較的篩網列數",
+      "顆粒長厚比與表面幾何",
+      "報告採用的通過量單位"
+    ],
+    "answer": 2,
+    "solution": "粒料是否通過篩孔只描述它在篩分中的表現，薄片可以藉特定姿態通過孔洞。即使兩組累積通過率相近，也不能說顆粒厚度、長寬比例和稜角都一樣；這些須用其他觀測。",
+    "explanation": "粒料是否通過篩孔只描述它在篩分中的表現，薄片可以藉特定姿態通過孔洞。即使兩組累積通過率相近，也不能說顆粒厚度、長寬比例和稜角都一樣；這些須用其他觀測。",
+    "optionExplanations": [
+      "同一篩網已給相同名義孔徑",
+      "題目明確使用同一組篩",
+      "正確：片狀形態不是通過率的完整資訊",
+      "兩組比較有同一通過量定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4596",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4596,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "兩種殼粒影像用粒子投影長軸除以短軸作形狀比，其中一組將扁片擺在大面朝上拍攝。若要描述顆粒的扁平程度，還欠何種資料？",
+    "options": [
+      "把影像放大至相同版面寬度",
+      "另量厚度或三維尺寸",
+      "只需追加同角度拍攝的影像數量",
+      "增加表面色彩與拍照日期的欄位"
+    ],
+    "answer": 1,
+    "solution": "大面朝上的投影有助於取得平面長度及寬度，卻不一定量到薄片的厚度。扁平程度涉及離開該平面的尺寸，必須用側向或三維觀測補足，不能用平面內長短軸比直接替代。",
+    "explanation": "大面朝上的投影有助於取得平面長度及寬度，卻不一定量到薄片的厚度。扁平程度涉及離開該平面的尺寸，必須用側向或三維觀測補足，不能用平面內長短軸比直接替代。",
+    "optionExplanations": [
+      "版面放大不補觀測方位",
+      "正確：有對應第三個空間方向的觀測",
+      "更多同角度照片仍漏掉厚度",
+      "色彩與日期不能定義扁平度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4597",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4597,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "教學比較碎殼與原砂等質量替換，假設兩種粒料乾燥顆粒密度分別為二千與二千六百公斤每立方公尺。各取五十二公斤，碎殼實體體積比砂大多少？",
+    "options": [
+      "少六公升",
+      "多二十公升",
+      "多六公升",
+      "兩者實體體積相同"
+    ],
+    "answer": 2,
+    "solution": "同樣質量下，實體體積等於質量除顆粒密度。碎殼為五十二除二千立方公尺，即二十六公升；砂為二十公升。兩者相差六公升，這裡的顆粒體積不包括堆放時粒間空隙。",
+    "explanation": "同樣質量下，實體體積等於質量除顆粒密度。碎殼為五十二除二千立方公尺，即二十六公升；砂為二十公升。兩者相差六公升，這裡的顆粒體積不包括堆放時粒間空隙。",
+    "optionExplanations": [
+      "密度較低的碎殼體積較大",
+      "二十公升只是原砂本身體積",
+      "正確：二十六減二十為六",
+      "質量一樣但顆粒密度不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4598",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4598,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "不同報告同稱「百分之十殼材取代」，其中甲按全部細骨材乾質量，乙按全部骨材實體體積。可否視為添加量相同？",
+    "options": [
+      "不可，因此甲的殼體積必較乙大",
+      "可以，砂和碎殼都算固體就不需密度",
+      "可以，只要文字的百分數相同",
+      "材料範圍及分母均不相同"
+    ],
+    "answer": 3,
+    "solution": "替代率同時受到分子和分母定義影響。細骨材不是全部骨材，乾質量也異於實體體積；需要對應各組材料量及密度，才能換成共同基準，不能據相同百分數宣稱用量一致。",
+    "explanation": "替代率同時受到分子和分母定義影響。細骨材不是全部骨材，乾質量也異於實體體積；需要對應各組材料量及密度，才能換成共同基準，不能據相同百分數宣稱用量一致。",
+    "optionExplanations": [
+      "未知配料及密度無法先排大小",
+      "固體之間也可有不同密度",
+      "百分比相同不代表分母相同",
+      "正確：要核對替代池及質量體積換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4599",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4599,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "試驗用篩分結果記錄碎殼細骨材，另做混凝土壓縮試驗。若顆粒級配和砂組近似，直接宣布兩組抗壓反應相同，漏了什麼？",
+    "options": [
+      "顆粒形貌與界面仍可能不同",
+      "兩組表格使用同樣的質量單位",
+      "原砂和碎殼都通過試驗篩孔的事實",
+      "同一室內有相同的篩網編號"
+    ],
+    "answer": 0,
+    "solution": "級配只描述不同粒度區段的占比。顆粒形貌、殼表面與基體的接觸及吸水狀態等仍可能不同，因此級配相似只是可列為一項控制條件，不能先宣布離散顆粒組合的抗壓相同。",
+    "explanation": "級配只描述不同粒度區段的占比。顆粒形貌、殼表面與基體的接觸及吸水狀態等仍可能不同，因此級配相似只是可列為一項控制條件，不能先宣布離散顆粒組合的抗壓相同。",
+    "optionExplanations": [
+      "正確：指出未由篩分確認的影響因素",
+      "單位相同不證材性相同",
+      "這正是已知的級配資訊之一",
+      "篩網名稱不能驗證混凝土反應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4600",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4600,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "若要以影像比較自然砂與碎扇貝殼的顆粒形狀，甲取整批的篩上大粒，乙則只取中粒級。形狀差可以直接解讀為材料差嗎？",
+    "options": [
+      "只要兩張照片放大倍率相同便可排除粒級",
+      "不宜，粒級選擇與材種同時改變",
+      "可以，因外觀照片已直接顯示兩個材種",
+      "不能，因此兩材料在任何粒級的形狀一定相同"
+    ],
+    "answer": 1,
+    "solution": "顆粒形態可能隨取樣粒級不同而有變化。若兩種材料採不同篩分區間，觀察差異可能混入粒級效應；較一致的比較可按共同粒級分組，並保留取樣方法和粒數。",
+    "explanation": "顆粒形態可能隨取樣粒級不同而有變化。若兩種材料採不同篩分區間，觀察差異可能混入粒級效應；較一致的比較可按共同粒級分組，並保留取樣方法和粒數。",
+    "optionExplanations": [
+      "倍率一致不能讓粒級一致",
+      "正確：避免把粒級偏差歸為材種",
+      "影像能區分外觀，不足以隔離原因",
+      "同粒級形狀仍可能不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4601",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4601,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "教學顆粒分類中，碎殼細骨材外形可變。某粒在近似平面內長八毫米、寬四毫米；獨立側照厚一毫米。若定義片狀比為長度除厚度，平面長寬比為長度除寬度，兩值為何？",
+    "options": [
+      "片狀比二、平面長寬比八",
+      "片狀比八、平面長寬比二",
+      "兩種比值皆為二",
+      "兩種比值皆為八"
+    ],
+    "answer": 1,
+    "solution": "兩種形狀指標用同一長軸作分子，卻用不同方向的尺寸為分母。片狀比應除以側向厚度一，平面長寬比應除以平面寬度四；薄片即使平面比例不極端，仍可能有較大的片狀比。",
+    "explanation": "兩種形狀指標用同一長軸作分子，卻用不同方向的尺寸為分母。片狀比應除以側向厚度一，平面長寬比應除以平面寬度四；薄片即使平面比例不極端，仍可能有較大的片狀比。",
+    "optionExplanations": [
+      "把兩種分母交換",
+      "正確：八除一；八除四",
+      "兩項均誤用寬度",
+      "兩項均誤用厚度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4602",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4602,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜殼粒形貌與粒級對照",
+    "question": "篩分析只公布整批累積通過率，但研究者想追溯壓縮試片內是否有某一大顆殼片與裂紋位置重合。下列哪個資料最有用？",
+    "options": [
+      "石材與砂的標籤印刷格式",
+      "提高累積通過率表的顯示小數位數",
+      "再次用未使用的同批粒料做整批篩分",
+      "破裂前後的局部影像與試片位置對應"
+    ],
+    "answer": 3,
+    "solution": "整批級配不能指出某一顆殼片在特定試件的空間位置。要比較裂紋和該顆粒是否位置接近，須有能配對同一試件、相同位置及荷載歷程的局部影像，而非只補總體粒度。",
+    "explanation": "整批級配不能指出某一顆殼片在特定試件的空間位置。要比較裂紋和該顆粒是否位置接近，須有能配對同一試件、相同位置及荷載歷程的局部影像，而非只補總體粒度。",
+    "optionExplanations": [
+      "標籤版型不會提供空間觀察",
+      "增加小數位不增加位置資訊",
+      "級配重測仍非試件內部配置",
+      "正確：提供能定位單顆粒和裂紋的證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4603",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4603,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "殼粒取代細骨材的對照試驗，一批使用較乾的殼粒，一批的砂已含水。若原報告只寫加入等量拌合水，能否直接確認兩組有效水量相同？",
+    "options": [
+      "可以，只要投入水的量一樣便完全相同",
+      "不能，所以較乾的一批必然剩下較多可用水",
+      "可以，固體粒料不會影響水的量測",
+      "不能，粒料自身含水和吸水可影響可用水量"
+    ],
+    "answer": 3,
+    "solution": "同樣的外加水量不等於材料系統中同樣的可用水量。粒料原有含水或吸水行為可能改變漿體使用的水；做對照應保存含水基準與對應資料，不能只用一項入水量解讀所有硬化差異。",
+    "explanation": "同樣的外加水量不等於材料系統中同樣的可用水量。粒料原有含水或吸水行為可能改變漿體使用的水；做對照應保存含水基準與對應資料，不能只用一項入水量解讀所有硬化差異。",
+    "optionExplanations": [
+      "漏掉粒料自己帶入或吸收的水",
+      "資料不足以宣稱反方向效果",
+      "含水及吸水是具體的質量來源",
+      "正確：須一併確認粒料水的貢獻"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4604",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4604,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "兩混凝土組的碎殼含量相同，但報告一組把吸水率以飽和質量作分母，另一組以乾質量作分母。若要比較吸水特性，應先做什麼？",
+    "options": [
+      "將各組的分子與分母轉到一致定義",
+      "因寫了吸水率就可一律當乾質量基準",
+      "直接取兩組百分數的算術平均",
+      "只檢查百分號的格式是否相同"
+    ],
+    "answer": 0,
+    "solution": "吸水率是指定質量增量除以某參考質量，分母取法不同就可得到不同的百分數。比較前必須查出兩組原始狀態及換算規則，統一到同基準後才解讀差異，不能只看表頭名稱。",
+    "explanation": "吸水率是指定質量增量除以某參考質量，分母取法不同就可得到不同的百分數。比較前必須查出兩組原始狀態及換算規則，統一到同基準後才解讀差異，不能只看表頭名稱。",
+    "optionExplanations": [
+      "正確：同一數值需要同物理基準才可比",
+      "名稱不保證取法",
+      "平均不能消去分母差異",
+      "百分號不記錄分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4605",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4605,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "假想試驗量測碎殼粒料烘乾質量二百克，達指定吸水狀態後為二百一十二克。若報告明定以烘乾質量作分母，吸水質量增幅多少？",
+    "options": [
+      "百分之六",
+      "百分之一百零六",
+      "約百分之五點六六",
+      "百分之十二"
+    ],
+    "answer": 0,
+    "solution": "吸入的水質量按兩個狀態的差為十二克。題示以烘乾質量二百克作基準，十二除二百為百分之六。若用含水後質量作分母會得到另一個比例，不符合這張表的定義。",
+    "explanation": "吸入的水質量按兩個狀態的差為十二克。題示以烘乾質量二百克作基準，十二除二百為百分之六。若用含水後質量作分母會得到另一個比例，不符合這張表的定義。",
+    "optionExplanations": [
+      "正確：以乾質量除十二克增量",
+      "這是吸水後總質量的相對比例",
+      "以吸水後的二百一十二克作分母",
+      "把十二克的差額當作百分數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4606",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4606,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "兩組殼材替換比較的名義取代量相同，但甲以天然砂為被替換材料，乙以原來另一種再生細料為被替換材料。兩組抗壓差如何描述？",
+    "options": [
+      "乙若較低即可證明殼材必然較弱",
+      "兩材都叫細骨材，所以組別間可直接完全等同",
+      "只要甲乙都用殼，就無須標出原本被替換材料",
+      "反映各自材料組合相對不同基準，不能直接當純殼材效應"
+    ],
+    "answer": 3,
+    "solution": "材料替換不是單獨增加殼粒，而是替代原先系統中的某部分。如果兩研究中原始細料已不相同，結果差可能包括原料基準與殼材作用。報告須註明替換對象與控制組，再判斷比較是否相容。",
+    "explanation": "材料替換不是單獨增加殼粒，而是替代原先系統中的某部分。如果兩研究中原始細料已不相同，結果差可能包括原料基準與殼材作用。報告須註明替換對象與控制組，再判斷比較是否相容。",
+    "optionExplanations": [
+      "不能排除基準材料差異",
+      "類別相同不等於材料性質相同",
+      "遺失替換基準將無法解讀",
+      "正確：指出替換基準是重要條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4607",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4607,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "課堂示意中，一個百分比列「細骨材中殼料份額」，另一欄列「所有乾材料中殼料份額」。使用相同混凝土試樣時，這兩份額是否理應相同？",
+    "options": [
+      "全部乾材料分母一定比細骨材更小",
+      "只更換表格欄名就可任意調換兩值",
+      "不必相同，因全部乾材料還含其他固體",
+      "應相同，因兩欄都量同一批殼材"
+    ],
+    "answer": 2,
+    "solution": "殼料的質量可以是同一分子，但其所占份額還取決於分母的材料範圍。若把水泥與其他骨材也計入全部乾料，分母便與細骨材池不同，不能把兩種替代或組成比例任意對調。",
+    "explanation": "殼料的質量可以是同一分子，但其所占份額還取決於分母的材料範圍。若把水泥與其他骨材也計入全部乾料，分母便與細骨材池不同，不能把兩種替代或組成比例任意對調。",
+    "optionExplanations": [
+      "全部乾料包含細骨材及其他材料",
+      "重新命名不會改變定義",
+      "正確：分母的材料範圍不同",
+      "同一分子不保證同一比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4608",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4608,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "兩個教學樣品都標示細料替代率百分之二十。甲的基準是原有砂二百公斤，乙的基準是一百公斤。依同種乾質量替代定義，甲與乙「移除原砂質量之差」是多少？",
+    "options": [
+      "二十公斤",
+      "六十公斤",
+      "四十公斤",
+      "十公斤"
+    ],
+    "answer": 0,
+    "solution": "替代率相同不代表移除的原料質量相同，應在兩組各以本身基準砂量乘以百分之二十。甲移除四十公斤，乙移除二十公斤，再以兩者相減得到二十公斤差值，不能將兩組移除量相加。",
+    "explanation": "替代率相同不代表移除的原料質量相同，應在兩組各以本身基準砂量乘以百分之二十。甲移除四十公斤，乙移除二十公斤，再以兩者相減得到二十公斤差值，不能將兩組移除量相加。",
+    "optionExplanations": [
+      "正確：四十減二十",
+      "把兩組移除量相加了",
+      "只是甲組單獨移除量",
+      "將分母再折半沒有依據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4609",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4609,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "含碎殼組和砂組為同一名義質量替換率，研究擬比較「相同實體細粒體積」時的抗壓。若殼與砂密度不同且數據尚無調整，如何表達？",
+    "options": [
+      "分子一樣重即已符合等體積",
+      "原比較是等質量條件，不能直接冠名等體積",
+      "密度只影響計量單位不影響體積",
+      "抗壓值只要換成兆帕便能自動修正配料基準"
+    ],
+    "answer": 1,
+    "solution": "實體體積由質量及顆粒密度共同決定。不同密度的粒料用相同質量替換，並不保證等體積；應依組成資料核對或重新進行指定比較，不能只因雙方的強度單位相同便改寫試驗設計。",
+    "explanation": "實體體積由質量及顆粒密度共同決定。不同密度的粒料用相同質量替換，並不保證等體積；應依組成資料核對或重新進行指定比較，不能只因雙方的強度單位相同便改寫試驗設計。",
+    "optionExplanations": [
+      "密度有差即可使體積有差",
+      "正確：應如實註明等質量的條件",
+      "密度是質量體積的換算關係",
+      "強度單位不會重定義試體組成"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4610",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4610,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜替換及含水量測基準",
+    "question": "在細骨材取代試驗中，一份紀錄設天然砂未換作控制組，另一份只比較兩個非零殼材比例。後者可直接回答什麼？",
+    "options": [
+      "無零替代就不能對兩組作任何描述",
+      "以兩組平均值即可確定零替代的實測值",
+      "可直接得到相對零替代的全部差值",
+      "比較受測兩個非零組，尚不能直接給相對零替代效果"
+    ],
+    "answer": 3,
+    "solution": "兩個非零替代組仍可比較各自的觀測反應，即使不含無殼材試件；只是無法直接讀出兩組相對零替代基準的效果。外推零替代要有模型或額外試驗，不應寫成已量結果。",
+    "explanation": "兩個非零替代組仍可比較各自的觀測反應，即使不含無殼材試件；只是無法直接讀出兩組相對零替代基準的效果。外推零替代要有模型或額外試驗，不應寫成已量結果。",
+    "optionExplanations": [
+      "仍有兩組實測",
+      "其平均不是零替代結果",
+      "未測零點不能直接取得",
+      "正確：區分兩組比較與缺失基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4611",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4611,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "同一殼材取代組試驗在較早與較晚齡期都測了抗壓，對照砂組卻只測較早齡期。可直接比較哪一項？",
+    "options": [
+      "較早齡期殼組與砂組，較晚缺同期對照",
+      "較晚砂組可直接填入較早砂組數值",
+      "將較晚殼組對較早砂組詮釋為純替代效應",
+      "兩個齡期與兩材料的差已全部測得"
+    ],
+    "answer": 0,
+    "solution": "材料硬化反應會隨試驗時點改變，替代差異應盡量用同齡對照。較早齡期兩組都有資料，可做配對比較；較晚缺乏同期砂組，不能把齡期差混入並稱為單純替代的影響。",
+    "explanation": "材料硬化反應會隨試驗時點改變，替代差異應盡量用同齡對照。較早齡期兩組都有資料，可做配對比較；較晚缺乏同期砂組，不能把齡期差混入並稱為單純替代的影響。",
+    "optionExplanations": [
+      "正確：指出具可比基準及缺資料的齡期",
+      "不能唯憑相同材料假定不同齡期同值",
+      "混入不同硬化時間",
+      "遺漏較晚的砂組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4612",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4612,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "不同研究中，一份殼料混凝土報告圓柱抗壓，另一份做立方體。編者想將兩數直接排列，宣稱一組殼材本體較強。主要限制是什麼？",
+    "options": [
+      "只要兩數都用兆帕就可判斷材性",
+      "試件形狀和端面不會影響任何壓縮實驗",
+      "峰值排序可以直接橫跨所有試法使用",
+      "名義抗壓受試體形狀與端面影響"
+    ],
+    "answer": 3,
+    "solution": "圓柱及立方體的幾何與端部拘束不同，可能使同一材料得到不同的名義試驗結果。要評估殼材本體或替換效果，須先確認混凝土的同類測試條件及適用對照，不能只把不同型式的試片絕對值並排。",
+    "explanation": "圓柱及立方體的幾何與端部拘束不同，可能使同一材料得到不同的名義試驗結果。要評估殼材本體或替換效果，須先確認混凝土的同類測試條件及適用對照，不能只把不同型式的試片絕對值並排。",
+    "optionExplanations": [
+      "同單位不能控制形狀差",
+      "端部條件會影響位移及受力",
+      "跨試法排序未扣方法的影響",
+      "正確：試驗形式須先匹配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4613",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4613,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "一個教學資料表同時保留早、晚齡期對照。早期砂組三十、殼組二十七，晚期砂組四十、殼組三十六，單位皆同。以各齡期砂組固定為自身分母，兩期的殼組減幅如何？",
+    "options": [
+      "早期百分之三，晚期百分之四",
+      "兩期絕對差必相同，因相對減幅相同",
+      "兩期同為百分之十，但絕對差不同",
+      "早期百分之十一點一，晚期百分之十一點一"
+    ],
+    "answer": 2,
+    "solution": "較早絕對差是三、較晚是四。各自按同期的砂組計算，三除三十與四除四十都等於零點一，所以相對減幅相同；但絕對差仍是不同的兩個測得數量。這一項正規化也不能替代兩組完整的齡期曲線。",
+    "explanation": "較早絕對差是三、較晚是四。各自按同期的砂組計算，三除三十與四除四十都等於零點一，所以相對減幅相同；但絕對差仍是不同的兩個測得數量。這一項正規化也不能替代兩組完整的齡期曲線。",
+    "optionExplanations": [
+      "把絕對差直接當百分數",
+      "分母隨齡期不同，絕對差不必相同",
+      "正確：同一相對份額不代表同一絕對量",
+      "使用殼組而不是指定砂組為分母"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4614",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4614,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "相同名義殼材替代率的兩批裡，第一批對照砂組也隨試驗天期重新配對，第二批不同齡期都使用同一早齡砂組作分母。若比較比例隨齡期變動，哪種說法適當？",
+    "options": [
+      "兩套比例定義不同，應標示同期或固定基準再解讀",
+      "固定基準和當期基準在任何硬化進程必完全等值",
+      "用任何一種基準的比例表都可推得對方實測砂強度",
+      "只要兩個分母都叫砂組，比例可完全互換"
+    ],
+    "answer": 0,
+    "solution": "同期基準可描述各齡期相對於伴隨控制組的表現，固定基準則對著同一早齡數值。若砂組本身也隨齡期改變，兩法所得曲線就可能不同，不應把比例差直接當成材料性質變化。",
+    "explanation": "同期基準可描述各齡期相對於伴隨控制組的表現，固定基準則對著同一早齡數值。若砂組本身也隨齡期改變，兩法所得曲線就可能不同，不應把比例差直接當成材料性質變化。",
+    "optionExplanations": [
+      "正確：先區分分母所代表的試驗時點",
+      "控制組也可能出現齡期變化",
+      "比例表不足以重建所有原始強度",
+      "同名不保證同一時點及數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4615",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4615,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "碎殼混凝土的對照報告在壓縮後看到多條裂紋。沒有事前影像、沒有試驗過程中的局部讀值。若要聲稱某顆殼片首先造成裂紋，最欠缺什麼？",
+    "options": [
+      "只需把事後照片的對比調到更高",
+      "能對應載重時序及試件位置的局部觀測",
+      "最好把所有裂紋固定定義為從殼片起始",
+      "只要破裂後影像中看得到殼，就能追回首裂時刻"
+    ],
+    "answer": 1,
+    "solution": "事後影像可以紀錄試件最終可見形狀，卻不能單獨辨認裂紋發展先後。欲判斷哪處先裂及其機制，需要對應同一試件和載重時刻的影像、局部量測或其他補充證據。",
+    "explanation": "事後影像可以紀錄試件最終可見形狀，卻不能單獨辨認裂紋發展先後。欲判斷哪處先裂及其機制，需要對應同一試件和載重時刻的影像、局部量測或其他補充證據。",
+    "optionExplanations": [
+      "提高對比不能建立往昔時序",
+      "正確：先後因果需要歷程與位置資訊",
+      "統一定義不是實測裂紋來源",
+      "缺早期紀錄不會因事後看見殼材而補回"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4616",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4616,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "同一份碎殼混凝土研究有質量替代組與體積替代組，兩系列都公布不同齡期結果。整理者把相同名義百分比的兩筆當成同一組的時間變化。主要錯誤是什麼？",
+    "options": [
+      "硬化齡期一樣時不必核對樣品組成",
+      "使用相同百分號可保證兩筆為同一組",
+      "將不同替代定義的兩個配置接成同一齡期歷程",
+      "只有圖例顏色不同，與分析無關"
+    ],
+    "answer": 2,
+    "solution": "齡期歷程要求對同一定義下的材料配置作不同時點比較。質量替代與體積替代可以形成不同用量與材料分布，不能只按表面上相同的百分數歸組。應保留各配對的替代基準及時間標記。",
+    "explanation": "齡期歷程要求對同一定義下的材料配置作不同時點比較。質量替代與體積替代可以形成不同用量與材料分布，不能只按表面上相同的百分數歸組。應保留各配對的替代基準及時間標記。",
+    "optionExplanations": [
+      "同齡期亦可對應不同材料配置",
+      "百分數不能識別分母",
+      "正確：指出樣品定義和時間是兩個獨立欄位",
+      "差異在材料比較定義而非圖例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4617",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4617,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "一批貝殼細料的研究同時量三個控制試體和三個替代試體，兩組平均相差二兆帕，組內讀值各有約二至四兆帕的散布。僅據此可較穩妥說明什麼？",
+    "options": [
+      "平均差與散布接近就必須將全部試驗刪除",
+      "可報樣本平均差與散布，不能直接宣稱所有殼組必定較低或較高",
+      "平均差足以證明每個替代試體都同方向偏差",
+      "三件每組已保證任何工程批次必得到同一結果"
+    ],
+    "answer": 1,
+    "solution": "有限樣本的平均描述各組中心位置，不表示兩組單個試體沒有重疊。當組內也有可見變異，報告應保留各值與散布，再依適當方法與資料量判讀；不能把平均結果套到每一個樣本。",
+    "explanation": "有限樣本的平均描述各組中心位置，不表示兩組單個試體沒有重疊。當組內也有可見變異，報告應保留各值與散布，再依適當方法與資料量判讀；不能把平均結果套到每一個樣本。",
+    "optionExplanations": [
+      "有變異仍可報資料",
+      "正確：區分平均差與單品或群體的主張",
+      "平均差不決定每個觀測值",
+      "有限試樣無法保證所有批次"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4618",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4618,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "碎殼細骨材混凝土試驗｜硬化齡期與材料試驗解讀",
+    "question": "一組細骨材殼片的壓縮原始研究採某一物種與粒級，另一計畫擬改用經過不同分類的殼源。以原研究就告知新殼源可採同一工程反應，問題在哪？",
+    "options": [
+      "材料都可被壓縮就不用核對任何測試條件",
+      "殼源名稱都含殼字便可判定相同",
+      "物種、粒級與其他材料條件可能不同，原測值不宜直接移植",
+      "只要把新殼源顏色與舊的配成一致即可"
+    ],
+    "answer": 2,
+    "solution": "殼材來源和分類可能具有不同粒子形貌、用量基準及和基體的互動。特定研究的結果只直接描述其受測組合；新來源若要估算同樣反應，需對照相容材料條件或額外之試驗。",
+    "explanation": "殼材來源和分類可能具有不同粒子形貌、用量基準及和基體的互動。特定研究的結果只直接描述其受測組合；新來源若要估算同樣反應，需對照相容材料條件或額外之試驗。",
+    "optionExplanations": [
+      "同載入類型不保證同材料反應",
+      "材料大類相像不足以判定等效",
+      "正確：需要確認資料可外推的範圍",
+      "色彩未描述關鍵物理性質"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "秘魯扇貝殼用於混凝土細粒料的原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950061817300922"
+      },
+      {
+        "title": "牡蠣殼細粒料替換的混凝土基本性質原始實驗",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S000888460500147X"
+      },
+      {
+        "title": "同一秘魯扇貝殼研究摘要（CONCYTEC 存檔）",
+        "url": "https://repositorio.concytec.gob.pe/entities/publication/e5078c3c-f59b-4009-a6b6-f25371fda04c"
+      },
+      {
+        "title": "同一牡蠣殼細粒料研究的作者摘要（US EPA 研究索引）",
+        "url": "https://hero.epa.gov/reference/6860169/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]
