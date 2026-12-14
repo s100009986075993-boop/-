@@ -7399,5 +7399,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5756",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5756,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：毛裁尺寸",
+    "question": "Rowley 無縫造型束帶的矩形練習樣成品為 12×4 吋；依每側預留半吋的工序，面布裁片應為多少？",
+    "options": [
+      "13×4 吋",
+      "12½×4½ 吋",
+      "12×5 吋",
+      "13×5 吋"
+    ],
+    "answer": 3,
+    "solution": "成品尺寸是折邊之後的輪廓，毛裁面布需沿整個周界增加半吋。對矩形來說兩個相對邊各加半吋，兩條軸線都增加一吋，所以先裁十三乘五吋再製作。",
+    "explanation": "成品尺寸是折邊之後的輪廓，毛裁面布需沿整個周界增加半吋。對矩形來說兩個相對邊各加半吋，兩條軸線都增加一吋，所以先裁十三乘五吋再製作。",
+    "optionExplanations": [
+      "漏掉短向加量",
+      "每一軸只加了一側",
+      "漏掉長向加量",
+      "正確：長寬各有兩側需加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5757",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5757,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：裁片分套",
+    "question": "一組 Rowley 無縫束帶裁片全都按面布毛裁模板製作。哪個修正能讓背層不會跟著伸進折邊區？",
+    "options": [
+      "襯布、硬襯、兩片黏網改用成品輪廓",
+      "只有面布改用成品輪廓，其餘保留",
+      "兩片黏網維持毛裁，襯類改小成半片",
+      "襯布維持毛裁，兩片黏網裁至半寬"
+    ],
+    "answer": 0,
+    "solution": "指南區分面布與內層的裁片用途，前者留給翻折，後者依完成形狀對位。如將所有層一樣裁大，便讓厚料和黏接區一併跨出，失去可以翻到背面的外緣。",
+    "explanation": "指南區分面布與內層的裁片用途，前者留給翻折，後者依完成形狀對位。如將所有層一樣裁大，便讓厚料和黏接區一併跨出，失去可以翻到背面的外緣。",
+    "optionExplanations": [
+      "正確：四個內層件依指南採成品尺寸",
+      "面布須保留完整折邊餘量",
+      "黏網放大仍侵犯折邊區",
+      "沒有按內層成品輪廓備片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5758",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5758,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：第一疊片方向",
+    "question": "在 Rowley 索引樣板準備第一次接合時，面布究竟朝哪邊鋪在工作檯上？",
+    "options": [
+      "面布正面朝下，硬襯置於背面上方",
+      "面布正面朝上，黏網先直接覆檯面",
+      "面布正面朝下，將裏布放到桌板下",
+      "面布正面向上，硬襯蓋在見光面"
+    ],
+    "answer": 0,
+    "solution": "第一道接合是把面布背面朝向後續硬襯及黏網，正面則朝工作檯。用裁片背面標識來查方向，可避免在視覺樣做成之後才發現面料光澤、圖案正反整批顛倒。",
+    "explanation": "第一道接合是把面布背面朝向後續硬襯及黏網，正面則朝工作檯。用裁片背面標識來查方向，可避免在視覺樣做成之後才發現面料光澤、圖案正反整批顛倒。",
+    "optionExplanations": [
+      "正確：使硬襯靠面布背側",
+      "黏網與檯面接觸不是工序",
+      "工作檯下方不是疊片區",
+      "會把硬襯放在成品正面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5759",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5759,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：離型紙接觸面",
+    "question": "依 Rowley 無縫束帶工序，第一次熱合前的離型紙哪一側要對著下面的組件？",
+    "options": [
+      "有光澤面朝下",
+      "離型紙完全放在裁片下",
+      "有光澤面朝上",
+      "離型紙另用作永久背襯"
+    ],
+    "answer": 0,
+    "solution": "該配方指定使用矽離型紙覆於工件，第一道接合時有光澤面朝向工作物。作業者不應因兩面看似接近就任意翻轉，也不把一次性的隔離紙當成束帶成品襯層。",
+    "explanation": "該配方指定使用矽離型紙覆於工件，第一道接合時有光澤面朝向工作物。作業者不應因兩面看似接近就任意翻轉，也不把一次性的隔離紙當成束帶成品襯層。",
+    "optionExplanations": [
+      "正確：符合原廠指定顏面",
+      "紙應覆在疊件上",
+      "與指引相反",
+      "離型材料並非成品內層"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5760",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5760,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：翻邊曲角",
+    "question": "束帶沿曲線翻至背面時，樣板背邊局部堆布。依 Rowley 對曲線及角部的說明，可採哪項修正？",
+    "options": [
+      "讓突出的翻折露在成品正面",
+      "沿整條曲線剪穿成品正面",
+      "以增加厚襯解決布料擁擠",
+      "按需要修剪折邊餘量再整理"
+    ],
+    "answer": 3,
+    "solution": "曲線與角點翻折時，外緣材料可能局部集中。指南允許必要時在折邊餘量做局部修剪，再整齊壓向背側；不能把鬆散皺褶當正面裝飾，或沿完成線把面材剪斷。",
+    "explanation": "曲線與角點翻折時，外緣材料可能局部集中。指南允許必要時在折邊餘量做局部修剪，再整齊壓向背側；不能把鬆散皺褶當正面裝飾，或沿完成線把面材剪斷。",
+    "optionExplanations": [
+      "翻邊本應位於背側",
+      "會破壞正面完成輪廓",
+      "增加厚度沒有去除擁擠",
+      "正確：原廠容許曲角處理餘量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5761",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5761,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：背邊封飾",
+    "question": "Rowley 無縫樣板的折邊雖已黏在裏布上，但面布裁邊仍從背面可見。應查是哪一工序未做？",
+    "options": [
+      "在兩端加一條窗簾軌道",
+      "在背側毛邊覆編織飾帶",
+      "將離型紙留在背面表層",
+      "在正面中央補整片裏布"
+    ],
+    "answer": 1,
+    "solution": "背面折邊已固定，只代表面布不再散開，還不等於毛邊已用正式飾帶遮蓋。原廠樣品針對背面的面布生邊另有一道覆飾工序，檢查重點不在正面中心。",
+    "explanation": "背面折邊已固定，只代表面布不再散開，還不等於毛邊已用正式飾帶遮蓋。原廠樣品針對背面的面布生邊另有一道覆飾工序，檢查重點不在正面中心。",
+    "optionExplanations": [
+      "軌道不是遮背面布邊",
+      "正確：指南用編織飾帶遮住毛邊",
+      "離型紙非永久覆飾",
+      "補裏布位置不對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5762",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5762,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：圖面三方向",
+    "question": "Kirsch 方形側臂標為大款 4½ 吋，干涉圖卻把離牆方向也標為 4½ 吋。依原廠圖哪項更正有根據？",
+    "options": [
+      "直接以七吋柱臂長當成總深",
+      "以大款寬度 4½ 吋保留深度標註",
+      "按總深 8⅞ 吋改正離牆方向",
+      "按小款總深 6¼ 吋改標大款"
+    ],
+    "answer": 2,
+    "solution": "型錄中四又二分之一吋是大款正面高度及寬度，離牆檢查應使用整件總深八又八分之七吋。柱臂零件單獨長度也是另一個欄位，不能代替含飾頭的外廓尺寸。",
+    "explanation": "型錄中四又二分之一吋是大款正面高度及寬度，離牆檢查應使用整件總深八又八分之七吋。柱臂零件單獨長度也是另一個欄位，不能代替含飾頭的外廓尺寸。",
+    "optionExplanations": [
+      "柱臂和組件總深不同",
+      "正面寬高不是總深",
+      "正確：大款資料標明獨立總深",
+      "不同款不能交叉引用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Transitional Square Holdback 尺寸資料",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Transitional-Square-Tearsheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5763",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5763,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：小型淨距",
+    "question": "按 Kirsch 同一張標準展示尺寸圖，壁面至鄰櫃的可用深度為 6½ 吋。若只在圖示兩款標準配置中選擇，哪項正確？",
+    "options": [
+      "大款總深 4½ 吋可放，小款超出",
+      "兩款總深均為 6¼ 吋，皆可放",
+      "小款總深 6¼ 吋可放，大款超出",
+      "兩款需七吋深，均超出"
+    ],
+    "answer": 2,
+    "solution": "圖中小款總深六又四分之一吋，與六又二分之一吋可用深度相差四分之一吋，故圖示尺寸能容納。大款八又八分之七吋超出本題深度，不可沿用正面高度來比較。",
+    "explanation": "圖中小款總深六又四分之一吋，與六又二分之一吋可用深度相差四分之一吋，故圖示尺寸能容納。大款八又八分之七吋超出本題深度，不可沿用正面高度來比較。",
+    "optionExplanations": [
+      "大款的四又二分之一為正面尺寸",
+      "大款另有不同總深",
+      "正確：小款比淨距少四分之一吋",
+      "小款圖示深六又四分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Transitional Square Holdback 尺寸資料",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Transitional-Square-Tearsheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5764",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5764,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：接合層所在",
+    "question": "一位工人只放了一片黏網在面布與硬襯間，下一步直接放裏布。依工序最少要補哪個層間件？",
+    "options": [
+      "工作檯與面布之間的第二片黏網",
+      "正面顯露區配置一片離型紙",
+      "裏布外側用的另一層硬襯",
+      "硬襯與裏布之間的第二片黏網"
+    ],
+    "answer": 3,
+    "solution": "兩片黏網分別用於面料與硬襯之間、硬襯與裏布之間。施工樣品即使摸起來有硬度，也不證明第二接合介面完整；要核對疊層位置避免裏布後續剝離。",
+    "explanation": "兩片黏網分別用於面料與硬襯之間、硬襯與裏布之間。施工樣品即使摸起來有硬度，也不證明第二接合介面完整；要核對疊層位置避免裏布後續剝離。",
+    "optionExplanations": [
+      "黏接面不該在工作檯",
+      "離型紙是暫時工具",
+      "會加厚但少同樣的黏網",
+      "正確：這才形成第二個接合介面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5765",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5765,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：折邊黏固標記",
+    "question": "樣品已完成壓合，面布折回但尚未附著。Rowley 後續把折回餘量固定在哪個表面？",
+    "options": [
+      "內層硬襯的正面中央",
+      "成品正側的外露面布",
+      "壁上掛鉤的金屬外表",
+      "成品背側的裏布"
+    ],
+    "answer": 3,
+    "solution": "折回餘量是用來收好周界，不會覆到正面，也不會直接交給牆上五金承接。指南做法是把已修整的餘量固定於背面的裏布，再檢查複合邊緣是否平順。",
+    "explanation": "折回餘量是用來收好周界，不會覆到正面，也不會直接交給牆上五金承接。指南做法是把已修整的餘量固定於背面的裏布，再檢查複合邊緣是否平順。",
+    "optionExplanations": [
+      "中央已由層間系統疊合",
+      "折回意在移至背面",
+      "掛鉤是安裝介面非裁片層",
+      "正確：原廠把餘量固到裏布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5766",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5766,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：環掛介面",
+    "question": "按 Rowley 造型束帶範例，安裝收尾時末端各加一個黃銅環。哪一項配對保持原設計的環掛介面？",
+    "options": [
+      "黃銅環固定到頂部窗簾軌滑車",
+      "黃銅環直接貼死於簾布見光面",
+      "黃銅環代替束帶的硬襯內層",
+      "黃銅環對牆或框飾的杯形掛鉤"
+    ],
+    "answer": 3,
+    "solution": "此束帶是把窗簾往側邊收攏的飾品，兩端環應與側面固定鉤構成配合。窗簾原有的軌道與吊件並不因此改動，也不必把環永久黏結在簾布面上。本項應以實際成品介面作為驗收依據。",
+    "explanation": "此束帶是把窗簾往側邊收攏的飾品，兩端環應與側面固定鉤構成配合。窗簾原有的軌道與吊件並不因此改動，也不必把環永久黏結在簾布面上。本項應以實際成品介面作為驗收依據。",
+    "optionExplanations": [
+      "軌滑車屬窗簾頂部系統",
+      "貼到簾布不成原本牆接",
+      "金屬環非成品整片內層",
+      "正確：環是接掛鉤的移動端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5767",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5767,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：放行時點",
+    "question": "現場把無縫束帶的背面飾帶剛黏完即要求試掛，邊緣仍能移動。依 Rowley 指引應以何種條件放行？",
+    "options": [
+      "試掛至要求高度後才等乾",
+      "立即按頂軌掛點拉緊",
+      "等飾帶黏接乾後再安裝",
+      "只要正面看不到膠即放行"
+    ],
+    "answer": 2,
+    "solution": "背側飾帶完工不能只從正面外觀推定，仍須經過黏著已乾的工序關口。未穩定先試掛會令周邊位置變動，也難以判斷後續異常究竟來自施工還是收邊。",
+    "explanation": "背側飾帶完工不能只從正面外觀推定，仍須經過黏著已乾的工序關口。未穩定先試掛會令周邊位置變動，也難以判斷後續異常究竟來自施工還是收邊。",
+    "optionExplanations": [
+      "先掛可能移動未穩定邊緣",
+      "頂軌不是束帶掛點",
+      "正確：原廠用黏合已乾作安裝條件",
+      "膠不可見不能證明已乾"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5768",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5768,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：柱臂標註",
+    "question": "Kirsch 大款側臂的柱身長度表列上端七吋。設計單要標「整件深度 ≤7 吋」，現有示意大款能逕行採用嗎？",
+    "options": [
+      "不能，柱身上端與整件深度是不同欄",
+      "可以，七吋就是該款示意總深",
+      "可以，正面高度四又二分之一吋",
+      "不能，柱身尺寸必須固定二吋"
+    ],
+    "answer": 0,
+    "solution": "柱臂資料用於組件選擇，整件離牆外廓則包含飾頭等構成。審查表如果只限制總深，應查整組配置實測或專用詳圖，不能從單一柱臂標示推定必然符合。",
+    "explanation": "柱臂資料用於組件選擇，整件離牆外廓則包含飾頭等構成。審查表如果只限制總深，應查整組配置實測或專用詳圖，不能從單一柱臂標示推定必然符合。",
+    "optionExplanations": [
+      "正確：不能把零件數值當整體外廓",
+      "型錄另列八又八分之七總深",
+      "正面高度量向不對",
+      "圖示列多種柱臂配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Transitional Square Holdback 尺寸資料",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Transitional-Square-Tearsheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5769",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5769,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：小款柱身選項",
+    "question": "方形三吋款要求柱身配置 7 吋，投標型錄列大款有此選項。能否按同系列把大款七吋選項直接寫進小款表？",
+    "options": [
+      "不能，小款沒有任何柱臂配置",
+      "不能，小款表列範圍至五吋",
+      "能，七吋是兩款共同上端尺寸",
+      "能，同色就保證柱臂長度配置相同"
+    ],
+    "answer": 1,
+    "solution": "同一外觀系列的兩種面頭尺寸也各有自己的柱臂配置，列在大款的七吋不能當成小款也有。需要較長選項時應比較大款配置與空間，不自行承諾原廠未列組合。",
+    "explanation": "同一外觀系列的兩種面頭尺寸也各有自己的柱臂配置，列在大款的七吋不能當成小款也有。需要較長選項時應比較大款配置與空間，不自行承諾原廠未列組合。",
+    "optionExplanations": [
+      "小款仍明列可用範圍",
+      "正確：小款資料有自己的上端",
+      "把大款配置錯移給小款",
+      "顏色與組件選項無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Transitional Square Holdback 尺寸資料",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Transitional-Square-Tearsheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5770",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5770,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：環內置中",
+    "question": "Rowley 混材束帶樣品以三吋方環和已成型小環眼配合。哪項乾式定位是檢查樣品一致的起點？",
+    "options": [
+      "用掛鉤代替方環量離牆距離",
+      "把小環眼疊在方環正外緣",
+      "讓環眼緊靠其中一角定位",
+      "把小環眼置於方環中央再比較"
+    ],
+    "answer": 3,
+    "solution": "此做法讓小環眼置於一個較大的外方環內，是組件之間的相對定位。應在固定前查中心關係，不依窗框中線或整體離牆尺寸臆測兩個環在樣品上的相對位置。",
+    "explanation": "此做法讓小環眼置於一個較大的外方環內，是組件之間的相對定位。應在固定前查中心關係，不依窗框中線或整體離牆尺寸臆測兩個環在樣品上的相對位置。",
+    "optionExplanations": [
+      "掛鉤不是這組飾件定位工具",
+      "外疊不是手冊的框內配合",
+      "偏角與設計對位不同",
+      "正確：工序要求在方環內置中"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5771",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5771,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：環眼綁點核數",
+    "question": "Rowley 混材範例每個環眼在外環內有兩個綁點。若樣品採五個完整外環單位而沒有共用綁點，應核對多少個？",
+    "options": [
+      "十二個",
+      "五個",
+      "十個",
+      "七個"
+    ],
+    "answer": 2,
+    "solution": "環眼固於外環的兩個位置是逐件計量，不是整條束帶只加兩個點。本題沒有共用，每個單位乘兩處，所以五個單位要十處，牆上裝設的另一段束繩不能混入清冊。",
+    "explanation": "環眼固於外環的兩個位置是逐件計量，不是整條束帶只加兩個點。本題沒有共用，每個單位乘兩處，所以五個單位要十處，牆上裝設的另一段束繩不能混入清冊。",
+    "optionExplanations": [
+      "多加了一個完整單位",
+      "每件只計一次",
+      "正確：五個單位各有兩處",
+      "錯把兩處當全組追加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5772",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5772,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：接牆餘繩",
+    "question": "Rowley 混材束帶尚未黏好第一個外環，下一工序若忘了在完好繩端上方先綁短細繩，主要漏掉什麼用途？",
+    "options": [
+      "讓外環與內圈保持同一形狀",
+      "在外環中間遮住裝飾環眼",
+      "日後把束帶繫到側牆的連接",
+      "將簾頭固定到上方桿件"
+    ],
+    "answer": 2,
+    "solution": "短繩的預留位置與側牆連接用途在原廠例子中都有說明。雖然整條束帶看似已完成，若少了這段才能掛接的細繩，施工現場會缺少圖示的連接點而需返工。",
+    "explanation": "短繩的預留位置與側牆連接用途在原廠例子中都有說明。雖然整條束帶看似已完成，若少了這段才能掛接的細繩，施工現場會缺少圖示的連接點而需返工。",
+    "optionExplanations": [
+      "另一組綁法才用於方環內定位",
+      "遮環眼不是所述功能",
+      "正確：原廠指出短繩供安裝連牆",
+      "屬窗簾頂端而非束帶"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5773",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5773,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：貼織物的一側",
+    "question": "Rowley 混材束帶打樣外露的繩與環都有立體飾件，驗收樣的哪一側應保留可平順環繞布面的接觸？",
+    "options": [
+      "朝室內看到的裝飾正側",
+      "貼近窗簾束的內側",
+      "兩個長度方向末端以外",
+      "擱在型錄底板的輪廓側"
+    ],
+    "answer": 1,
+    "solution": "原廠提醒留一個較平順的側面繞住窗簾，讓飾環留在可見側。檢查時應把成品拿到實際布束旁看使用方向，不能只看桌上展平時哪邊較平。本項應以實際成品介面作為驗收依據。",
+    "explanation": "原廠提醒留一個較平順的側面繞住窗簾，讓飾環留在可見側。檢查時應把成品拿到實際布束旁看使用方向，不能只看桌上展平時哪邊較平。本項應以實際成品介面作為驗收依據。",
+    "optionExplanations": [
+      "正面立體效果並非接觸要求",
+      "正確：文件要求留平側環繞簾片",
+      "末端不能代表接觸整面",
+      "包裝或展示側與使用不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5774",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5774,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：方圓同標示",
+    "question": "同樣正面三吋標示，Kirsch 方頭資料深 6¼ 吋而圓頭資料深 6⅛ 吋。料單若要比較標準示意配置，兩者差多少？",
+    "options": [
+      "兩者總深相等",
+      "方頭比圓頭深四分之一吋",
+      "方頭比圓頭淺八分之一吋",
+      "方頭比圓頭深八分之一吋"
+    ],
+    "answer": 3,
+    "solution": "三吋是同系列的正面稱呼，外廓深度是另一組數值。將六又四分之一寫成六又八分之二，減去圓頭的六又八分之一後，正差為八分之一吋，現場窄處仍要分開記。",
+    "explanation": "三吋是同系列的正面稱呼，外廓深度是另一組數值。將六又四分之一寫成六又八分之二，減去圓頭的六又八分之一後，正差為八分之一吋，現場窄處仍要分開記。",
+    "optionExplanations": [
+      "正面同尺寸不表示總深相同",
+      "把四分之一誤當差值",
+      "方向顛倒",
+      "正確：六又四分之一減六又八分之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Contemporary Round Holdback",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Contemporary-Round-Tearsheet-v11.20.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5775",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5775,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：旋轉檢核",
+    "question": "三吋圓頭側臂圖有標深度和高度，有人把圓面轉九十度視為可以消除與櫃門的離牆深度碰撞。這項說法哪裡不對？",
+    "options": [
+      "面頭轉動會取消背面固定座占用",
+      "圓面平面內旋轉不會縮短離牆軸之深",
+      "旋轉會使三吋高度變成六吋總深",
+      "九十度旋轉只會使深度變成半徑"
+    ],
+    "answer": 1,
+    "solution": "正面為圓形不代表離牆深度能藉外觀方位調整。將圓面平面中轉向並不會使柱臂縮短，實際碰撞仍須把櫃門活動範圍與整件的離牆外形放在同一剖面核對。",
+    "explanation": "正面為圓形不代表離牆深度能藉外觀方位調整。將圓面平面中轉向並不會使柱臂縮短，實際碰撞仍須把櫃門活動範圍與整件的離牆外形放在同一剖面核對。",
+    "optionExplanations": [
+      "固定座仍在組件剖面上",
+      "正確：旋轉和離牆延伸分屬不同幾何",
+      "平面旋轉不把高度改作深度",
+      "深度不是圓面的直徑"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Contemporary Round Holdback",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Contemporary-Round-Tearsheet-v11.20.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5776",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5776,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：樣板裁止點",
+    "question": "混材環繩束帶按原廠示例採重複段。施工單沒有確定成品長度，却先下單每一條固定環數。哪項補充能支持驗收？",
+    "options": [
+      "用窗框高度代替繞過布束所需長度",
+      "固定使用與窗簾頭孔數相同的束帶環單元",
+      "樣板先以實際簾束確認成品長度，再確定所需環單元",
+      "僅量正面飾品外徑，直接當成束帶長度"
+    ],
+    "answer": 2,
+    "solution": "指南按所需要的束帶成品長度決定環件數，不從窗簾頂邊的環數下推。應先用實際布束確認包絡和銜接，再用確認後的重複數填到材料清單，避免同窗寬卻布束厚度不同。",
+    "explanation": "指南按所需要的束帶成品長度決定環件數，不從窗簾頂邊的環數下推。應先用實際布束確認包絡和銜接，再用確認後的重複數填到材料清單，避免同窗寬卻布束厚度不同。",
+    "optionExplanations": [
+      "窗高不能反映布束厚度",
+      "簾頭孔與束帶長度無固定關係",
+      "正確：成品長度是決定重複單元的前提",
+      "外徑不是繞束路徑長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5777",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5777,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：段端與中段",
+    "question": "混材束帶工坊想用同一圖號標記中央重複組件及首末端，哪一件需留獨立圖面註記以免漏做？",
+    "options": [
+      "每一中央環都改用兩個牆釘",
+      "末端整飾與預留側牆連接繩",
+      "每一中央小飾環都供拆除窗簾",
+      "兩端照中央原樣續接且不收口"
+    ],
+    "answer": 1,
+    "solution": "原廠混材束帶以若干環件重複達到成品長度，末端另需整理外露端部與連接用繩。圖面若將端部混成中央重複件，工場可能只會接續同一單元而沒有準備實際收尾。",
+    "explanation": "原廠混材束帶以若干環件重複達到成品長度，末端另需整理外露端部與連接用繩。圖面若將端部混成中央重複件，工場可能只會接續同一單元而沒有準備實際收尾。",
+    "optionExplanations": [
+      "側牆連接非中央每環功能",
+      "正確：末端兼具收頭與安裝用途",
+      "中段只是束帶環飾組件",
+      "末端不能視為無限重複"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5778",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5778,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：繞繩檢查面",
+    "question": "混材環繩束帶完工照只拍外環中央，放大後看不到繩索如何沿外框經過。依作法要補哪一個視角查其工序？",
+    "options": [
+      "室內地腳線與布料底垂全景圖",
+      "只拍取下後的裸環眼正面",
+      "能看外環側邊與頂邊的轉折照片",
+      "窗簾上方桿件的俯視安裝照"
+    ],
+    "answer": 2,
+    "solution": "原廠範例的麻繩貼合經過外環外側、頂段和另一側，檢查一個局部正面看不出路徑是否完整。故照片要能顯示轉折與兩側，才能查繩與外環的相接是否符合樣板。",
+    "explanation": "原廠範例的麻繩貼合經過外環外側、頂段和另一側，檢查一個局部正面看不出路徑是否完整。故照片要能顯示轉折與兩側，才能查繩與外環的相接是否符合樣板。",
+    "optionExplanations": [
+      "全景沒有顯示外環轉折",
+      "裸環照未包括繩索工序",
+      "正確：反映繩索在外框周向黏接路徑",
+      "簾桿是不同構件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley 混材束帶工法",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-rs-quaint-cafe-aria-pleated-panels-grommet-header-mixed-media-tiebackpdf#page=4"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5779",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5779,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：裁片成套核數",
+    "question": "每件 Rowley 造型無縫束帶需兩片同成品尺寸的黏網，六件各有一片黏網已正確備妥。還缺多少片？",
+    "options": [
+      "十二片",
+      "六片",
+      "十八片",
+      "三片"
+    ],
+    "answer": 1,
+    "solution": "兩片黏網是為了同件束帶的兩處接合，六件合計需要十二片。盤點已經各有一正確尺寸片共六片，因此缺六片；再用同型號補足而不是擴充面料毛裁邊長。",
+    "explanation": "兩片黏網是為了同件束帶的兩處接合，六件合計需要十二片。盤點已經各有一正確尺寸片共六片，因此缺六片；再用同型號補足而不是擴充面料毛裁邊長。",
+    "optionExplanations": [
+      "十二是總需求不是缺量",
+      "正確：每件差一片共六件",
+      "超過整批總需求",
+      "每兩件不能共用一片"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5780",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5780,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：配布角部診斷",
+    "question": "無縫束帶的面布毛裁外形正確，但硬襯疊片偏左，左側翻邊過窄、右側過寬。接合前應怎麼處理？",
+    "options": [
+      "把成品尺寸硬襯按模板重新居中",
+      "在右側折兩次抵銷硬襯偏位",
+      "再切窄左邊面料使左右布同寬",
+      "改用偏左模板決定實際成品"
+    ],
+    "answer": 0,
+    "solution": "面布留量本應沿成品輪廓分配，側邊一寬一窄是居中有誤，不必把正確毛裁片改小。趁接合前把內層回到定位線，再查曲角附近是否都有足夠回折材料。",
+    "explanation": "面布留量本應沿成品輪廓分配，側邊一寬一窄是居中有誤，不必把正確毛裁片改小。趁接合前把內層回到定位線，再查曲角附近是否都有足夠回折材料。",
+    "optionExplanations": [
+      "正確：使原定等寬折邊回到兩側",
+      "藏褶不能改變硬襯基準",
+      "切窄左側更少折餘",
+      "變更模板會偏離核准外形"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5781",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5781,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：內裏可見方向",
+    "question": "無縫束帶第二次疊片前，工人要把裏布正面藏向硬襯。依 Rowley 工序怎麼擺才對？",
+    "options": [
+      "裏布正面朝上，和已朝下的面布分居兩側",
+      "裏布正面朝下，與先前面布正面同向",
+      "裏布放在面布前，兩個正面相對封住",
+      "裏布直接當離型紙用完抽掉"
+    ],
+    "answer": 0,
+    "solution": "第二次貼合要形成束帶背面的成品外觀，裏布正面朝上而面布原本正面朝下。這樣兩個外側才各有指定的見光面，並且使黏網留在硬襯與裏面之間。",
+    "explanation": "第二次貼合要形成束帶背面的成品外觀，裏布正面朝上而面布原本正面朝下。這樣兩個外側才各有指定的見光面，並且使黏網留在硬襯與裏面之間。",
+    "optionExplanations": [
+      "正確：背側外露裏面仍顯示裏布正面",
+      "面向硬襯會露背面",
+      "層序和兩個成品外面錯誤",
+      "裏布是成品永久材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rowley No-Sew Shaped Tieback",
+        "url": "https://rowleycompany.scene7.com/is/content/rowleycompany/rowley-how-to-no-sew-shaped-tiebackpdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5782",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5782,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：型錄示意色",
+    "question": "Kirsch 方形側臂型錄圖以油擦古銅色示範，業主另指定圖中列出的霧面鎳。驗收時哪種判斷合理？",
+    "options": [
+      "以核准色樣查霧面鎳，圖示色非唯一供應色",
+      "霧鎳只准拿來替代柱身不可用面頭",
+      "只准用該頁主圖所示古銅色",
+      "面頭與臂只要同尺寸就無需查色"
+    ],
+    "answer": 0,
+    "solution": "型錄照片的配色是例圖，原廠同頁還提供本款其他完成色。採購和到場驗收應一起核對色號、實體樣板及零件配置，不能把例圖顏色當成已核准現場選色。",
+    "explanation": "型錄照片的配色是例圖，原廠同頁還提供本款其他完成色。採購和到場驗收應一起核對色號、實體樣板及零件配置，不能把例圖顏色當成已核准現場選色。",
+    "optionExplanations": [
+      "正確：原廠另列系列顏色可比對",
+      "該頁未將此色限制成柱身",
+      "把示範照片當唯一物料",
+      "尺寸一致不會保證飾色正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Transitional Square Holdback 尺寸資料",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Transitional-Square-Tearsheet.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5783",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5783,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "裝飾窗簾束帶與側臂：多窗外廓一致",
+    "question": "三扇窗的圓頭側束臂正面直徑全部標三吋；第二扇旁接一扇活動櫃門。施工交接還要針對第二窗補哪個內容？",
+    "options": [
+      "三扇窗總寬與軌道裝箱長度",
+      "含櫃門運行範圍的側向外廓核查",
+      "三個面頭正面大小的共用模板",
+      "把窗簾下口每扇都調同長"
+    ],
+    "answer": 1,
+    "solution": "型錄提供前視尺寸及整體深度，窗與窗的外觀同樣並不保證鄰物條件一致。附近有活動櫃門時，應用共用剖面把其活動空間與側束臂外廓比對，再確認實際裝設點。",
+    "explanation": "型錄提供前視尺寸及整體深度，窗與窗的外觀同樣並不保證鄰物條件一致。附近有活動櫃門時，應用共用剖面把其活動空間與側束臂外廓比對，再確認實際裝設點。",
+    "optionExplanations": [
+      "軌道包裝與此空間不同",
+      "正確：新增鄰物會改變碰撞而非產品大小",
+      "正面同大小不能證明離牆適配",
+      "簾長一致不能解決側臂干涉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Kirsch Contemporary Round Holdback",
+        "url": "https://www.kirsch.com/wp-content/uploads/Designer-Metals-Contemporary-Round-Tearsheet-v11.20.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4356",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4356,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜參考件用途",
+    "question": "環境試驗室收到一件已知具有時變排放特性的參考材料。哪項是把它放入量測流程的目的？",
+    "options": [
+      "以已知曲線查核試驗流程",
+      "將它當作所有建材的濃度上限",
+      "用它取代所有待測產品",
+      "用它判定建物是否取得法定許可"
+    ],
+    "answer": 0,
+    "solution": "以參考件的預期變化核對試驗室能否量出合理的來源排放，才是它的角色。即使這項查核通過，也不能省略對個別建材的試驗，也不能直接改作法定濃度或現場室內空氣品質的證書。",
+    "explanation": "以參考件的預期變化核對試驗室能否量出合理的來源排放，才是它的角色。即使這項查核通過，也不能省略對個別建材的試驗，也不能直接改作法定濃度或現場室內空氣品質的證書。",
+    "optionExplanations": [
+      "正確：可比對流程表現",
+      "參考曲線不是法定限值",
+      "參考件不是待測商品",
+      "研究不審查建照"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4357",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4357,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜試件與空白",
+    "question": "組員把會排放的參考膜當成空白樣，打算依其結果扣掉所有裝修板試驗的背景。該如何判斷？",
+    "options": [
+      "兩種控制用途不同，空白需另立",
+      "將曲線改名就能用於背景扣除",
+      "可扣，排放型曲線必等於試驗箱背景",
+      "可扣，只要濃度單位相同"
+    ],
+    "answer": 0,
+    "solution": "排放參考膜本身帶有已知變化的信號，適合用於查核試驗箱到分析儀的量測鏈；空白則用於判別未放入排放來源時的背景。拿前者當後者，可能把具有來源意義的真實信號誤當成系統雜訊扣掉。",
+    "explanation": "排放參考膜本身帶有已知變化的信號，適合用於查核試驗箱到分析儀的量測鏈；空白則用於判別未放入排放來源時的背景。拿前者當後者，可能把具有來源意義的真實信號誤當成系統雜訊扣掉。",
+    "optionExplanations": [
+      "正確：參考件和空白角色不同",
+      "重新命名不改量測條件",
+      "參考件排放有意存在",
+      "相同單位不等同相同來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4358",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4358,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜樣本運送",
+    "question": "跨實驗室研究發現參考件保存狀況有重要影響。若一批樣本運送紀錄空白，分析時最先補哪項？",
+    "options": [
+      "紙箱表面印刷批號配色",
+      "工作人員職稱分布",
+      "場所的試驗桌高度",
+      "試件保存與接收歷程"
+    ],
+    "answer": 3,
+    "solution": "這項研究觀察到保存條件是造成參考排放結果難以比較的重要因素。若時程記錄缺漏，宜先釐清運送與接收之間的保存歷程，才能評估測前狀態有無變化；不得僅以同型標籤推論各處的試件狀態完全相同。",
+    "explanation": "這項研究觀察到保存條件是造成參考排放結果難以比較的重要因素。若時程記錄缺漏，宜先釐清運送與接收之間的保存歷程，才能評估測前狀態有無變化；不得僅以同型標籤推論各處的試件狀態完全相同。",
+    "optionExplanations": [
+      "包裝印刷顏色不是狀態紀錄",
+      "職稱不能代替實際條件",
+      "不影響參考件的保存歷程",
+      "正確：對應研究指出的差異來源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4359",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4359,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜跨實驗室研究",
+    "question": "有人看到 NIST 跨實驗室研究報告的相對標準差 5% 至 10%，便把它寫成「所有箱體都達成」。應改成哪句？",
+    "options": [
+      "全部一般住宅的污染物濃度僅有此幅度波動",
+      "研究中符合方法要求的小型箱組顯示此範圍",
+      "該百分比說的是樣板的物理尺寸誤差",
+      "所有參與地區的任一試驗箱均必落在該範圍"
+    ],
+    "answer": 1,
+    "solution": "報告給的數字有明確適用群組，是以符合試驗條件的小箱進行的跨實驗室比較。大型箱與保存不符的情境另有問題不能併同保證，也不能把不同場所的實際暴露或試件尺寸都用同一數值表示。",
+    "explanation": "報告給的數字有明確適用群組，是以符合試驗條件的小箱進行的跨實驗室比較。大型箱與保存不符的情境另有問題不能併同保證，也不能把不同場所的實際暴露或試件尺寸都用同一數值表示。",
+    "optionExplanations": [
+      "現場濃度不是此研究的統計對象",
+      "正確：保留實驗樣本與方法限定",
+      "該結果不是尺寸量測",
+      "將樣本子集外推至全部"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4360",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4360,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜統計指標",
+    "question": "一組教學用跨實驗室排放讀值平均 24，標準差 1.8，兩者同單位。相對標準差按標準差除平均值計為何？",
+    "options": [
+      "18%",
+      "75%",
+      "13.3%",
+      "7.5%"
+    ],
+    "answer": 3,
+    "solution": "相對標準差以同一組資料的標準差相對於平均值作比，先用一點八除以二十四得零點零七五，再乘百轉成百分數。此計算只報這組資料的離散度，不能因數字接近某篇研究結果便宣稱不同程序已通過認證。",
+    "explanation": "相對標準差以同一組資料的標準差相對於平均值作比，先用一點八除以二十四得零點零七五，再乘百轉成百分數。此計算只報這組資料的離散度，不能因數字接近某篇研究結果便宣稱不同程序已通過認證。",
+    "optionExplanations": [
+      "誤把標準差當百分數",
+      "百分數小數點錯位",
+      "不是題給兩數按定義相除的結果",
+      "正確：分子分母及百分數換算都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4361",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4361,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜排放曲線｜讀時點",
+    "question": "兩箱報告分別給參考膜置入後第 4 小時和第 25 小時的濃度。兩者不同，第一步應如何比較？",
+    "options": [
+      "直接把時間差報成濃度差",
+      "分別找各自最高值當同一時點",
+      "先選出較低值作共同參考",
+      "先配對代表相同經過時間的資料"
+    ],
+    "answer": 3,
+    "solution": "研究原型的排放是一條隨時間改變的曲線。不同經過時間的數據可能反映來源不同階段，未必意味兩箱量測偏差。比較前應保留起算事件，用同一時間點或區間配對，再核對方法以及其他測試條件。",
+    "explanation": "研究原型的排放是一條隨時間改變的曲線。不同經過時間的數據可能反映來源不同階段，未必意味兩箱量測偏差。比較前應保留起算事件，用同一時間點或區間配對，再核對方法以及其他測試條件。",
+    "optionExplanations": [
+      "時間和濃度是不同量",
+      "峰值時間不必一致",
+      "較低不等於更接近參考",
+      "正確：把相同試驗階段配對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4362",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4362,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜模型負責的量",
+    "question": "研究以材料內傳輸模型描述參考膜。把模擬的材料排放量和箱內採樣濃度畫進同一圖時，哪個標記不能省？",
+    "options": [
+      "每位作者的縮寫顏色",
+      "各軸的物理量與單位",
+      "試驗所在地的地址郵遞區號",
+      "紙本圖框的工程編號"
+    ],
+    "answer": 1,
+    "solution": "來源排放量或排放率描述從材料離開的質量行為，箱內濃度描述一定空氣體積中的物質量，兩者不能視為同一指標。圖上應各自寫明量與單位，若要比較模型與濃度測值，還要透過適當的試驗箱質量平衡連接。",
+    "explanation": "來源排放量或排放率描述從材料離開的質量行為，箱內濃度描述一定空氣體積中的物質量，兩者不能視為同一指標。圖上應各自寫明量與單位，若要比較模型與濃度測值，還要透過適當的試驗箱質量平衡連接。",
+    "optionExplanations": [
+      "標色不能提供量綱",
+      "正確：需要區分來源與箱內狀態",
+      "郵區不說明輸出量",
+      "圖框不能代替軸標"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4363",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4363,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜質量平衡｜單位",
+    "question": "教學模型僅含來源與換氣，某穩定時段平均流量 0.40 m³/h，出口濃度較入口高 18 μg/m³，忽略其他路徑。估計排放率為何？",
+    "options": [
+      "0.72 μg/h",
+      "45 μg/h",
+      "7.2 μg/h",
+      "18.4 μg/h"
+    ],
+    "answer": 2,
+    "solution": "題設的穩態下箱內不累積，淨流出等於來源。因此以出口與入口濃度差乘體積流量，零點四乘十八得七點二。用體積因子消去每立方公尺的分母後，量綱剩下微克每小時，並不代表材料在所有時段都保持定常。",
+    "explanation": "題設的穩態下箱內不累積，淨流出等於來源。因此以出口與入口濃度差乘體積流量，零點四乘十八得七點二。用體積因子消去每立方公尺的分母後，量綱剩下微克每小時，並不代表材料在所有時段都保持定常。",
+    "optionExplanations": [
+      "乘積小數點錯位",
+      "濃度差除流量的量綱不對",
+      "正確：流量與濃度差乘積",
+      "兩個不同單位的量不能相加"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4364",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4364,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜早期曲線｜累積",
+    "question": "試驗開始後濃度仍明顯上升，而且箱體定容，入口背景已處理。用穩態關係只算「流量乘濃度差」會漏掉哪項？",
+    "options": [
+      "跨室平均數的排序",
+      "資料橫軸的字體濃淡",
+      "箱內空氣中物質的累積",
+      "試件照片的比例尺換算"
+    ],
+    "answer": 2,
+    "solution": "濃度正在升高時，表示箱內空氣所含的物質質量也增加。即使忽略壁面等其他路徑，來源項仍需同時滿足流出以及箱內累積，不能把未達穩態的時刻直接套成定常。比較曲線時也應清楚區分初期和穩定區段。",
+    "explanation": "濃度正在升高時，表示箱內空氣所含的物質質量也增加。即使忽略壁面等其他路徑，來源項仍需同時滿足流出以及箱內累積，不能把未達穩態的時刻直接套成定常。比較曲線時也應清楚區分初期和穩定區段。",
+    "optionExplanations": [
+      "排序不補足流失的物理項",
+      "圖像樣式不影響模型邊界",
+      "正確：濃度變化造成非零累積",
+      "照片比例不在質量平衡內"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4365",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4365,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜重測與重讀",
+    "question": "同一試件連續跑完一次後，立刻重放作第二份初期排放資料。若要檢驗同批參考件間的重複性，哪個設計較適當？",
+    "options": [
+      "連用原件，不記第一次試驗歷程",
+      "依同一規程使用另一件同批參考件",
+      "只在原照片上選第二個畫面裁切",
+      "將同一份曲線存兩個不同檔名"
+    ],
+    "answer": 1,
+    "solution": "排放行為隨試驗歷程變化，已測過的試件未必仍是與另一件未測試件相同的初始狀態。取同批獨立參考件，在相同規程下取得第二筆資料，才能檢查件間重複性；重讀同一資料只能討論讀取重複性。",
+    "explanation": "排放行為隨試驗歷程變化，已測過的試件未必仍是與另一件未測試件相同的初始狀態。取同批獨立參考件，在相同規程下取得第二筆資料，才能檢查件間重複性；重讀同一資料只能討論讀取重複性。",
+    "optionExplanations": [
+      "測前狀態已改變且未記錄",
+      "正確：保留獨立試件與一致條件",
+      "照片裁切不能生成獨立試驗",
+      "兩檔名非兩件獨立試件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4366",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4366,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜批內與批間",
+    "question": "某研究整理同一批兩件參考膜與其他批次膜的結果。哪個做法能保留批次來源？",
+    "options": [
+      "分別記批號，先做批內和批間摘要",
+      "依濃度結果反推批號再據此分組",
+      "只顯示最高值並把其餘列為重複",
+      "先去掉批號，再用平均假設均為同批"
+    ],
+    "answer": 0,
+    "solution": "批號是測量前就應存在的識別資料。若把同批重複與跨批結果一開始混在一起，便無法區分試件差異是否和批次有關。應先據實保存批號及量測條件，再依目的比較批內重複性或不同批次之間的分布。",
+    "explanation": "批號是測量前就應存在的識別資料。若把同批重複與跨批結果一開始混在一起，便無法區分試件差異是否和批次有關。應先據實保存批號及量測條件，再依目的比較批內重複性或不同批次之間的分布。",
+    "optionExplanations": [
+      "正確：批號與試驗資料同時保留",
+      "依結果反標組別會扭曲比較",
+      "只留最高值會消除分散資訊",
+      "刪除來源後不能重建摘要"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4367",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4367,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜試驗箱｜大箱差異",
+    "question": "跨機構校驗看見一些大型試驗箱的結果與小型箱不一致。下列報告結論何者審慎？",
+    "options": [
+      "立刻宣布所有大型箱永遠不適用",
+      "刪除所有大箱結果而不揭露",
+      "分箱體組別列示，查明條件與流程差異",
+      "直接把所有異常歸為參考件故障"
+    ],
+    "answer": 2,
+    "solution": "研究指出大型箱的一致性可能需要進一步釐清，不足以宣稱每個大型箱失效。記錄實際條件並分組呈現，可以讓資料使用者判斷差別由何種限制發生，且保留後續調查所需的線索，不需要用事後刪除掩蓋。",
+    "explanation": "研究指出大型箱的一致性可能需要進一步釐清，不足以宣稱每個大型箱失效。記錄實際條件並分組呈現，可以讓資料使用者判斷差別由何種限制發生，且保留後續調查所需的線索，不需要用事後刪除掩蓋。",
+    "optionExplanations": [
+      "由部分現象外推所有設備",
+      "公開報告應交代排除或保留依據",
+      "正確：承認證據邊界並保留後續查核",
+      "未建立單一故障原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4368",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4368,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜來源外推｜多組分",
+    "question": "參考膜研究的原型檢驗用單一揮發性成分。承包商想拿它證明複合面板的所有氣體組分都已確認，如何解讀？",
+    "options": [
+      "原型結果只供相關方法比對，不能代驗全組分",
+      "只要改標示為板材樣本便可使用",
+      "可直接視為多組分都通過",
+      "濃度最高的那種即可保證其他都較低"
+    ],
+    "answer": 0,
+    "solution": "單一成分參考件可以協助查核試驗及分析的某部分表現，但沒有涵蓋其他化合物的傳輸、吸附或分析響應。複合建材的各種關切成分仍須按對應的分析流程及目標另行衡量，不能直接由一項單成分比對推定。",
+    "explanation": "單一成分參考件可以協助查核試驗及分析的某部分表現，但沒有涵蓋其他化合物的傳輸、吸附或分析響應。複合建材的各種關切成分仍須按對應的分析流程及目標另行衡量，不能直接由一項單成分比對推定。",
+    "optionExplanations": [
+      "正確：限制結論在已比對範圍",
+      "更改標示不會增加證據",
+      "其他成分沒有得到檢查",
+      "最高值不能提供未量成分的結論"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜NIST 擴散控制 VOC 參考材料概念驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-proof-concept"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4369",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4369,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜分析鏈｜回收資料",
+    "question": "報告中同一來源的箱內量測偏低，另一個團隊建議先檢查分析鏈而非只改動模型。哪張紀錄有助區分？",
+    "options": [
+      "儀表櫃門材質送審單",
+      "採樣連同分析端的品質查核紀錄",
+      "照明度量測平面圖",
+      "記錄頁面欄位寬度"
+    ],
+    "answer": 1,
+    "solution": "從試件到試驗箱、採樣再到分析都有可能影響結果。若模型與量測不符，宜先查核採樣和分析的品質資料是否穩定，而不是立即用任意改參數把差異掩蓋。已有資料也應能追連至各步驟的時間及條件。",
+    "explanation": "從試件到試驗箱、採樣再到分析都有可能影響結果。若模型與量測不符，宜先查核採樣和分析的品質資料是否穩定，而不是立即用任意改參數把差異掩蓋。已有資料也應能追連至各步驟的時間及條件。",
+    "optionExplanations": [
+      "櫃門材質不是分析品管",
+      "正確：可檢視分析鏈是否引入差異",
+      "照明平面圖不檢驗化學分析",
+      "欄寬不涉及測量程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4370",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4370,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜比較指標｜單位面積",
+    "question": "兩個教學樣板只比較某時段的面積比排放率。甲總率 12 μg/h、暴露面積 0.30 m²；乙 18 μg/h、0.60 m²。哪個判斷正確？",
+    "options": [
+      "題目應先將面積相加再比較",
+      "乙的面積比排放率較大",
+      "甲的面積比排放率較大",
+      "兩者面積比排放率相同"
+    ],
+    "answer": 2,
+    "solution": "依題意將各自總率除以各自暴露面積。甲為四十，乙為三十，單位都是微克每平方公尺小時。即使乙的總排放較大，採面積正規化後仍是甲較大，顯示報告必須講清楚所比較的是總率或面積比率。",
+    "explanation": "依題意將各自總率除以各自暴露面積。甲為四十，乙為三十，單位都是微克每平方公尺小時。即使乙的總排放較大，採面積正規化後仍是甲較大，顯示報告必須講清楚所比較的是總率或面積比率。",
+    "optionExplanations": [
+      "先合併面積不能表示個別指標",
+      "只看了乙的總率較高",
+      "正確：四十高於三十",
+      "按各自面積正規化後不相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4371",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4371,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜時間積分｜離散量",
+    "question": "教學資料記錄三個各一小時的平均排放率為 9、5、4 μg/h。若無其他時段，只問這三小時累計多少？",
+    "options": [
+      "18 μg/h",
+      "54 μg",
+      "18 μg",
+      "6 μg"
+    ],
+    "answer": 2,
+    "solution": "把每小時的平均排放率乘該時段的時長得到每段排出量，三段再相加為十八微克。六是三小時平均速率的數值而非累計量；報表若要兼用平均值和累計量，應以不同欄位和量綱區別，避免把同一數字當兩種意義。",
+    "explanation": "把每小時的平均排放率乘該時段的時長得到每段排出量，三段再相加為十八微克。六是三小時平均速率的數值而非累計量；報表若要兼用平均值和累計量，應以不同欄位和量綱區別，避免把同一數字當兩種意義。",
+    "optionExplanations": [
+      "未用對累計量單位",
+      "重複把時長乘了三次",
+      "正確：三段各乘一小時後相加",
+      "是平均速率的數值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4372",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4372,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜觀察與推定｜模型差異",
+    "question": "同一試驗一段曲線是從箱內採樣得到，另一段是模型補齊。報告對補齊區段應如何呈現？",
+    "options": [
+      "只把補齊值做四捨五入以當作測值",
+      "用不同圖例並附模型假設",
+      "合併後一律稱為實測",
+      "只保留補齊區段且移除任何警示"
+    ],
+    "answer": 1,
+    "solution": "模型可以描述或預測未直接測到的時段，但它依賴參數和試驗邊界，並非多了一筆樣氣分析。圖例及圖說應清楚區分模型曲線與直接量測，約定所用參數和限制，使讀者能判斷差異是在觀察還是計算。",
+    "explanation": "模型可以描述或預測未直接測到的時段，但它依賴參數和試驗邊界，並非多了一筆樣氣分析。圖例及圖說應清楚區分模型曲線與直接量測，約定所用參數和限制，使讀者能判斷差異是在觀察還是計算。",
+    "optionExplanations": [
+      "四捨五入不會改變來源性質",
+      "正確：留存估計和測量區分",
+      "把未量測值冒充量測",
+      "掩蓋部分資料由模型取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4373",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4373,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜研究遞進｜資料獨立",
+    "question": "模型先用甲箱的完整曲線估參，研究者又拿甲箱同一曲線宣稱是獨立驗證。哪個安排較能支持獨立性？",
+    "options": [
+      "固定參數後比較預留且未用於擬合的乙箱資料",
+      "把甲箱檔案日期改成乙箱的測試日期",
+      "把甲箱圖形按不同顏色重新繪製",
+      "用甲箱資料再擬合同樣模型後報誤差"
+    ],
+    "answer": 0,
+    "solution": "同一組資料已參與選取模型參數，回頭與它吻合只能說明擬合情形。若要檢查方法能否解釋未見數據，應在參數固定後拿預留且未參與擬合的試驗紀錄比較，也要交代兩箱的測量條件是否在可比較範圍。",
+    "explanation": "同一組資料已參與選取模型參數，回頭與它吻合只能說明擬合情形。若要檢查方法能否解釋未見數據，應在參數固定後拿預留且未參與擬合的試驗紀錄比較，也要交代兩箱的測量條件是否在可比較範圍。",
+    "optionExplanations": [
+      "正確：分離參數估計與驗證",
+      "改日期不能生成獨立資料",
+      "重繪不是新觀察",
+      "重複擬合仍用同一資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Liu 等｜NIST 擴散控制 VOC 參考材料：傳輸模型驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-validation-and"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4374",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4374,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜實驗資料｜排除準則",
+    "question": "跨實驗室報告擬排除未符合事前程序的一組資料。哪項做法讓讀者能判斷相關結果？",
+    "options": [
+      "只保留最好看的平均，沒有其他說明",
+      "依每組答案是否符合期望再回填規則",
+      "把排除樣本移到別檔並稱為未曾收到",
+      "公布適用準則、原因與被排除樣本範圍"
+    ],
+    "answer": 3,
+    "solution": "資料排除可能影響最後的比較幅度。要能讓他人判斷結論可否代表其設備及流程，應說清楚排除依據及資料範圍，避免只因數值不理想而選擇性刪除。原研究也區分哪些試驗符合方法條件後再報相關統計。",
+    "explanation": "資料排除可能影響最後的比較幅度。要能讓他人判斷結論可否代表其設備及流程，應說清楚排除依據及資料範圍，避免只因數值不理想而選擇性刪除。原研究也區分哪些試驗符合方法條件後再報相關統計。",
+    "optionExplanations": [
+      "最佳平均掩蓋選擇影響",
+      "結果導向規則容易造成偏差",
+      "移檔不能合理改寫資料是否存在",
+      "正確：提供可追查的納入邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Howard-Reed 等｜NIST/Virginia Tech 跨實驗室參考材料研究",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914352"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4375",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4375,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "VOC 排放參考件｜產品與試驗｜使用邊界",
+    "question": "參考件查核通過後，廠商想在宣傳品寫「證明使用這款地材的住宅一定符合現場室內空氣標準」。哪個修正合理？",
+    "options": [
+      "用更大字寫出試驗室名稱即可維持保證",
+      "查核的是住戶暴露，因此不用知道擺設或使用狀況",
+      "查核通過便涵蓋現場各種通風率",
+      "此為特定試驗流程證據，現場符合性仍須依適用方法驗證"
+    ],
+    "answer": 3,
+    "solution": "參考材料查核只說明某些實驗條件下方法的表現，並未直接測量住宅。現場濃度還受通風、其他污染源和使用條件影響，所得證據不能直接換算成每一處住宅的符合性，仍需由適用的現場資料和評估方法支持。",
+    "explanation": "參考材料查核只說明某些實驗條件下方法的表現，並未直接測量住宅。現場濃度還受通風、其他污染源和使用條件影響，所得證據不能直接換算成每一處住宅的符合性，仍需由適用的現場資料和評估方法支持。",
+    "optionExplanations": [
+      "名目背書不增加適用性",
+      "參考材料不是住戶暴露監測",
+      "通風改變不能由同一查核概括",
+      "正確：保留實驗與現場的使用邊界"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Cox 等｜NIST 擴散控制 VOC 參考材料概念驗證",
+        "url": "https://www.nist.gov/publications/diffusion-controlled-reference-material-voc-emissions-testing-proof-concept"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5674",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5674,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "臺中都市計畫內既有體育場所仍營運，從未經市府選定更新。僅按辦法第二條，列為體育場所就當然納入嗎？",
+    "options": [
+      "不會，已開闢須再查是否經市府選定更新",
+      "會，設施類型在清單就足夠",
+      "會，只要營業收入不足即符合",
+      "不會，體育場所從未列入辦法"
+    ],
+    "answer": 0,
+    "solution": "第二條要求地點位在都市計畫範圍並具尚未開闢或市府選定更新的狀態，另看公共設施類型。已營運體育場所雖屬列舉用途，但不因是體育場所就當然符合本辦法；財務表現也不是法條的選定依據。",
+    "explanation": "第二條要求地點位在都市計畫範圍並具尚未開闢或市府選定更新的狀態，另看公共設施類型。已營運體育場所雖屬列舉用途，但不因是體育場所就當然符合本辦法；財務表現也不是法條的選定依據。",
+    "optionExplanations": [
+      "正確：設施類型與開闢更新狀態缺一不可",
+      "忽略已開闢須經選定",
+      "收入不是條文明定替代",
+      "體育場所是列舉類型"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第2條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5675",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5675,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "某市府選定更新設施符合本辦法，投資人認為獲准興建時同時自動准作多目標使用。何者正確？",
+    "options": [
+      "另須符合公共設施用地多目標使用辦法才得申請",
+      "興建許可一律等同多目標使用核准",
+      "獎勵興建的設施一律禁止多目標使用",
+      "只要附設用途面積小便可省略申請"
+    ],
+    "answer": 0,
+    "solution": "第三條並未以獎勵興建取代土地多目標審查。對屬本辦法的公共設施，符合都市計畫公共設施用地多目標使用辦法者，才得申請相應用途；具申請資格與依法取得使用許可是兩個層次。",
+    "explanation": "第三條並未以獎勵興建取代土地多目標審查。對屬本辦法的公共設施，符合都市計畫公共設施用地多目標使用辦法者，才得申請相應用途；具申請資格與依法取得使用許可是兩個層次。",
+    "optionExplanations": [
+      "正確：須過另一適用規定的入口",
+      "自動准用沒有條文依據",
+      "條文保留符合規定的申請途徑",
+      "未以附設面積小設定免申請"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第3條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5676",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5676,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "某臺中公共設施案要辨明轉運站及市場兩類設施的執行局處。哪組依第四條正確？",
+    "options": [
+      "轉運站交通局，市場經濟發展局",
+      "轉運站與市場皆只能送文化局",
+      "轉運站建設局，市場交通局",
+      "轉運站經濟發展局，市場民政局"
+    ],
+    "answer": 0,
+    "solution": "第四條以臺中市政府為主管機關，並按不同設施由各目的業務局處執行。交通局承接停車場及轉運站，市場則由經濟發展局承接；即使計畫橫跨多用途，仍應先按設施類型辨明分工。",
+    "explanation": "第四條以臺中市政府為主管機關，並按不同設施由各目的業務局處執行。交通局承接停車場及轉運站，市場則由經濟發展局承接；即使計畫橫跨多用途，仍應先按設施類型辨明分工。",
+    "optionExplanations": [
+      "正確：兩類均按條文對應",
+      "文化局主要對應文化設施",
+      "將道路與運輸設施角色混同且市場不歸交通局",
+      "兩類分工均不符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5677",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5677,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "某公共設施並非第二條第一至八款列名種類，而由市政府依第九款核定。其執行機關如何產生？",
+    "options": [
+      "只有地政局得承辦",
+      "由設施未來承包商選承辦機關",
+      "由市政府指定",
+      "自動由任何申請者選擇局處"
+    ],
+    "answer": 2,
+    "solution": "第四條依常見設施種類列出不同執行機關，但也為第二條第九款其他經市府核定的公共設施另留分工。這些未直接列名的類別，其執行機關由市府指定，不能由投資方或承包商自行選定。",
+    "explanation": "第四條依常見設施種類列出不同執行機關，但也為第二條第九款其他經市府核定的公共設施另留分工。這些未直接列名的類別，其執行機關由市府指定，不能由投資方或承包商自行選定。",
+    "optionExplanations": [
+      "地政局非通用指定機關",
+      "承包商不負政府機關分工",
+      "正確：適用其他類別的指定規則",
+      "申請者無指定權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第4條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5678",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5678,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "執行機關擬於一般案件徵求投資興建，只公開公共設施名稱，未附土地權屬和申請期限。何者正確？",
+    "options": [
+      "公告應載位置面積、權屬、限制、期限及投資獎勵條件等",
+      "一律等民眾提出申請後才決定是否提供內容",
+      "只報名稱即可，土地資料等到簽約才公開",
+      "公告只需營運時間，不必說明申請條件"
+    ],
+    "answer": 0,
+    "solution": "第五條第一項要求執行機關公布公共設施的名稱、位置、面積、權屬、使用限制、申請期限與投資獎勵條件等。這是使適格申請者能直接判斷案件範圍與條件，不能以只報名稱延後所有資訊到契約階段。",
+    "explanation": "第五條第一項要求執行機關公布公共設施的名稱、位置、面積、權屬、使用限制、申請期限與投資獎勵條件等。這是使適格申請者能直接判斷案件範圍與條件，不能以只報名稱延後所有資訊到契約階段。",
+    "optionExplanations": [
+      "正確：符合應供申請者預先瞭解的事項",
+      "欠缺預先公告的資訊功能",
+      "名稱不夠辨別用地及投資條件",
+      "營運時間不能代替期限及限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5679",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5679,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "公共設施用地全部私有，合法使用權人已取得全部土地所有人同意興建。就第五條事前徵求公告而言何者正確？",
+    "options": [
+      "使用權人得逕行申請，免第五條公告",
+      "仍必須在全部案件中一律先公告徵求投資",
+      "只要使用權人非所有人就不能申請",
+      "須先將部分土地捐給市府才得免公告"
+    ],
+    "answer": 0,
+    "solution": "公共設施用地所有權全屬私有，且具所有人身分或由有同意的使用權人提出時，第五條容許直接申請，免一般徵求公告。此處只處理第五條的徵求入口，並不代表個案送審與民意徵詢都已完成。",
+    "explanation": "公共設施用地所有權全屬私有，且具所有人身分或由有同意的使用權人提出時，第五條容許直接申請，免一般徵求公告。此處只處理第五條的徵求入口，並不代表個案送審與民意徵詢都已完成。",
+    "optionExplanations": [
+      "正確：全私有及取得同意均滿足",
+      "忽略第一階段公告的明文例外",
+      "要點容許適格使用權人",
+      "不以公有成分為免公告前提"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第5條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5680",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5680,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "法人投資人申請興建公共設施，受理人要求交法人負責人戶籍謄本當作法人身分的唯一證明。依第六條何者正確？",
+    "options": [
+      "法人應交其登記證明文件，並在申請書載法人資料",
+      "法人無須任何登記或身分相關文件",
+      "法人只交一名負責人戶籍資料即足",
+      "法人必須以所有員工戶籍資料證明設立"
+    ],
+    "answer": 0,
+    "solution": "第六條戶籍謄本是一般申請人文件，法人則用其登記證明文件，並在申請書載法人名稱、負責人姓名及主事務所所在地等。負責人是代表法人所需的資訊，不會把法人本身登記文件改成自然人戶籍資料。",
+    "explanation": "第六條戶籍謄本是一般申請人文件，法人則用其登記證明文件，並在申請書載法人名稱、負責人姓名及主事務所所在地等。負責人是代表法人所需的資訊，不會把法人本身登記文件改成自然人戶籍資料。",
+    "optionExplanations": [
+      "正確：正確分開法人身分書件與代表人資訊",
+      "法人登記證明明文應附",
+      "自然人戶籍不能證明法人登記",
+      "員工資料與法人成立證明無關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5681",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5681,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資興建事業計畫有財務資料和組織表，沒有工程、營運計畫或配置圖。第六條應如何評價？",
+    "options": [
+      "資本額足夠可省略其他章節",
+      "只需市場調查，其他資料在工程完成後提供",
+      "配置圖可由投資人公司地址查詢取代",
+      "仍須附工程、營運計畫及興建設施配置圖"
+    ],
+    "answer": 3,
+    "solution": "事業計畫書不只呈現資本額、組織或財務可行性，還須包括工程計畫、營運計畫及興建設施配置圖。辦法藉此同時審查建得出來、如何管理及什麼是在許可內的空間，不能以其中一種資訊替代其他。",
+    "explanation": "事業計畫書不只呈現資本額、組織或財務可行性，還須包括工程計畫、營運計畫及興建設施配置圖。辦法藉此同時審查建得出來、如何管理及什麼是在許可內的空間，不能以其中一種資訊替代其他。",
+    "optionExplanations": [
+      "資本足夠不能替代工程和營運研析",
+      "提出投資申請時即應納入計畫資料",
+      "公司住所不能顯示設施配置",
+      "正確：三種缺漏均是正文所列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5682",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5682,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "申請人受預算及施工界面限制，想切成兩期興建。依第六條何者符合？",
+    "options": [
+      "辦法絕對禁止分期或分區",
+      "有分期即免呈報範圍及投資條件",
+      "每期不需有共同計畫，只須各自興建",
+      "必要時可整體規劃後分期分區興建"
+    ],
+    "answer": 3,
+    "solution": "公共設施投資案的基本作法是整體開發。遇有必要可在同一整體規劃下安排分期、分區興建，例外的是施工實施順序，而非免於說明整體場地關係。分期圖說仍須可核對各期與全案的位置。",
+    "explanation": "公共設施投資案的基本作法是整體開發。遇有必要可在同一整體規劃下安排分期、分區興建，例外的是施工實施順序，而非免於說明整體場地關係。分期圖說仍須可核對各期與全案的位置。",
+    "optionExplanations": [
+      "直接否定但書",
+      "不能因分期省略必要的申請資料",
+      "分期不可切斷整體規劃",
+      "正確：兼顧全區統合與實施彈性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第6條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5683",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5683,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "一件符合第六條的案子進入民意徵詢；公告期滿後收到居民意見。下列哪一作法符合第七條？",
+    "options": [
+      "不公告，只由申請人挑選支持意見",
+      "公告後只列民意數量，不得與審查併辦",
+      "公告三十日，期滿彙整意見併申請案審查",
+      "只公告七日，意見留到完工才檢討"
+    ],
+    "answer": 2,
+    "solution": "第七條要求符合送件規定後，在設施地點、里辦公處、區公所及市府公告欄等公告三十天，並刊登市府公報與新聞紙。期滿後把民眾意見彙整和申請案一同審查，不等到工程已完才替代性說明。",
+    "explanation": "第七條要求符合送件規定後，在設施地點、里辦公處、區公所及市府公告欄等公告三十天，並刊登市府公報與新聞紙。期滿後把民眾意見彙整和申請案一同審查，不等到工程已完才替代性說明。",
+    "optionExplanations": [
+      "意見不能由申請者選擇性公開",
+      "明文要求併同審查",
+      "正確：正確掌握徵詢時間與意見進入審查的節點",
+      "期限及檢討時點均錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第7條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5684",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5684,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "同時期有兩件合格的公共設施投資案。執行機關可否直接依收件先後核准最早寄到者？",
+    "options": [
+      "只選資本額較大者，其他項目依法不看",
+      "任何兩案都一律由抽籤取代實質比較",
+      "必須按收件先後，無須比較計畫",
+      "不得只按先到，應比較計畫資本額土地取得等投資條件"
+    ],
+    "answer": 3,
+    "solution": "同一公共設施期限內有兩人以上提出且都合格時，第八條要求按各案計畫、資本額、土地取得與其他投資條件擇優。受理時間只檢是否在期限內，不替代內容優劣，也沒有只比較一個財務數字的指定。",
+    "explanation": "同一公共設施期限內有兩人以上提出且都合格時，第八條要求按各案計畫、資本額、土地取得與其他投資條件擇優。受理時間只檢是否在期限內，不替代內容優劣，也沒有只比較一個財務數字的指定。",
+    "optionExplanations": [
+      "資本額只是一項",
+      "辦法未以抽籤取代比較",
+      "先到先得不適用於此種同時合格狀況",
+      "正確：涵蓋條文明列的實質比較面向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第8條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5685",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5685,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "臺中公共設施基地屬公有地，投資案欲申請租用八年。只看第九條公地租期何者正確？",
+    "options": [
+      "公有土地必須買斷，不得租用",
+      "只需把建築工程工期編為九年，不必改租約",
+      "符合，五年以上一律足夠",
+      "不符，公有土地租用年限須在九年以上"
+    ],
+    "answer": 3,
+    "solution": "公有土地依第九條是由投資人申請租用，並定租期九年以上，以配合公共設施規劃及營運期間。原擬八年少一年，不應把營運時程或施工工期當作法規的租約年限，也不必先取得土地所有權。",
+    "explanation": "公有土地依第九條是由投資人申請租用，並定租期九年以上，以配合公共設施規劃及營運期間。原擬八年少一年，不應把營運時程或施工工期當作法規的租約年限，也不必先取得土地所有權。",
+    "optionExplanations": [
+      "公地採申請租用",
+      "工程期間和租約期間不同",
+      "誤以五年作下限",
+      "正確：八低於九且適用租用程序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5686",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5686,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資者就私人公共設施用地採租用。除年限外，投資契約遭撤銷時的法律安排須如何反映在租約？",
+    "options": [
+      "只約定土地租金可調整，無須處理投資契約失效",
+      "將投資契約無效、撤銷或終止列為租約當然終止事由",
+      "一律先買下私地才得作投資案",
+      "即使投資契約撤銷，租約必須無條件續存"
+    ],
+    "answer": 1,
+    "solution": "私有土地得洽租或洽購，選擇承租時除九年以上年限，租約須把投資契約無效、撤銷或終止約定為當然終止事由。兩份契約藉此銜接，避免由於投資資格已消失但使用公設用地的原安排仍不受影響。",
+    "explanation": "私有土地得洽租或洽購，選擇承租時除九年以上年限，租約須把投資契約無效、撤銷或終止約定為當然終止事由。兩份契約藉此銜接，避免由於投資資格已消失但使用公設用地的原安排仍不受影響。",
+    "optionExplanations": [
+      "調整租價不處理終止條件",
+      "正確：完整列出契約聯動的觸發原因",
+      "私地有承租途徑",
+      "與明定契約效果相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5687",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5687,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "私有基地原租約終止後，為留有公共設施接續經營可能，投資人事前須取得何項同意？",
+    "options": [
+      "只需投資人聲明不追究出租人",
+      "原出租人同意任何民間團體無限制接手",
+      "原出租人同意另出租予市府或市府核准的投資人",
+      "取得所有承包商願出售設備的承諾"
+    ],
+    "answer": 2,
+    "solution": "第九條不只規定原租約與投資契約連動，也要求投資人取得出租人的書面同意，在原租約終止後，可將土地租給市府或市府所核准投資人。此文件用來維持公共設施續作的土地使用機會，而非移轉設備。",
+    "explanation": "第九條不只規定原租約與投資契約連動，也要求投資人取得出租人的書面同意，在原租約終止後，可將土地租給市府或市府所核准投資人。此文件用來維持公共設施續作的土地使用機會，而非移轉設備。",
+    "optionExplanations": [
+      "投資人單方聲明不等於出租人同意",
+      "不得擴張到未經市府核准者",
+      "正確：後續可能承租人與同意者都正確",
+      "設備交易不會取得土地權源"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第9條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5688",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5688,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "一案獲許可投資後尚未取得土地使用權及簽約。第十條如何處理期限？",
+    "options": [
+      "自許可投資日起六個月內取得使用權並與執行機關簽約",
+      "自動自工程開始日後六個月才取得使用權",
+      "可用預約會議日期代替簽約及取得土地",
+      "只須六個月內取得土地，簽約可無限期擱置"
+    ],
+    "answer": 0,
+    "solution": "投資許可後不表示本案可以無限期待處理。第十條以許可投資日起算六個月，要求在期間內取得土地使用權並與執行機關簽投資興建契約；會議或開工預期不是條文指定的完成條件。",
+    "explanation": "投資許可後不表示本案可以無限期待處理。第十條以許可投資日起算六個月，要求在期間內取得土地使用權並與執行機關簽投資興建契約；會議或開工預期不是條文指定的完成條件。",
+    "optionExplanations": [
+      "正確：同時抓到起算點及兩件事",
+      "起算應是許可，不是開工",
+      "預約與土地證據及正式簽約不同",
+      "若未簽約仍不完整"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5689",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5689,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "假設總工程費二千四百萬元，依法簽約時的保證金是多少？只問本辦法固定比例。",
+    "options": [
+      "一百二十萬元",
+      "二十四萬元",
+      "二百四十萬元",
+      "七十二萬元"
+    ],
+    "answer": 3,
+    "solution": "第十條以總工程費為分母，並在簽約時收取百分之三的保證金。二千四百萬元乘百分之三為七十二萬元；計算不須將土地權利、預估營業收入或其他期限的保證款混在同一基準內。",
+    "explanation": "第十條以總工程費為分母，並在簽約時收取百分之三的保證金。二千四百萬元乘百分之三為七十二萬元；計算不須將土地權利、預估營業收入或其他期限的保證款混在同一基準內。",
+    "optionExplanations": [
+      "相當於百分之五",
+      "相當於百分之一",
+      "相當於百分之十",
+      "正確：兩千四百萬乘零點零三"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第10條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5690",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5690,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資契約草稿只記工程金額，沒有施工不善如何處理、風險由誰承擔及關係人能否介入。何者較符合第十一條？",
+    "options": [
+      "只要符合建造執照所有程序便不用契約載明",
+      "應依個案記載風險分擔、施工經營不善處置及關係人介入等",
+      "工程金額寫足即可，風險只能口頭協議",
+      "風險須從契約移除，避免產生不同解讀"
+    ],
+    "answer": 1,
+    "solution": "第十一條將風險分擔、施工經營不善的處置與關係人介入列為應依個案記載的契約事項。目的在預先安排履約風險及公共服務接續，和工料報價或申請建築執照的行政許可具不同功能。",
+    "explanation": "第十一條將風險分擔、施工經營不善的處置與關係人介入列為應依個案記載的契約事項。目的在預先安排履約風險及公共服務接續，和工料報價或申請建築執照的行政許可具不同功能。",
+    "optionExplanations": [
+      "建照不處理雙方風險分擔",
+      "正確：吻合關鍵的契約條款",
+      "口頭協議不符書面契約載明要求",
+      "條文要求載明而非刪除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第11條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5691",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5691,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資者請執行機關協助處理既有地上物的遷移與補償。有協助時何者負擔所需費用？",
+    "options": [
+      "由最後使用公共設施的市民全額先繳",
+      "投資人負擔，機關協助不改變費用分配",
+      "地上物土地登記名義人依法一律支付",
+      "協助一開始即由機關全額負擔"
+    ],
+    "answer": 1,
+    "solution": "第十二條以投資人自行處理地上物拆遷補償為原則，也容許其申請執行機關協助。但協助是在行政處理方面提供支援，不會轉變費用負擔，明文仍由投資人支付，而不是轉嫁給機關或公眾。",
+    "explanation": "第十二條以投資人自行處理地上物拆遷補償為原則，也容許其申請執行機關協助。但協助是在行政處理方面提供支援，不會轉變費用負擔，明文仍由投資人支付，而不是轉嫁給機關或公眾。",
+    "optionExplanations": [
+      "未要求使用人直接承擔",
+      "正確：協助與費用負擔的作用正確",
+      "本條費用主體為投資者",
+      "把行政協助誤作財務承擔"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第12條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5692",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5692,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "某完工公共設施擬只停用其中一項附屬事業，其他營運維持。依第十三條是否須核准？",
+    "options": [
+      "不用，附屬事業不在條文範圍",
+      "不用，只有全部停業才須核准",
+      "須，停止部分營業也在應核准範圍",
+      "不用，只需書面告知投資人股東"
+    ],
+    "answer": 2,
+    "solution": "本規定涵蓋依辦法完成的公共設施與附屬事業，限制未經執行機關核准的移轉、變更用途及停止全部或部分營業。維持其他營運不代表停止部分就不影響公共服務，故該部分也不能自行停止。",
+    "explanation": "本規定涵蓋依辦法完成的公共設施與附屬事業，限制未經執行機關核准的移轉、變更用途及停止全部或部分營業。維持其他營運不代表停止部分就不影響公共服務，故該部分也不能自行停止。",
+    "optionExplanations": [
+      "條文明文涵蓋附屬事業",
+      "忽略部分停業",
+      "正確：附屬事業及部分停業均明列",
+      "股東通知不同於行政核准"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第13條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5693",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5693,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "公共設施案的建築執照已失去效力。按第十四條通常有何後果？",
+    "options": [
+      "機關只能請投資人延長營運時間",
+      "撤銷投資許可且不返還已繳保證金",
+      "只改契約價金，投資許可不受影響",
+      "一律保留投資許可並全額退還保證金"
+    ],
+    "answer": 1,
+    "solution": "建築執照失其效力是第十四條列出的撤銷投資許可並不返還已繳保證金的情形。此題只考按目前已失效事實的法定結果，不是執照仍有效的工期展延；實際機關仍須依法確認失效事件。",
+    "explanation": "建築執照失其效力是第十四條列出的撤銷投資許可並不返還已繳保證金的情形。此題只考按目前已失效事實的法定結果，不是執照仍有效的工期展延；實際機關仍須依法確認失效事件。",
+    "optionExplanations": [
+      "延長營運時間不是處置",
+      "正確：符合撤銷及保證金兩項效果",
+      "價金調整不代替撤銷",
+      "兩項效果均顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5694",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5694,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "一案施工停工七個月，原因不可歸責於投資人，且就該停工經執行機關核准。僅按停工事由如何判斷？",
+    "options": [
+      "一逾六個月即絕無例外",
+      "可以適用不可歸責且經機關核准例外，不能僅據此撤銷",
+      "只要不可歸責就不須機關核准",
+      "停工未滿十二個月一律不能檢查"
+    ],
+    "answer": 1,
+    "solution": "條文將工程停工逾六個月列為撤銷事由，但同時設定不可歸責於投資人且經執行機關核准的例外。題設七個月已超通常界線，卻同時具備兩項例外條件；其他撤銷事由仍應各自審查。",
+    "explanation": "條文將工程停工逾六個月列為撤銷事由，但同時設定不可歸責於投資人且經執行機關核准的例外。題設七個月已超通常界線，卻同時具備兩項例外條件；其他撤銷事由仍應各自審查。",
+    "optionExplanations": [
+      "忽略不可歸責且核准的例外",
+      "正確：兩項例外均已具備",
+      "兩項條件不是擇一",
+      "門檻是逾六個月"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5695",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5695,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資許可撤銷並解除契約，地上已有部分完成的公共建物。經執行機關按利用效能決定保留。何者符合辦法？",
+    "options": [
+      "應不經估價就按投資人報價全給付",
+      "由執行機關處理，按資產重估價額補償",
+      "一定移轉土地所有權來抵償",
+      "一律由投資人領回建物並拒絕交付"
+    ],
+    "answer": 1,
+    "solution": "撤銷許可須同時解除契約，已興建建築物則由執行機關按利用效能決定保留或拆除。保留者由執行機關處理，補償依資產重估價額；這和返還簽約保證金、按申報的原價支付或贈與土地是不同制度。",
+    "explanation": "撤銷許可須同時解除契約，已興建建築物則由執行機關按利用效能決定保留或拆除。保留者由執行機關處理，補償依資產重估價額；這和返還簽約保證金、按申報的原價支付或贈與土地是不同制度。",
+    "optionExplanations": [
+      "投資者報價不等於資產重估",
+      "正確：保留處置及補償基礎都正確",
+      "條文未以土地所有權作補償",
+      "已決定保留由機關處理"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第14條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5696",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5696,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "經核准營運後，投資人指稱興建已結案，公共設施養護不再由其負責。何者正確？",
+    "options": [
+      "竣工即改由市民自發負責養護",
+      "由設計建築師事後自費維護全部設施",
+      "執行機關只要核發許可就無監督權",
+      "投資人仍負管理養護，並受執行機關指導監督"
+    ],
+    "answer": 3,
+    "solution": "第十五條把投資興建公共設施的管理及養護交投資人持續辦理，執行機關保留指導監督權。公共設施完成並對外開放，不會使原有的管理責任自然移轉給設計者、使用者或第三方民間團隊。",
+    "explanation": "第十五條把投資興建公共設施的管理及養護交投資人持續辦理，執行機關保留指導監督權。公共設施完成並對外開放，不會使原有的管理責任自然移轉給設計者、使用者或第三方民間團隊。",
+    "optionExplanations": [
+      "市民使用不是養護責任移轉",
+      "設計責任不同於營運養護",
+      "執行機關仍有指導監督",
+      "正確：主管監督及投資者責任均保留"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第15條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5697",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5697,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "投資人養護辦理不善，執行機關限期改善但屆期仍未改善。何者反映第十五條得採取的經營措施？",
+    "options": [
+      "只能終止全部，不得依情節局部處理",
+      "得視情節終止全部或一部經營",
+      "只能再發同一改善通知，不能終止",
+      "必須先放棄全部監督權，再要求民眾自行協調"
+    ],
+    "answer": 1,
+    "solution": "第十五條設有辦理不善、通知限期改善、屆期未改善的程序鏈。走到最後一階段，執行機關可以按情節終止全部或一部經營；並非無論情節一律最重，也不是限期通知後仍只有通知一種工具。",
+    "explanation": "第十五條設有辦理不善、通知限期改善、屆期未改善的程序鏈。走到最後一階段，執行機關可以按情節終止全部或一部經營；並非無論情節一律最重，也不是限期通知後仍只有通知一種工具。",
+    "optionExplanations": [
+      "忽略一部營運可被終止",
+      "正確：完整保留比例及終止兩個尺度",
+      "與得採終止措施相反",
+      "無須放棄原監督權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第15條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5698",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5698,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "獎勵投資公共設施需要聯外道路、上下水道等配合。就獎勵條款的說法何者正確？",
+    "options": [
+      "投資人可以直接指定市府必須採購的品牌",
+      "市府一律負責投資工程的全部預算",
+      "市府得配合優先興修相關公共設施",
+      "有配合可能就免所有規畫與其他法令"
+    ],
+    "answer": 2,
+    "solution": "第十六條容許市府配合優先興修設施聯外道路、上下水道、路燈等相關配套。此屬對外公共設施的得採獎勵，和全額代付主體工程、公私機關採購、免除其他許可三件事情不屬同一型態。",
+    "explanation": "第十六條容許市府配合優先興修設施聯外道路、上下水道、路燈等相關配套。此屬對外公共設施的得採獎勵，和全額代付主體工程、公私機關採購、免除其他許可三件事情不屬同一型態。",
+    "optionExplanations": [
+      "未授權指定採購品牌",
+      "不是全部主體工程補助",
+      "正確：符合「得」及「配合優先興修」的範圍",
+      "配合不排除其他規則"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第16條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5699",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5699,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "依辦法興建的公共設施擬收費，有人主張由投資方自行公告價目就具法規效力。何者正確？",
+    "options": [
+      "只由投資者另訂基準，不須執行機關",
+      "不得收任何費用，執行機關也不能訂基準",
+      "費率由設施設計人以竣工圖固定",
+      "依法得收費，收費基準由執行機關另訂"
+    ],
+    "answer": 3,
+    "solution": "第十七條並非禁止這類公共設施收費，但費率基準的規範主體是執行機關。投資人將價目顯示給使用者是一種資訊工作，不等於可自行取代機關訂定收費基準；契約內費率變更也是另一程序。",
+    "explanation": "第十七條並非禁止這類公共設施收費，但費率基準的規範主體是執行機關。投資人將價目顯示給使用者是一種資訊工作，不等於可自行取代機關訂定收費基準；契約內費率變更也是另一程序。",
+    "optionExplanations": [
+      "投資方不能擅自設定法定基準",
+      "辦法明文容許收費",
+      "竣工圖不處理規費",
+      "正確：是否得收與基準機關都正確"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第17條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5700",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5700,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "某公共設施在本辦法施行前，已依臺灣省相關辦法獲准獎勵興辦。何者屬本辦法保留的過渡安排？",
+    "options": [
+      "原核准自動改為新的市府獎勵面積",
+      "一旦施工都必須停止並撤回全部文件",
+      "得依原相關省辦法的規定辦理",
+      "本辦法施行後一律使舊核准消滅"
+    ],
+    "answer": 2,
+    "solution": "第十八條是既有獎勵興辦案的銜接條款，適用本辦法施行前已依省辦法獲准的公共設施，容許依原規定辦理。它不擴及尚未獲准的案子，也不當然重設原許可內容或強制已核准全部失效。",
+    "explanation": "第十八條是既有獎勵興辦案的銜接條款，適用本辦法施行前已依省辦法獲准的公共設施，容許依原規定辦理。它不擴及尚未獲准的案子，也不當然重設原許可內容或強制已核准全部失效。",
+    "optionExplanations": [
+      "不會自動更換核准標的",
+      "條文沒要求無條件停工",
+      "正確：符合已獲准案的既得程序銜接",
+      "恰與保留規定相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第18條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5701",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5701,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共設施獎勵興建",
+    "question": "不同種類的臺中公設按第四條由不同局處執行，本辦法所需書表格式由誰訂定？",
+    "options": [
+      "由投資人任意制定，具拘束力",
+      "一律由承包商的會計師設定",
+      "由各案執行機關依規定訂定",
+      "由地方居民自行制定投資申請書"
+    ],
+    "answer": 2,
+    "solution": "第十九條就辦法落實所需的書表格式，明文交由執行機關訂定。民間可配合填製財務表或提供工程資料，但不是在人員各自撰寫表件後就取得依法定義書表格式的權力，機關仍須按案件適用。",
+    "explanation": "第十九條就辦法落實所需的書表格式，明文交由執行機關訂定。民間可配合填製財務表或提供工程資料，但不是在人員各自撰寫表件後就取得依法定義書表格式的權力，機關仍須按案件適用。",
+    "optionExplanations": [
+      "投資者是填表方",
+      "會計師不是規定之訂定機關",
+      "正確：規範將書表格式交執行機關",
+      "民眾參與不等於法定格式授權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市獎勵投資興建公共設施辦法；100年11月24日府授法規字第1000229661號令訂定發布；第20條及地方制度法第32條自發布日起算第三日（100年11月26日）生效。",
+    "explanationSources": [
+      {
+        "title": "臺中市獎勵投資興建公共設施辦法第19條",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001187"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4859",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4859,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "一塊混凝土試件的縱波與剪切波都以速度表示。若表中只有兩個數字而沒有波型，最該補什麼？",
+    "options": [
+      "試驗室標籤顏色",
+      "報告檔案大小",
+      "各數字對應的波型與傳播路徑",
+      "兩個數字的合計"
+    ],
+    "answer": 2,
+    "solution": "縱波與剪切波是不同的傳播模式，同一速度單位不會讓兩者成為相同觀測。須將每筆資料配對實際波型、路徑和試件狀態，才可追讀所測到的到時。",
+    "explanation": "縱波與剪切波是不同的傳播模式，同一速度單位不會讓兩者成為相同觀測。須將每筆資料配對實際波型、路徑和試件狀態，才可追讀所測到的到時。",
+    "optionExplanations": [
+      "標籤色彩非波型",
+      "容量不反映傳播路徑",
+      "正確：速度需要正確波型標記",
+      "總和沒有波型配對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4860",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4860,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "同一圓柱先以較乾狀態量縱波，後以較濕狀態量剪切波。兩值差能直接當作含水造成的變化嗎？",
+    "options": [
+      "能，只要速度單位相同",
+      "不能，因此兩種讀值都無用",
+      "能，只要同一根圓柱",
+      "不能，波型及試件狀態同時改變"
+    ],
+    "answer": 3,
+    "solution": "不同波型原已具有不同的運動方式，即使未改含水狀態，數值也可能不相等。要看濕潤程度的影響，應在匹配的同一波型、路徑及測量條件下比較不同狀態。",
+    "explanation": "不同波型原已具有不同的運動方式，即使未改含水狀態，數值也可能不相等。要看濕潤程度的影響，應在匹配的同一波型、路徑及測量條件下比較不同狀態。",
+    "optionExplanations": [
+      "量綱不補試驗條件",
+      "仍可保存分列的觀測",
+      "同試體不能控制波型",
+      "正確：兩變因同時異動"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4861",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4861,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "假想縱波脈衝沿試件長零點二公尺，首次到時是五十微秒；量測系統的延遲已扣除。名義速度為何？",
+    "options": [
+      "兩千公尺每秒",
+      "四千公尺每秒",
+      "四百公尺每秒",
+      "一千公尺每秒"
+    ],
+    "answer": 1,
+    "solution": "脈衝速度以指定路徑長度除其傳播時間。五十微秒等於零點零零零零五秒，所以零點二公尺除以該時間得到每秒四千公尺。此例只核對單位與到時定義。",
+    "explanation": "脈衝速度以指定路徑長度除其傳播時間。五十微秒等於零點零零零零五秒，所以零點二公尺除以該時間得到每秒四千公尺。此例只核對單位與到時定義。",
+    "optionExplanations": [
+      "不應將速度再折半",
+      "正確：正確換算微秒並作商",
+      "秒的尺度錯一位",
+      "非此路徑和到時的商"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4862",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4862,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "混凝土試件的兩次縱波到時不同，但第二次的探頭間距也較短。欲比較脈衝速度，首先要做什麼？",
+    "options": [
+      "用各次實際路徑除其對應到時",
+      "把兩次到時相加作成一個速度",
+      "只看哪次到時較早",
+      "兩次共用第一次測得的距離"
+    ],
+    "answer": 0,
+    "solution": "波到時同時由路徑長度和波速決定，路徑較短本來就可能較早到達。應逐次配對各自的路徑與到時，使速度與實際測試條件一致，不能用單一時間排序。",
+    "explanation": "波到時同時由路徑長度和波速決定，路徑較短本來就可能較早到達。應逐次配對各自的路徑與到時，使速度與實際測試條件一致，不能用單一時間排序。",
+    "optionExplanations": [
+      "正確：保留每次距離與時間配對",
+      "相加不給各次比例",
+      "短路徑可能縮短時間",
+      "第二次距離未必相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4863",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4863,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "脈衝報告把最初可辨識的到時和最大振幅出現時刻混用。這兩項讀數應如何處理？",
+    "options": [
+      "只留波形整段平均時間",
+      "只要同一波形必相同",
+      "任意選最大峰作所有首達",
+      "明確分開首達時間及最大峰時間"
+    ],
+    "answer": 3,
+    "solution": "首達用於表示可識別波形開始到達，而最大峰可能在再後的波群。兩者來自同一段訊號仍可能不同；應按研究需要保留清楚的定義及一致的挑選基準。",
+    "explanation": "首達用於表示可識別波形開始到達，而最大峰可能在再後的波群。兩者來自同一段訊號仍可能不同；應按研究需要保留清楚的定義及一致的挑選基準。",
+    "optionExplanations": [
+      "平均不能識別事件",
+      "同一波形可有延遲峰",
+      "大峰未必最先到達",
+      "正確：保留不同的時序觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4864",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4864,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "兩位分析員挑取石材類混凝土試件的剪切波到時。其中一位在聲波尚未抵達前把低幅雜訊當首達。若其他條件相同，速度估計如何？",
+    "options": [
+      "讀值不影響速度",
+      "估得偏低，因時間更短",
+      "估得偏高，因傳播時間被低估",
+      "只能改變樣品密度"
+    ],
+    "answer": 2,
+    "solution": "在既定路徑，估計速度為距離除以選定的到時。把噪聲當首達會使分母錯取更短，於是速度偏大；須保留原始訊號及到時選取準則以利核對。報告另應保留可追溯的測試條件。",
+    "explanation": "在既定路徑，估計速度為距離除以選定的到時。把噪聲當首達會使分母錯取更短，於是速度偏大；須保留原始訊號及到時選取準則以利核對。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "到時在公式分母",
+      "偏差方向反了",
+      "正確：分母偏小使商變大",
+      "信號挑取不改實體密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4865",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4865,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "教學訊號最早縱波到達四十微秒，另一個正交剪切量測首達八十微秒，兩者實際路徑相同。理想速度比縱波比剪切波為何？",
+    "options": [
+      "一比一",
+      "二比一",
+      "一比二",
+      "四比一"
+    ],
+    "answer": 1,
+    "solution": "同一路徑的兩個速度相除時，距離因子可抵消，剩下到時的反比。縱波到時是剪切到時的一半，所以速度兩倍；不能直接以兩個到時本身同序比。報告另應保留可追溯的測試條件。",
+    "explanation": "同一路徑的兩個速度相除時，距離因子可抵消，剩下到時的反比。縱波到時是剪切到時的一半，所以速度兩倍；不能直接以兩個到時本身同序比。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "等距仍可能不同速度",
+      "正確：八十除四十",
+      "以到時順序直接比較",
+      "沒有平方關係"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4866",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4866,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜縱波剪切波與到時",
+    "question": "若只有「超音波測試」標題，研究者想稱每筆資料都量到了剪切波，還欠什麼？",
+    "options": [
+      "研究組的照片",
+      "數據表欄位寬度",
+      "試件外觀顏色",
+      "探頭模式及對應波形辨識證據"
+    ],
+    "answer": 3,
+    "solution": "「超音波」是一種測量方法類別，不指定每筆訊號一定屬剪切波。須查探頭或激發方向、接收記錄及辨識規則，方能將各筆測值指派給相應波型。報告另應保留可追溯的測試條件。",
+    "explanation": "「超音波」是一種測量方法類別，不指定每筆訊號一定屬剪切波。須查探頭或激發方向、接收記錄及辨識規則，方能將各筆測值指派給相應波型。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "照片不必然表現物理方位",
+      "版面不影響測定",
+      "試件顏色不辨波型",
+      "正確：波型須可追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4867",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4867,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "混凝土圓柱從較乾到較濕，研究直接記錄的是某一含水狀態的脈衝到時。哪個變化需另外證據？",
+    "options": [
+      "抗壓強度也以相同比例改變",
+      "該時刻確實記下波形",
+      "報告列有某次波型",
+      "讀取本次探頭路徑長度"
+    ],
+    "answer": 0,
+    "solution": "脈衝到時與壓縮強度是兩種不同觀測。含水改變會造成波速反應，但不能將其速度變化直接視為強度變化；壓縮資料或經過相符條件驗證的關係仍須另作核對。",
+    "explanation": "脈衝到時與壓縮強度是兩種不同觀測。含水改變會造成波速反應，但不能將其速度變化直接視為強度變化；壓縮資料或經過相符條件驗證的關係仍須另作核對。",
+    "optionExplanations": [
+      "正確：不能只用波速代替強度",
+      "可以直接記錄當次訊號",
+      "波型可由試驗標註",
+      "幾何可依實測記錄"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4868",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4868,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "除試件含水狀態不同外，一批測試時放在較暖的室內，另一批較冷。比較波速時可否直接歸因水分？",
+    "options": [
+      "不可，因此只可歸給溫度",
+      "可，只要把水分列在欄位第一欄",
+      "不可，試驗溫度也是不同的條件",
+      "可，空氣溫度和試驗沒有關係"
+    ],
+    "answer": 2,
+    "solution": "若兩組的試驗溫度也不同，結果差包含尚未隔離的環境因素。需要保留測試時材料和環境狀態，或安排匹配溫度對照，才能討論水分的單獨作用。報告另應保留可追溯的測試條件。",
+    "explanation": "若兩組的試驗溫度也不同，結果差包含尚未隔離的環境因素。需要保留測試時材料和環境狀態，或安排匹配溫度對照，才能討論水分的單獨作用。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "未隔離兩者不可只歸給另外一項",
+      "欄位順序不會隔離因素",
+      "正確：應控制或揭露其他條件",
+      "環境狀態不能直接排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4869",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4869,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "假設用完全乾燥為零點和指定飽和質量為滿量，兩個參考值分別一百、一百二十克。試件某時質量一百一十五克，水分增加量為滿量幅度的幾成？",
+    "options": [
+      "十五成",
+      "一成半",
+      "七成半",
+      "五成"
+    ],
+    "answer": 2,
+    "solution": "滿量的增量是一百二十減去乾基準的一百，即二十克。當下增加十五克，故取十五除二十得到四分之三。這是題設增重刻度，不宜改寫成其他吸水率定義。",
+    "explanation": "滿量的增量是一百二十減去乾基準的一百，即二十克。當下增加十五克，故取十五除二十得到四分之三。這是題設增重刻度，不宜改寫成其他吸水率定義。",
+    "optionExplanations": [
+      "未依參考區間做比",
+      "和實際增量分母不相符",
+      "正確：相對增量以二十克為分母",
+      "十五克不是全距的一半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4870",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4870,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "同一組混凝土含水試驗含多個位置，有些測線靠較濕表層、有些穿過完整厚度。僅寫整體飽和度就能保證各線受同樣含水分布嗎？",
+    "options": [
+      "能，都是同一試件便一致",
+      "不能，整體平均不足以描述路徑分布",
+      "不能，因此各波速必相同",
+      "能，整體平均會固定每一點水分"
+    ],
+    "answer": 1,
+    "solution": "整體狀態指標彙整整個試件，但局部水分可能有空間變化。不同測線通過的材料區域並不相同；若欲討論路徑效應，須另外記錄測線及相關的試件條件。",
+    "explanation": "整體狀態指標彙整整個試件，但局部水分可能有空間變化。不同測線通過的材料區域並不相同；若欲討論路徑效應，須另外記錄測線及相關的試件條件。",
+    "optionExplanations": [
+      "同試體仍可能非均勻",
+      "正確：總體比例不等同局部分布",
+      "不能由資料不足推出同速",
+      "同平均可有不同分布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4871",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4871,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "試驗只給每個試件的乾濕排序，沒有寫飽和度的量測定義。若分析需比較各狀態相差多少，還欠什麼？",
+    "options": [
+      "改用三種不同顏色即可",
+      "不需補，依名次必可算差",
+      "有明確分母及零點的量化狀態",
+      "把最後一件記成零作共同標記"
+    ],
+    "answer": 2,
+    "solution": "順序只能表示相對排列，並未給級距。若要比較含水狀態的改變量，需要明定量化方式及參考點，不能將相鄰名次看成相等的水分間隔。報告另應保留可追溯的測試條件。",
+    "explanation": "順序只能表示相對排列，並未給級距。若要比較含水狀態的改變量，需要明定量化方式及參考點，不能將相鄰名次看成相等的水分間隔。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "色彩不建立數值尺度",
+      "沒有等距假設",
+      "正確：名次不能替代量測尺度",
+      "隨意標零不是物理量測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4872",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4872,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "同一根試件吸水前後用同一組探頭。報告說試件沒換，所以接觸狀態可省略。何者適當？",
+    "options": [
+      "不可，因此測試應變為零",
+      "不可，仍需核對接觸與量測條件",
+      "可以，相同試件必有完全相同表面狀態",
+      "可以，只要兩次都在同一樓層"
+    ],
+    "answer": 1,
+    "solution": "探頭和試件的接觸有可能隨表面狀態或重新布置而改變，進而影響訊號的辨識。即使使用同一根試件，仍應保留量測位置、裝置和狀態，不能用試件識別取代。",
+    "explanation": "探頭和試件的接觸有可能隨表面狀態或重新布置而改變，進而影響訊號的辨識。即使使用同一根試件，仍應保留量測位置、裝置和狀態，不能用試件識別取代。",
+    "optionExplanations": [
+      "接觸資料不足與應變零無關",
+      "正確：同件不代表量測邊界固定",
+      "狀態改變即需查接觸",
+      "樓層位置不控制接觸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4873",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4873,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "假想兩組同波型在狀態甲、乙量到速度三千六百及三千九百公尺每秒。若報告以甲為比較基準，乙增加約多少？",
+    "options": [
+      "百分之一百零八點三",
+      "百分之七點七",
+      "百分之八點三",
+      "百分之三"
+    ],
+    "answer": 2,
+    "solution": "先求三千九百與三千六百的差為三百，再除題設基準三千六百。所得約零點零八三，寫成百分之八點三；若換為乙作分母，就不再符合此項增量定義。",
+    "explanation": "先求三千九百與三千六百的差為三百，再除題設基準三千六百。所得約零點零八三，寫成百分之八點三；若換為乙作分母，就不再符合此項增量定義。",
+    "optionExplanations": [
+      "這是完整比值不是增量",
+      "用到乙當基準",
+      "正確：三百除以三千六百",
+      "分子和分母未正確換算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4874",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4874,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜含水狀態的可比性",
+    "question": "一篇混凝土實驗研究不同含水狀態的縱波及剪切波，若欲引用為任何配比的通用校正，何者較可靠？",
+    "options": [
+      "所有混凝土皆同樣反應",
+      "同樣測到脈衝即可跨配比套用",
+      "研究有限所以實驗毫無用途",
+      "僅陳述受測材料與狀態範圍"
+    ],
+    "answer": 3,
+    "solution": "原始結果反映所試材料在其量測方式下的反應。配比、孔隙和實驗狀態若不同，關係也可能改變；其他情況需要相容條件及新增證據，並不表示原數據沒有學習價值。",
+    "explanation": "原始結果反映所試材料在其量測方式下的反應。配比、孔隙和實驗狀態若不同，關係也可能改變；其他情況需要相容條件及新增證據，並不表示原數據沒有學習價值。",
+    "optionExplanations": [
+      "使用的材料有特定範圍",
+      "相同試法不能替代驗證",
+      "有限觀測仍能支持受測條件",
+      "正確：保留外推的限制"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4875",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4875,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "試驗的動態模數由波速等資料估算，另有靜態壓縮模數。可以只因單位相同而合併嗎？",
+    "options": [
+      "不可，兩者載況與推估方法不同",
+      "不可，所以任一模數都不具物理意義",
+      "可以，密度相同即可",
+      "可以，凡模數皆來自相同測試"
+    ],
+    "answer": 0,
+    "solution": "以傳波推動態量依賴波速及材料模型，靜態模數通常來自指定壓縮曲線的變化率。兩項結果可能有關聯，但不能未說明試法就混成同一個數值。報告另應保留可追溯的測試條件。",
+    "explanation": "以傳波推動態量依賴波速及材料模型，靜態模數通常來自指定壓縮曲線的變化率。兩項結果可能有關聯，但不能未說明試法就混成同一個數值。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "正確：分辨測試方式與本構假設",
+      "各自有指定定義和用途",
+      "同密度不能變更測試法",
+      "並非同一方式取得"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4876",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4876,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "報告展示縱波速度隨含水變動較多，剪切波在同系列較穩定。何者是最嚴謹的說法？",
+    "options": [
+      "可以報告本試驗兩波的敏感度不同",
+      "證實剪切波永遠與水分完全無關",
+      "縱波改變已證實強度等比例改變",
+      "只有較穩定的資料可公布"
+    ],
+    "answer": 0,
+    "solution": "比較顯示在這些試件與條件下，兩種訊號的相對變動不同。這不代表剪切波在所有材料及狀態都不敏感，也不能將縱波讀值直接改稱強度。報告另應保留可追溯的測試條件。",
+    "explanation": "比較顯示在這些試件與條件下，兩種訊號的相對變動不同。這不代表剪切波在所有材料及狀態都不敏感，也不能將縱波讀值直接改稱強度。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "正確：適用範圍限定在原研究",
+      "未測其他材料和狀態",
+      "不同力學量不可直接代換",
+      "兩波皆有相應資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4877",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4877,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "模型用第一批試件的縱波資料設定材料參數。另有第二批同條件的縱波觀測可用。若目標是獨立檢查預測，怎麼做？",
+    "options": [
+      "改試件名稱就算新增驗證",
+      "維持原參數，再和第二批資料比對",
+      "將第一批曲線影印為第二批",
+      "先以第二批修改所有參數再稱獨立"
+    ],
+    "answer": 1,
+    "solution": "已用於定參數的資料屬校正，不能再稱為獨立核對。應先固定模型並使用另一批還未參與調整的相符觀測，以檢查是否也能重現未使用的資料。報告另應保留可追溯的測試條件。",
+    "explanation": "已用於定參數的資料屬校正，不能再稱為獨立核對。應先固定模型並使用另一批還未參與調整的相符觀測，以檢查是否也能重現未使用的資料。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "名稱和測試獨立性無關",
+      "正確：保留不同的觀測以驗證",
+      "影印不會新增證據",
+      "調參會改為重新校正"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4878",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4878,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "某組飽和試件由兩台儀器量同種波，時間零點定義不同。能從某台繪出的較晚首達判定其速度一定更低嗎？",
+    "options": [
+      "不能，先換成同一時間參考",
+      "不能，所以速度必剛好相同",
+      "可以，若兩曲線同顏色",
+      "可以，首達晚必是速度小"
+    ],
+    "answer": 0,
+    "solution": "時間零點不同會讓脈衝首達標示變早或變晚，不一定是實際傳播時間變化。應先核對激發時刻和儀器延遲，再按量測路徑比較可換算的速度。報告另應保留可追溯的測試條件。",
+    "explanation": "時間零點不同會讓脈衝首達標示變早或變晚，不一定是實際傳播時間變化。應先核對激發時刻和儀器延遲，再按量測路徑比較可換算的速度。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "正確：先確認物理發射時間",
+      "資料不足不代表等速",
+      "顏色與時間定義無關",
+      "晚讀值可能只因零點偏移"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4879",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4879,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "一張混凝土超音波圖的振幅明顯提高，但兩次首達仍相同。何項直接由圖可說？",
+    "options": [
+      "兩訊號一定來自不同波型",
+      "幅度提高必表示傳播較快",
+      "幅度提高必等於試件較硬",
+      "幅度有變化，不能說首達變早"
+    ],
+    "answer": 3,
+    "solution": "最大振幅描述波形大小，首達反映所採到時判準的時間。兩者能各自變化；若首達與路徑均未改變，單靠振幅提高無法證明名義速度變大或材料必較硬。",
+    "explanation": "最大振幅描述波形大小，首達反映所採到時判準的時間。兩者能各自變化；若首達與路徑均未改變，單靠振幅提高無法證明名義速度變大或材料必較硬。",
+    "optionExplanations": [
+      "同波型仍可改變振幅",
+      "變幅與改變到時不同",
+      "幅值不是本構量",
+      "正確：區分所觀測的兩個屬性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4880",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4880,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "兩試件波速相同，但一支的路徑與到時是另一支的兩倍。如何解讀？",
+    "options": [
+      "較長路徑必代表更高波速",
+      "兩次距離除時間的比例一致",
+      "速度一致證明兩個波型相同",
+      "兩次的原始到時相同"
+    ],
+    "answer": 1,
+    "solution": "速度是所測距離與時間的比值，二者同程度放大可以維持原來比例。即使結果數值相同，也不能倒過來認定原始距離、到時或量測模式皆相同。報告另應保留可追溯的測試條件。",
+    "explanation": "速度是所測距離與時間的比值，二者同程度放大可以維持原來比例。即使結果數值相同，也不能倒過來認定原始距離、到時或量測模式皆相同。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "同倍時間已抵消距離倍數",
+      "正確：同比放大商不變",
+      "同速不能識別模式",
+      "時間仍差兩倍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4881",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4881,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "研究用不同探頭對同一混凝土試件量兩種波，其中一種未出現可信首達。統計波速時如何處理？",
+    "options": [
+      "標記該讀值無法辨識，勿補零",
+      "把波速填成零以便平均",
+      "由兩種探頭平均重量換算",
+      "用另一種波的速度填入"
+    ],
+    "answer": 0,
+    "solution": "缺少可信首達就缺少速度計算所需的時間，這個狀態和真正量到零速度不同。應保存試驗資訊及缺值原因，不能讓代填數字混入平均，也不能以另一波型取代。",
+    "explanation": "缺少可信首達就缺少速度計算所需的時間，這個狀態和真正量到零速度不同。應保存試驗資訊及缺值原因，不能讓代填數字混入平均，也不能以另一波型取代。",
+    "optionExplanations": [
+      "正確：保留測量限制和缺值",
+      "零不是缺測的實測",
+      "探頭質量不提供到時",
+      "另一波型不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4882",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4882,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "混凝土含水及超音波｜波速與力學證據",
+    "question": "同一試驗報告有多根試片的波速、含水及壓縮測值。如果想找同一試件的含水和波速是否相關，應先查哪一欄？",
+    "options": [
+      "所有圖中的材種照片",
+      "把各種測值單獨從小到大排",
+      "測值是否全有相同數字位數",
+      "各狀態及測值對應的共同試件識別"
+    ],
+    "answer": 3,
+    "solution": "個別試件的關聯需建立兩項觀察的對應，不能把不同試片的相同名次硬配。共同的識別碼、時間和測試狀態可連結同一實體的水分與波速紀錄。報告另應保留可追溯的測試條件。",
+    "explanation": "個別試件的關聯需建立兩項觀察的對應，不能把不同試片的相同名次硬配。共同的識別碼、時間和測試狀態可連結同一實體的水分與波速紀錄。報告另應保留可追溯的測試條件。",
+    "optionExplanations": [
+      "照片不一定追溯個別紀錄",
+      "單獨排序會造出不實配對",
+      "位數不提供對應",
+      "正確：確保資料確實同件相配"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Candelaria 等：含水飽和狀態與混凝土縱波、剪切波及機械試驗原始研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795916/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
