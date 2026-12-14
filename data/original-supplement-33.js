@@ -11099,5 +11099,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20441) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5784",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5784,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：直橫件清冊",
+    "question": "KUNGSFORS 組合 092.543.23 有 31½ 吋 Suspension rail 與 22 吋 Rail。進場清點最容易發生哪種誤判？",
+    "options": [
+      "按圖分別核對直向和橫向件",
+      "把左右直軌與中央掛桿合併成可互換料號",
+      "在入庫卡上記兩種長度及用途",
+      "將同一份料單分列兩種構件"
+    ],
+    "answer": 1,
+    "solution": "廠方組合表把兩根縱向懸掛軌和中間橫桿分別列出，不能只依英文都帶有同一詞認為可換。入庫時以型號尺寸和對應位置對照，可在組裝之前發現配錯。",
+    "explanation": "廠方組合表把兩根縱向懸掛軌和中間橫桿分別列出，不能只依英文都帶有同一詞認為可換。入庫時以型號尺寸和對應位置對照，可在組裝之前發現配錯。",
+    "optionExplanations": [
+      "方向核對是恰當作法",
+      "正確：兩種同稱軌件但功能不同",
+      "能提供可重複的驗證",
+      "反而能避免混料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5785",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5785,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：凹位寬限",
+    "question": "同一組合安裝壁龕，左右可用寬 25⅛ 吋，原廠整體寬 25¼ 吋。尚未計施工餘量，有何結論？",
+    "options": [
+      "已短八分之一吋",
+      "寬度恰好相等",
+      "已短四分之一吋",
+      "尚有八分之一吋餘量"
+    ],
+    "answer": 0,
+    "solution": "寬度應以整套外廓比對，不只看內部層板寬。二十五又四分之一比二十五又八分之一多八分之一吋，沒有額外容差就已不滿足，不能依開孔照片逕行放行。",
+    "explanation": "寬度應以整套外廓比對，不只看內部層板寬。二十五又四分之一比二十五又八分之一多八分之一吋，沒有額外容差就已不滿足，不能依開孔照片逕行放行。",
+    "optionExplanations": [
+      "正確：四分之一減八分之一",
+      "兩個分數不同",
+      "誤拿寬度的小數部分當差值",
+      "差值方向倒轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5786",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5786,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：同高換組",
+    "question": "施工圖把原來含瀝水架與橫桿的小組合改成含牆網與兩片不鏽鋼層板的小組合。哪項最需要更新才能防止供應商照舊出貨？",
+    "options": [
+      "改標牆面色號即視為更新組態",
+      "沿用舊清冊只重標相同的總高度",
+      "只將舊圖的外廓線加粗",
+      "更新內部配件料單而非只標外廓"
+    ],
+    "answer": 3,
+    "solution": "廠方兩個小型組合尺寸相同，卻有不同內配和零件用量。外廓可沿用並不代表採購未變，應把兩片層板及牆網的替代關係標入料單，以組合碼查驗到貨內容。",
+    "explanation": "廠方兩個小型組合尺寸相同，卻有不同內配和零件用量。外廓可沿用並不代表採購未變，應把兩片層板及牆網的替代關係標入料單，以組合碼查驗到貨內容。",
+    "optionExplanations": [
+      "色號與配件表不同",
+      "總高不能辨識組件",
+      "外框不提供物料差異",
+      "正確：兩組外廓相同而內部構件不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5787",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5787,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：缺軌清點",
+    "question": "若按原廠組合 192.543.32 配五套，每套有兩根直向軌，工地收到九根，缺多少？",
+    "options": [
+      "四根",
+      "五根",
+      "一根",
+      "兩根"
+    ],
+    "answer": 2,
+    "solution": "懸掛軌是每套兩根的配件，不是每套一件。五組應有十根，收到九根只短一根；這個差額不能從整箱數判斷，應實際分開清點每類零件。並應把現況差異記入分項查驗紀錄。",
+    "explanation": "懸掛軌是每套兩根的配件，不是每套一件。五組應有十根，收到九根只短一根；這個差額不能從整箱數判斷，應實際分開清點每類零件。並應把現況差異記入分項查驗紀錄。",
+    "optionExplanations": [
+      "和實收量不合",
+      "誤把套數當缺量",
+      "正確：十減九等於一",
+      "不是整套件數"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5788",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5788,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：折合功能",
+    "question": "希望同一支承面平時像層板，必要時可用於瀝水。KUNGSFORS 瀝水架上哪個改變是其目錄所述的切換要點？",
+    "options": [
+      "在原層板上以壁網封住底面",
+      "把下方接水盤當作新的上層",
+      "可把上方立桿折下",
+      "可把縱向直軌整根旋轉"
+    ],
+    "answer": 2,
+    "solution": "原廠說明瀝水架的立桿在不用瀝水功能時可折下，所以變更在上部瀝水承接面，而不是更換兩側壁軌。查驗時可演示兩種狀態，不自行把接水盤改成層板。",
+    "explanation": "原廠說明瀝水架的立桿在不用瀝水功能時可折下，所以變更在上部瀝水承接面，而不是更換兩側壁軌。查驗時可演示兩種狀態，不自行把接水盤改成層板。",
+    "optionExplanations": [
+      "壁網不是轉換機構",
+      "接水盤在下有不同用途",
+      "正確：降低凸起而形成一般置物面",
+      "軌不是功能切換件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5789",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5789,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：下方承水",
+    "question": "KUNGSFORS 收納架試掛後滴水直接落檯面，立桿與盤面都無外傷。先查哪個缺件最切中原廠構成？",
+    "options": [
+      "同側直軌的上封帽",
+      "橫桿上的一個小掛鉤",
+      "下方可拆接水盤",
+      "上層的另一種木皮板"
+    ],
+    "answer": 2,
+    "solution": "可拆盤安裝在瀝水件的下方，功能是接住多餘水分而非固定餐具。若試掛已有瀝水架卻漏接水盤，立桿無傷也不能證明使用狀態完整，應按配件明細先排查。",
+    "explanation": "可拆盤安裝在瀝水件的下方，功能是接住多餘水分而非固定餐具。若試掛已有瀝水架卻漏接水盤，立桿無傷也不能證明使用狀態完整，應按配件明細先排查。",
+    "optionExplanations": [
+      "上封帽非瀝水介面",
+      "掛鉤不能承接滴水",
+      "正確：接水盤是滴水攔截件",
+      "木皮板不是底下承水件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5790",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5790,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：牆網介面",
+    "question": "有兩個容器須妥善分配，承包商只交了牆網，說容器一定要放在層板。依 192.543.32 原廠構想何者可改列？",
+    "options": [
+      "核對系列容器與牆網所用的懸掛介面",
+      "把牆網直接當作水平置物層板",
+      "從接水盤轉接其他無關容器",
+      "在網格後擠入無掛點滑盒"
+    ],
+    "answer": 0,
+    "solution": "牆網讓掛具形成豎向收納，不是只有層板能放東西。同系列適配的懸掛容器要核查接合方式、位置和移取需求，不應假定任何沒有掛點的盒子都能直接掛上。",
+    "explanation": "牆網讓掛具形成豎向收納，不是只有層板能放東西。同系列適配的懸掛容器要核查接合方式、位置和移取需求，不應假定任何沒有掛點的盒子都能直接掛上。",
+    "optionExplanations": [
+      "正確：目錄列系列掛件可增加牆網收納",
+      "用途與圖示方向不同",
+      "與兩者核准掛件無關",
+      "現有容器未必能卡入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5791",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5791,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：可視性選擇",
+    "question": "原案上層在視線上方，業主希望從下方先看見層板存放的器物。依原廠對小型牆網組合的說明，哪件特徵要留在樣板？",
+    "options": [
+      "在層板底補連續不透薄板",
+      "在下方網件貼上遮擋標籤",
+      "以同厚度封實的木板全面替換",
+      "保留可由板下視認的金屬層板形式"
+    ],
+    "answer": 3,
+    "solution": "目錄明說這一組的金屬層板讓下方觀察者看見上面物件。若施工加了整片遮底或改成實心板，外框尺寸可以相同，卻會讓使用上想保留的視線特徵消失。",
+    "explanation": "目錄明說這一組的金屬層板讓下方觀察者看見上面物件。若施工加了整片遮底或改成實心板，外框尺寸可以相同，卻會讓使用上想保留的視線特徵消失。",
+    "optionExplanations": [
+      "會遮住觀察路徑",
+      "標籤不能代替視線空間",
+      "封板不能保留同種底部視野",
+      "正確：符合該組合的視野功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5792",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5792,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：後移自由度",
+    "question": "HULTARP 小網籃原規劃掛在牆桿，租用期間須移到桌上，賣場沒有新的獨立底座。就原廠用途何者可行？",
+    "options": [
+      "拆除接水內件才取得獨立功能",
+      "要換上固定型底座才能臨時使用",
+      "必須永遠依靠掛桿才能立放",
+      "同一款可由掛桿取下後獨立放置"
+    ],
+    "answer": 3,
+    "solution": "小網籃可配本系列掛鉤掛到桿上，也可獨立放在桌面或窗臺。施工清單可以把網籃列可調管理件，而不是將它誤寫成固定牆承件，不必為了短期轉換另訂底座。",
+    "explanation": "小網籃可配本系列掛鉤掛到桿上，也可獨立放在桌面或窗臺。施工清單可以把網籃列可調管理件，而不是將它誤寫成固定牆承件，不必為了短期轉換另訂底座。",
+    "optionExplanations": [
+      "產品說明未把此當條件",
+      "不是文件指定前提",
+      "否定已列的立放功能",
+      "正確：型錄列出掛用和立放兩種"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5793",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5793,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：淨空寬深分件",
+    "question": "小網籃立放的位置平面寬 6 吋、深 6 吋。原廠列寬 5½、深 6¼ 吋。哪項是正確的放置前檢查結果？",
+    "options": [
+      "寬不夠四分之一吋而深足",
+      "寬和深都有半吋餘量",
+      "寬有餘量但深不足四分之一吋",
+      "兩項都恰好可置入"
+    ],
+    "answer": 2,
+    "solution": "寬向用六減五又二分之一得到半吋餘度，深向用六減六又四分之一得到負四分之一吋。寬充足不能移作深度餘度，且如果背後還有線腳也須納入同一深向。",
+    "explanation": "寬向用六減五又二分之一得到半吋餘度，深向用六減六又四分之一得到負四分之一吋。寬充足不能移作深度餘度，且如果背後還有線腳也須納入同一深向。",
+    "optionExplanations": [
+      "把兩項限制調換",
+      "深實際超出而非有餘",
+      "正確：寬深是不同方向",
+      "沒有一項相等"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5794",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5794,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：外箱與真物",
+    "question": "施工人把 HULTARP 小網籃的箱寬 6½ 吋抄成成品寬度，准備據此拒收。怎麼用原廠資料校正？",
+    "options": [
+      "把箱高六吋列為成品寬",
+      "把產品尺寸和包裝尺寸分列，成品寬 5½ 吋",
+      "把成品厚度搬作裝箱寬",
+      "只保留箱寬，因成品與裝箱完全一樣"
+    ],
+    "answer": 1,
+    "solution": "產品尺寸用於檢查安置空間，包裝尺寸用於運輸和暫存，有各自的欄位。若包裝尺寸直接拿來驗收成品，可能把本來可以置入的網籃誤判為太寬而拒收。",
+    "explanation": "產品尺寸用於檢查安置空間，包裝尺寸用於運輸和暫存，有各自的欄位。若包裝尺寸直接拿來驗收成品，可能把本來可以置入的網籃誤判為太寬而拒收。",
+    "optionExplanations": [
+      "將箱的不同軸混入成品",
+      "正確：尺寸欄用途須分清",
+      "不是文件對照方法",
+      "包裝另占保護空間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5795",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5795,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：多材料分項",
+    "question": "承包商把 HULTARP 網籃總成填成「全件同一塗裝鍍鋅鋼」，但驗收看見可取出的塑膠部件。哪項修正合理？",
+    "options": [
+      "把塑膠部件判為臨時包材丟棄",
+      "把托盤更換為任意薄鋼片",
+      "按籃身、掛鉤、托盤分列材料",
+      "把掛鉤也填為同款聚丙烯"
+    ],
+    "answer": 2,
+    "solution": "原廠將粉體塗裝鍍鋅籃身、塗裝鋼掛鉤及聚丙烯托盤分開列示。看見塑膠不代表有錯貨，也不應因其他部位為鋼而把可取部件改成沒有相容資料的材質。",
+    "explanation": "原廠將粉體塗裝鍍鋅籃身、塗裝鋼掛鉤及聚丙烯托盤分開列示。看見塑膠不代表有錯貨，也不應因其他部位為鋼而把可取部件改成沒有相容資料的材質。",
+    "optionExplanations": [
+      "托盤有獨立永久用途",
+      "擅改成品未證明適配",
+      "正確：原廠提供各部位材質",
+      "掛鉤原廠列為鋼"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5796",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5796,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：清潔收尾",
+    "question": "網籃清理指示寫使用濕布和溫和清潔劑後直接掛回濕處。依原廠資料缺少哪道收尾？",
+    "options": [
+      "用乾淨的布擦乾",
+      "用其他配件遮住水漬",
+      "另用細砂紙統一光澤",
+      "把掛鉤換成不同表面色"
+    ],
+    "answer": 0,
+    "solution": "商品的保養不是只讓汙物消失，原廠也列清潔後用乾淨布擦乾。交接清單應分清濕擦和乾擦，這樣完成檢查才知道何時可以將小網籃復位使用。並應把現況差異記入分項查驗紀錄。",
+    "explanation": "商品的保養不是只讓汙物消失，原廠也列清潔後用乾淨布擦乾。交接清單應分清濕擦和乾擦，這樣完成檢查才知道何時可以將小網籃復位使用。並應把現況差異記入分項查驗紀錄。",
+    "optionExplanations": [
+      "正確：原頁另列擦乾",
+      "遮蓋不解殘水",
+      "磨擦不是清潔收尾",
+      "材料改變不能去水"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5797",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5797,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：組態選擇",
+    "question": "某壁面不預設 KUNGSFORS 縱向軌，設計仍選該系列瀝水架。原廠頁提供哪個應分開核對的選項？",
+    "options": [
+      "假設原款只能經縱軌無其他方式",
+      "核對原廠直裝牆面的組態",
+      "把商品改用 HULTARP 掛鉤懸空",
+      "以非原廠掛飾釘作兩軌代用品"
+    ],
+    "answer": 1,
+    "solution": "原廠對該瀝水架提供直裝牆面或配懸掛軌兩條路徑。送審時選定組態，再用確切版本文件核對，不代表沒有軌就應自行配掛鉤，也不是牆體條件一律相同。",
+    "explanation": "原廠對該瀝水架提供直裝牆面或配懸掛軌兩條路徑。送審時選定組態，再用確切版本文件核對，不代表沒有軌就應自行配掛鉤，也不是牆體條件一律相同。",
+    "optionExplanations": [
+      "否定原廠列出的選項",
+      "正確：廠方明列直牆與配軌兩種",
+      "跨系列無資料",
+      "未依直接構造的說明"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 瀝水架原廠資料",
+        "url": "https://www.ikea.com/th/en/p/kungsfors-dish-drainer-20371226/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5798",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5798,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：掛桿長度屏障",
+    "question": "兩種原廠公分標示的 HULTARP 桿長，室內裝飾凹槽最長只有 75 cm，不許超出。哪個判斷正確？",
+    "options": [
+      "兩種名目長度均未超過",
+      "80 cm 款在名目長度內，60 cm 款超過",
+      "兩種名目長度都超出",
+      "60 cm 款在名目長度內，80 cm 款超過"
+    ],
+    "answer": 3,
+    "solution": "原廠裝配文件以六十、八十公分標明兩種尺寸。本題只做名目長度第一步篩選，七十五公分應優先看六十款；尚須另外檢查端架外輪廓與操作空間。",
+    "explanation": "原廠裝配文件以六十、八十公分標明兩種尺寸。本題只做名目長度第一步篩選，七十五公分應優先看六十款；尚須另外檢查端架外輪廓與操作空間。",
+    "optionExplanations": [
+      "八十超出五公分",
+      "顛倒兩款判讀",
+      "六十仍少十五公分",
+      "正確：六十小於七十五，小於八十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 原廠掛桿裝配",
+        "url": "https://www.ikea.com/pdoc/00008_2196308_5_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5799",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5799,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：端件缺失",
+    "question": "HULTARP 掛桿樣品有兩端支座，入場箱只有一道端座及桿身。依原廠示意如何記錄最準確？",
+    "options": [
+      "列缺對端支座而不以一端配置冒充同款",
+      "把暫存用包材算作另一端座",
+      "列缺中央裝飾層板",
+      "以單端到貨代表兩端一組"
+    ],
+    "answer": 0,
+    "solution": "裝配封面畫出桿身兩個端部都各有裝配支座，現物若只見一端應單列短少構件。這是物料齊套查驗，不藉此推算牆體固定間距或容量。並應把現況差異記入分項查驗紀錄。",
+    "explanation": "裝配封面畫出桿身兩個端部都各有裝配支座，現物若只見一端應單列短少構件。這是物料齊套查驗，不藉此推算牆體固定間距或容量。並應把現況差異記入分項查驗紀錄。",
+    "optionExplanations": [
+      "正確：原廠兩端各有一個座",
+      "包材未列為構件",
+      "不是此桿構成",
+      "到貨一端不能代表對端"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 原廠掛桿裝配",
+        "url": "https://www.ikea.com/pdoc/00008_2196308_5_2.pdf#page=1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5800",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5800,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：掛鉤包數",
+    "question": "採原廠愛爾蘭目錄的 11 cm HULTARP 掛鉤，每包 2 件；若須備 9 件且只買整包，最少要幾包？",
+    "options": [
+      "九包",
+      "五包",
+      "六包",
+      "四包"
+    ],
+    "answer": 1,
+    "solution": "先把同款掛鉤單位從件換成包。九除以二等於四點五包，整包發放需往上取五包，總量十件；不能套另一種掛鉤的五入包裝數。並應把現況差異記入分項查驗紀錄。",
+    "explanation": "先把同款掛鉤單位從件換成包。九除以二等於四點五包，整包發放需往上取五包，總量十件；不能套另一種掛鉤的五入包裝數。並應把現況差異記入分項查驗紀錄。",
+    "optionExplanations": [
+      "同樣過量且誤當單件包",
+      "正確：五包可提供十件且是最少",
+      "數量能滿足但並非最少",
+      "四包只有八件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA 愛爾蘭廚房附件目錄",
+        "url": "https://www.ikea.com/ie/en/files/pdf/ae/31/ae316119/hfb-7-buying-guide-apr24-ie-compressed_2.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5801",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5801,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：樣式不識尺寸",
+    "question": "兩袋 HULTARP 黑色掛鉤外觀近似，一袋文件寫 11 cm、2 件，另一袋只知道是黑色。同樣要核對長掛鉤，哪個標示最能排除混料？",
+    "options": [
+      "只看兩袋有同一黑色",
+      "按袋子重量推定長度相同",
+      "將長度和裝量連同零件編號比對",
+      "以掛桿長度代替掛鉤編號"
+    ],
+    "answer": 2,
+    "solution": "同款外觀色並不能確認鉤長和裝包數，原廠目錄用配件號及尺寸標示各個選擇。物料查驗應將三類資料一起比對，不靠同色零件互換。並應把現況差異記入分項查驗紀錄。",
+    "explanation": "同款外觀色並不能確認鉤長和裝包數，原廠目錄用配件號及尺寸標示各個選擇。物料查驗應將三類資料一起比對，不靠同色零件互換。並應把現況差異記入分項查驗紀錄。",
+    "optionExplanations": [
+      "顏色可有同系列多款",
+      "重量不是唯一的辨別依據",
+      "正確：直接確認配件型號與實物",
+      "主系統不能標定掛鉤款式"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA 愛爾蘭廚房附件目錄",
+        "url": "https://www.ikea.com/ie/en/files/pdf/ae/31/ae316119/hfb-7-buying-guide-apr24-ie-compressed_2.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5802",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5802,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：相同深度不同正面",
+    "question": "同系列黑網籃有 14×16 與 31×16 cm 兩種。若櫃旁可用寬 24 cm，何者能通過平面寬度第一步篩選？",
+    "options": [
+      "只有十四公分寬款",
+      "因都十六公分深所以皆可",
+      "兩款因深度大於十四而皆不行",
+      "只有三十一公分寬款"
+    ],
+    "answer": 0,
+    "solution": "兩款網籃的第二個尺寸相同不等於正面能並用。應先確定現場限制的是寬度，再以各品項的第一尺寸比較；較寬款即使與窄款深度相同也進不去。",
+    "explanation": "兩款網籃的第二個尺寸相同不等於正面能並用。應先確定現場限制的是寬度，再以各品項的第一尺寸比較；較寬款即使與窄款深度相同也進不去。",
+    "optionExplanations": [
+      "正確：十四小於二十四而三十一大於",
+      "十六是深度而非寬度",
+      "本題不是比較兩種產品尺寸軸",
+      "三十一已超過"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA 愛爾蘭廚房附件目錄",
+        "url": "https://www.ikea.com/ie/en/files/pdf/ae/31/ae316119/hfb-7-buying-guide-apr24-ie-compressed_2.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5803",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5803,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：色系與規格編號",
+    "question": "舊單是黑色 60 cm HULTARP 掛桿，現在同一位置要求改用原廠同長的亮黃銅色。哪個記法能讓收貨查核不混兩種變更？",
+    "options": [
+      "改填八十公分亮黃銅色的料號",
+      "保留黑色料號，將尺寸改為八十公分",
+      "只把全部配件清單寫成黃銅不列尺寸",
+      "保留六十公分，更新亮黃銅色對應的料號"
+    ],
+    "answer": 3,
+    "solution": "原廠同一色可能有兩個長度，同一長度也可能有幾種完成色。變更案限定只改顏色，就應核對亮黃銅色的六十公分配件碼，不把同系列色號當成一切規格通用。",
+    "explanation": "原廠同一色可能有兩個長度，同一長度也可能有幾種完成色。變更案限定只改顏色，就應核對亮黃銅色的六十公分配件碼，不把同系列色號當成一切規格通用。",
+    "optionExplanations": [
+      "顏色對但長度錯",
+      "同時選錯顏色與長度",
+      "無法辨同色兩個長度",
+      "正確：只改指定外觀不改長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA 愛爾蘭廚房附件目錄",
+        "url": "https://www.ikea.com/ie/en/files/pdf/ae/31/ae316119/hfb-7-buying-guide-apr24-ie-compressed_2.pdf#page=149"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5804",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5804,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：組件獨拆複核",
+    "question": "試掛 KUNGSFORS 橫桿後，組合整體邊界與設計相符，工班因而漏量側軌間供配件的寬度。下列判斷何者合理？",
+    "options": [
+      "將外廓寬寫成各配件的通用淨距",
+      "外廓供整組配合，仍應按配件圖查內部空間",
+      "按照相同外廓直接認定所有內部件合格",
+      "用包裝高度代替內部尺寸複核"
+    ],
+    "answer": 1,
+    "solution": "原廠整體尺寸加計框架，個別層板、瀝水架及橫件另有寬度。側軌間的位置與配件接口需分開核對，若只記一個外廓值，工程交接就不能追查究竟是哪個局部件裝不上。",
+    "explanation": "原廠整體尺寸加計框架，個別層板、瀝水架及橫件另有寬度。側軌間的位置與配件接口需分開核對，若只記一個外廓值，工程交接就不能追查究竟是哪個局部件裝不上。",
+    "optionExplanations": [
+      "淨距不是整體寬",
+      "正確：整體和局部尺寸各有用途",
+      "外框合格不代表內件配合",
+      "此用途不採運輸尺寸"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5805",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5805,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：單位記錄",
+    "question": "將 092.543.23 目錄的整體高度 31½ 吋轉列毫米，採 1 吋=25.4 mm。不得用目錄其他版次的公稱公分數替代，換算值多少？",
+    "options": [
+      "787.4 mm",
+      "850.0 mm",
+      "812.8 mm",
+      "800.1 mm"
+    ],
+    "answer": 3,
+    "solution": "三十一又二分之一吋乘以每吋二十五點四毫米，得到八百點一毫米。這是題示英制標示的算術換算，不應反推各市場型號都有同樣的精確實測高度。",
+    "explanation": "三十一又二分之一吋乘以每吋二十五點四毫米，得到八百點一毫米。這是題示英制標示的算術換算，不應反推各市場型號都有同樣的精確實測高度。",
+    "optionExplanations": [
+      "只算三十一整吋",
+      "並非指定換算",
+      "等於三十二整吋",
+      "正確：三十一點五乘二十五點四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5806",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5806,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：第三軸干涉核查",
+    "question": "美國目錄 HULTARP 瀝水架長 11¾、寬 15¼、高 14¾ 吋；若檯面上只剩 14½ 吋可用高，且只做尺寸第一步篩選，哪項正確？",
+    "options": [
+      "原廠高比可用少四分之一吋",
+      "原廠高比可用多四分之一吋",
+      "尺寸合格因平面可放入",
+      "原廠高等於十一又四分之三吋"
+    ],
+    "answer": 1,
+    "solution": "本題比較的方向是自可用隔間的下邊到上邊的高向空間，應採原廠十四又四分之三吋高度。扣去十四又二分之一後多四分之一吋，不能取較小的長度來通過。",
+    "explanation": "本題比較的方向是自可用隔間的下邊到上邊的高向空間，應採原廠十四又四分之三吋高度。扣去十四又二分之一後多四分之一吋，不能取較小的長度來通過。",
+    "optionExplanations": [
+      "少與多方向相反",
+      "正確：高度的直接差值",
+      "平面合格不代替高度",
+      "取的是長而非高"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA 美國廚房配件目錄 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/38/37/3837641b/ikea-kitchen-buying-guide-jan_may-2026.pdf#page=52"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5807",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5807,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：可拆保留性",
+    "question": "HULTARP 瀝水架安裝後，施工人員要把底盤與架永久黏成一件，理由是底面易不整齊。查驗如何處理？",
+    "options": [
+      "保留原廠盤可取下的方式並重查就位",
+      "使用黏膠封住底盤，因原廠未供可拆款",
+      "把盤移到架頂當作固定蓋",
+      "拆掉盤後用矽膠形成固定底面"
+    ],
+    "answer": 0,
+    "solution": "可拆接水盤平時需能就位，維護時也要能取下，這不是以黏固締結架體。若盤就位不平，應先核對安裝方向及取放空間，不把樣品偏差改成永久黏結。",
+    "explanation": "可拆接水盤平時需能就位，維護時也要能取下，這不是以黏固締結架體。若盤就位不平，應先核對安裝方向及取放空間，不把樣品偏差改成永久黏結。",
+    "optionExplanations": [
+      "正確：原廠列可拆盤功能",
+      "與原構成相反",
+      "盤位置和維護動作混淆",
+      "失去接水與清理件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 壁掛瀝水架",
+        "url": "https://www.ikea.com/us/en/p/hultarp-dish-drainer-black-60448766/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5808",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5808,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：兩款層板深查",
+    "question": "KUNGSFORS 清冊換料把不鏽鋼層板和同長木皮層板都寫成「二十三又八分之五吋白色板」。交貨時如何避免用長度誤判？",
+    "options": [
+      "以額定同長准許全部交相同板款",
+      "把兩品項只依牆面色號分配",
+      "料表分列材質與零件碼，另查要求位置",
+      "能放入框內就不必再核對表層"
+    ],
+    "answer": 2,
+    "solution": "同一系列內的層板即使名目長度相同，原廠仍有不鏽鋼和木皮不同構件。採購與開箱應同時按料號、外觀及組態圖核對，不能讓幾何同尺寸掩蓋材質換錯。",
+    "explanation": "同一系列內的層板即使名目長度相同，原廠仍有不鏽鋼和木皮不同構件。採購與開箱應同時按料號、外觀及組態圖核對，不能讓幾何同尺寸掩蓋材質換錯。",
+    "optionExplanations": [
+      "工尺寸不等於外觀與材質",
+      "牆色不辨識組合零件",
+      "正確：同長板明列不同零件與材質",
+      "裝得進不代表符合設計"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5809",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5809,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：組合條款界線",
+    "question": "HULTARP 原廠網籃說可和系列配件結合。有人與 KUNGSFORS 標籤混裝後，認為都是 IKEA 所以掛鉤必然通用。如何審核？",
+    "options": [
+      "分別查兩系列掛件尺寸及原廠相容資料",
+      "只要能先掛上就正式混用",
+      "以外觀同顏色代替相容條件",
+      "不用核對，品牌相同足夠"
+    ],
+    "answer": 0,
+    "solution": "商品說明把相容用途列在 HULTARP 配件內，沒有因此宣布其他廚房掛件都同尺寸。設計替代應確認各型號的配合輪廓和取放方式，不能只憑同店販售或同色而放行。",
+    "explanation": "商品說明把相容用途列在 HULTARP 配件內，沒有因此宣布其他廚房掛件都同尺寸。設計替代應確認各型號的配合輪廓和取放方式，不能只憑同店販售或同色而放行。",
+    "optionExplanations": [
+      "正確：原廠陳述限定系列",
+      "單次掛上不能充分證明指定配合",
+      "色彩不確認位置或形狀",
+      "品牌不等於共用接口"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA HULTARP 網籃",
+        "url": "https://www.ikea.com/us/en/p/hultarp-container-black-mesh-70462827/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5810",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5810,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：伸手狀態樣板",
+    "question": "壁掛瀝水組合貼近上櫃，現場只試驗折下時不碰櫃底。若需保留瀝水與平面置物兩種功能，還應試哪項？",
+    "options": [
+      "把收納架寬度當成開合距離",
+      "只重拍立桿折下的正面照",
+      "只核對瀝水盤外露面顏色",
+      "立桿使用狀態連同盤件實際取放空間"
+    ],
+    "answer": 3,
+    "solution": "立桿折下只證明一個組態不碰上櫃，原廠所列的瀝水及收納功能還有立起承接餐具以及底部盤件取放。使用樣板應演示兩種狀態，避免安了才發現其中一種用不了。",
+    "explanation": "立桿折下只證明一個組態不碰上櫃，原廠所列的瀝水及收納功能還有立起承接餐具以及底部盤件取放。使用樣板應演示兩種狀態，避免安了才發現其中一種用不了。",
+    "optionExplanations": [
+      "尺寸方向及功能不同",
+      "沒有補另一狀態",
+      "不檢查實際空間",
+      "正確：兩種工況和維護都要納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 原廠組合與零件表 2026",
+        "url": "https://www.ikea.com/us/en/files/pdf/36/63/36632123/kungsfors_jan_2026_np.pdf#page=3"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5811",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5811,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "廚房壁掛收納：國別版料號",
+    "question": "施工表將泰國產品頁的 KUNGSFORS 瀝水架文章號直接抄進美國組合 092.543.23。兩文名稱相同而料號不同，採購應怎麼處理？",
+    "options": [
+      "把組合碼當單件料號交貨",
+      "以實際市場的組合清冊查料號，分開保留技術指引",
+      "名稱相同即覆蓋兩地料號",
+      "不同料號即判定連瀝水功能都不相同"
+    ],
+    "answer": 1,
+    "solution": "跨國資料可以輔助辨識功能，但下單須以該市場的原廠零件清單為準。名稱相同和使用特徵類似並不能證明兩地文章號可互換，也不該把整組代號印在單項備件上。",
+    "explanation": "跨國資料可以輔助辨識功能，但下單須以該市場的原廠零件清單為準。名稱相同和使用特徵類似並不能證明兩地文章號可互換，也不該把整組代號印在單項備件上。",
+    "optionExplanations": [
+      "套組與單件不同層次",
+      "正確：保留確切市場的組合與清單",
+      "缺少可通用的條件",
+      "功能仍須看部件證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IKEA KUNGSFORS 瀝水架原廠資料",
+        "url": "https://www.ikea.com/th/en/p/kungsfors-dish-drainer-20371226/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4376",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4376,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜量測干擾",
+    "question": "風洞比較一支體積較大的探頭與光學參考時，探頭裝上前後，光學參考在同一位置顯示不同。最先應考慮哪個可能？",
+    "options": [
+      "探頭擋住的範圍必等於全部風洞截面",
+      "受測探頭本身可能改變光學參考所讀到的局部流場",
+      "只要量測位置未變，差異必來自攝氏與華氏換算",
+      "必然是風速參考器的溯源證書失效"
+    ],
+    "answer": 1,
+    "solution": "裝上具有體積的探頭會影響它周圍的空氣速度，即使未移動光學系統也可能改變讀到的流場。這不等同於已確認參考器故障；試驗報告應分辨待比對儀器的示值差與實體裝置對共同參考流場的影響。",
+    "explanation": "裝上具有體積的探頭會影響它周圍的空氣速度，即使未移動光學系統也可能改變讀到的流場。這不等同於已確認參考器故障；試驗報告應分辨待比對儀器的示值差與實體裝置對共同參考流場的影響。",
+    "optionExplanations": [
+      "局部阻塞不等於整截面完全堵住",
+      "正確：同一位置的流場仍可能受到物體改變",
+      "溫標換算不能說明此風速現象",
+      "先排除試件干擾才可判斷參考失準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4377",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4377,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜壁面｜截面位置",
+    "question": "現場風速計曾在風洞中線校正，驗收改在送風管貼著側壁讀值。可否只以校正過就假設側壁讀數代表全截面？",
+    "options": [
+      "不可，因任何管流的風速都無法量測",
+      "可以，只要更換相同型號儀器",
+      "可以，只要選在尺寸最大的風管",
+      "不可，應處理壁面邊界層及代表性"
+    ],
+    "answer": 3,
+    "solution": "中線校正只能說明儀器在指定條件下與參考的關係，不會把貼壁的局部讀值變成截面平均。壁面附近存在速度梯度，應區分量測點的局部速度和欲取得的整體指標，再採用符合目的的取樣方式。",
+    "explanation": "中線校正只能說明儀器在指定條件下與參考的關係，不會把貼壁的局部讀值變成截面平均。壁面附近存在速度梯度，應區分量測點的局部速度和欲取得的整體指標，再採用符合目的的取樣方式。",
+    "optionExplanations": [
+      "限制代表性不等於風速不可測",
+      "同型號不改變風管速度分布",
+      "尺寸較大仍有壁面區",
+      "正確：指出局部讀值和截面代表性的差別"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4378",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4378,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜壁面｜有效核心",
+    "question": "風洞下游壁面邊界層已發展，作業人員仍按進口截面的可用測量區框定下游光學點位。最恰當的判斷是？",
+    "options": [
+      "可用區必然變寬，因為下游流動路徑更長",
+      "應查下游壁層是否侵入原本進口截面所定義的可用區",
+      "只要測頭離中心更遠就能避開壁效應",
+      "套用原框即可，因為兩處壁材相同"
+    ],
+    "answer": 1,
+    "solution": "風洞氣流沿程發展時，壁面邊界層可能向內延伸，使可視作低壁面干擾的核心範圍縮小。進口畫出的可用區不是下游的通用遮罩，因此應用實際測點所在的截面來核對其位置，不可只比較壁板材質。",
+    "explanation": "風洞氣流沿程發展時，壁面邊界層可能向內延伸，使可視作低壁面干擾的核心範圍縮小。進口畫出的可用區不是下游的通用遮罩，因此應用實際測點所在的截面來核對其位置，不可只比較壁板材質。",
+    "optionExplanations": [
+      "與原資料描述的趨勢相反",
+      "正確：下游可用區受邊界層發展影響",
+      "離中心遠常更接近壁面",
+      "相同材質並不凍結沿程速度剖面"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4379",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4379,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜相對位置｜皮托管案例",
+    "question": "依 NIST 說明，在圖示案例中若皮托管過於靠近作參考的 LDA，讀出的表觀校正係數相較無限流場理想係數通常如何？",
+    "options": [
+      "只能得到儀器外觀尺寸，不能對照係數",
+      "表觀係數必成理想值的一半",
+      "表觀係數恒等於理想係數",
+      "表觀係數較大"
+    ],
+    "answer": 3,
+    "solution": "來源區分實際風洞中的表觀校正係數與理想條件下的係數，並指出示例的皮托管太靠近參考區時，擾動使表觀係數偏大。這是該配置的比較結論，不可拿來當成所有儀器、所有阻塞位置必定偏大的法則。",
+    "explanation": "來源區分實際風洞中的表觀校正係數與理想條件下的係數，並指出示例的皮托管太靠近參考區時，擾動使表觀係數偏大。這是該配置的比較結論，不可拿來當成所有儀器、所有阻塞位置必定偏大的法則。",
+    "optionExplanations": [
+      "圖文確實討論表觀與理想係數",
+      "沒有資料支持固定一半",
+      "忽略探頭和參考區互擾",
+      "正確：這正是 NIST 示意案例的方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4380",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4380,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜替代法｜器件匹配",
+    "question": "小風洞用替代法，工作標準與待校件外形相差很多。只用等速設定換件，能否依原頁所述視為建立同等阻塞補償？",
+    "options": [
+      "先算兩台儀器的外觀面積平均即可代替比對",
+      "不能，原方法要求標準與待校風速計相同",
+      "可以，因為同一風速設定消除所有局部阻塞",
+      "只需兩件顯示單位相等即可視為匹配"
+    ],
+    "answer": 1,
+    "solution": "替代法希望更換前後維持相近的流動干擾，使小風洞中共同的阻塞影響能用已校正的工作標準比較。NIST 的示例對匹配有明確條件，外形大不相同時，不能只以相同控制設定或相同顯示單位證明阻塞表現一致。",
+    "explanation": "替代法希望更換前後維持相近的流動干擾，使小風洞中共同的阻塞影響能用已校正的工作標準比較。NIST 的示例對匹配有明確條件，外形大不相同時，不能只以相同控制設定或相同顯示單位證明阻塞表現一致。",
+    "optionExplanations": [
+      "平均面積不是驗證替代法條件",
+      "正確：符合示例的匹配前提",
+      "設定相同未保證局部擾動等同",
+      "相同單位不提供幾何相似性"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4381",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4381,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜替代法｜參考鏈",
+    "question": "依 NIST 小風洞替代法，在工作小風洞中換上待校件前，已知標準的必要前置工作為何？",
+    "options": [
+      "只核對設備外觀相同，不需建立參考校正",
+      "先在較大風洞的理想條件下校正標準",
+      "先在小風洞用待校件定義工作標準的真值",
+      "只比對標準與待校件標籤上的序號"
+    ],
+    "answer": 1,
+    "solution": "工作標準之所以能作為比較依據，是它已先在較大風洞的理想條件下建立參考。接著把工作標準放進小風洞量測，才以待校件替換。若用未知的待校件反定標準，就失去這條比較鏈建立已知校正關係的功能。",
+    "explanation": "工作標準之所以能作為比較依據，是它已先在較大風洞的理想條件下建立參考。接著把工作標準放進小風洞量測，才以待校件替換。若用未知的待校件反定標準，就失去這條比較鏈建立已知校正關係的功能。",
+    "optionExplanations": [
+      "外觀匹配只能處理部分比較條件",
+      "正確：先建立獨立工作標準",
+      "把待測項與已知項角色顛倒",
+      "序號只是管理資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4382",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4382,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜多方向｜讀圖",
+    "question": "以風速向量校正資料審查斜向送風。在同一速度下兩點偏航角相同、俯仰不同，報表只留偏航欄，會有何問題？",
+    "options": [
+      "兩筆必然有相同誤差，刪掉並無影響",
+      "俯仰角只影響溫度，與速度方向無關",
+      "可由風速大小直接反推出俯仰角",
+      "兩筆可能被誤當成相同入流方向"
+    ],
+    "answer": 3,
+    "solution": "速度大小只描述向量的長度，沒有給出完整的方向。若同一偏航下的俯仰不同，探頭面對的氣流仍可能不同。丟失俯仰欄會失去區分測試條件的能力，也不能從保留的速度大小自動重建那個欄位。",
+    "explanation": "速度大小只描述向量的長度，沒有給出完整的方向。若同一偏航下的俯仰不同，探頭面對的氣流仍可能不同。丟失俯仰欄會失去區分測試條件的能力，也不能從保留的速度大小自動重建那個欄位。",
+    "optionExplanations": [
+      "未量或未比對不能說誤差相同",
+      "俯仰正是方向資料之一",
+      "單一純量不決定空間方向",
+      "正確：方向需要多個識別量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4383",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4383,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜多方向｜角度涵蓋",
+    "question": "擬引用 NIST 向量風速校正論文，要求其既有資料直接涵蓋俯仰 +55°。就該論文摘要的能力範圍，哪句正確？",
+    "options": [
+      "俯仰 +55° 等同 +35°，可以互用",
+      "只要速度超過 1 m/s 就視為各方向皆涵蓋",
+      "超過俯仰 ±45°，應另驗證",
+      "在偏航 ±180° 內，所以也落在俯仰範圍"
+    ],
+    "answer": 2,
+    "solution": "該論文對偏航和俯仰分別報出能力範圍。要求的正五十五度大於俯仰條件正四十五度上限，雖然偏航本身允許更廣的角度，也不能借用偏航的範圍來補俯仰。超出所報條件需另找驗證或界定限制。",
+    "explanation": "該論文對偏航和俯仰分別報出能力範圍。要求的正五十五度大於俯仰條件正四十五度上限，雖然偏航本身允許更廣的角度，也不能借用偏航的範圍來補俯仰。超出所報條件需另找驗證或界定限制。",
+    "optionExplanations": [
+      "無題設支持這兩個角度等同",
+      "速度量程不能替代角度涵蓋",
+      "正確：正五十五確實超過俯仰上限",
+      "兩個角度是不同軸的條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4384",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4384,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜紊流｜大小與波動",
+    "question": "一份校正圖比較相同 8 m/s 定義平均速度與兩個紊流強度，儀器響應不同。最有資訊的標示方式是什麼？",
+    "options": [
+      "僅列共同平均速度，差額一律列抄錯",
+      "將同一速度的資料均合併成沒有條件的單點",
+      "將紊流強度數值寫成第二個平均風速",
+      "同時保留每筆平均速度、紊流強度及觀測到的儀器響應"
+    ],
+    "answer": 3,
+    "solution": "相同平均速度下，流動仍可能有不同波動程度。向量風速校正設備把紊流強度明列為單獨的測試條件，就是為了保留這一因素。若沒有保留欄位或把兩筆合併，讀者便無法分辨探頭示值是否隨波動狀態改變。",
+    "explanation": "相同平均速度下，流動仍可能有不同波動程度。向量風速校正設備把紊流強度明列為單獨的測試條件，就是為了保留這一因素。若沒有保留欄位或把兩筆合併，讀者便無法分辨探頭示值是否隨波動狀態改變。",
+    "optionExplanations": [
+      "預設抄錯使波動資訊無法追查",
+      "合併會消除需比較的對照",
+      "紊流強度不是另一個平均風速",
+      "正確：保留可回查的兩個流動條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4385",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4385,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜紊流｜簡化算例",
+    "question": "教學例明定紊流強度取縱向標準差除平均速度，測得標準差 0.48 m/s、平均 4.0 m/s。得到多少？",
+    "options": [
+      "0.12，即 12%",
+      "8.33，即 833%",
+      "0.012，即 1.2%",
+      "0.48，即 48%"
+    ],
+    "answer": 0,
+    "solution": "依題設比值要先用零點四八除以四點零，風速單位相消後得到零點一二，相當於百分之十二。若來源使用其他分量或定義，需按其自身的定義解釋，不能在報告中把這筆簡化的縱向比值再換成不同指標。",
+    "explanation": "依題設比值要先用零點四八除以四點零，風速單位相消後得到零點一二，相當於百分之十二。若來源使用其他分量或定義，需按其自身的定義解釋，不能在報告中把這筆簡化的縱向比值再換成不同指標。",
+    "optionExplanations": [
+      "正確：按指定分子分母計算一致",
+      "把分子分母倒置",
+      "計算結果小十倍",
+      "直接把速度標準差當無因次值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4386",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4386,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜標準來源｜轉盤",
+    "question": "NIST 報告提到風洞的光學風速參考可用已知量值的轉盤校正。其所連結的主要量測基準是哪兩類？",
+    "options": [
+      "室溫與相對濕度",
+      "長度與時間",
+      "電流與照度",
+      "空氣污染濃度與風管粗糙度"
+    ],
+    "answer": 1,
+    "solution": "轉盤法使用已知尺寸及轉動頻率以關聯其速度，因此可追溯到長度與時間標準。這描述的是風速參考所用的計量鏈，不是說環境溫濕度不能影響其他測量，也不是用粒子濃度或照度直接定義速度。",
+    "explanation": "轉盤法使用已知尺寸及轉動頻率以關聯其速度，因此可追溯到長度與時間標準。這描述的是風速參考所用的計量鏈，不是說環境溫濕度不能影響其他測量，也不是用粒子濃度或照度直接定義速度。",
+    "optionExplanations": [
+      "環境條件不是此速度溯源量對",
+      "正確：尺寸與轉動頻率分別關聯兩類基準",
+      "未涉及轉動幾何與頻率",
+      "不是該轉盤法的基本量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Improved NIST Airspeed Calibration Facility",
+        "url": "https://www.nist.gov/publications/improved-nist-airspeed-calibration-facility"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4387",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4387,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜服務版本｜範圍",
+    "question": "檢驗計畫引述舊 NIST SP 250-79 可校到 40 m/s，另有較新的 NIST 服務頁列到 75 m/s。若要引用較新服務數據，怎麼寫最清楚？",
+    "options": [
+      "寫明兩份來源版本不同，分別列示各自範圍及本次報告實測點",
+      "把舊報告的所有結果視為在 75 m/s 做過",
+      "將兩個上限平均後當成法定限值",
+      "合併為下限 40、上限 75 m/s"
+    ],
+    "answer": 0,
+    "solution": "兩份文獻說明的設備或服務版本不同，報告上限不同不等於數字可任意拼接。應清楚分列來源和所述量程，對委託件則以實際證書的量測點為準。新頁不能追溯使歷史報告多出未測範圍，更不是建築法定界值。",
+    "explanation": "兩份文獻說明的設備或服務版本不同，報告上限不同不等於數字可任意拼接。應清楚分列來源和所述量程，對委託件則以實際證書的量測點為準。新頁不能追溯使歷史報告多出未測範圍，更不是建築法定界值。",
+    "optionExplanations": [
+      "正確：保有版本和數據的對應",
+      "較新服務不改寫舊測試",
+      "量程不是法定風速限值",
+      "四十原本是上限，不是新下限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Fluid Metrology Calibration Services: Air Speed",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/fluid-metrology-calibration-services-air-speed"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4388",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4388,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜試驗截面",
+    "question": "NIST 現行一般風速服務頁列測試截面為 1.5 m × 2.1 m。若僅做幾何初篩，某外殼投影 0.315 m²，占此截面多少？",
+    "options": [
+      "10%",
+      "21%",
+      "31.5%",
+      "15%"
+    ],
+    "answer": 0,
+    "solution": "截面的幾何面積為一點五乘二點一，得到三點一五平方公尺。用外殼投影面積除以這個截面積得到十分之一。這只是一項面積比，不能直接宣稱風速誤差也是同樣比例，實際干擾還取決於位置和流場。",
+    "explanation": "截面的幾何面積為一點五乘二點一，得到三點一五平方公尺。用外殼投影面積除以這個截面積得到十分之一。這只是一項面積比，不能直接宣稱風速誤差也是同樣比例，實際干擾還取決於位置和流場。",
+    "optionExplanations": [
+      "正確：先算面積再取比值得十分之一",
+      "以尺寸數字冒充百分比",
+      "把投影面積直接當成百分數",
+      "不能用某一側長度代替截面積"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Fluid Metrology Calibration Services: Air Speed",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/fluid-metrology-calibration-services-air-speed"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4389",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4389,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜校正單｜相對換算",
+    "question": "某教學證書在 2.4 m/s 點的相對擴展不確定度是讀值的 1.5%。該點的絕對擴展不確定度為何？",
+    "options": [
+      "0.015 m/s",
+      "0.36 m/s",
+      "0.036 m/s",
+      "1.5 m/s"
+    ],
+    "answer": 2,
+    "solution": "相對不確定度要先把百分之一點五改寫為零點零一五，再乘報告指定的讀值二點四，得到零點零三六公尺每秒。若用不同讀值或不同校正點，應重新依各點資料換算，不能把這個絕對數值抄作全量程常數。",
+    "explanation": "相對不確定度要先把百分之一點五改寫為零點零一五，再乘報告指定的讀值二點四，得到零點零三六公尺每秒。若用不同讀值或不同校正點，應重新依各點資料換算，不能把這個絕對數值抄作全量程常數。",
+    "optionExplanations": [
+      "只有比例數字，沒乘上量值",
+      "比正確值大一個數量級",
+      "正確：相對比例乘指定讀值",
+      "把百分數錯當絕對風速值"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Fluid Metrology Calibration Services: Air Speed",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/fluid-metrology-calibration-services-air-speed"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4390",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4390,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜小風洞替換前紀錄",
+    "question": "工作標準已在大風洞校正。小風洞操作員直接放入待校件取得讀值，卻漏掉一筆；按 NIST 替代法，應補什麼？",
+    "options": [
+      "複製大風洞的風速設定當成小風洞示值",
+      "以任一未知手持風速計補錄歷史資料",
+      "追加一筆待校件讀值後視為工作標準",
+      "先在同一小風洞記錄工作標準的示值"
+    ],
+    "answer": 3,
+    "solution": "大風洞校正提供工作標準的已知比較關係，並不等於量過它在實際小風洞中的讀值。替換前要先取得工作標準在小風洞的對照，才能在相同工作環境下比較待校器。跳過該步會缺少辨識共同阻塞干擾的參考。",
+    "explanation": "大風洞校正提供工作標準的已知比較關係，並不等於量過它在實際小風洞中的讀值。替換前要先取得工作標準在小風洞的對照，才能在相同工作環境下比較待校器。跳過該步會缺少辨識共同阻塞干擾的參考。",
+    "optionExplanations": [
+      "設定值不等同實際示值",
+      "未知風速計不是本方法的工作標準",
+      "重讀待校件不是補工作標準比對",
+      "正確：補的是同一工作環境的對照量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4391",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4391,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜不確定度｜範圍",
+    "question": "論文報導在 1 m/s 以上某改良程序的工作標準不確定度下降。同事要直接宣稱所有小於 1 m/s 的現場結果也有同一數值。應怎麼回覆？",
+    "options": [
+      "改把該數值當成風管驗收合格門檻",
+      "既已改良，任何風速或現場佈點都使用最低數字",
+      "文獻明限定速度區且對象是工作標準",
+      "引用同一研究機構即可把測點和儀器差異省略"
+    ],
+    "answer": 2,
+    "solution": "報導的低不確定度屬於特定速度區間，也是在描述工作標準本身。實際現場所用儀表、方向、流場及佈點的影響並沒有因此被消除。差異必須按量測邊界與工作點分開評估，不能只因兩者都叫風速而直接套用。",
+    "explanation": "報導的低不確定度屬於特定速度區間，也是在描述工作標準本身。實際現場所用儀表、方向、流場及佈點的影響並沒有因此被消除。差異必須按量測邊界與工作點分開評估，不能只因兩者都叫風速而直接套用。",
+    "optionExplanations": [
+      "測量不確定度非驗收風速門檻",
+      "跨量程跨環境保證沒有依據",
+      "正確：指出速度範圍與工作標準兩項限定",
+      "機構相同不等於試驗條件相同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Improved NIST Airspeed Calibration Facility",
+        "url": "https://www.nist.gov/publications/improved-nist-airspeed-calibration-facility"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4392",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4392,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜委託點｜實測限制",
+    "question": "同一儀器的證書只實測 2、5、8 m/s。操作員把儀器整個量程的每一點標成「逐點已實測」。如何修正？",
+    "options": [
+      "揭露三個實測點，其他僅依額外模型或資料評估",
+      "保留整量程主張，只加上顯示器位數",
+      "用廠商最大風速補成第四個實測點",
+      "只要證書同一序號，便等同整量程各點已量"
+    ],
+    "answer": 0,
+    "solution": "能力範圍、儀器標稱範圍和本次真正測過的點不是同一回事。聲稱逐點實測需有原點位紀錄；其餘區間若靠插值、廠商資料或預估，應以不同文字報告，並交代採用的模型與適用界線供他人查核。",
+    "explanation": "能力範圍、儀器標稱範圍和本次真正測過的點不是同一回事。聲稱逐點實測需有原點位紀錄；其餘區間若靠插值、廠商資料或預估，應以不同文字報告，並交代採用的模型與適用界線供他人查核。",
+    "optionExplanations": [
+      "正確：將直接量測和推定分開",
+      "顯示位數不補足測點",
+      "標稱上限不是此次實測資料",
+      "序號只能識別器件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Fluid Metrology Calibration Services: Air Speed",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/fluid-metrology-calibration-services-air-speed"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4393",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4393,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜入流與儀器｜交接",
+    "question": "兩個送風口均用同一支校合的方向性探頭量，通風調整前後射流偏斜程度不同。哪個查核能避免把方向誤差當風量變化？",
+    "options": [
+      "沿用單一風速數字，不記變更條件",
+      "只取更大讀數當唯一正確值",
+      "記錄探頭架設方向與相對入流角",
+      "依探頭外殼轉色推定氣流方向"
+    ],
+    "answer": 2,
+    "solution": "方向性探頭的響應可能隨相對入流角改變。即使使用同一支已校儀器，送風偏斜時也可能改變探頭看到的速度分量。保留探頭姿態與流向資料，才能把讀值變化交由適合的校正條件解讀，而不是直接宣稱總風量增減。",
+    "explanation": "方向性探頭的響應可能隨相對入流角改變。即使使用同一支已校儀器，送風偏斜時也可能改變探頭看到的速度分量。保留探頭姿態與流向資料，才能把讀值變化交由適合的校正條件解讀，而不是直接宣稱總風量增減。",
+    "optionExplanations": [
+      "不記條件難以查核影響來源",
+      "最大值不證明量對所需速度",
+      "正確：需比對探頭方向與氣流方向",
+      "外殼顏色不能提供方向證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4394",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4394,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜方案對照｜參考測點",
+    "question": "一份風洞報告用中線光學參考，而建築試驗另在風口側邊讀取。兩筆小數位完全相同時，可以聲稱兩個流場完全相同嗎？",
+    "options": [
+      "可以，因為參考測點能消除任意風口旋流",
+      "可以，讀到同一位數就代表剖面一致",
+      "不行，兩點條件和儀器解析度均需核對",
+      "不行，因一般測試不能比較任何讀值"
+    ],
+    "answer": 2,
+    "solution": "一個顯示數字只能說明特定儀器及位置得到的示值，且小數位會受解析度限制。中線與風口側邊的流場可能有不同剖面及相對方向，不宜用相同單點數字證明總體一致。依適用目的仍可設計相同基準進行比較。",
+    "explanation": "一個顯示數字只能說明特定儀器及位置得到的示值，且小數位會受解析度限制。中線與風口側邊的流場可能有不同剖面及相對方向，不宜用相同單點數字證明總體一致。依適用目的仍可設計相同基準進行比較。",
+    "optionExplanations": [
+      "校正參考不能改變現場流場",
+      "忽略解析度、位置及方向差",
+      "正確：相同顯示不等同完整場量一致",
+      "仍可在定義一致時比較"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Wall and blockage effects on air speed calibrations",
+        "url": "https://www.nist.gov/pml/sensor-science/fluid-metrology/wall-and-blockage-effects-air-speed-calibrations"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4395",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4395,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "風速計校正｜範圍讀表｜錨定量",
+    "question": "只依向量風速校正論文摘要所列範圍，某點速度 5 m/s、偏航 0°、俯仰 0°，但紊流強度 0.30。何者超出？",
+    "options": [
+      "紊流強度",
+      "俯仰角",
+      "平均速度",
+      "偏航角"
+    ],
+    "answer": 0,
+    "solution": "論文所列的紊流強度範圍為零點零七至零點二五，零點三高於上限；五公尺每秒及兩個零度角仍在分別報出的區間內。多參數校正不能只核對速度，其他量超過報告條件時亦須明確標記，不應假定完整適用。",
+    "explanation": "論文所列的紊流強度範圍為零點零七至零點二五，零點三高於上限；五公尺每秒及兩個零度角仍在分別報出的區間內。多參數校正不能只核對速度，其他量超過報告條件時亦須明確標記，不應假定完整適用。",
+    "optionExplanations": [
+      "正確：零點三大於零點二五",
+      "零度在俯仰區間",
+      "五落在一至三十的區間",
+      "零度在偏航區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "NIST｜Facility for calibrating anemometers as a function of air velocity vector and turbulence",
+        "url": "https://www.nist.gov/publications/facility-calibrating-anemometers-function-air-velocity-vector-and-turbulence"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5702",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5702,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "臺中市公共工程獎要訂評分配分並進行決選。兩件工作由何組織負責？",
+    "options": [
+      "公共工程獎評選委員會",
+      "設施所在地區公所單獨決定",
+      "工程估驗計價承辦窗口",
+      "個案承攬商自行召集的評圖會"
+    ],
+    "answer": 0,
+    "solution": "要點為公共工程獎設評選委員會，負責評分項目與配分權重，也召開初選和決選、實勘入圍工程。施工估驗屬另一履約管理流程，工程廠商與地區機關即使提供資料，並非獎項評分決選的決定者。",
+    "explanation": "要點為公共工程獎設評選委員會，負責評分項目與配分權重，也召開初選和決選、實勘入圍工程。施工估驗屬另一履約管理流程，工程廠商與地區機關即使提供資料，並非獎項評分決選的決定者。",
+    "optionExplanations": [
+      "正確：涵蓋兩項明文委員會任務",
+      "一般區公所非全市評選單位",
+      "估驗不是評獎機制",
+      "廠商不能主導自身評獎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第2點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5703",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5703,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "評選委員會委員十八人、九人出席，四人贊成一項決議。只問門檻是否通過。",
+    "options": [
+      "四人等於九人過半，決議成立",
+      "九人正好一半，不能召開會議",
+      "須依十八人的半數計同意票，所以出席也不合格",
+      "出席合格，但四票不過出席者半數"
+    ],
+    "answer": 3,
+    "solution": "第三點分別以委員總額二分之一以上作開會門檻，以實際出席委員過半同意作決議門檻。十八人的半數是九，九人出席已可開會；九人過半至少五票，四票不足，本案不能把兩個分母混用。",
+    "explanation": "第三點分別以委員總額二分之一以上作開會門檻，以實際出席委員過半同意作決議門檻。十八人的半數是九，九人出席已可開會；九人過半至少五票，四票不足，本案不能把兩個分母混用。",
+    "optionExplanations": [
+      "九人過半最少要五票",
+      "二分之一以上包含恰等於",
+      "同意票以出席數作分母",
+      "正確：開會含等號，決議要求過半"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第3點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5704",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5704,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "評選委員要審案，評選完整行政業務由何者執行？",
+    "options": [
+      "都市設計委員會秘書依建照流程處理",
+      "參選的主承攬廠商自行執行",
+      "本府工程施工查核小組成員",
+      "輪由所在地里長辦理"
+    ],
+    "answer": 2,
+    "solution": "要點為使評選文書與活動能執行，指定本府工程施工查核小組成員辦理相關行政業務。行政支援與評選委員形成專業判斷是不同分工，主承攬商或建照審查單位也不因各有資料就接手評選。",
+    "explanation": "要點為使評選文書與活動能執行，指定本府工程施工查核小組成員辦理相關行政業務。行政支援與評選委員形成專業判斷是不同分工，主承攬商或建照審查單位也不因各有資料就接手評選。",
+    "optionExplanations": [
+      "都設及建照不是本獎幕僚制度",
+      "參選人不是此項行政主責",
+      "正確：符合幕僚行政分工",
+      "里長非條文指定人員"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第4點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5705",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5705,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "工程獎一案總平均正好九十分，另案八十九點九分。就分數所在級距何者正確？",
+    "options": [
+      "前案為優等且後案不得列任何獎級",
+      "前後兩案皆未達九十",
+      "前案達特優，後案落於優等分數區間",
+      "前後皆為特優，八十九點九可直接進位"
+    ],
+    "answer": 2,
+    "solution": "工程獎分數的特優界線是九十分以上，而優等是八十五以上但未達九十。依題設已給最終平均、不另假定四捨五入，正好九十達特優數值；八十九點九低於九十但已達八十五，落在優等區間。",
+    "explanation": "工程獎分數的特優界線是九十分以上，而優等是八十五以上但未達九十。依題設已給最終平均、不另假定四捨五入，正好九十達特優數值；八十九點九低於九十但已達八十五，落在優等區間。",
+    "optionExplanations": [
+      "第二案已高於八十五",
+      "首案等於九十，已達界線",
+      "正確：兩個區間都判對",
+      "不可自行假設進位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第5點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5706",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5706,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "薦送以公有圖書館主體建築為工程標的，工程類別何者較直接？",
+    "options": [
+      "建築工程類",
+      "土木工程類，因有民眾通行",
+      "個人獎項，因有設計者",
+      "設施工程類，因有空調設備"
+    ],
+    "answer": 0,
+    "solution": "第六點按主要工程性質區分土木、水利、建築及設施工程。題目以公有圖書館的整體建物為標的，公有建築物歸建築工程；具有空調、出入口或專業設計服務，不會令主體建築改成機電獨立工程或個人獎。",
+    "explanation": "第六點按主要工程性質區分土木、水利、建築及設施工程。題目以公有圖書館的整體建物為標的，公有建築物歸建築工程；具有空調、出入口或專業設計服務，不會令主體建築改成機電獨立工程或個人獎。",
+    "optionExplanations": [
+      "正確：公有建築物是列舉類型",
+      "供人走動不把主體變成土木工程",
+      "個人獎非工程類別",
+      "附有設備不改變單一標的主體"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5707",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5707,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "一件建築工程獎推薦案契約金額恰新臺幣二億元。只按第六點規模分級，屬哪一級？",
+    "options": [
+      "第三級",
+      "第二級",
+      "第一級",
+      "第四級"
+    ],
+    "answer": 1,
+    "solution": "第二級為契約金額二億元以上未達十億元，第三級是五千萬元以上未達二億元。因此二億元整應進第二級而非第三級，第一級的十億元界線也尚未接近；這是規模分類，不是獲獎分數。",
+    "explanation": "第二級為契約金額二億元以上未達十億元，第三級是五千萬元以上未達二億元。因此二億元整應進第二級而非第三級，第一級的十億元界線也尚未接近；這是規模分類，不是獲獎分數。",
+    "optionExplanations": [
+      "第三級不含二億元整",
+      "正確：二億元是第二級起點",
+      "第一級須十億元以上",
+      "第四級低於五千萬元"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第6點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5708",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5708,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "一項開口契約總額八千萬元，具有其他推薦條件的子案金額一千九百萬元。只看子案經費門檻能否推薦？",
+    "options": [
+      "不能，低於兩千萬元最低門檻",
+      "能，只須有基本查核成績便不限比例",
+      "不能，因所有開口契約子案皆禁止推薦",
+      "能，一千九百已高於百分之二十即合格"
+    ],
+    "answer": 0,
+    "solution": "要點容許開口契約子案，但除基本查核與進度要求，子案經費至少占母契約金額百分之二十五。八千萬元的四分之一是二千萬元，一千九百低於這一數字，不能因另外條件已齊備而豁免。",
+    "explanation": "要點容許開口契約子案，但除基本查核與進度要求，子案經費至少占母契約金額百分之二十五。八千萬元的四分之一是二千萬元，一千九百低於這一數字，不能因另外條件已齊備而豁免。",
+    "optionExplanations": [
+      "正確：一千九百少於二千",
+      "查核不代替子案比例",
+      "符合門檻的子案可推薦",
+      "法定比例不是百分之二十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5709",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5709,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "單獨招標的公共空調系統工程已完成設備定位，推薦時仍有一項性能試運轉未完成。只看第七點第四款何者正確？",
+    "options": [
+      "定位完工即可，不必查看運轉性能",
+      "只要提供供應商廣告即替代試運轉",
+      "單獨招標一律不用完成測試",
+      "未完成全部測試試運轉，不符合該特別條件"
+    ],
+    "answer": 3,
+    "solution": "獨立招標的機電或系統工程，獎項推薦條件要求全部系統測試及試運轉已完成並符合設計性能。完成安裝不能代替系統規格驗證，本題也只評價推薦資料而不是提供設備操作方法。",
+    "explanation": "獨立招標的機電或系統工程，獎項推薦條件要求全部系統測試及試運轉已完成並符合設計性能。完成安裝不能代替系統規格驗證，本題也只評價推薦資料而不是提供設備操作方法。",
+    "optionExplanations": [
+      "定位與功能是不同節點",
+      "廣告無實際驗證功能",
+      "單獨招標正是觸發條件",
+      "正確：題設缺完整試運轉"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5710",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5710,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "某案推薦時計畫進度六十、實際五十六個百分點，其餘條件另核。只按第七點進度判斷何者正確？",
+    "options": [
+      "實際逾五十且落後四個百分點，符合進度原則",
+      "不符，實際五十六未達六十即低於推薦門檻",
+      "不符，任何進度落後均不合格",
+      "符合，因實際進度完全不受最低限"
+    ],
+    "answer": 0,
+    "solution": "工程獎推薦規則同時看實際程度及落後幅度。實際五十六高於五十；依題設百分點比較，六十減五十六是四，不超過原則上的五。因此本題只可判進度條件合格，不能推論其他文件及資格均已通過。",
+    "explanation": "工程獎推薦規則同時看實際程度及落後幅度。實際五十六高於五十；依題設百分點比較，六十減五十六是四，不超過原則上的五。因此本題只可判進度條件合格，不能推論其他文件及資格均已通過。",
+    "optionExplanations": [
+      "正確：最低進度與落後原則都符合",
+      "六十是本案計畫值非最低限",
+      "不要求絕對零落後",
+      "明定至少百分之五十"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5711",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5711,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "財物採購標案確有工程性質，市府欲推薦工程獎。以何為推薦分類基礎？",
+    "options": [
+      "只憑廠商登記資本額",
+      "只按採購案標題中的財物字樣排除",
+      "以機關每年庫存規模替代工程規模",
+      "依其工程性質及規模"
+    ],
+    "answer": 3,
+    "solution": "第七點明列財物採購兼有工程性質者以工程性質、規模推薦。標案名稱不完全代表其實際工作內容，仍須查核具工程屬性的項目和規模，不能以廠商背景、機關採購入庫金額或標名稱取代。",
+    "explanation": "第七點明列財物採購兼有工程性質者以工程性質、規模推薦。標案名稱不完全代表其實際工作內容，仍須查核具工程屬性的項目和規模，不能以廠商背景、機關採購入庫金額或標名稱取代。",
+    "optionExplanations": [
+      "資本額不是工程規模",
+      "財物名義不直接排除",
+      "年度庫存與個別工程無直接對應",
+      "正確：明列工程性質及規模"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5712",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5712,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "某工程曾拿到本市同一工程獎，改善後擬以相同工程再薦。依第七點何者正確？",
+    "options": [
+      "可重薦，因只禁止相同廠商",
+      "只要改善後換報名名稱便可重薦",
+      "曾獲獎工程必須每年續薦一次",
+      "曾獲本獎項的工程不符重薦資格"
+    ],
+    "answer": 3,
+    "solution": "要點要求工程獎評選的公共工程未曾獲得本獎項，判斷建基於同一工程是否已有獲獎事實。更換對外名稱、改善部分細節或改由不同承包商，不會在題設仍是同一工程的前提下消滅已獲獎事實。",
+    "explanation": "要點要求工程獎評選的公共工程未曾獲得本獎項，判斷建基於同一工程是否已有獲獎事實。更換對外名稱、改善部分細節或改由不同承包商，不會在題設仍是同一工程的前提下消滅已獲獎事實。",
+    "optionExplanations": [
+      "規定以工程為判斷單元",
+      "改名不改工程同一性",
+      "沒有按年度續薦義務",
+      "正確：直接符合曾獲同項不得再薦"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第7點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5713",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5713,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "工程獎推薦書與施工圖已有電子檔，但缺施工、品質、監造計畫審查紀錄。是否須另備？",
+    "options": [
+      "施工圖可完全取代三套計畫審查",
+      "應備審查紀錄及核定計畫電子檔",
+      "只要有總工期，不必紀錄審查",
+      "評獎後再補全部推薦材料即可"
+    ],
+    "answer": 1,
+    "solution": "推薦工程獎時不僅提交成果圖，也須提供施工計畫、品質計畫、監造計畫的審查紀錄，並包含核定計畫電子檔。這些用於呈現品質作業可追溯，不等同於圖面漂亮或依期完工，不能事後補成無既往審查事實。",
+    "explanation": "推薦工程獎時不僅提交成果圖，也須提供施工計畫、品質計畫、監造計畫的審查紀錄，並包含核定計畫電子檔。這些用於呈現品質作業可追溯，不等同於圖面漂亮或依期完工，不能事後補成無既往審查事實。",
+    "optionExplanations": [
+      "施工圖不取代審查流程",
+      "正確：三項紀錄及核定檔明列",
+      "工期資料功能不同",
+      "推薦時即須備齊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第8點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5714",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5714,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "設施已完工正好五年，尚待查閱其抽查等資料。只看維護管理獎的完工年限門檻，何者正確？",
+    "options": [
+      "完工未滿十年一律不得推薦",
+      "已達，因門檻其實只有一年",
+      "恰達五年期，可續查其他要件",
+      "未達，須嚴格超過五年"
+    ],
+    "answer": 2,
+    "solution": "維護管理獎確認的是設施完成後的實際管理成效，因此第十點要求公共設施完工達五年以上。等於五年已達這項年限，不表示抽查等其他條件也完成，亦不可與工程獎施工半數的進度基準混淆。",
+    "explanation": "維護管理獎確認的是設施完成後的實際管理成效，因此第十點要求公共設施完工達五年以上。等於五年已達這項年限，不表示抽查等其他條件也完成，亦不可與工程獎施工半數的進度基準混淆。",
+    "optionExplanations": [
+      "沒有十年門檻",
+      "不是一年",
+      "正確：年限含等號，其他資格仍須查",
+      "將達以上誤為嚴格大於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5715",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5715,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "維護案已把資料放市府網站，屬指定資訊公開範圍但尚未上傳中央工程會指定資料庫。只看該項資格何者正確？",
+    "options": [
+      "只做內部紙本備查比公開更符合",
+      "已有網站就一律免上傳",
+      "仍須上傳指定資料庫，地方網站公開不足以單獨滿足",
+      "資料庫僅獲獎後才使用"
+    ],
+    "answer": 2,
+    "solution": "第十點對屬資訊公開作業範圍的設施，要求資訊已公開並上傳中央工程會指定資料庫。題設地方網站能回應公開的一面，卻未完成指定上傳程序，因此無法證明兩項條件都已具備。",
+    "explanation": "第十點對屬資訊公開作業範圍的設施，要求資訊已公開並上傳中央工程會指定資料庫。題設地方網站能回應公開的一面，卻未完成指定上傳程序，因此無法證明兩項條件都已具備。",
+    "optionExplanations": [
+      "內部查閱不等於依法公開",
+      "兩步不是擇一",
+      "正確：公開與傳送資料庫需同完成",
+      "是推薦資格之一"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第10點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5716",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5716,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "維護管理獎推薦案只附當初工程合約，未附維護契約與驗收文件。依要點需補何資料？",
+    "options": [
+      "只須補建築立面彩圖",
+      "維護管理契約及結算驗收證明書等影本",
+      "只補廠商宣傳品",
+      "只需承辦人簡報口述完工"
+    ],
+    "answer": 1,
+    "solution": "第十一點讓審查者查到設施興建與後續管理的文件鏈，需交各工程契約、維護管理契約及結算驗收證明書影本。當初興建契約不能顯示今後管理承攬安排或履約完成，故不足以代替其他兩種資料。",
+    "explanation": "第十一點讓審查者查到設施興建與後續管理的文件鏈，需交各工程契約、維護管理契約及結算驗收證明書影本。當初興建契約不能顯示今後管理承攬安排或履約完成，故不足以代替其他兩種資料。",
+    "optionExplanations": [
+      "視覺圖不代表履約資料",
+      "正確：明列兩種缺漏的文件",
+      "宣傳不能證明契約及驗收",
+      "口頭非要點要求的書件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5717",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5717,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "維護獎材料備有工程圖，沒有維護管理手冊及監測計畫審查紀錄。何者較正確？",
+    "options": [
+      "工程圖能自動替代維護手冊",
+      "只有獲獎後才需編製維護資料",
+      "原始施工計畫永遠排除所有後續監測文件",
+      "仍應提出本點所列維護手冊及監測計畫相關證據"
+    ],
+    "answer": 3,
+    "solution": "維護管理獎不是只考當初興建品質，還須就現時維護內容提出計畫、管理手冊及監測計畫審查紀錄，並納入核定的電子檔。工程圖可以說明原設計，不能反映後續如何執行保養與監測。",
+    "explanation": "維護管理獎不是只考當初興建品質，還須就現時維護內容提出計畫、管理手冊及監測計畫審查紀錄，並納入核定的電子檔。工程圖可以說明原設計，不能反映後續如何執行保養與監測。",
+    "optionExplanations": [
+      "圖面非養護規則",
+      "這是推薦時所需證據",
+      "施工和營運監測是不同階段",
+      "正確：此類文件之用途正對應維護獎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第11點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5718",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5718,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "某個人獎推薦對象近三年度有兩件績優工程查核紀錄，分數八十五與八十四點九。只問分數件數要求，何者正確？",
+    "options": [
+      "八十四點九可無條件改列八十五",
+      "只有一件達八十五，未達至少兩件",
+      "兩件平均接近八十五便合格",
+      "必須三件都達八十五，因此不合格主因是缺第三件"
+    ],
+    "answer": 1,
+    "solution": "個人獎考察近三年度至少兩件查核或抽查各達八十五分的績效，不是把可得分數加總或平均。題設未說分數應進位，故只有一件合格，另一件未達；本條也沒有一定要三件的要件。",
+    "explanation": "個人獎考察近三年度至少兩件查核或抽查各達八十五分的績效，不是把可得分數加總或平均。題設未說分數應進位，故只有一件合格，另一件未達；本條也沒有一定要三件的要件。",
+    "optionExplanations": [
+      "無假定進位機制",
+      "正確：逐件判斷且數量正確",
+      "不能用平均代替逐件門檻",
+      "至少兩件而非三件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5719",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5719,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "近五年度未獲個人獎的設計廠商人員，有問題問是否只因民間身分就被排除。何者正確？",
+    "options": [
+      "所有民間人士無論是否參與工程皆可直接受獎",
+      "設計廠商只要經稱讚便自動得獎",
+      "不因民間設計廠商身分排除，仍須符合其他推薦條件",
+      "個人獎只限正式公務員"
+    ],
+    "answer": 2,
+    "solution": "第十二點列個人得獎對象可能來自主辦、代辦及專案管理、設計、監造、承攬廠商，並限定最近五年度內未曾獲得本獎項。民間設計者屬列舉範圍，但身分只處理能否推薦，還須有案件績效及證據。",
+    "explanation": "第十二點列個人得獎對象可能來自主辦、代辦及專案管理、設計、監造、承攬廠商，並限定最近五年度內未曾獲得本獎項。民間設計者屬列舉範圍，但身分只處理能否推薦，還須有案件績效及證據。",
+    "optionExplanations": [
+      "未參與工程不符合這個推薦體系",
+      "身分不等於當然獲獎",
+      "正確：設計人員可在範圍且仍須審查",
+      "條文不只限公務員"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第12點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5720",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5720,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "公共工程獎正常舉辦週期及流程為何？",
+    "options": [
+      "每二年一次，初選、入圍查評再到決選",
+      "不定期且設施維護獎都不得決選",
+      "每年一定一次，免初選只聽機關推薦",
+      "每月一次，先發獎後審名單"
+    ],
+    "answer": 0,
+    "solution": "第十三點以兩年一辦為常態，逐步安排成立委員會、初選、入圍後實勘或簡報、決選與公布。必要時可以調整期程，並無調整為每次先發獎或任意不依評選機制處理的通案授權。",
+    "explanation": "第十三點以兩年一辦為常態，逐步安排成立委員會、初選、入圍後實勘或簡報、決選與公布。必要時可以調整期程，並無調整為每次先發獎或任意不依評選機制處理的通案授權。",
+    "optionExplanations": [
+      "正確：頻率與階段順序正確",
+      "要點明列決選程序",
+      "非每年且有初選",
+      "無每月舉辦，決選先於頒獎"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5721",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5721,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "主辦機關受通知實勘簡報，但當日未出席。依第十三點，出席委員可如何辦理？",
+    "options": [
+      "得依現有資料逕為評分",
+      "必須一律取消得獎資格",
+      "僅由承攬商回填代替委員評分",
+      "應按滿分處理，避免對缺席一方不利"
+    ],
+    "answer": 0,
+    "solution": "實地勘查應通知主辦或代辦機關簡報，並請其準備品質、進度、安全衛生相關資料。如未出席簡報，出席委員仍可依手上現有資料逕行評分，不必因此一律中止或在缺少資料時當成滿分。",
+    "explanation": "實地勘查應通知主辦或代辦機關簡報，並請其準備品質、進度、安全衛生相關資料。如未出席簡報，出席委員仍可依手上現有資料逕行評分，不必因此一律中止或在缺少資料時當成滿分。",
+    "optionExplanations": [
+      "正確：要點明定未出席時的評分途徑",
+      "未定自動淘汰",
+      "評分仍由委員辦理",
+      "未定缺席給滿分"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第13點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5722",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5722,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "某工程入圍，設計、監造及承攬單位希望全部自動獲獎。依第十四點何者正確？",
+    "options": [
+      "凡在契約上有名字的一律得獎",
+      "只要承攬商同意，其他單位一定得獎",
+      "不論貢獻程度永遠只頒給主辦機關",
+      "委員依具體品質貢獻提出名單，經決議並可從缺"
+    ],
+    "answer": 3,
+    "solution": "獎項對象需依個別設計、監造、專案管理、承攬或主辦機關對品質提升的貢獻程度形成建議名單，再經委員會決議。與工程入圍、在合約列名或參與現場作業不同，有必要時得決定從缺。",
+    "explanation": "獎項對象需依個別設計、監造、專案管理、承攬或主辦機關對品質提升的貢獻程度形成建議名單，再經委員會決議。與工程入圍、在合約列名或參與現場作業不同，有必要時得決定從缺。",
+    "optionExplanations": [
+      "列名不等於貢獻審定",
+      "承攬商不替代本會決議",
+      "對象不限主辦機關",
+      "正確：兼具貢獻評估、決議及從缺"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5723",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5723,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "假設甲一般工程獲特優，乙獲優等；只問獲獎廠商優惠從何時開始及期限。何者正確？",
+    "options": [
+      "同時從本年度年初追溯，均為兩年",
+      "均從次年度一月一日，特優二年、優等一年",
+      "同為次年度開始，但一律只有半年",
+      "均從得獎當日，特優一年、優等二年"
+    ],
+    "answer": 1,
+    "solution": "要點第十四點明分特優與優等的獎勵期間，皆以次一年度一月一日起算，但特優二年、優等一年。頒獎或公布不等於優惠即起算，遇期滿或後續廢止也要辨別其不同效果。",
+    "explanation": "要點第十四點明分特優與優等的獎勵期間，皆以次一年度一月一日起算，但特優二年、優等一年。頒獎或公布不等於優惠即起算，遇期滿或後續廢止也要辨別其不同效果。",
+    "optionExplanations": [
+      "不可追溯至本年度",
+      "正確：同起算日期，適用不同長度",
+      "兩種期限不同且無半年",
+      "起算日及兩種期限皆錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5724",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5724,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "一廠商在繳交押標金後才被評為優良廠商。能否援第十四點要求將當初款項追溯減收？",
+    "options": [
+      "不能，繳納後才評為優良者不溯及減收",
+      "能，只要舊案報價低於新案即可",
+      "不能，因獎勵制度完全沒有任何押標金措施",
+      "能，一獲獎即自動追溯所有已付款"
+    ],
+    "answer": 0,
+    "solution": "要點確有押標、履約及保固保證金減收優惠，但另明定繳納後才被選為優良廠商者不溯及適用。不能否定優惠本身，也不能把得獎事後給予的適用資格，倒推回已先完成繳納的個案。",
+    "explanation": "要點確有押標、履約及保固保證金減收優惠，但另明定繳納後才被選為優良廠商者不溯及適用。不能否定優惠本身，也不能把得獎事後給予的適用資格，倒推回已先完成繳納的個案。",
+    "optionExplanations": [
+      "正確：正確適用不溯及條文",
+      "報價高低不是時間條件",
+      "有優惠但不追溯",
+      "忽略先繳後獲獎例外"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5725",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5725,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "某分包廠商要按第十四點列入獲獎對象，已按所引政府採購法程序辦理。其分包金額恰占契約百分之二十五，僅問比例門檻何者正確？",
+    "options": [
+      "必須超過百分之二十五才達門檻",
+      "已達百分之二十五以上的門檻",
+      "必須至少占百分之五十",
+      "未設比例，任何微量分包都合格"
+    ],
+    "answer": 1,
+    "solution": "分包廠商還要遵守得標廠商依政府採購法規定辦理的程序，並使分包比率達契約金額百分之二十五以上。題設同時說明程序已辦且比例恰等於二十五，對比例部份而言是已達門檻，是否頒獎仍依實質評選。",
+    "explanation": "分包廠商還要遵守得標廠商依政府採購法規定辦理的程序，並使分包比率達契約金額百分之二十五以上。題設同時說明程序已辦且比例恰等於二十五，對比例部份而言是已達門檻，是否頒獎仍依實質評選。",
+    "optionExplanations": [
+      "把達門檻誤成嚴格大於",
+      "正確：正確理解以上包含等於",
+      "門檻未達半數",
+      "條文明定有分包比例"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第14點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5726",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5726,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "臺中市獲獎設施是否當然取得中央公共工程金質獎？",
+    "options": [
+      "是，已參加觀摩就正式獲中央獎",
+      "是，只要獲市府獎即自動取得中央同級獎",
+      "否，市府可擇優推薦參選，中央獎另循評選",
+      "否，因市府絕不能推薦中央競賽"
+    ],
+    "answer": 2,
+    "solution": "市府得依需要選定獲獎機關辦理觀摩，另可以從獲獎工程或設施擇優推薦參選工程會金質獎。推薦、觀摩及中央評定得獎是不同階段，市府獎並非中央獎的置換或自動授與。",
+    "explanation": "市府得依需要選定獲獎機關辦理觀摩，另可以從獲獎工程或設施擇優推薦參選工程會金質獎。推薦、觀摩及中央評定得獎是不同階段，市府獎並非中央獎的置換或自動授與。",
+    "optionExplanations": [
+      "觀摩不具中央獲獎效果",
+      "兩獎不互相自動轉換",
+      "正確：保留市府推薦與中央評選區分",
+      "市府有明文擇優推薦權"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第16點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5727",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5727,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "廠商已在優惠期間內簽約，後因符合所列事由而被廢止獎勵。對已享的差額如何處理？",
+    "options": [
+      "廢止後由得獎廠商單方面決定是否補差額",
+      "直接自未開標標案費用扣款，已簽案無須處理",
+      "自然期滿與廢止相同，一律不補款",
+      "主辦機關通知限期補足，逾期得自估驗款扣至補足"
+    ],
+    "answer": 3,
+    "solution": "廢止獎勵與獎勵期間自然屆滿不同。廢止之日起不得再適用優惠，對已簽約案件由主辦機關通知廠商限期補足原獎勵差額，未依限補足則自估驗款扣除直到足額；此是經核定廢止後的契約處理。",
+    "explanation": "廢止獎勵與獎勵期間自然屆滿不同。廢止之日起不得再適用優惠，對已簽約案件由主辦機關通知廠商限期補足原獎勵差額，未依限補足則自估驗款扣除直到足額；此是經核定廢止後的契約處理。",
+    "optionExplanations": [
+      "補差額不是任意決定",
+      "規定針對已簽約案件",
+      "混淆自然期滿和廢止",
+      "正確：依規定通知及扣抵兩階段"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第17點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5728",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5728,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "本屆公共工程獎已完成決選，仍有應處理事項未結。委員會何時解除任務？",
+    "options": [
+      "須等十年獎勵屆滿後解除",
+      "決選一完即解除，不論是否仍有待辦",
+      "完成決選且無待處理事項後",
+      "公布初選名單時就解除"
+    ],
+    "answer": 2,
+    "solution": "第十九點為評選委員會設雙重終結條件，即完成每屆決選並確認沒有待處理事項。題設雖滿足決選完成，尚有待辦，不能先解除使後續程序沒有機關處理；終止也不與廠商優惠期限掛勾。",
+    "explanation": "第十九點為評選委員會設雙重終結條件，即完成每屆決選並確認沒有待處理事項。題設雖滿足決選完成，尚有待辦，不能先解除使後續程序沒有機關處理；終止也不與廠商優惠期限掛勾。",
+    "optionExplanations": [
+      "沒有十年延後規則",
+      "漏掉無待處理事項",
+      "正確：兩項結束條件必須都具備",
+      "初選早於決選"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第19點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5729",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5729,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "臺中公共工程獎評選",
+    "question": "公共工程獎委員為無給職，是否因此不能按規定請領出席費或交通費？",
+    "options": [
+      "依此轉為固定有薪職，另領月薪",
+      "仍得依相關規定領出席費及交通費",
+      "一律不得領取任何出席支出",
+      "可由參選廠商直接核付交通費"
+    ],
+    "answer": 1,
+    "solution": "第二十點界定委員均為無給職，但保留依相關出席費及稿費規定支領出席費、交通費。無給是職務待遇安排，不代表一切公務支出都須個人負擔，也沒有改成有薪職或由被評選者付款。",
+    "explanation": "第二十點界定委員均為無給職，但保留依相關出席費及稿費規定支領出席費、交通費。無給是職務待遇安排，不代表一切公務支出都須個人負擔，也沒有改成有薪職或由被評選者付款。",
+    "optionExplanations": [
+      "不構成固定薪俸職位",
+      "正確：明文例外支領的是兩類費用",
+      "忽略出席及交通費規則",
+      "不應由參選廠商核發"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "臺中市政府公共工程獎評選及獎勵作業要點；111年8月22日府授研品字第1110217804號函修正；官方全文未另列生效日，本批不考生效日期。",
+    "explanationSources": [
+      {
+        "title": "臺中市政府公共工程獎評選及獎勵作業要點第20點",
+        "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003987"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4883",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4883,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "木片介電試驗表列複數讀值，報告欲保存實部與虛部。哪種表示最容易讓讀者查核？",
+    "options": [
+      "將全部數字稱為濕度",
+      "兩欄分列並說明符號慣例",
+      "刪除實部只留設備型號",
+      "只提供介電值兩欄的總和"
+    ],
+    "answer": 1,
+    "solution": "複數介電讀值有兩個不同分量，不能用單一加總代表。應保留各分量的定義、符號及其對應條件，以便核對相同實部或虛部在其他狀態下的變化。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "複數介電讀值有兩個不同分量，不能用單一加總代表。應保留各分量的定義、符號及其對應條件，以便核對相同實部或虛部在其他狀態下的變化。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "介電量不是直接含水率",
+      "正確：保留兩種分量的物理意義",
+      "設備名稱未給實部",
+      "加總會混淆分量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4884",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4884,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "針葉木片樣本的微波圖一條畫實部、一條畫虛部。若兩條均向上，可否讀作其斜率必然一樣？",
+    "options": [
+      "不可，兩者必成負比例",
+      "不可，方向一致不表示增量相同",
+      "可以，兩者同向必同斜率",
+      "可以，數值都無因次"
+    ],
+    "answer": 1,
+    "solution": "同向變化只代表兩個輸出都增加或都減少，不會給每段變化幅度。須按相同含水區間各取增量，才能比較數值敏感度；同一單位也不使曲線相等。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "同向變化只代表兩個輸出都增加或都減少，不會給每段變化幅度。須按相同含水區間各取增量，才能比較數值敏感度；同一單位也不使曲線相等。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "無證據指負比例",
+      "正確：方向和幅度應分開",
+      "同方向可有不同速度",
+      "量綱一樣不等於物理關係一樣"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4885",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4885,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "假想某木片組於同一狀態量得兩個測向的介電實部分別二點七與一點八。若定義方向比為第一測向除第二測向，為多少？",
+    "options": [
+      "一點五",
+      "三分之二",
+      "四點五",
+      "零點九"
+    ],
+    "answer": 0,
+    "solution": "方向比須以指定第一測向數值作分子，並用相同狀態的第二數值當分母。計算為二點七除以一點八，等於一點五；減法或相加則是不同的比較量。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "方向比須以指定第一測向數值作分子，並用相同狀態的第二數值當分母。計算為二點七除以一點八，等於一點五；減法或相加則是不同的比較量。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "正確：按指定順序相除",
+      "兩值順序顛倒",
+      "這是合計",
+      "這是差而非比"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4886",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4886,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "兩組試驗按相同含水量統計木片介電實部，但試料的堆置朝向沒有留下。哪個描述最妥？",
+    "options": [
+      "可報原始讀值，方向差仍待核對",
+      "不記朝向等於資料已證明等向",
+      "可以從試件顏色重建所有朝向",
+      "含水等同便保證方向完全相同"
+    ],
+    "answer": 0,
+    "solution": "平放、斜放或取向分散的堆積物可能呈現不同方向反應。量測若沒記支架與木片朝向，不能確認曲線處於相同物理坐標，只能保留有註記的原始比較。",
+    "explanation": "平放、斜放或取向分散的堆積物可能呈現不同方向反應。量測若沒記支架與木片朝向，不能確認曲線處於相同物理坐標，只能保留有註記的原始比較。",
+    "optionExplanations": [
+      "正確：缺料不證實取向相同",
+      "缺觀測不等於等向",
+      "色彩不定木片配置",
+      "含水不是角度資料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4887",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4887,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "用微波測一盒鬆裝木片，所得是試驗所定義的整體介電反應。能直接稱為整塊結構木材的材料常數嗎？",
+    "options": [
+      "不能，因此木片試驗沒有參考價值",
+      "不能，木片堆與整塊木材的材料分布不同",
+      "能，整盒都含木質便沒有其他因素",
+      "能，只要植物名稱相同"
+    ],
+    "answer": 1,
+    "solution": "鬆散木片之間存在空間，且整體取向、接觸和含水狀態也可能與實木不同。整盒有效介電量描述所測的堆積系統，不應無條件用為實木材料常數。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "鬆散木片之間存在空間，且整體取向、接觸和含水狀態也可能與實木不同。整盒有效介電量描述所測的堆積系統，不應無條件用為實木材料常數。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "資料仍支援堆積系統判讀",
+      "正確：系統尺度與內部結構不同",
+      "忽略排列和空隙",
+      "物種相同不定空隙"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4888",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4888,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "研究者把木片的一個方向稱橫向，但另一張圖「橫向」以探頭為參考。要比較兩圖，先做什麼？",
+    "options": [
+      "將各方位對到共同實體坐標",
+      "直接以同一方向名稱合併兩組讀值",
+      "以同一頻帶為準，不必保留座標定義",
+      "以兩圖數值重合的方向當共同坐標"
+    ],
+    "answer": 0,
+    "solution": "兩個相同名稱可能對應不同物理軸。應查試件取向、裝置基準及測向，再做必要的坐標對應；若無對照圖，單看詞語不能證實兩組測量方向一致。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "兩個相同名稱可能對應不同物理軸。應查試件取向、裝置基準及測向，再做必要的坐標對應；若無對照圖，單看詞語不能證實兩組測量方向一致。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "正確：應先做明確的方向配準",
+      "同名仍不證明指向相同",
+      "頻帶一致無法代替坐標",
+      "數值重合不足以判定實體方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4889",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4889,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "某教材分別為介電實部及虛部定義方向比。甲比實部二比一、虛部三比一。只問兩個指標中何者較大？",
+    "options": [
+      "兩者均為五，因把兩比值合計",
+      "實部較大，因其方向比為二",
+      "兩者必相同，因屬同一材料",
+      "虛部方向比為三，大於實部的二"
+    ],
+    "answer": 3,
+    "solution": "題目給的是兩種各自按方向定義的比例，應換成二和三來比較。這只說明相對方向差的這項指標，不說明兩個介電分量的絕對差值或整體值。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "題目給的是兩種各自按方向定義的比例，應換成二和三來比較。這只說明相對方向差的這項指標，不說明兩個介電分量的絕對差值或整體值。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "不能將兩個指標加作各自比值",
+      "二小於三",
+      "物性分量不同可有不同比值",
+      "正確：三比一按題述較大"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4890",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4890,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜複數分量及方向",
+    "question": "同一木片盒被整體轉向後，原圖仍沿實驗室固定軸量介電讀數。要辨認木片相對測向的變化，最該記什麼？",
+    "options": [
+      "只記轉向前後容器在實驗室的位置",
+      "容器轉動軸和其與木片排列的關係",
+      "只記兩次含水質量在秤上的差值",
+      "只記入射波的名義頻帶與樣品量"
+    ],
+    "answer": 1,
+    "solution": "若容器與木片一同旋轉，木片相對固定測向的位置可能改變。應留下原方位及旋轉方式，才能評估數字差是否可能是方向造成，而非直接歸成材料改變。",
+    "explanation": "若容器與木片一同旋轉，木片相對固定測向的位置可能改變。應留下原方位及旋轉方式，才能評估數字差是否可能是方向造成，而非直接歸成材料改變。",
+    "optionExplanations": [
+      "位置記錄未涵蓋角度和木片關係",
+      "正確：需對回木片方向與實驗室固定軸",
+      "質量差不是方向量",
+      "頻帶及數量不能恢復方向"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4891",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4891,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "同一批木片用質量變化標示含水程度。若只存量測當時的質量，還少什麼？",
+    "options": [
+      "木片堆容器扣除皮重後的名義空容積",
+      "介電試驗探頭所用的頻率和極化狀態",
+      "定義含水率所用的參考質量",
+      "木片量測結果的虛部和實部表示方式"
+    ],
+    "answer": 2,
+    "solution": "單一現時質量通常含木材和水分，不能直接分出水量。計算含水率要保留所採基準，如乾料質量，並註明分母，才能核對同一批木片在不同時點的比較。",
+    "explanation": "單一現時質量通常含木材和水分，不能直接分出水量。計算含水率要保留所採基準，如乾料質量，並註明分母，才能核對同一批木片在不同時點的比較。",
+    "optionExplanations": [
+      "體積不提供含水率的質量分母",
+      "這是介電條件而非水分質量基準",
+      "正確：知道基準才能把當下重量轉成有定義的比例",
+      "這是介電量的表達資訊"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4892",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4892,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "測試甲以水重除乾料重，測試乙以水重除含水後總重。即使材料各自帶入相同水重，可直接比兩個百分比嗎？",
+    "options": [
+      "不可，因兩者的分子都必為零",
+      "不可，定義的質量分母不同",
+      "可，只要分子都是水重",
+      "可，因都採同一百分號"
+    ],
+    "answer": 1,
+    "solution": "分子相同也可能因分母選擇不同而改變結果。應查兩試驗的乾重、濕重及水重關係，用共同基準表示後再比較；兩種百分比不可僅憑名稱互換。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "分子相同也可能因分母選擇不同而改變結果。應查兩試驗的乾重、濕重及水重關係，用共同基準表示後再比較；兩種百分比不可僅憑名稱互換。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "水量未必為零",
+      "正確：乾基和濕基有不同範圍",
+      "分母仍決定比值",
+      "百分號不提供定義"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4893",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4893,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "教學木片乾料八十克，加水後總量一百克。以加水後的總質量作分母，水分份額為多少？",
+    "options": [
+      "百分之一百二十五",
+      "百分之二十五",
+      "百分之八十",
+      "百分之二十"
+    ],
+    "answer": 3,
+    "solution": "水的質量為一百減八十即二十克。題目指定濕總重一百作分母，所以份額為二十除一百；若以乾料八十作基準，另得百分之二十五，與題意不同。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "水的質量為一百減八十即二十克。題目指定濕總重一百作分母，所以份額為二十除一百；若以乾料八十作基準，另得百分之二十五，與題意不同。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "濕重與乾重的整體比",
+      "用成乾基比例",
+      "這是乾料質量份額",
+      "正確：水分除以濕總重"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4894",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4894,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "木片兩個樣品的乾料質量和加水量都相等，但甲鬆散、乙較密集。欲把介電差全歸於水分，合理嗎？",
+    "options": [
+      "合理，乾料重固定就固定空隙",
+      "不合理，堆積結構同時不同",
+      "不合理，因此木片不可能吸水",
+      "合理，相同加水量已有對照"
+    ],
+    "answer": 1,
+    "solution": "整盒介電試驗受到木片及片間空間的組合影響。即使水重相同，鬆密程度不同仍可帶入材料分布的差異；應保留堆積體積及取樣條件，不能只看加水量。",
+    "explanation": "整盒介電試驗受到木片及片間空間的組合影響。即使水重相同，鬆密程度不同仍可帶入材料分布的差異；應保留堆積體積及取樣條件，不能只看加水量。",
+    "optionExplanations": [
+      "同乾重可有不同體積",
+      "正確：仍有未控制的容積與排列差",
+      "不能由混淆推無吸水",
+      "同水量不是排除其他因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4895",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4895,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "研究中乾料質量已知，兩次稱得濕重相同。可由此保證水分在每片木屑內分布相同嗎？",
+    "options": [
+      "不能，總重量不提供空間分布",
+      "可以，總水重一樣會指定各片",
+      "不能，所以總濕重也不能報",
+      "可以，只要是同一種木片"
+    ],
+    "answer": 0,
+    "solution": "樣品總重可描述整體所含物料的總量，但不能辨認水分在堆中的實際位置。相同加水重量可能對應不同空間分布，若研究要判讀局部狀態，仍須有匹配觀測。",
+    "explanation": "樣品總重可描述整體所含物料的總量，但不能辨認水分在堆中的實際位置。相同加水重量可能對應不同空間分布，若研究要判讀局部狀態，仍須有匹配觀測。",
+    "optionExplanations": [
+      "正確：整體質量不同於局部狀態",
+      "同總量可有不同分配",
+      "總濕重可如實保存",
+      "材種不保證水分遍布"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4896",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4896,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "已知浸潤後樣本原先有一筆質量，數小時後微波測量之前未重秤。若資料要配對含水量，最需查什麼？",
+    "options": [
+      "是否記錄木種俗名以推測兩時點水重相同",
+      "兩筆資料是否使用同一容器，不問兩次時間差",
+      "稱量時點能否代表實際介電測量時點",
+      "是否用同一頻率，據此視為含水率未變"
+    ],
+    "answer": 2,
+    "solution": "兩次量測若並不同時，樣品可能出現水分變化。若要用先前稱量代表介電測試狀態，應核對保存條件、時間間隔或新的含水量測，不能只用同件編號就認定一直等值。",
+    "explanation": "兩次量測若並不同時，樣品可能出現水分變化。若要用先前稱量代表介電測試狀態，應核對保存條件、時間間隔或新的含水量測，不能只用同件編號就認定一直等值。",
+    "optionExplanations": [
+      "木種不會證明兩筆有相同水重",
+      "同容器不能排除水分隨時間改變",
+      "正確：需核對配對時間及期間水分變化",
+      "同一頻率無法代替含水現況"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4897",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4897,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "同一盒木片質量固定，鬆裝時外形體積二公升，壓密後為一點六公升。僅問名義堆積密度，壓密後為原本幾倍？",
+    "options": [
+      "一點二五倍",
+      "一點六倍",
+      "零點八倍",
+      "相同"
+    ],
+    "answer": 0,
+    "solution": "名義堆積密度是總質量除外部所占體積。題設兩個質量相同，取密度比時便是原體積除以新體積，二除以一點六得一點二五；不能用體積比同順序當密度比。",
+    "explanation": "名義堆積密度是總質量除外部所占體積。題設兩個質量相同，取密度比時便是原體積除以新體積，二除以一點六得一點二五；不能用體積比同順序當密度比。",
+    "optionExplanations": [
+      "正確：分母縮小使密度增加",
+      "新體積本身不是倍數",
+      "取了新舊體積同序比",
+      "質量相同不足以保證同密度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4898",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4898,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜含水基準與堆積",
+    "question": "若報告只說「較濕」而未列水分計量基準，可以據此比較不同研究的確切差值嗎？",
+    "options": [
+      "可以，每個濕等級都相差固定值",
+      "不可以，所以應刪除文字觀察",
+      "可以，因「濕」在任何研究皆同定義",
+      "不可以，定性排序不提供同尺度的差值"
+    ],
+    "answer": 3,
+    "solution": "「較濕」可用於敘述其在特定試驗中的排序，卻沒有給兩批差距或分母。若要跨研究比較，應列量化值及量測方法，保留受測材料和環境條件。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "「較濕」可用於敘述其在特定試驗中的排序，卻沒有給兩批差距或分母。若要跨研究比較，應列量化值及量測方法，保留受測材料和環境條件。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "未定義等級間距",
+      "定性觀察仍可保留",
+      "相同字詞未必同判準",
+      "正確：必須有共同尺度和基準"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4899",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4899,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "木片介電研究只在指定頻帶內得到曲線。若讀者欲說所有頻段均已測試，應如何修正？",
+    "options": [
+      "掃描一段就等於量到所有頻率",
+      "只要同一材料，頻帶沒有意義",
+      "只報實際頻帶，其他範圍不得當作實測",
+      "須把頻帶以外的值全部補零"
+    ],
+    "answer": 2,
+    "solution": "試驗曲線只包含所覆蓋的頻率，其他範圍可能有不同反應。應注明有效頻帶與輸出定義；可再研究外推，但不能把未量頻段寫為已確認資料。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "試驗曲線只包含所覆蓋的頻率，其他範圍可能有不同反應。應注明有效頻帶與輸出定義；可再研究外推，但不能把未量頻段寫為已確認資料。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "局部訊息不等於全域",
+      "性質可能隨頻率變",
+      "正確：量測頻帶界定證據",
+      "未測不等於零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4900",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4900,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "若一組漸濕試件用某頻率讀介電量，另一組使用不同頻率，差異可以直接歸給含水程度嗎？",
+    "options": [
+      "可以，圖表單位相同即可",
+      "可以，因只有一件試材",
+      "不能，先核對頻率與其他量測條件",
+      "不能，因此一定都源於頻率"
+    ],
+    "answer": 2,
+    "solution": "多個條件同時改變時，差異無法唯一歸因。若要比較水分效應，宜用相同頻率的配對或另取相符資料，並留實際頻帶與測向供讀者理解。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "多個條件同時改變時，差異無法唯一歸因。若要比較水分效應，宜用相同頻率的配對或另取相符資料，並留實際頻帶與測向供讀者理解。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "相同單位不控制條件",
+      "同件也可不同頻率",
+      "正確：兩因素未分離",
+      "不能單獨判定另一因素"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4901",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4901,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "模型用低含水的實部資料校正，卻想宣稱已獨立驗證同頻率的虛部。合適的程序是什麼？",
+    "options": [
+      "將實部和虛部合併擬合，再把同一部分當作驗證用資料",
+      "分別重繪原實部曲線，依殘差大小宣布虛部已獨立驗證",
+      "固定原設定，比對未用於校正的虛部觀測",
+      "先用虛部調參至吻合，再把該筆資料列為外部驗證"
+    ],
+    "answer": 2,
+    "solution": "實部吻合不表示模型同時重現另一分量。若要獨立核對虛部，須使用相應材料、狀態與頻率的觀測，在不再調整原參數的前提下與預測比較。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "實部吻合不表示模型同時重現另一分量。若要獨立核對虛部，須使用相應材料、狀態與頻率的觀測，在不再調整原參數的前提下與預測比較。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "同一資料參與調參後不再獨立",
+      "沒有實際比對非校正用的虛部",
+      "正確：保留參數又分離資料才是驗證",
+      "調過參數的虛部數值不是外部檢查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4902",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4902,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "同一介電實驗測試一份濕木片，研究者想用它預報某片樑的抗彎剛度。若只有介電數據，還差什麼？",
+    "options": [
+      "只增加木片數量，無須量測樑的任何力學證據",
+      "把介電量乘截面慣性矩，直接作為抗彎剛度",
+      "相同頻段的介電圖多兩條曲線便足以證明剛度",
+      "相應力學測試或有效且可驗證的轉換關係"
+    ],
+    "answer": 3,
+    "solution": "木片介電觀察不直接包含構件的木紋幾何、力位移或支承條件。若想談結構剛度，還須有對應機械觀測與驗證，不宜將異質資料視為可直接互換。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "木片介電觀察不直接包含構件的木紋幾何、力位移或支承條件。若想談結構剛度，還須有對應機械觀測與驗證，不宜將異質資料視為可直接互換。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "樣本數增加不能取代有效驗證",
+      "介電量不是可直接代入的彈性模數",
+      "增加同類量測不會自己建立到剛度的關係",
+      "正確：應有與剛度對應的力學證據"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4903",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4903,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "兩張介電濕度圖一張標「直接量測」，另一張是用平均模型補出的缺值。整理成同一表時應如何註記？",
+    "options": [
+      "只要顏色相同便不必區分",
+      "只保留推估而刪除量測",
+      "將補值都當作原來的直接讀值",
+      "保留實測及推估兩欄或明確標記"
+    ],
+    "answer": 3,
+    "solution": "模型補點能描述按假設得到的曲線，但不是原始觀測。分別註記來源讓讀者檢查哪些看法由資料直接支持，哪些依賴估算，而不使缺失區假裝有實測。",
+    "explanation": "模型補點能描述按假設得到的曲線，但不是原始觀測。分別註記來源讓讀者檢查哪些看法由資料直接支持，哪些依賴估算，而不使缺失區假裝有實測。",
+    "optionExplanations": [
+      "配色不變更資料來源",
+      "刪原始會失去驗證依據",
+      "補值沒有原始儀器證據",
+      "正確：不同證據種類需分開"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4904",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4904,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "兩份木片試驗報告的相同濕度組各只有一盒與五盒。要比較組內差異，可以怎麼說？",
+    "options": [
+      "五盒可提供部分離散資訊，一盒不能確認組內變異",
+      "兩組的平均都足以確定全部散布",
+      "五盒的散布可當成一盒組的直接實測",
+      "一盒數少故可保證沒有變異"
+    ],
+    "answer": 0,
+    "solution": "一個有效量測可以描述該盒，但無法估計同配置的樣本間變異。五盒的觀測可多提供其組內範圍，卻不能自動轉用為另一材料組的資料。比較記錄須保留可追溯的樣本與條件。",
+    "explanation": "一個有效量測可以描述該盒，但無法估計同配置的樣本間變異。五盒的觀測可多提供其組內範圍，卻不能自動轉用為另一材料組的資料。比較記錄須保留可追溯的樣本與條件。",
+    "optionExplanations": [
+      "正確：分開試件觀測與組內散布",
+      "平均不提供完整分布",
+      "另一組不是同樣觀測",
+      "少樣本不證無變異"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4905",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4905,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "假想相同含水條件下，試驗甲讀實部二點一及虛部零點九，試驗乙讀實部二點一但無可信虛部。兩組可以直接比較何者？",
+    "options": [
+      "乙沒有虛部即表示其值正好為零",
+      "兩組複數讀值已確定完全相同",
+      "在定義相符時可比較實部，虛部缺一側",
+      "兩組虛部都是零點九"
+    ],
+    "answer": 2,
+    "solution": "資料的兩部分可按其觀測完整度分開處理。兩組都量到相符定義的實部，可以直接比較此分量；沒有可信虛部代表未確認，不能假定與甲相等或為零。",
+    "explanation": "資料的兩部分可按其觀測完整度分開處理。兩組都量到相符定義的實部，可以直接比較此分量；沒有可信虛部代表未確認，不能假定與甲相等或為零。",
+    "optionExplanations": [
+      "缺值不等於零",
+      "複數還需要另一分量",
+      "正確：保留有效比較及缺失範圍",
+      "乙沒有該觀測"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4906",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4906,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "木片介電與含水試驗｜條件及驗證範圍",
+    "question": "原始研究顯示針葉木片在受測濕度及排列下具有方向差。可否用它代表所有木板的方向性？",
+    "options": [
+      "可，所用波段相同就足夠",
+      "不可，所以此次研究沒有任何價值",
+      "可，只要產品名稱含木",
+      "不可，需限制受測木片與實驗狀態"
+    ],
+    "answer": 3,
+    "solution": "木片堆積和木板有不同幾何及材料相分布，其方向效果也可能不一樣。原研究可支援特定受測條件的有用比較，若要外推其他尺度，則須核對相符條件及獨立證據。",
+    "explanation": "木片堆積和木板有不同幾何及材料相分布，其方向效果也可能不一樣。原研究可支援特定受測條件的有用比較，若要外推其他尺度，則須核對相符條件及獨立證據。",
+    "optionExplanations": [
+      "頻率相同仍不代表試件相同",
+      "條件有限不否定觀測",
+      "名稱不決定物理組成",
+      "正確：描述適用的材料與條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "Rönnow 等：針葉木片的微波複數介電率、方向差與含水原始實驗",
+        "url": "https://link.springer.com/article/10.1186/s10086-022-02026-5"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
