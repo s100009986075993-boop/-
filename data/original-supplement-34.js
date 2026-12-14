@@ -7399,5 +7399,3705 @@ if (typeof originalBank !== "undefined" && originalBank.length === 20841) for (c
       }
     ],
     "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5868",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5868,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：出料資料差",
+    "question": "拌和機同期報表只有各材料的設定用量，無實際計量。依水利署附件一廠驗表，何者必須補？",
+    "options": [
+      "材料目前的市場價格",
+      "當班第一位司機的送達地點",
+      "實秤值及誤差",
+      "把所有盤次合成一個重量"
+    ],
+    "answer": 2,
+    "solution": "設定值是控制系統想達到的目標，實際值才表明投入量有無偏差。廠驗表要求在拌和作業同步顯示與列印單盤所需資料，不能以目標用量取代稱量證據。",
+    "explanation": "設定值是控制系統想達到的目標，實際值才表明投入量有無偏差。廠驗表要求在拌和作業同步顯示與列印單盤所需資料，不能以目標用量取代稱量證據。",
+    "optionExplanations": [
+      "價格不反映秤量結果",
+      "卸貨位置與盤次數據不同",
+      "正確：附件需分辨設定與實際",
+      "加總會隱藏單盤偏差"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5869",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5869,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：車料與文件",
+    "question": "題設按水利署第03310章且沒有特殊條款。預拌車已到但無隨車送貨單，工班說卸完由終點時間補全即可。就交貨程序何者正確？",
+    "options": [
+      "等待抗壓試驗後再補建立到貨關係",
+      "先卸車再用當日累計量取代送貨單",
+      "只由司機口述製作一份空白出貨表",
+      "卸料前查隨車憑據"
+    ],
+    "answer": 3,
+    "solution": "交貨單在卸料前用來核對貨品與契約，不是事後單憑完成時間推定。若未隨車備單，題設條款不准按一般料照常使用，日誌和後來的試驗亦無法補成原始送貨憑據。",
+    "explanation": "交貨單在卸料前用來核對貨品與契約，不是事後單憑完成時間推定。若未隨車備單，題設條款不准按一般料照常使用，日誌和後來的試驗亦無法補成原始送貨憑據。",
+    "optionExplanations": [
+      "結果不能倒推車料文件",
+      "事後量不能證明該車材料規格",
+      "口述空白表非原隨貨單",
+      "正確：原文把送貨單列為卸前身分核對"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5870",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5870,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：位置追溯",
+    "question": "同一日兩種設計強度混凝土分送不同部位，出貨單都有到達與完成時間，但未填實際澆置位置。補哪種欄位最有助將供應資料對回構造物？",
+    "options": [
+      "單一總量欄及全部出貨總時間",
+      "兩種混凝土的共同收貨地址",
+      "每車澆置部位",
+      "各司機進場前的手機號碼"
+    ],
+    "answer": 2,
+    "solution": "同日多規格不代表一定混料，但若沒有逐車的部位紀錄，之後無法由交貨資料定位實際澆置處。施工日誌宜保留構造物、範圍及取樣對應，不以所有出貨共用同一工地地址取代。",
+    "explanation": "同日多規格不代表一定混料，但若沒有逐車的部位紀錄，之後無法由交貨資料定位實際澆置處。施工日誌宜保留構造物、範圍及取樣對應，不以所有出貨共用同一工地地址取代。",
+    "optionExplanations": [
+      "整日彙總會抹去對應",
+      "地址粒度不足",
+      "正確：能接上單車料與使用位置",
+      "聯絡方式不是部位追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5871",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5871,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：聯單去向",
+    "question": "題設採水利署第03310章的兩份逐車送貨單。澆置完成後，正常的聯單去向為何？",
+    "options": [
+      "簽收留一、隨車回廠一",
+      "兩份只交司機保留，施工單位不存",
+      "一份當試體標籤，另一份直接銷毀",
+      "兩份全部留施工單位，不回傳供應端"
+    ],
+    "answer": 0,
+    "solution": "條款安排同一車的兩份憑據分別保存在工地與回送至供應廠，供後續交叉查核。試體標記應連到這些資料但不是把原送貨聯單剪貼成試體身分。",
+    "explanation": "條款安排同一車的兩份憑據分別保存在工地與回送至供應廠，供後續交叉查核。試體標記應連到這些資料但不是把原送貨聯單剪貼成試體身分。",
+    "optionExplanations": [
+      "正確：可讓雙方均保存同車紀錄",
+      "工地缺交貨追溯紀錄",
+      "送貨單和試體標籤不同",
+      "漏掉供應端一份"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5872",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5872,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：現場樣品簽證",
+    "question": "題設工程按第03310章一般檢驗流程。試體製作完成後承包商已送實驗室，但沒有會同取樣或樣品簽名紀錄。哪個品管問題仍存在？",
+    "options": [
+      "缺的是原廠混凝土價格紀錄",
+      "只需數出試體數量就能替代簽名",
+      "只要報告強度高就能證明見證完整",
+      "欠缺會同與樣品確認"
+    ],
+    "answer": 3,
+    "solution": "實驗室報告證明的是收到的樣品經試驗有何數值，不會自行證明樣品由哪批料、在何處取到。規範另要求會同取樣及簽認等程序，不能被合格的強度結果替代。",
+    "explanation": "實驗室報告證明的是收到的樣品經試驗有何數值，不會自行證明樣品由哪批料、在何處取到。規範另要求會同取樣及簽認等程序，不能被合格的強度結果替代。",
+    "optionExplanations": [
+      "價格不涉及樣品身分",
+      "數量不能證明來源",
+      "結果與程序不是一回事",
+      "正確：欠缺的是取樣見證可追溯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5873",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5873,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：配比採計分組",
+    "question": "同一構造物當日使用兩種設計強度，工班將其體積合算後回填單一試驗計畫列。依水利署第03310章第3.8.1款應如何修正？",
+    "options": [
+      "只按總體積計一組并不列強度",
+      "依實驗室收件時間任意重新分組",
+      "把出貨先後順序當成同強度分組",
+      "依不同強度分算"
+    ],
+    "answer": 3,
+    "solution": "檢驗計畫首先辨別材料分組，對不同強度各自計算數量及所需試驗組數。把全部體積合計會遺失個別強度的試驗頻率依據，試體結果也不能代表另一種強度。",
+    "explanation": "檢驗計畫首先辨別材料分組，對不同強度各自計算數量及所需試驗組數。把全部體積合計會遺失個別強度的試驗頻率依據，試體結果也不能代表另一種強度。",
+    "optionExplanations": [
+      "加總會混掉規格分項",
+      "收件時間不能改變原料所屬",
+      "順序不是強度識別",
+      "正確：組數需對應各強度材料"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5874",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5874,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：試體標籤欄",
+    "question": "題設採水利署第03310章；圓柱試體只記工程及日期，同日同配比卻澆了兩個部位。監造要求補何項才能把成品疏失對應正確位置？",
+    "options": [
+      "各拌和車速度上限",
+      "養護水槽的品牌型號",
+      "各組所代表部位",
+      "工務所計畫開工日期"
+    ],
+    "answer": 2,
+    "solution": "標籤要把同一筆試驗結果與確切的澆置區域連起來。日期與配比雖能排除部分批次，仍不足以區分同日同配比的兩處；本條亦要求記載澆置位置並簽認。",
+    "explanation": "標籤要把同一筆試驗結果與確切的澆置區域連起來。日期與配比雖能排除部分批次，仍不足以區分同日同配比的兩處；本條亦要求記載澆置位置並簽認。",
+    "optionExplanations": [
+      "與試體代表部位無涉",
+      "可作設備紀錄但不辨部位",
+      "正確：可區分同日不同部位",
+      "全工程日期層級過粗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5875",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5875,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：養護交接時點",
+    "question": "依水利署第03310章，這批圓柱試體於週一 16:25 製作完畢，須靜置保護至少 24 小時後再送驗室。以下何時最早合乎條件？",
+    "options": [
+      "星期二上午08:25",
+      "星期三16:25",
+      "星期二中午12:25",
+      "星期二16:25"
+    ],
+    "answer": 3,
+    "solution": "試體前置保護是按實際製作時間起算，一天不是一換日就完成。星期二同一時刻已滿二十四小時，再依實驗室運送和標準養護安排辦理，不替代規定的前置程序。",
+    "explanation": "試體前置保護是按實際製作時間起算，一天不是一換日就完成。星期二同一時刻已滿二十四小時，再依實驗室運送和標準養護安排辦理，不替代規定的前置程序。",
+    "optionExplanations": [
+      "僅十六小時",
+      "雖已滿但不是最早",
+      "僅二十小時",
+      "正確：恰好滿一日"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5876",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5876,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：評估排序",
+    "question": "依水利署第03310章的同強度同工項28天品質評估表，承包商將低值移到最後以改善移動平均外觀。應採哪個順序？",
+    "options": [
+      "按抗壓值由高到低",
+      "按製作日期排序",
+      "按送達實驗室的時間倒序",
+      "依每週好壞值交替安排"
+    ],
+    "answer": 1,
+    "solution": "控制圖要呈現施工品質隨時間的變動，若依數值高低重新排序就會刪去真正的相鄰關係。規範要求依製作日期排列結論，不能利用重排使移動平均較好看。",
+    "explanation": "控制圖要呈現施工品質隨時間的變動，若依數值高低重新排序就會刪去真正的相鄰關係。規範要求依製作日期排列結論，不能利用重排使移動平均較好看。",
+    "optionExplanations": [
+      "按高低排序會改變相鄰群",
+      "正確：規範指定原始製作順序",
+      "收件順序非製作時間",
+      "人為重排曲解時序"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5877",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5877,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：單組與平均雙門檻",
+    "question": "採題設水利署第03310章，設計強度 280 kgf/cm²；三個連續組的組平均為 240、300、310。哪項數學判讀正確？",
+    "options": [
+      "平均達標、單組不足",
+      "三組平均與單組條件均不通過",
+      "三組平均不達而單組皆通過",
+      "三組與單組條件均通過"
+    ],
+    "answer": 0,
+    "solution": "先計算連續三組平均為二百八十三點三左右，再另一項核對最低組不得低於設計減三十五，即二百四十五。二百四十未通過，所以不可只憑群平均放行。",
+    "explanation": "先計算連續三組平均為二百八十三點三左右，再另一項核對最低組不得低於設計減三十五，即二百四十五。二百四十未通過，所以不可只憑群平均放行。",
+    "optionExplanations": [
+      "正確：均值約二八三點三而二四〇低於二四五",
+      "平均通過並非雙敗",
+      "整批平均其實超過二八〇",
+      "漏查個別地板"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5878",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5878,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：控制圖樣本門檻",
+    "question": "兩個相同強度但不同工項各有 8、9 組試體，承包商合報 17 組擬用水利署第03310章品質評估表。應如何判讀？",
+    "options": [
+      "先把工項名刪去就可合併評估",
+      "各不足十五，不可合併",
+      "從兩工項挑十五組好值即可啟動",
+      "因總數十七而兩工項皆各自達門檻"
+    ],
+    "answer": 1,
+    "solution": "所列品質評估條件同時看強度與工項，不由合計件數決定。八組和九組分開都不足十五，故不能合併啟動這項評估；個別試驗及其他驗收責任仍在。",
+    "explanation": "所列品質評估條件同時看強度與工項，不由合計件數決定。八組和九組分開都不足十五，故不能合併啟動這項評估；個別試驗及其他驗收責任仍在。",
+    "optionExplanations": [
+      "刪欄不會改現有工項差異",
+      "正確：規範須同強度同工項",
+      "選值破壞代表性",
+      "總和不能代表各組"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5879",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5879,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：量秤滿量程",
+    "question": "水利署附件一允許計量秤準確度在容量 ±0.4% 內。容量 2000 kg 的秤實測差 7 kg，僅比較此數值是否符合？",
+    "options": [
+      "允差二公斤，七公斤超限",
+      "允差四公斤，七公斤超限",
+      "允差二十公斤，七公斤在內",
+      "允差八公斤，七公斤在範圍內"
+    ],
+    "answer": 3,
+    "solution": "百分之零點四要乘題指定的秤量裝置容量，而不是這一盤正在秤多少。容量二千公斤所對應的幅度是八公斤，七公斤位於區間內，仍需另外核對歸零等項。",
+    "explanation": "百分之零點四要乘題指定的秤量裝置容量，而不是這一盤正在秤多少。容量二千公斤所對應的幅度是八公斤，七公斤位於區間內，仍需另外核對歸零等項。",
+    "optionExplanations": [
+      "用錯成千分之一",
+      "把基數減半",
+      "把百分比誤大",
+      "正確：兩千乘零點零零四等於八"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5880",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5880,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：彌補防錯",
+    "question": "膠結材料槽身外標記正確，輸送車到廠時，幾個進料口沒有類型及品牌標示。依附件一第一覽表何者適合列為缺失？",
+    "options": [
+      "進料口也須標示",
+      "把不同料種進口全部改為同一顏色",
+      "只靠駕駛熟悉管線就不需核對",
+      "槽身標籤足夠，可省略卸料點標籤"
+    ],
+    "answer": 0,
+    "solution": "槽身用來顯示儲料內容，進料口則是司機接管的第一個界面。附件把兩個位置都列入清晰標示，避免正確車料卻錯卸到另一槽，之後再由批次報表追查。",
+    "explanation": "槽身用來顯示儲料內容，進料口則是司機接管的第一個界面。附件把兩個位置都列入清晰標示，避免正確車料卻錯卸到另一槽，之後再由批次報表追查。",
+    "optionExplanations": [
+      "正確：源頭選口和槽身都要可識別",
+      "相同顏色會降低區別",
+      "人員習慣不是可靠識別",
+      "卸料點仍可能接錯"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5881",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5881,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：排空殘留",
+    "question": "試跑預拌廠計量器，卸料結束後秤指針可以歸零，但計量斗內仍黏有上批材料。廠驗紀錄哪項不能因歸零一併勾選？",
+    "options": [
+      "實驗室有無水槽位置標牌",
+      "是否排空且無附著",
+      "使用者是否填完進料日期",
+      "稱重容量是否與採購表相同"
+    ],
+    "answer": 1,
+    "solution": "秤上讀值歸零不等於斗內物料已完全出去，可能只是設定歸零。附件要求計量器能徹底卸料且沒有附著物，需觀察內部或查清桶紀錄，不能以零值代替。",
+    "explanation": "秤上讀值歸零不等於斗內物料已完全出去，可能只是設定歸零。附件要求計量器能徹底卸料且沒有附著物，需觀察內部或查清桶紀錄，不能以零值代替。",
+    "optionExplanations": [
+      "與計量斗殘留無關",
+      "正確：規範將殘留和秤歸零分列",
+      "日期不能消除黏附",
+      "容量不判斷是否卸空"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5882",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5882,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：細度模數兩重條件",
+    "question": "水利署廠驗資料中，細粒料細度模數總範圍 2.3–3.1，且相對試驗基準不得偏離超過 0.2。基準為 2.60，這批為 2.85。應判讀？",
+    "options": [
+      "總範圍外，但仍與基準很接近",
+      "總範圍內，且較基準只偏0.15",
+      "總值合格、相差超限",
+      "總範圍外且根本無需比較基準"
+    ],
+    "answer": 2,
+    "solution": "兩道條件用途不同，一道排除過粗過細，另一道控制同料源相對基準的偏移。這批仍在二點三至三點一內，卻比基準高零點二五，因此不能只核對總範圍。",
+    "explanation": "兩道條件用途不同，一道排除過粗過細，另一道控制同料源相對基準的偏移。這批仍在二點三至三點一內，卻比基準高零點二五，因此不能只核對總範圍。",
+    "optionExplanations": [
+      "實測仍在範圍內",
+      "減法錯誤",
+      "正確：二點八五減二點六〇等於零點二五",
+      "此數未超過大範圍"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5883",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5883,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：監控與卸料防混",
+    "question": "附件一查驗粒料區，原料進料室已有監視器，但不同尺寸顆粒同堆於一座露天槽。核對結論何者妥善？",
+    "options": [
+      "只要廠房地址相符即可放行",
+      "監視器可等效各尺寸獨立儲放",
+      "仍缺不同粒徑分儲",
+      "同來源只要錄到就可直接混堆"
+    ],
+    "answer": 2,
+    "solution": "控制室監視設備是為掌握存量與卸料狀況，而實際不同料源或尺寸分倉是另一項物理防混措施。即使可回放卸料影像，已混堆的粒料也不能只藉此判定符合。",
+    "explanation": "控制室監視設備是為掌握存量與卸料狀況，而實際不同料源或尺寸分倉是另一項物理防混措施。即使可回放卸料影像，已混堆的粒料也不能只藉此判定符合。",
+    "optionExplanations": [
+      "登記文件不替代場地巡查",
+      "監控不能分隔料堆",
+      "正確：設備有影像但未達另一儲存條件",
+      "不同尺寸仍有分開要求"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5884",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5884,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：用水計量漏失",
+    "question": "水計量器的校驗證仍有效，但拌和機前輸水管有漏點。附件一如何要求查驗？",
+    "options": [
+      "校驗有效足以抵銷輸送漏水",
+      "另查輸送管漏水",
+      "將漏點視為儲槽自然蒸發",
+      "只量水槽容量而不查管線"
+    ],
+    "answer": 1,
+    "solution": "水量即使開始秤得正確，往拌和機的管路漏失仍可能使實際送入量不同。附件要求確認閥門閉合與水路不漏，不能讓校驗證書替代現場路徑查驗。",
+    "explanation": "水量即使開始秤得正確，往拌和機的管路漏失仍可能使實際送入量不同。附件要求確認閥門閉合與水路不漏，不能讓校驗證書替代現場路徑查驗。",
+    "optionExplanations": [
+      "校驗不代表輸送保量",
+      "正確：水從計量到拌和機仍要保有完整路徑",
+      "管漏不是正常水槽蒸發",
+      "容積資料不能取代巡查"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5885",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5885,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：時序設備測試",
+    "question": "預拌機操作臺可顯示已拌秒數，但未到設定時間時仍能正常卸料。依水利署附件一，應查缺什麼？",
+    "options": [
+      "欠提前卸料聯鎖",
+      "卸料機具是否漆上廠徽",
+      "與拌和時間無關的出貨色單",
+      "提高報表列印字級即可"
+    ],
+    "answer": 0,
+    "solution": "計時器存在並不表示有避免提前卸料的功能。廠驗表要求時間未到時不能卸料，應在核准廠驗項目中分別查顯示功能與控制行為，不靠畫面出現秒數放行。",
+    "explanation": "計時器存在並不表示有避免提前卸料的功能。廠驗表要求時間未到時不能卸料，應在核准廠驗項目中分別查顯示功能與控制行為，不靠畫面出現秒數放行。",
+    "optionExplanations": [
+      "正確：文件要求未達時間不能卸料",
+      "設備外觀不對應控制功能",
+      "出貨印色無關",
+      "顯示及連鎖是分開的查項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5886",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5886,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：材料串線防誤",
+    "question": "預拌廠的飛灰與膠結材料各有獨立料槽，廠驗卻發現兩者在下游有一條可誤開的共用通道。依水利署附件一，如何審？",
+    "options": [
+      "已分槽便無須再追查下游",
+      "另查混用通道",
+      "共用通道比標籤更能防止錯送",
+      "只查槽內留樣顏色即可放行"
+    ],
+    "answer": 1,
+    "solution": "材料分開倉儲不能只看槽的數量，還須沿輸送路徑辨認運轉時是否可能混用。個別容器標識正確，仍不會消除後端管路交叉導致的潛在誤送。這項判斷以題設工程採用的規範為限。",
+    "explanation": "材料分開倉儲不能只看槽的數量，還須沿輸送路徑辨認運轉時是否可能混用。個別容器標識正確，仍不會消除後端管路交叉導致的潛在誤送。這項判斷以題設工程採用的規範為限。",
+    "optionExplanations": [
+      "不代表整條輸送路徑獨立",
+      "正確：文件同時要求儲存及防交叉混料",
+      "共用路徑反會增加誤配機會",
+      "顏色不能驗證設備配置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5887",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5887,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：秤量設備專用",
+    "question": "預拌廠提議把質量計量的水泥與其他物料共用同個秤量槽，理由是不同班錯開。依水利署附件一要求，哪項判斷正確？",
+    "options": [
+      "只需要增加日誌簽章即可共用",
+      "水泥需專用秤槽",
+      "把獨立出貨編號改相同即可",
+      "只要班次分開便符合要求"
+    ],
+    "answer": 1,
+    "solution": "水泥按質量計量時，附件要求專用的秤量槽，不只是工班策略。分時使用未消除交叉殘留或誤用的路徑，故送審圖要分清各材料分支及對應設備。這項判斷以題設工程採用的規範為限。",
+    "explanation": "水泥按質量計量時，附件要求專用的秤量槽，不只是工班策略。分時使用未消除交叉殘留或誤用的路徑，故送審圖要分清各材料分支及對應設備。這項判斷以題設工程採用的規範為限。",
+    "optionExplanations": [
+      "簽章不能取代設備配置",
+      "正確：附件要求專用而非只分時間",
+      "識別號不解槽殘留或混用",
+      "排班未改設備共用"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5888",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5888,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：特訂批次記錄",
+    "question": "題設案 3.7.4 表採用原文，有人要到第三方送圓柱試體抗壓結果時才順便查新拌混凝土水溶性氯離子。哪項是題設安排？",
+    "options": [
+      "以配比設計強度表代替一次現場試驗",
+      "圓柱破壞後只做碎片重量核對",
+      "製作試體時自主檢驗",
+      "用當月第一批圓柱抗壓推定其餘氯量"
+    ],
+    "answer": 2,
+    "solution": "氯離子含量和硬固後抗壓強度不是可互相推定的一個指標。題設表把新拌自主檢查安排在製作圓柱試體時，資料建檔備查，跟試體日後破壞試驗屬不同紀錄。",
+    "explanation": "氯離子含量和硬固後抗壓強度不是可互相推定的一個指標。題設表把新拌自主檢查安排在製作圓柱試體時，資料建檔備查，跟試體日後破壞試驗屬不同紀錄。",
+    "optionExplanations": [
+      "設計表未反映新拌實測",
+      "試材與檢查目的錯誤",
+      "正確：時點及新拌試料都符合該列",
+      "抗壓不能推算當批氯量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5889",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5889,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：澆前停留點",
+    "question": "題設採第03310章且澆前查驗發現預埋件未定位。施工團隊完成自行調整後何時可進入下一工序？",
+    "options": [
+      "只要到場混凝土未超時即可澆",
+      "待澆完再由試體測值證明隱蔽件位置",
+      "監造複驗通過後",
+      "自行拍照便可先澆後補簽"
+    ],
+    "answer": 2,
+    "solution": "未達澆前查驗的部位，修正完成後仍需由監造再確認，不能由工班單方面取消停留點。交貨狀態和已固定的隱蔽構件也分屬不同檢查，不能互相抵銷。",
+    "explanation": "未達澆前查驗的部位，修正完成後仍需由監造再確認，不能由工班單方面取消停留點。交貨狀態和已固定的隱蔽構件也分屬不同檢查，不能互相抵銷。",
+    "optionExplanations": [
+      "交貨時間與澆前查驗是不同停留點",
+      "試體無法證明預埋定位",
+      "正確：改善後仍須再查",
+      "自行證據不等同監造查驗"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5890",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5890,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：試驗時程不是驗收標準改寫",
+    "question": "依題設第03310章，圓柱原指定 28 天抗壓，有人看到逾 35 天才試驗另列處置，就在試驗計畫上預定一律第 35 天才測。何者正確？",
+    "options": [
+      "三十五天就是新的指定材齡",
+      "只要強度合格，材齡不用留下",
+      "二十八與三十五可任選而不用區別",
+      "維持二十八天齡期"
+    ],
+    "answer": 3,
+    "solution": "規範要求二十八天做抗壓，逾期條款描述的是未按時完成後的工程處置，不是允許計畫把第廿八天改成其他時點。兩欄都應留在試驗交接資料中。",
+    "explanation": "規範要求二十八天做抗壓，逾期條款描述的是未按時完成後的工程處置，不是允許計畫把第廿八天改成其他時點。兩欄都應留在試驗交接資料中。",
+    "optionExplanations": [
+      "把處置門檻誤作預定齡期",
+      "強度解讀需保存材齡和紀錄",
+      "不能互換兩種目的",
+      "正確：試驗應做時間與逾期處置不同"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5891",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5891,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：單組三支與三組",
+    "question": "按第03310章，三個圓柱從同一次取樣製作，工程師見三支報告就說已可直接算「連續三組平均」。哪項修正？",
+    "options": [
+      "三支仍只是同一組",
+      "三支中最大值可當作三組平均",
+      "以試壓日期相同自動取得三個組號",
+      "每一支就是獨立一組"
+    ],
+    "answer": 0,
+    "solution": "規範表中的單組先由一組內試體結果形成，與連續三個獨立試體組的統計層級有別。三支來自同次取樣並不會自動增加組數，不可因報告有三列就誤填。",
+    "explanation": "規範表中的單組先由一組內試體結果形成，與連續三個獨立試體組的統計層級有別。三支來自同次取樣並不會自動增加組數，不可因報告有三列就誤填。",
+    "optionExplanations": [
+      "正確：規範區分每組支數和連續組數",
+      "最大值與組群平均不同",
+      "日期相同不新增組數",
+      "混淆試體及組的層級"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5892",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5892,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：區間尾數規則",
+    "question": "按題設第03310章第3.8.7(2)，同強度且不適用鑽心取樣的構造物共有 239 m³，每滿 100 m³ 一組，尾數達 40 m³ 加組。需幾組？",
+    "options": [
+      "兩組",
+      "一組",
+      "三組",
+      "四組"
+    ],
+    "answer": 0,
+    "solution": "先把二百三十九分成兩個完整的一百立方公尺，再辨認餘數三十九。題設的加組從四十起計，而不是只要有餘數就加，因此總共兩組；同強度分列才可套此算式。",
+    "explanation": "先把二百三十九分成兩個完整的一百立方公尺，再辨認餘數三十九。題設的加組從四十起計，而不是只要有餘數就加，因此總共兩組；同強度分列才可套此算式。",
+    "optionExplanations": [
+      "正確：二段完整而三十九不足加組",
+      "少計完整的一百段",
+      "把所有尾數一律進位",
+      "超過完整段與規範尾量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5893",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5893,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：坍度許可差選列",
+    "question": "題設引用第03310章第3.7.4表，以設計值分列坍度許可差。配比設計 100 mm，量得 130 mm；只按這張表何者正確？",
+    "options": [
+      "以實測超過100選正負40毫米",
+      "設計等於100則不適用任何列",
+      "應用正負40毫米，本次符合",
+      "允差 ±25 mm，本次超限"
+    ],
+    "answer": 3,
+    "solution": "許可差列是按配比設計的坍度選，不依實測結果倒回改選。設計一百落在小於等於一百，實測多三十毫米，大於此列的二十五毫米，所以超出。這項判斷以題設工程採用的規範為限。",
+    "explanation": "許可差列是按配比設計的坍度選，不依實測結果倒回改選。設計一百落在小於等於一百，實測多三十毫米，大於此列的二十五毫米，所以超出。這項判斷以題設工程採用的規範為限。",
+    "optionExplanations": [
+      "不是由實測值自行換級",
+      "門檻含等於",
+      "四十是大於一百的設計列",
+      "正確：設計值恰屬小於等於一百"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5894",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5894,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：試驗排程增加",
+    "question": "題設第03310章第3.7.2，監造因變更設計增加已編列的檢驗項目；另一處是廠商過失後必須再驗。查驗紀錄為何要分兩項而不寫成同一原因？",
+    "options": [
+      "所有增加檢驗均當成同一廠商過失",
+      "成因及費用歸屬不同",
+      "兩者都不需保存召集理由",
+      "同日辦理就只算原本一項"
+    ],
+    "answer": 1,
+    "solution": "依題設條文，變更設計或監造必要增加的檢驗與不合格再驗、廠商過失檢驗有不同費用處理。應保留項目原因、增列依據及實際取樣紀錄，後續才能對到契約責任。",
+    "explanation": "依題設條文，變更設計或監造必要增加的檢驗與不合格再驗、廠商過失檢驗有不同費用處理。應保留項目原因、增列依據及實際取樣紀錄，後續才能對到契約責任。",
+    "optionExplanations": [
+      "新增可能來自設計變更",
+      "正確：機關增項與過失再驗有區別",
+      "理由是責任判別資料",
+      "日期相同也不消除原因"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-construction-5895",
+    "slug": "construction",
+    "source": "original",
+    "questionNo": 5895,
+    "year": 0,
+    "subject": "建築構造與施工",
+    "chapter": "混凝土施工品管：變異係數門檻選列",
+    "question": "題設第03310章單次品質評估表，22 組對應變異係數 16%。既有報表計得恰好 16%，條文只在「大於」表值時觸發該項處置。何者正確？",
+    "options": [
+      "等於不觸發",
+      "未到30組一律無法依表評估",
+      "等於已觸發因須小於16%",
+      "應套25組以上的15%後判超出"
+    ],
+    "answer": 0,
+    "solution": "先依二十二組選二十至二十四組列，再比較等值是否符合觸發語意。十六百分比並未大於十六，本項不觸發；也不能據此宣稱所有強度與程序均已合格。",
+    "explanation": "先依二十二組選二十至二十四組列，再比較等值是否符合觸發語意。十六百分比並未大於十六，本項不觸發；也不能據此宣稱所有強度與程序均已合格。",
+    "optionExplanations": [
+      "正確：條件用的是嚴格大於",
+      "表明列樣本少於三十組的範圍",
+      "把大於改為大於等於",
+      "選錯評估組數區間"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "水利署施工規範附件10 第03310章結構用混凝土",
+        "url": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10748"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4436",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4436,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／安裝高度",
+    "question": "教室燈具的指定光中心標高為 2.95 m，水平工作面標高 0.75 m。按室內燈具間距準則，應使用的安裝高度是多少？",
+    "options": [
+      "0.75 m",
+      "2.95 m",
+      "3.70 m",
+      "2.20 m"
+    ],
+    "answer": 3,
+    "solution": "室內計算燈具排列時，有效高度是燈具的指定光度參考位置到受照工作面的垂直距離，並非建築淨高。在本案，兩處標高使用同一基準面，因此相減為二點二公尺。若工作面或光中心位置改變，計算高度也要隨之更新。",
+    "explanation": "室內計算燈具排列時，有效高度是燈具的指定光度參考位置到受照工作面的垂直距離，並非建築淨高。在本案，兩處標高使用同一基準面，因此相減為二點二公尺。若工作面或光中心位置改變，計算高度也要隨之更新。",
+    "optionExplanations": [
+      "此為工作面距地的標高。",
+      "此為光中心距地的標高，未扣除工作面。",
+      "相加不是兩點之間的垂直距離。",
+      "正確：兩個具有共同基準的標高相減。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Mounting height (interior)",
+        "url": "https://ies.org/definitions/mounting-height-mh-interior/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4437",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4437,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／間距準則判讀",
+    "question": "型錄列同一燈具 SC＝1.15，圖面算出實際 S/MH＝1.25，規則陣列及工作面都符合該 SC 的比較前提。初步如何解讀？",
+    "options": [
+      "工作面平均照度一定合格",
+      "比值超出參考",
+      "照明功率密度超限",
+      "間距比小於建議上限"
+    ],
+    "answer": 1,
+    "solution": "實設間距比等於中心距除以燈具到工作面的高度；產品的間距準則則是規則陣列均勻性預估所用的上限參考。一點二五大於一點一五，表示照明配置超過這項初步參考，不能只憑這個比值判定平均照度或功率。",
+    "explanation": "實設間距比等於中心距除以燈具到工作面的高度；產品的間距準則則是規則陣列均勻性預估所用的上限參考。一點二五大於一點一五，表示照明配置超過這項初步參考，不能只憑這個比值判定平均照度或功率。",
+    "optionExplanations": [
+      "平均照度另須利用配光或計算結果查核。",
+      "正確：正確比較實際間距比與型錄的參考上限。",
+      "兩個比值都沒有用到瓦數或地板面積。",
+      "兩個比值大小關係相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4438",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4438,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／雙軸光度",
+    "question": "一款矩形燈具的型錄明示長軸 SC 1.30、短軸 SC 0.90。有效高度同為 2.0 m，長、短軸兩方向的實際中心距分別為 2.50、1.90 m。哪個方向超出自己的參考上限？",
+    "options": [
+      "只有長軸",
+      "兩軸均超出",
+      "兩軸均未超出",
+      "只有短軸"
+    ],
+    "answer": 3,
+    "solution": "有不同方向的準則值時，要先把燈具的局部方向對到配置圖，再把每個實際中心距除以同一有效高度。長向的實際比值為一點二五，小於一點三；短向為零點九五，大於零點九，所以只有短向超出，不能將兩方向取平均後抵銷。",
+    "explanation": "有不同方向的準則值時，要先把燈具的局部方向對到配置圖，再把每個實際中心距除以同一有效高度。長向的實際比值為一點二五，小於一點三；短向為零點九五，大於零點九，所以只有短向超出，不能將兩方向取平均後抵銷。",
+    "optionExplanations": [
+      "長軸實際比值未達其上限。",
+      "只有短軸超出，不是兩軸都超出。",
+      "短軸不符合初步參考，所以不能判兩軸均未超出。",
+      "正確：短軸比值較自身參考值大，長軸仍在範圍內。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4439",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4439,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／配光方向",
+    "question": "規則矩形陣列原本按燈具長、短軸的不同配光規格排好。室內設計要求全部燈具原地轉 90°，位置不動。需優先重新核對哪項？",
+    "options": [
+      "燈具旋轉後的列數是否必然變一半",
+      "總安裝瓦數是否成為原來兩倍",
+      "工作面距地標高是否跟著轉",
+      "各圖面方向對應的配光與間距比"
+    ],
+    "answer": 3,
+    "solution": "旋轉光學不對稱的燈具會使配光的長短方向互換到平面圖的不同方向。即便各中心點、燈具數量和安裝高度均不變，原來某方向對應的型錄準則可能不再適用，需按新方向核對並用工作面照度分布複核。",
+    "explanation": "旋轉光學不對稱的燈具會使配光的長短方向互換到平面圖的不同方向。即便各中心點、燈具數量和安裝高度均不變，原來某方向對應的型錄準則可能不再適用，需按新方向核對並用工作面照度分布複核。",
+    "optionExplanations": [
+      "中心點不變，實際陣列列數不會因旋轉而改變。",
+      "題設僅旋轉燈具，沒有改變數量或輸入功率。",
+      "原地水平旋轉並不改變工作面標高。",
+      "正確：需把轉過的光度方向和原中心距重新對應。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Learn about IES photometry files",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4440",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4440,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／型錄初算與桌面",
+    "question": "實習工作室沿一排既有燈具的實際中心距為 2.3 m。燈具高程 3.0 m，SC＝1.10；一般桌面高 0.7 m，另有高台作業面高 1.1 m。只看有效高度造成的差異，哪個說法符合？",
+    "options": [
+      "僅高台面超出",
+      "兩工作面都恰等於參考",
+      "只有一般桌面超出參考",
+      "兩工作面都不受影響"
+    ],
+    "answer": 0,
+    "solution": "一般桌面的有效高度二點三公尺，間距比等於一；高台面有效高度縮成一點九公尺，間距比約一點二一。因燈具位置固定，抬高工作面使相同中心距對均勻性準則更不利，高台超出一點一而一般桌未超出。",
+    "explanation": "一般桌面的有效高度二點三公尺，間距比等於一；高台面有效高度縮成一點九公尺，間距比約一點二一。因燈具位置固定，抬高工作面使相同中心距對均勻性準則更不利，高台超出一點一而一般桌未超出。",
+    "optionExplanations": [
+      "正確：高台高度較接近燈具，分母較小，間距比超出。",
+      "兩者都不是一點一，分別約一和一點二一。",
+      "一般桌面未超出而高台超出，方向相反。",
+      "不同工作面高度會改變有效高度與間距比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Mounting height (interior)",
+        "url": "https://ies.org/definitions/mounting-height-mh-interior/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4441",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4441,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／中心距與端部",
+    "question": "直線上四具等間距燈具，首末兩具的中心距量得 6.6 m，該距離不包含到牆距。有效高度為 2.0 m，實際 S/MH 為多少？",
+    "options": [
+      "0.825",
+      "3.300",
+      "1.650",
+      "1.100"
+    ],
+    "answer": 3,
+    "solution": "首末之間總長跨越三個中心間距，不因有四具便除以四。每段實際中心距為六點六除以三，即二點二公尺；再除以二公尺的有效高度，得到一點一。到牆距離不在這個中心距定義中。",
+    "explanation": "首末之間總長跨越三個中心間距，不因有四具便除以四。每段實際中心距為六點六除以三，即二點二公尺；再除以二公尺的有效高度，得到一點一。到牆距離不在這個中心距定義中。",
+    "optionExplanations": [
+      "把四具誤算成四個間隔。",
+      "直接把首末跨距視為單段中心距。",
+      "未按三段中心距求值。",
+      "正確：四具燈有三個間距，正確比例為一點一。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Spacing-to-mounting-height ratio",
+        "url": "https://ies.org/definitions/spacing-to-mounting-height-ratio-s-mh/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4442",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4442,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／範圍與不規則配置",
+    "question": "一間辦公室燈具排列在平面圖中央規則，中間有挑空缺燈，且一側有高櫃。設計者只查中央 SC 就宣稱挑空邊與高櫃旁也均勻。應要求什麼補充？",
+    "options": [
+      "將燈具利用率設定為百分之百",
+      "把中央點測值列作其餘各點實測值",
+      "另算缺燈與遮蔽區",
+      "把中央間距比寫為全室平均照度"
+    ],
+    "answer": 2,
+    "solution": "間距準則本來用於規則陣列的初步均勻性估計；缺燈破壞週期排列，高櫃又改變受照條件。應將兩種因素放入計算模型，於各自工作區依實際點位檢查分布，而不能只用中央重複單元的比例代替整間的照度。",
+    "explanation": "間距準則本來用於規則陣列的初步均勻性估計；缺燈破壞週期排列，高櫃又改變受照條件。應將兩種因素放入計算模型，於各自工作區依實際點位檢查分布，而不能只用中央重複單元的比例代替整間的照度。",
+    "optionExplanations": [
+      "任意設成百分之百沒有處理遮擋或缺燈。",
+      "用中央一個點冒充其他實測資料沒有量測依據。",
+      "正確：把偏離規則陣列的特徵納入模型，才能定位局部問題。",
+      "間距比與平均照度不同量，不能換名後直接代表整室。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4443",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4443,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／不同場景的經驗值",
+    "question": "同一廠商指南為低樓高的一般下照及另一種高空間配光分別提供不同的初排倍數。設計師擬一律選較大倍數。哪種處置適當？",
+    "options": [
+      "把所有倍數平均後視為標準",
+      "依各場景和光束使用對應指南",
+      "採同廠最大倍數即可通用",
+      "依燈具價格決定可用倍數"
+    ],
+    "answer": 1,
+    "solution": "廠商提供的經驗數值通常以特定配光、安裝高度區間及受照目的為前提。不同空間的光束重疊或眩光條件可能不同，因此先用相符場景的初步建議，再驗證方案照度分布。最大倍數不構成任何廠牌或空間的通用規定。",
+    "explanation": "廠商提供的經驗數值通常以特定配光、安裝高度區間及受照目的為前提。不同空間的光束重疊或眩光條件可能不同，因此先用相符場景的初步建議，再驗證方案照度分布。最大倍數不構成任何廠牌或空間的通用規定。",
+    "optionExplanations": [
+      "平均不同的經驗界限沒有物理依據。",
+      "正確：按明示的使用前提選用建議值，再檢查成果。",
+      "同一家廠商並不表示不同燈具的配光相同。",
+      "價格不能定義照度分布。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ERCO｜Arranging luminaires and spacing",
+        "url": "https://www.erco.com/en/knowledge/fundamentals/arranging-luminaires/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4444",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4444,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／水平下照與洗牆",
+    "question": "初排圖把一般下照燈與垂直洗牆燈放同一條線。ERCO 指南對洗牆均勻性另用何種基本幾何檢核？",
+    "options": [
+      "沿牆中心距與水平桌面高度",
+      "牆面寬度與總安裝瓦數比",
+      "中心距與離牆距",
+      "每盞光束角與燈具耗電比"
+    ],
+    "answer": 2,
+    "solution": "均勻洗牆的控制面是垂直牆，不是水平工作面。指南分別討論燈具離牆的距離及沿牆排列間距；兩者會影響光斑在牆上的重疊程度。即便在一條線上，上述洗牆指引也不能直接替換為水平下照的高度倍數。",
+    "explanation": "均勻洗牆的控制面是垂直牆，不是水平工作面。指南分別討論燈具離牆的距離及沿牆排列間距；兩者會影響光斑在牆上的重疊程度。即便在一條線上，上述洗牆指引也不能直接替換為水平下照的高度倍數。",
+    "optionExplanations": [
+      "桌面高度是水平下照問題常用資料，不是此洗牆比例。",
+      "總瓦數不能決定牆上光斑縱向重疊。",
+      "正確：這兩個平面幾何量是洗牆列配置所用的對應量。",
+      "光束角及功率的比無法代替離牆與沿牆配置幾何。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "ERCO｜Arranging luminaires and spacing",
+        "url": "https://www.erco.com/en/knowledge/fundamentals/arranging-luminaires/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4445",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4445,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／雙重照度目標",
+    "question": "題設作業區須同時達平均 450 lx 及最小／平均比 0.60，兩者皆為下限。計算結果為平均 460 lx、最低 266.8 lx；兩項如何判定？",
+    "options": [
+      "平均達到、均勻比未達",
+      "兩項都達到",
+      "兩項都未達",
+      "平均未達、均勻比達到"
+    ],
+    "answer": 0,
+    "solution": "判斷照度水準與均勻性時，先用四百六十勒克斯比較平均照度的下限，再用二百六十六點八除以四百六十，得到均勻比零點五八。平均值足夠不能補償均勻性，因題設同時要求兩項，應在報告中分列。",
+    "explanation": "判斷照度水準與均勻性時，先用四百六十勒克斯比較平均照度的下限，再用二百六十六點八除以四百六十，得到均勻比零點五八。平均值足夠不能補償均勻性，因題設同時要求兩項，應在報告中分列。",
+    "optionExplanations": [
+      "正確：兩項應分開判斷，平均超過四百五十但均勻比不足。",
+      "最低除以平均只有零點五八。",
+      "平均照度已有四百六十，達到題給下限。",
+      "把兩項的判定都顛倒。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4446",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4446,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／子區與整體均勻",
+    "question": "一間展覽室分兩個等權區：甲區平均 500 lx、最低 400 lx；乙區平均 250 lx、最低 200 lx。若甲乙測點等數，以全室最低／全室平均定義全室比值，哪個判讀正確？",
+    "options": [
+      "約 0.53，合併應重算最低及平均",
+      "約 0.67，因需選甲區最低值",
+      "仍為 0.80，因兩區各為 0.80",
+      "仍為 1.00，因兩區測點等數"
+    ],
+    "answer": 0,
+    "solution": "兩區各自的最低值相對各自均值確為零點八，但合併後的總體最低值為二百勒克斯，兩區等量測點的均值為三百七十五勒克斯，故比值約零點五三。區內分布相似不能消除不同區的平均照度差距，且局部比值不可直接平均。",
+    "explanation": "兩區各自的最低值相對各自均值確為零點八，但合併後的總體最低值為二百勒克斯，兩區等量測點的均值為三百七十五勒克斯，故比值約零點五三。區內分布相似不能消除不同區的平均照度差距，且局部比值不可直接平均。",
+    "optionExplanations": [
+      "正確：以共同取樣母集重求最低及平均。",
+      "甲不是全室最低所在的分區。",
+      "將區內比值平均，忽略全室的最低與平均須重算。",
+      "測點數一致只說明均值的權重，不意味照度相同。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4447",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4447,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／實測與配光縮放",
+    "question": "某間教室只有同一陣列燈具供光，所有燈具的輸出都降成原來 80%，配光形狀、表面性質及其他條件不變。線性模型下，最低／平均的照度均勻比如何？",
+    "options": [
+      "變成原來的 0.80 倍",
+      "與原來相同",
+      "因亮度下降而必然成零",
+      "增加到原來的 1.25 倍"
+    ],
+    "answer": 1,
+    "solution": "配光形狀固定且各貢獻均等比例縮放時，同一網格每一點的照度都乘上零點八。最低值與平均值也乘上相同倍數，所以兩者的比例不變，儘管整體照度水準已降低。若窗外日光或部分燈具不跟著縮放，就不能套用這項結果。",
+    "explanation": "配光形狀固定且各貢獻均等比例縮放時，同一網格每一點的照度都乘上零點八。最低值與平均值也乘上相同倍數，所以兩者的比例不變，儘管整體照度水準已降低。若窗外日光或部分燈具不跟著縮放，就不能套用這項結果。",
+    "optionExplanations": [
+      "最低及平均都乘零點八，不能只調一項。",
+      "正確：同一正倍率可於分子與分母約掉。",
+      "原比例非因均勻降光而被歸零。",
+      "若只有平均變小才可能得到反比；題設兩者都變。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Learn about IES photometry files",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4448",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4448,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／取樣範圍",
+    "question": "改裝前的照度網格有外牆邊一排測點，改裝後報告只用中央點，並用較高的最小／平均照度比宣稱更均勻。哪項是正確的驗收處置？",
+    "options": [
+      "把缺的邊緣測點設為中央平均值",
+      "保持兩次網格範圍一致後比較",
+      "直接接受，因格點少較穩定",
+      "只比較兩次最大值以替代均勻比"
+    ],
+    "answer": 1,
+    "solution": "同一照明指標的比較必須先統一受照界線、工作面及量測網格。省略邊緣會使最低值和平均值一起改變，無法知道提高來自燈具本身或樣本範圍改變。應用相同測點重作比較，並單列屬於不同用途的周邊區。",
+    "explanation": "同一照明指標的比較必須先統一受照界線、工作面及量測網格。省略邊緣會使最低值和平均值一起改變，無法知道提高來自燈具本身或樣本範圍改變。應用相同測點重作比較，並單列屬於不同用途的周邊區。",
+    "optionExplanations": [
+      "以中央均值填補缺測會隱藏實際邊界的照度。",
+      "正確：先排除量測範圍改變造成的偏差。",
+      "少量格點可能漏掉低值，不能因此認為較穩定。",
+      "最大值只代表單一高值，不等於均勻比。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Learn about IES photometry files",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4449",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4449,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／燈具光輸出比",
+    "question": "一具可更換光源燈具在題定基準下，裸燈總光通量 3,000 lm，裝入燈具的量得出光 2,160 lm。其燈具光輸出比為多少？",
+    "options": [
+      "0.72",
+      "1.39",
+      "0.28",
+      "72 lm/W"
+    ],
+    "answer": 0,
+    "solution": "燈具光輸出比是整具實測出光除以同一基準下裸燈的參考光通量，兩者單位同為流明，比例沒有單位。本例二千一百六十除以三千得到零點七二，即百分之七十二；題目未給整具瓦數，不能判定每瓦的發光效能。",
+    "explanation": "燈具光輸出比是整具實測出光除以同一基準下裸燈的參考光通量，兩者單位同為流明，比例沒有單位。本例二千一百六十除以三千得到零點七二，即百分之七十二；題目未給整具瓦數，不能判定每瓦的發光效能。",
+    "optionExplanations": [
+      "正確：可換燈具出光除以對應裸燈光通量。",
+      "此為將分子與分母顛倒的近似值。",
+      "零點二八是依相同假設推得的未出光比例。",
+      "lm/W 是另一個指標，不能由兩個光通量求得。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire efficiency / light output ratio",
+        "url": "https://ies.org/definitions/luminaire-efficiency/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4450",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4450,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／絕對光度與發光效能",
+    "question": "整合式 LED 燈具的絕對光度報告給出整具出光 3,600 lm、電源輸入 30 W。產品比較表欲列每瓦流明，該欄應登記何值？",
+    "options": [
+      "360 lm/W",
+      "0.83 lm/W",
+      "120 lm/W",
+      "83 lm/W"
+    ],
+    "answer": 2,
+    "solution": "用經絕對量測的整具光通量除以包含驅動電路在內的輸入功率，三千六百除以三十等於一百二十流明每瓦。此時已是成品的輸出與輸入，不能用另外估出的裸燈光輸出比折減，否則會混用量測基準或重複扣除。",
+    "explanation": "用經絕對量測的整具光通量除以包含驅動電路在內的輸入功率，三千六百除以三十等於一百二十流明每瓦。此時已是成品的輸出與輸入，不能用另外估出的裸燈光輸出比折減，否則會混用量測基準或重複扣除。",
+    "optionExplanations": [
+      "此值相當於用十瓦錯代題定三十瓦。",
+      "此值不是三千六百除以三十的商。",
+      "正確：整具流明除以完整輸入瓦數。",
+      "錯誤移動小數點或交換參考量不能得到成品效能。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE｜Understanding LM-79 reports",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/understanding_lm79_reports.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4451",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4451,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／避免重複折減",
+    "question": "照明表已明列整具光通量 2,400 lm，該值量測時包含擴散罩。承包商又乘名目罩透光率 0.8 作為同一狀態的輸入。如何核對？",
+    "options": [
+      "用實測 2,400 lm",
+      "應用 1,920 lm，因罩要再扣一次",
+      "應以 3,000 lm 重新作整具出光",
+      "先乘功率密度，才能避免重複折減"
+    ],
+    "answer": 0,
+    "solution": "整具在裝好擴散罩的狀態下量得出光，罩造成的透射與散射影響已反映在二千四百流明內。再乘零點八會把同一道影響扣第二次。若實際更換不同擴散罩，應取得新配置光度，而不是把原成品輸出當成裸光源資料。",
+    "explanation": "整具在裝好擴散罩的狀態下量得出光，罩造成的透射與散射影響已反映在二千四百流明內。再乘零點八會把同一道影響扣第二次。若實際更換不同擴散罩，應取得新配置光度，而不是把原成品輸出當成裸光源資料。",
+    "optionExplanations": [
+      "正確：需使用符合實際裝配且已量得的整具光通量。",
+      "此計算把同一個已含的元件損失重扣。",
+      "反除透光率所估的數字不是題定配置的實測整具出光。",
+      "功率密度不是此光度資料的罩損判斷基礎。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "U.S. DOE｜Understanding LM-79 reports",
+        "url": "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/understanding_lm79_reports.pdf"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4452",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4452,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／名目出光與工作面",
+    "question": "甲乙燈具的整具出光都為 3,000 lm，甲主要向下，乙大量向上，室內天花反射條件未給。是否能用相同的總流明認定兩者的桌面照度圖相同？",
+    "options": [
+      "不行，僅因兩者光源耗電未知",
+      "可以，因工作面接收全部出光",
+      "可以，因同流明有同方向強度",
+      "不行，須有配光及室內資料"
+    ],
+    "answer": 3,
+    "solution": "總流明把所有方向的光通量加總，不告知任一方向的強度分布。工作面既受直接光也可受表面反射光影響；兩款上、下配光不同，即使總數相同也不能確定桌面照度。應對照燈具配光及房間表面資料再計算。",
+    "explanation": "總流明把所有方向的光通量加總，不告知任一方向的強度分布。工作面既受直接光也可受表面反射光影響；兩款上、下配光不同，即使總數相同也不能確定桌面照度。應對照燈具配光及房間表面資料再計算。",
+    "optionExplanations": [
+      "即使兩者耗電相同，配光不同仍不能保證相同。",
+      "工作面不必接收全部燈具出光，還有反射及其他邊界。",
+      "總輸出相同不等於每個方向都相同。",
+      "正確：配光與表面條件是區別兩種配置的相關資料。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Learn about IES photometry files",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4453",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4453,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／光輸出比與電效率",
+    "question": "比較兩種可換燈具。甲由裸燈 3,000 lm 得整具 2,400 lm，輸入 40 W；乙由裸燈 4,000 lm 得整具 2,600 lm，輸入 32 W。哪項排序成立？",
+    "options": [
+      "乙兩項指標皆高",
+      "甲兩項指標皆高",
+      "甲輸出比高，乙效能高",
+      "乙光輸出比高，甲每瓦流明高"
+    ],
+    "answer": 2,
+    "solution": "甲的光輸出比為零點八，乙為零點六五；成品發光效能則分別為六十和八十一點二五流明每瓦。光輸出比衡量特定裸燈基準下送出光的比例，發光效能分母是輸入功率，因此同一產品不一定在兩項評比都占優。",
+    "explanation": "甲的光輸出比為零點八，乙為零點六五；成品發光效能則分別為六十和八十一點二五流明每瓦。光輸出比衡量特定裸燈基準下送出光的比例，發光效能分母是輸入功率，因此同一產品不一定在兩項評比都占優。",
+    "optionExplanations": [
+      "乙每瓦流明高，光輸出比卻低於甲。",
+      "甲的光輸出比高，但其每瓦流明比乙低。",
+      "正確：兩個比值使用不同分母，題設結果排序相反。",
+      "兩項指標的相對順序都和認定相反。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire efficiency / light output ratio",
+        "url": "https://ies.org/definitions/luminaire-efficiency/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4454",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4454,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／光度檔管理",
+    "question": "同系列型錄給兩份 IES 光度檔：廣角罩與窄角罩。圖面選窄角，模型卻載入廣角，兩份標稱瓦數恰相同。何者是正確作法？",
+    "options": [
+      "保留廣角檔，將瓦數再輸入一次",
+      "換正確光度檔並重算",
+      "刪掉檔名差異即可視為相同",
+      "只校正色溫，不調整光度檔"
+    ],
+    "answer": 1,
+    "solution": "光度檔用於描述特定配光元件及測試配置的角向出光。同系列兩款雖然電功率相同，罩的光學分布仍可能不同；裝入錯誤檔案會改變計算照度落點及均勻性。應以實際型號及罩型取得匹配檔案，再重算受照面。",
+    "explanation": "光度檔用於描述特定配光元件及測試配置的角向出光。同系列兩款雖然電功率相同，罩的光學分布仍可能不同；裝入錯誤檔案會改變計算照度落點及均勻性。應以實際型號及罩型取得匹配檔案，再重算受照面。",
+    "optionExplanations": [
+      "瓦數相同無法校正錯誤的角向強度。",
+      "正確：一致的型號、罩型與配光來源才可對照實裝。",
+      "改檔名並未改變裡面的角向出光數值。",
+      "色溫資訊不同於配光，調色不能修正檔案選錯。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Learn about IES photometry files",
+        "url": "https://ies.org/education/learn-about-ies-files/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-environment-4455",
+    "slug": "environment",
+    "source": "original",
+    "questionNo": 4455,
+    "year": 0,
+    "subject": "建築環境控制",
+    "chapter": "室內照明／眩光與間距",
+    "question": "室內規則排列的 S/MH 已小於型錄 SC。顧問因此在圖上註記「從所有座位抬頭都不會感到眩光」。如何修正？",
+    "options": [
+      "先提高輸入功率即可使眩光指標通過",
+      "不必修正，SC 就是任何視位的眩光上限",
+      "另評估各視位眩光",
+      "改寫為平均照度和眩光都已合格"
+    ],
+    "answer": 2,
+    "solution": "間距準則描述規則燈具陣列對工作面均勻照度的初步表現，並未處理每一位觀察者看到的發光面及視方向。眩光評估還需要觀察位置和透過配光、發光面亮度及背景等條件取得的資料，不能由間距符合就一併判定。",
+    "explanation": "間距準則描述規則燈具陣列對工作面均勻照度的初步表現，並未處理每一位觀察者看到的發光面及視方向。眩光評估還需要觀察位置和透過配光、發光面亮度及背景等條件取得的資料，不能由間距符合就一併判定。",
+    "optionExplanations": [
+      "增加功率可能增加視野中亮度，不能保證改善眩光。",
+      "定義屬於均勻性估計，並非普遍眩光界限。",
+      "正確：正確區分工作面照度分布與觀察方向相關的眩光。",
+      "同一間距比既不能給出平均照度，也不能證明眩光。"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "IES｜Luminaire spacing criterion",
+        "url": "https://ies.org/definitions/luminaire-spacing-criterion-sc/"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5786",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5786,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某基地的用戶排水設備另有依法適用的地區規定。按建築設備編第二十六條，如何判讀？",
+    "options": [
+      "一律忽略地方另定的適用規則",
+      "有地區規定從之，否則依本章及技術規範",
+      "只要產品型錄有數據，即可不看規範",
+      "無論案件位置，一律聽施工者口頭判斷"
+    ],
+    "answer": 1,
+    "solution": "第二十六條把自來水用戶及下水道用戶設備標準、各地區另有規定的情形列為優先適用事項。剩餘部分依本章及建築物給水排水設備設計技術規範辦理，工程產品型錄或施工者意見不是可並列的法源。",
+    "explanation": "第二十六條把自來水用戶及下水道用戶設備標準、各地區另有規定的情形列為優先適用事項。剩餘部分依本章及建築物給水排水設備設計技術規範辦理，工程產品型錄或施工者意見不是可並列的法源。",
+    "optionExplanations": [
+      "忽略明文另有規定從其規定",
+      "正確：適用次序符合本條",
+      "型錄是設備證據而非設計標準",
+      "施工者不得自行取代法規"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第26條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第26條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=26"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5787",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5787,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "建築排水與通氣已完成部分管路，承包者認為耐壓試驗只對給水或全部完成者適用。按第二十八條何者正確？",
+    "options": [
+      "給水、排水及通氣，部分完成也須試驗",
+      "只要外觀無滲漏，依法不必查試驗紀錄",
+      "一定要等所有系統完整竣工才有義務",
+      "只有給水才會適用第二十八條"
+    ],
+    "answer": 0,
+    "solution": "第二十八條明列給水、排水及通氣，並以全部或部分完成後作為依設計技術規範進行耐壓試驗的時點。此不是只在最終交屋日就給水出具外觀紀錄，法定合格還須確認通過相應試驗。",
+    "explanation": "第二十八條明列給水、排水及通氣，並以全部或部分完成後作為依設計技術規範進行耐壓試驗的時點。此不是只在最終交屋日就給水出具外觀紀錄，法定合格還須確認通過相應試驗。",
+    "optionExplanations": [
+      "正確：嚴守系統範圍、完成狀態及合格判準",
+      "目視不替代試驗結果",
+      "條文包括部分完成",
+      "排水和通氣同列"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第28條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第28條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=28"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5788",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5788,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "一所學校設食材烹飪室，沒有商業對外營業。就水盆及容器落水，按第二十九條應先查哪項？",
+    "options": [
+      "只有顧客付費廚房才要油脂截留",
+      "仍設油脂截留器",
+      "不論落水用途，一律只裝油水分離器",
+      "以理髮場所的可拆過濾罩完全替代"
+    ],
+    "answer": 1,
+    "solution": "第二十九條列舉多種建築附設食品烹飪或調理場所，包含學校；其水盆和容器落水應裝油脂截留器。認定以列舉場所及落水用途為主，不以有沒有向外營業為界，也不宜把車場用油水分離器當成同一設備。",
+    "explanation": "第二十九條列舉多種建築附設食品烹飪或調理場所，包含學校；其水盆和容器落水應裝油脂截留器。認定以列舉場所及落水用途為主，不以有沒有向外營業為界，也不宜把車場用油水分離器當成同一設備。",
+    "optionExplanations": [
+      "條文未以付費營業限縮學校廚房",
+      "正確：學校調理場所屬列舉範圍",
+      "油水分離器另有適用類型",
+      "理髮設備屬不同用途"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第29條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5789",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5789,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "建築使用包含一般停車場及獨立食品烹飪調理場所。查第二十九條所列截留或分離設備，何項搭配正確？",
+    "options": [
+      "停車場油水分離；烹調落水油脂截留",
+      "兩處以相同花格紋設備取代不同用途分類",
+      "停車場及烹飪落水一律只設油脂截留器",
+      "停車場只裝洗手槽，廚房無須任何設備"
+    ],
+    "answer": 0,
+    "solution": "同一建築的不同空間仍要按各自排水性質辨識。條文對停車場列油水分離器，對食品烹飪調理場所的水盆及容器落水列油脂截留器；不能因都帶有「油」或同一案圖面，就只用一種名稱概括兩項要求。",
+    "explanation": "同一建築的不同空間仍要按各自排水性質辨識。條文對停車場列油水分離器，對食品烹飪調理場所的水盆及容器落水列油脂截留器；不能因都帶有「油」或同一案圖面，就只用一種名稱概括兩項要求。",
+    "optionExplanations": [
+      "正確：依兩類用途正確配對",
+      "外觀一致不能取代功能分類",
+      "錯把停車場歸食品油脂",
+      "洗手槽不具有規定之分離功能"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第29條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5790",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5790,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "理髮場所設排水截留器，但過濾罩固定不可拆，且矩形孔小邊十三公釐。按第二十九條何者正確？",
+    "options": [
+      "罩應易拆，孔小邊上限十二公釐",
+      "只須縮小孔徑，過濾罩不需可拆卸",
+      "合格，只要有截留器就免檢過濾罩",
+      "只須改成可拆，孔徑不受限制"
+    ],
+    "answer": 0,
+    "solution": "第二十九條將理髮理容場所列入須有截留器及易拆卸過濾罩的類別，過濾罩孔徑小邊最高為十二公釐。十三公釐超一公釐，固定罩也不易拆卸，兩種問題不能互相抵銷或只解決一項。",
+    "explanation": "第二十九條將理髮理容場所列入須有截留器及易拆卸過濾罩的類別，過濾罩孔徑小邊最高為十二公釐。十三公釐超一公釐，固定罩也不易拆卸，兩種問題不能互相抵銷或只解決一項。",
+    "optionExplanations": [
+      "正確：兩項獨立要件都未符合",
+      "仍須具有易拆卸性",
+      "截留器存在不免罩體規定",
+      "孔的尺度另有上限"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第29條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5791",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5791,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "一間牙科診所不設食品烹飪，也不營業洗衣。單就第二十九條對其場態的明列要求，何項正確？",
+    "options": [
+      "一律只能按營業洗衣店的可拆罩規格審查",
+      "沒料理就沒有任何截留設備義務",
+      "牙科院所須設截留器",
+      "牙科診所只適用停車場的油水分離器款"
+    ],
+    "answer": 2,
+    "solution": "第二十九條並未只以油脂、車輛或清洗衣料分類，還於第四款另列牙科醫院診所、外科醫院診所及玻璃製造工廠等，要求設截留器。這個列舉與烹飪室或理容洗衣等款分立，不能互換其細項。",
+    "explanation": "第二十九條並未只以油脂、車輛或清洗衣料分類，還於第四款另列牙科醫院診所、外科醫院診所及玻璃製造工廠等，要求設截留器。這個列舉與烹飪室或理容洗衣等款分立，不能互換其細項。",
+    "optionExplanations": [
+      "營業洗衣過濾罩屬第三款",
+      "食品料理非此款適用前提",
+      "正確：牙科診所正是第四款列舉",
+      "車輛用途有不同的第二款"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第29條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5792",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5792,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "新建集合住宅十二戶，各戶均為獨立居住單位；只考普通衛生設備的洗面盆及浴缸或淋浴，不算其他特別規則。最低合計為何？",
+    "options": [
+      "洗面盆十二個，淋浴只需六個",
+      "洗面盆十二個，浴缸或淋浴十二個",
+      "洗面盆六個，浴缸或淋浴十二個",
+      "整棟只各設一個便足夠"
+    ],
+    "answer": 1,
+    "solution": "住宅與集合住宅在衛生設備表中按每一居住單位計算，不以整幢共用或估計全棟住戶人數為分母。十二個獨立居住單位每戶需一個洗面盆和一處浴缸或淋浴，兩類分別最低十二，並不表示應計入無障礙數量。",
+    "explanation": "住宅與集合住宅在衛生設備表中按每一居住單位計算，不以整幢共用或估計全棟住戶人數為分母。十二個獨立居住單位每戶需一個洗面盆和一處浴缸或淋浴，兩類分別最低十二，並不表示應計入無障礙數量。",
+    "optionExplanations": [
+      "淋浴數量亦按每戶一個",
+      "正確：按同一戶數為兩項最低量",
+      "洗面盆少計六戶",
+      "錯用一棟代替十二居住單位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5793",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5793,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "純辦公廳審查中，合計樓地板一千二百平方公尺，其中依法確認居室面積八百平方公尺。本題只求第三十七條衛生設備表的計算使用人數。",
+    "options": [
+      "一百二十人",
+      "八人",
+      "八十人",
+      "一百六十人"
+    ],
+    "answer": 2,
+    "solution": "設備編第三十七條表後說明，辦公廳以居室面積每平方公尺零點一人估列，不以所有樓地板數或其他供公眾使用建築常見的零點二套用。本題八百乘零點一等於八十，之後才依各器具的分段表讀值。",
+    "explanation": "設備編第三十七條表後說明，辦公廳以居室面積每平方公尺零點一人估列，不以所有樓地板數或其他供公眾使用建築常見的零點二套用。本題八百乘零點一等於八十，之後才依各器具的分段表讀值。",
+    "optionExplanations": [
+      "錯把整體樓地板當居室",
+      "少一個十倍數",
+      "正確：居室八百乘零點一",
+      "對居室錯用零點二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5794",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5794,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "平面圖擬用一條一百八十公分長洗手槽計入洗面盆數量。依第三十八條相當幾個？",
+    "options": [
+      "三個",
+      "五個",
+      "六個",
+      "四個"
+    ],
+    "answer": 3,
+    "solution": "設備編第三十八條以裝設洗手槽每四十五公分長相當一個洗面盆。本題把一百八十除以四十五，整除得到四，沒有須處理不足一段的情形；舊有單盆個數、龍頭類型或使用人數不是這一步的分母。",
+    "explanation": "設備編第三十八條以裝設洗手槽每四十五公分長相當一個洗面盆。本題把一百八十除以四十五，整除得到四，沒有須處理不足一段的情形；舊有單盆個數、龍頭類型或使用人數不是這一步的分母。",
+    "optionExplanations": [
+      "錯計為每六十公分一個",
+      "與四十五公分換算不一致",
+      "錯用三十公分一個",
+      "正確：一百八十除以四十五等於四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第38條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第38條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=38"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5795",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5795,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某污水處理設施已選定認可設備，設計者認為污水放流水質不必再看外部法規。依第三十九條何者正確？",
+    "options": [
+      "仍須符合水污染防治法",
+      "只依業主約定判斷即可",
+      "設備認可可自動豁免放流水質",
+      "只要外觀看起來清澈即達標"
+    ],
+    "answer": 0,
+    "solution": "設備編第三十九條把設計施工編第四十九條所指污水處理設施的放流水質接到水污染防治法。產品或預鑄設施的認可並不表示使用情形和排水結果必然符合法定水質，不能用目視或契約取代相應規範。",
+    "explanation": "設備編第三十九條把設計施工編第四十九條所指污水處理設施的放流水質接到水污染防治法。產品或預鑄設施的認可並不表示使用情形和排水結果必然符合法定水質，不能用目視或契約取代相應規範。",
+    "optionExplanations": [
+      "正確：設備本身與排放結果分開審查",
+      "私人約定不是法定水質門檻",
+      "沒有因認可而解除本條",
+      "視覺無法證明水質法規符合"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第39條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第39條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=39"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5796",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5796,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "一所小學同時收容男學生一百五十名、女學生二百名。僅計男用大便器與小便器，無其他例外。何者正確？",
+    "options": [
+      "大便器七個，小便器十二個",
+      "大便器三個，小便器五個",
+      "大便器二個，小便器五個",
+      "大便器五個，小便器三個"
+    ],
+    "answer": 1,
+    "solution": "衛生設備表的小學中學類別按同時收容男女學生人數計算，男用大便器每五十人一個、男用小便器每三十人一個。男生一百五十人分別整除五十和三十，得到三和五，不能加入女學生人數。",
+    "explanation": "衛生設備表的小學中學類別按同時收容男女學生人數計算，男用大便器每五十人一個、男用小便器每三十人一個。男生一百五十人分別整除五十和三十，得到三和五，不能加入女學生人數。",
+    "optionExplanations": [
+      "誤混全校人數",
+      "正確：兩項各自按男學生數整除",
+      "大便器不是按其他學校七十五人",
+      "兩類器具適用比例互換"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5797",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5797,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "學校甲為中學，乙為其他學校；各同時收容女學生一百五十人。依表的女子大便器最低數，何者正確？",
+    "options": [
+      "甲十五個，乙十個",
+      "兩校均十個",
+      "兩校均十五個",
+      "甲十個，乙十五個"
+    ],
+    "answer": 0,
+    "solution": "設備編表將小學中學與其他學校分成兩列。以女學生為分母，中學每十人一個，其他學校每十五人一個，因此一百五十人的甲是十五、乙是十。題目只比較女用大便器，不應拿男用或洗面盆的比例替代。",
+    "explanation": "設備編表將小學中學與其他學校分成兩列。以女學生為分母，中學每十人一個，其他學校每十五人一個，因此一百五十人的甲是十五、乙是十。題目只比較女用大便器，不應拿男用或洗面盆的比例替代。",
+    "optionExplanations": [
+      "正確：兩種學校分算得十五與十",
+      "甲不是每十五名女生一個",
+      "乙不是每十名女生一個",
+      "混用兩種學校規範"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5798",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5798,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "國中全年註冊學生有六百人，已確認同時收容上限為男一百五十、女一百五十。僅計洗面盆，依第三十七條何者正確？",
+    "options": [
+      "十五個",
+      "三個",
+      "十個",
+      "五個"
+    ],
+    "answer": 3,
+    "solution": "設備編使用人數說明，學校是按同時收容男女學生人數，而非把不同時出現的每位註冊學生皆算入。洗面盆按每六十人一個，同時總數三百除六十等於五；男女大便器分別計算不改此用總數的項目。",
+    "explanation": "設備編使用人數說明，學校是按同時收容男女學生人數，而非把不同時出現的每位註冊學生皆算入。洗面盆按每六十人一個，同時總數三百除六十等於五；男女大便器分別計算不改此用總數的項目。",
+    "optionExplanations": [
+      "混用其他器具比例",
+      "只計部分總人數",
+      "將全校註冊六百誤作同時使用",
+      "正確：三百除以六十等於五"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5799",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5799,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "純辦公廳的表列使用總人數為六十，無替代配置。初算男用大便器、女用大便器、小便器、洗面盆的最低組合為何？",
+    "options": [
+      "一、四、二、四",
+      "一、三、一、三",
+      "一、三、二、四",
+      "一、三、二、三"
+    ],
+    "answer": 3,
+    "solution": "六十落在大便器三欄同列的五十六至八十級距，男用大便器一、女用三、小便器二；洗面盆另查三十六至六十級距，數量三。表中不同器具的級距端點不同，不能用前三欄的五十六至八十推到洗面盆。",
+    "explanation": "六十落在大便器三欄同列的五十六至八十級距，男用大便器一、女用三、小便器二；洗面盆另查三十六至六十級距，數量三。表中不同器具的級距端點不同，不能用前三欄的五十六至八十推到洗面盆。",
+    "optionExplanations": [
+      "女用與洗面盆均高讀",
+      "小便器錯用較低級距",
+      "洗面盆套到六十一人起的級距",
+      "正確：依兩組級距得正確四項"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5800",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5800,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "辦公廳依表核算總使用人數三百九十，性別依均分，僅求男用及女用大便器且不調整配置。何者正確？",
+    "options": [
+      "男用二個、女用六個",
+      "男用四個、女用十四個",
+      "男用三個、女用十個",
+      "男用三個、女用六個"
+    ],
+    "answer": 2,
+    "solution": "辦公廳至一百五十人基礎列男二、女六。超出二百四十人，以男女各一百二十人計算增加量：男每增一百二十人加一、女每增三十人加一，故男二加一為三，女六加四為十。不能重算全部三百九十為超額。",
+    "explanation": "辦公廳至一百五十人基礎列男二、女六。超出二百四十人，以男女各一百二十人計算增加量：男每增一百二十人加一、女每增三十人加一，故男二加一為三，女六加四為十。不能重算全部三百九十為超額。",
+    "optionExplanations": [
+      "完全漏算超出人數",
+      "把超出總數分別重複加入男女",
+      "正確：男增加一、女增加四",
+      "漏算女用器具的增加量"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5801",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5801,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某辦公廳依表總使用人數二百七十，按男女均分。只計男子小便器最低數，且不做男用便器互調，何者正確？",
+    "options": [
+      "三個",
+      "五個",
+      "六個",
+      "四個"
+    ],
+    "answer": 3,
+    "solution": "辦公廳在一百十一至一百五十人的小便器基礎數為三。總額超過一百五十的一百二十人，按性別均分得增加男子六十人；小便器每增加六十男子加一，故最低四個。不能把超出總人數一百二十全視為男子。",
+    "explanation": "辦公廳在一百十一至一百五十人的小便器基礎數為三。總額超過一百五十的一百二十人，按性別均分得增加男子六十人；小便器每增加六十男子加一，故最低四個。不能把超出總人數一百二十全視為男子。",
+    "optionExplanations": [
+      "少算超額男子一組",
+      "當超額一百二十全是男子",
+      "未依小便器的增額規則",
+      "正確：基礎三加一為四"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5802",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5802,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某工廠沒有核定投資或設廠計畫，擬採自行提出的預定作業人數且已備製程及設備資料。依表後說明，製造業及非製造業分別如何處理？",
+    "options": [
+      "兩者均直接送中央交通主管機關核定",
+      "製造業中央檢核；非製造業地方備查",
+      "兩者都由業者自行承諾即可",
+      "製造業地方備查，非製造業中央工業主管檢核"
+    ],
+    "answer": 1,
+    "solution": "缺原投資或設廠計畫時，表後說明仍容許提出預定製程、設備及作業人數，但依產業類型分流。製造業送中央工業主管機關檢核；非製造業送直轄市縣市政府備查，各以相應結果作為人數依據。",
+    "explanation": "缺原投資或設廠計畫時，表後說明仍容許提出預定製程、設備及作業人數，但依產業類型分流。製造業送中央工業主管機關檢核；非製造業送直轄市縣市政府備查，各以相應結果作為人數依據。",
+    "optionExplanations": [
+      "非交通機關職權",
+      "正確：兩個人數證據的程序均正確",
+      "自行提報尚非完成檢核或備查",
+      "兩類主管程序相互倒置"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5803",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5803,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "一座倉庫已依法核定衛生設備計算使用總數一百四十五；只計洗面盆無其他例外。依第三十七條表應為幾個？",
+    "options": [
+      "三個",
+      "十三個",
+      "十五個",
+      "十個"
+    ],
+    "answer": 1,
+    "solution": "工廠倉庫列以一百人以下每十人一個洗面盆，先得十個；超過一百的四十五人再按每十五人一個，加三，共十三。不能把全部人數重以十五除，也不能只計增量不加回基礎。",
+    "explanation": "工廠倉庫列以一百人以下每十人一個洗面盆，先得十個；超過一百的四十五人再按每十五人一個，加三，共十三。不能把全部人數重以十五除，也不能只計增量不加回基礎。",
+    "optionExplanations": [
+      "只有額外人數的器具增量",
+      "正確：基礎十加額外三",
+      "錯用一路每十人計全部",
+      "只算頭一百人"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5804",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5804,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "一座宿舍有九十六張固定床位，目前學期僅七十二人入住。只問第三十七條表後說明的人數基礎，何者正確？",
+    "options": [
+      "固定床位；性別比可按實況",
+      "一律用總樓地板每平方公尺零點一人",
+      "使用附近商店每天最高人流數",
+      "只以目前入住數，不考慮空床"
+    ],
+    "answer": 0,
+    "solution": "宿舍衛生設備所需使用人數按固定床位計算，且得依宿舍實際男女比例調整。當期少數房間空床不改固定床位的基礎，辦公廳或工廠常用的人數面積折算也不是宿舍的分母。",
+    "explanation": "宿舍衛生設備所需使用人數按固定床位計算，且得依宿舍實際男女比例調整。當期少數房間空床不改固定床位的基礎，辦公廳或工廠常用的人數面積折算也不是宿舍的分母。",
+    "optionExplanations": [
+      "正確：固定供住容量及性別調整方式均正確",
+      "面積人數係其他類別作法",
+      "停留人流不是宿舍床位",
+      "目前入住不等於設計固定床位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5805",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5805,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "演藝場有二百四十固定觀眾席，觀眾席面積三百平方公尺。依衛生設備人數說明，何者正確？",
+    "options": [
+      "按固定席位二百四十人",
+      "兩種方法合計六百人",
+      "兩種方法一律取較大數三百六十",
+      "三百乘一點二為三百六十人"
+    ],
+    "answer": 0,
+    "solution": "戲院、演藝場等按固定席位數計算使用人數；只有未設固定席位者，才按觀眾席面積每平方公尺一點二人折算。此處既已有二百四十席，應採席位，不應把替代算法同時加入或擅取較大值。",
+    "explanation": "戲院、演藝場等按固定席位數計算使用人數；只有未設固定席位者，才按觀眾席面積每平方公尺一點二人折算。此處既已有二百四十席，應採席位，不應把替代算法同時加入或擅取較大值。",
+    "optionExplanations": [
+      "正確：固定席位存在即依席位",
+      "兩種方法的適用條件不同",
+      "無兩者取較大的要求",
+      "該面積方式適用無固定席"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5806",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5806,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "集會堂未設固定席位，確認觀眾席使用面積二百五十平方公尺，另有舞台六十。依表後說明的衛生設備使用人數為何？",
+    "options": [
+      "五十人",
+      "二百五十人",
+      "三百人",
+      "三百七十二人"
+    ],
+    "answer": 2,
+    "solution": "無固定席位的集會堂，按觀眾席面積每平方公尺一點二人；不把舞台面積自動視作觀眾席。二百五十乘一點二為三百；把合計三百一十代入則會錯把舞台當觀眾等候範圍，並非本條的分類。",
+    "explanation": "無固定席位的集會堂，按觀眾席面積每平方公尺一點二人；不把舞台面積自動視作觀眾席。二百五十乘一點二為三百；把合計三百一十代入則會錯把舞台當觀眾等候範圍，並非本條的分類。",
+    "optionExplanations": [
+      "錯用其他類別零點二",
+      "漏用人數密度系數",
+      "正確：正確以觀眾席面積乘一點二",
+      "錯把舞台也納入"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5807",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5807,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "車站及航空站各有五百平方公尺合法確認的營業及等候空間，無中央核定人數可替代。按表後說明，兩案各為多少人？",
+    "options": [
+      "兩案各五十人",
+      "兩案各二百人",
+      "車站二百人，航空站一百人",
+      "車站一百人，航空站二百人"
+    ],
+    "answer": 2,
+    "solution": "表後說明對車站用營業及等候空間每平方公尺零點四人，航空站與候船室則用零點二。五百乘零點四為二百，乘零點二為一百。題設沒有核定運量的替代資料，故不能以同一密度套兩種場站。",
+    "explanation": "表後說明對車站用營業及等候空間每平方公尺零點四人，航空站與候船室則用零點二。五百乘零點四為二百，乘零點二為一百。題設沒有核定運量的替代資料，故不能以同一密度套兩種場站。",
+    "optionExplanations": [
+      "不採辦公廳的零點一",
+      "航空站不以零點四算",
+      "正確：確認兩種場站各用其係數",
+      "密度順序顛倒"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5808",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5808,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某案衛生設備表列男大便器四個、小便器八個。設計者欲改為男大便器二個、男小便器十個，總數不變。就表後說明何者正確？",
+    "options": [
+      "不行，所有狀況均不得調整兩類器具",
+      "不行，男大便器須多於表列一半",
+      "可，只要兩類男用設備總量十二就行",
+      "可，恰等於一半時無限制"
+    ],
+    "answer": 1,
+    "solution": "說明原則允許男大便器及小便器在保持總數不變下調整，但限制大便器不得為原表列個數二分之一以下。四的一半是二，二正落於禁止邊界，需高於半數；滿足總量十二並無法補足這項底線。",
+    "explanation": "說明原則允許男大便器及小便器在保持總數不變下調整，但限制大便器不得為原表列個數二分之一以下。四的一半是二，二正落於禁止邊界，需高於半數；滿足總量十二並無法補足這項底線。",
+    "optionExplanations": [
+      "並未一概禁止調整",
+      "正確：應維持總量且大便器須超過原表一半",
+      "漏掉獨立的大便器最低要求",
+      "二分之一以下包含等於"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5809",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5809,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "案件擬使用現場構築的污水處理設施。第40-1條對其技術規範的制定權責為何？",
+    "options": [
+      "由地方營造業公會投票定之",
+      "由土地出租人附註在契約即可",
+      "一律由預鑄廠商自行規定",
+      "中央主管建築機關"
+    ],
+    "answer": 3,
+    "solution": "第四十條之一區分兩種製作路徑，現場構築型的技術規範由中央主管建築機關另行制訂；預鑄式則有跨機關產品審核認可制度。規則制定權不能由私人產品手冊、出租契約或營造業團體任意取代。",
+    "explanation": "第四十條之一區分兩種製作路徑，現場構築型的技術規範由中央主管建築機關另行制訂；預鑄式則有跨機關產品審核認可制度。規則制定權不能由私人產品手冊、出租契約或營造業團體任意取代。",
+    "optionExplanations": [
+      "地方工會不是法條指定主體",
+      "租約與全國設備技術規則不同",
+      "產品廠商無中央規則制定權",
+      "正確：明確適用現場構築型的權責"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第40-1條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第40-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=40-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5810",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5810,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "案件選預鑄式污水處理設施，業者只提出地方建管窗口收件紀錄。第40-1條所列何種中央程序尚不可缺？",
+    "options": [
+      "有地方收件紀錄就不須雙機關審核",
+      "由水電承裝業自己發認可文件",
+      "中央環保、建築主管機關會同認可",
+      "只有中央主管建築機關提出意見即可"
+    ],
+    "answer": 2,
+    "solution": "預鑄式污水處理設施並非採現場構築的技術規範制定途徑。第四十條之一要求中央環境保護主管機關會同中央主管建築機關審核認可，地方收件紀錄只能說明案件已受理，不會因此產生制度所需的認可。",
+    "explanation": "預鑄式污水處理設施並非採現場構築的技術規範制定途徑。第四十條之一要求中央環境保護主管機關會同中央主管建築機關審核認可，地方收件紀錄只能說明案件已受理，不會因此產生制度所需的認可。",
+    "optionExplanations": [
+      "地方收件不是中央認可",
+      "民間承裝業無此認可權",
+      "正確：符合預鑄式的兩方跨機關審核",
+      "少了中央環境保護主管機關"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第40-1條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第40-1條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=40-1"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5811",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5811,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "某車站審查可合法採中央目的事業主管機關核定的人數推法，採其核定每日總運量二千七百人次。按表後說明此法的設備計算使用人數為何？",
+    "options": [
+      "二百七十人",
+      "二千七百人",
+      "一千零八十人",
+      "五百四十人"
+    ],
+    "answer": 3,
+    "solution": "車站、航空站及候船室另容許依中央目的事業主管機關核定人數，以每日總運量乘零點二計算。題設確認採該替代途徑，二千七百乘零點二是五百四十；這裡的乘數不是車站面積法使用的零點四。",
+    "explanation": "車站、航空站及候船室另容許依中央目的事業主管機關核定人數，以每日總運量乘零點二計算。題設確認採該替代途徑，二千七百乘零點二是五百四十；這裡的乘數不是車站面積法使用的零點四。",
+    "optionExplanations": [
+      "誤用零點一",
+      "沒有換算而直接用每日總運量",
+      "誤取車站面積係數零點四",
+      "正確：核定總運量乘零點二"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5812",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5812,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "總使用人數各為二百五十的電影院與車站，均直接按表，未作男用器具調整。只比較男子小便器標準，何者正確？",
+    "options": [
+      "兩者均四個",
+      "電影院四個，車站六個",
+      "兩者均六個",
+      "電影院六個，車站四個"
+    ],
+    "answer": 3,
+    "solution": "電影院屬戲院演藝集會等類別，二百零一至三百人區間的男子小便器是六個；車站以同人數區間查車站類，男子小便器是四個。相同的人數級距文字也會在不同用途表列得到不同設備要求。",
+    "explanation": "電影院屬戲院演藝集會等類別，二百零一至三百人區間的男子小便器是六個；車站以同人數區間查車站類，男子小便器是四個。相同的人數級距文字也會在不同用途表列得到不同設備要求。",
+    "optionExplanations": [
+      "電影院該區間要求六個",
+      "兩個用途的結果倒置",
+      "車站該區間為四個",
+      "正確：正確切換建築種類的欄位"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第37條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第37條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=37"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-law-5813",
+    "slug": "law",
+    "source": "original",
+    "questionNo": 5813,
+    "year": 0,
+    "subject": "營建法規與實務",
+    "chapter": "建築設備法規｜衛生器具及適用判讀",
+    "question": "未設公共污水下水道或專用下水道地區的一般建物，圖面把污水處理設施放流口畫在排水溝經常水面以上二公分。僅按第二十九條相對高程要求何者正確？",
+    "options": [
+      "已達要求，最低為二公分",
+      "已達要求，只須高於水面即可",
+      "至少高出三公分，本案少一公分",
+      "不符合，因放流口一律必須低於經常水面"
+    ],
+    "answer": 2,
+    "solution": "在題設的地區，第二十九條對污水處理設施的放流口以排水溝經常水面為基準，須高出三公分以上。圖面高出二公分雖方向正確，仍少一公分；這項高程檢核與污染物排放水質分別是圖面和出流水的檢核。",
+    "explanation": "在題設的地區，第二十九條對污水處理設施的放流口以排水溝經常水面為基準，須高出三公分以上。圖面高出二公分雖方向正確，仍少一公分；這項高程檢核與污染物排放水質分別是圖面和出流水的檢核。",
+    "optionExplanations": [
+      "條文下限三公分",
+      "只高出任意正值仍不充分",
+      "正確：門檻及差值均正確",
+      "高程方向相反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "建築技術規則建築設備編；全國法規資料庫現行整編版本標示111年12月29日修正；本批採現行第29條文字，不考各次生效日期。",
+    "explanationSources": [
+      {
+        "title": "建築技術規則建築設備編第29條",
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070117&flno=29"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4955",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4955,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "共軛梁法的虛擬分布荷載，是取原梁哪個量沿梁長的分布？",
+    "options": [
+      "原梁外荷載圖",
+      "曲率圖 M/EI",
+      "原梁截面面積圖",
+      "原梁剪力圖 V"
+    ],
+    "answer": 1,
+    "solution": "共軛梁的荷載不是把原實體外力再施一次，而是將原梁在彈性彎曲下的曲率圖當作虛擬荷載。這樣共軛內力才可對應原梁的轉角及撓度。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "共軛梁的荷載不是把原實體外力再施一次，而是將原梁在彈性彎曲下的曲率圖當作虛擬荷載。這樣共軛內力才可對應原梁的轉角及撓度。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "兩梁所用荷載不同",
+      "正確：使用原梁彎矩除以抗彎剛度",
+      "面積不等於曲率",
+      "剪力不是曲率"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4956",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4956,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "原梁的左端完全固定。共軛梁應在該端保留何種邊界以使剪力和彎矩皆為零？",
+    "options": [
+      "只設鉸支承",
+      "只限制轉角不限制平移",
+      "固定端",
+      "自由端"
+    ],
+    "answer": 3,
+    "solution": "原梁固定端同時限制轉角與撓度，兩個變形值都為零。共軛梁的剪力及彎矩分別對應這兩個量，故應選兩個內力皆為零的自由端。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "原梁固定端同時限制轉角與撓度，兩個變形值都為零。共軛梁的剪力及彎矩分別對應這兩個量，故應選兩個內力皆為零的自由端。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "鉸支承仍可有剪力",
+      "不是要求的自由內力端",
+      "固定端可提供二者",
+      "正確：自由端無這兩種端內力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4957",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4957,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "原梁為懸臂，其右端是自由端。共軛梁要容許該端有與原梁轉角及撓度相應的兩個端內力，何種支承正確？",
+    "options": [
+      "右端只提供力矩但不提供剪力",
+      "右端固定",
+      "右端自由",
+      "右端鉸接且彎矩為零"
+    ],
+    "answer": 1,
+    "solution": "原梁自由端可轉動也可移動，不能先指定這兩個變形值為零。共軛端需要能提供剪力與彎矩兩種反力，故採固定以滿足映射及虛擬平衡。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "原梁自由端可轉動也可移動，不能先指定這兩個變形值為零。共軛端需要能提供剪力與彎矩兩種反力，故採固定以滿足映射及虛擬平衡。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "不能提供所需剪力",
+      "正確：允許同時有剪力與彎矩",
+      "兩量均受限為零",
+      "不能提供所需彎矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4958",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4958,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "在理想不沉陷的簡支原梁，端點撓度為零但轉角可不為零。共軛梁端應保留何種條件？",
+    "options": [
+      "可有剪力、彎矩為零的簡支",
+      "剪力彎矩皆零的自由端",
+      "可有彎矩、剪力為零",
+      "兩種反力均可非零的固定端"
+    ],
+    "answer": 0,
+    "solution": "原梁的零撓度要求共軛端彎矩為零，而可轉動意味共軛端剪力不必為零。能提供端剪力但不傳固定端彎矩的簡支，才對應到原梁的限制。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "原梁的零撓度要求共軛端彎矩為零，而可轉動意味共軛端剪力不必為零。能提供端剪力但不傳固定端彎矩的簡支，才對應到原梁的限制。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：對應撓度零且可有轉角",
+      "不應把可有轉角設為零",
+      "兩量角色顛倒",
+      "沒有強制端彎矩為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4959",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4959,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "原梁中段有一個理想不沉陷的中間滾支點，梁本身在那裡仍保持轉角連續。對應的共軛梁局部應為何？",
+    "options": [
+      "固定端並阻擋共軛梁全部位移",
+      "內鉸，容許傳剪但彎矩為零",
+      "外加垂直支承使共軛剪力跳躍",
+      "完全斷開不傳剪也不傳彎矩"
+    ],
+    "answer": 1,
+    "solution": "原梁的中間支點將撓度限制為零，但連續梁的斜率並無跳變。共軛梁需要彎矩為零並保持剪力連續，內鉸正可達到這兩個要求。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "原梁的中間支點將撓度限制為零，但連續梁的斜率並無跳變。共軛梁需要彎矩為零並保持剪力連續，內鉸正可達到這兩個要求。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "固定端不指定內鉸零矩",
+      "正確：零彎矩且可傳遞剪力",
+      "剪力跳躍不符合連續轉角",
+      "斜率不必降成零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4960",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4960,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "原梁有一個內鉸，鉸處兩側共用相同撓度但可有不同轉角。其共軛梁對應位置需要何種內力特性？",
+    "options": [
+      "彎矩連續而剪力允許跳躍",
+      "剪力連續而彎矩只能為零",
+      "兩側可有不同彎矩但剪力必同",
+      "彎矩及剪力都一定為零"
+    ],
+    "answer": 0,
+    "solution": "原梁內鉸不允許接點分離，因此左右撓度相同，但兩側斜率可能不同。映射後要有共軛彎矩連續，並以位於該處的外反力容許共軛剪力跳變。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "原梁內鉸不允許接點分離，因此左右撓度相同，但兩側斜率可能不同。映射後要有共軛彎矩連續，並以位於該處的外反力容許共軛剪力跳變。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：撓度與轉角分別對應兩個要求",
+      "對應關係顛倒",
+      "不符合共用撓度及可分轉角",
+      "沒有指定兩個原變形值為零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4961",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4961,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "若原梁在一點撓度為零而轉角明顯非零，哪一種共軛梁輸出必為零？",
+    "options": [
+      "彎矩",
+      "虛擬荷載",
+      "剪力",
+      "外部反力總和"
+    ],
+    "answer": 0,
+    "solution": "這個方法將共軛截面彎矩與原梁同位置的撓度相聯繫，並用剪力表示轉角。因此原梁零撓度只指定該點共軛彎矩為零，不能順帶把剪力設為零。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "這個方法將共軛截面彎矩與原梁同位置的撓度相聯繫，並用剪力表示轉角。因此原梁零撓度只指定該點共軛彎矩為零，不能順帶把剪力設為零。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：共軛矩對應撓度",
+      "虛擬荷載對應原梁曲率",
+      "該點轉角已非零",
+      "全梁合力不是局部撓度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4962",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4962,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜支承與內力映射",
+    "question": "用共軛梁求原梁指定截面的轉角，要從其對應截面讀哪個內力？",
+    "options": [
+      "原梁支反力",
+      "共軛剪力",
+      "共軛彎矩",
+      "原梁軸力"
+    ],
+    "answer": 1,
+    "solution": "將彈性曲率圖當作共軛荷載，經平衡積分後，共軛剪力對應原梁的轉角，共軛彎矩則對應原梁撓度。求角度時應讀前者，並保持事先指定的正負號規則。",
+    "explanation": "將彈性曲率圖當作共軛荷載，經平衡積分後，共軛剪力對應原梁的轉角，共軛彎矩則對應原梁撓度。求角度時應讀前者，並保持事先指定的正負號規則。",
+    "optionExplanations": [
+      "不直接給指定點角度",
+      "正確：一次積分量對應轉角",
+      "二次積分量對應撓度",
+      "不是指定的虛擬內力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4963",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4963,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "假想適用共軛梁的正曲率矩形圖，長四公尺，強度為每公尺零點零零二。其虛擬荷載合量是多少？",
+    "options": [
+      "零點零零四",
+      "零點零三二",
+      "零點零零二",
+      "零點零零八"
+    ],
+    "answer": 3,
+    "solution": "虛擬荷載合量取曲率矩形圖的面積，即強度零點零零二乘長度四。此合量用來算共軛梁反力或截面剪力，並不是原梁真實受力的總和。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "虛擬荷載合量取曲率矩形圖的面積，即強度零點零零二乘長度四。此合量用來算共軛梁反力或截面剪力，並不是原梁真實受力的總和。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "未按矩形面積計算",
+      "重複乘了長度",
+      "僅為虛擬強度",
+      "正確：乘上整段長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4964",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4964,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "原懸臂的共軛梁右端固定，左端自由。虛擬荷載自左端零值線性增至右端每公尺零點零零六，長三公尺。右端反力的量值為何？",
+    "options": [
+      "零點零零六",
+      "零點零一八",
+      "零點零零九",
+      "零點零二七"
+    ],
+    "answer": 2,
+    "solution": "共軛梁只有右端能提供整段的剪力平衡。曲率呈三角形，合量為底三乘高零點零零六再除二，故右端反力的量值為零點零零九。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "共軛梁只有右端能提供整段的剪力平衡。曲率呈三角形，合量為底三乘高零點零零六再除二，故右端反力的量值為零點零零九。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "只用了端強度",
+      "誤當矩形",
+      "正確：三角形面積即合量",
+      "重複計入長度"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4965",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4965,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "教學共軛梁為長四公尺的簡支梁，虛擬荷載合量零點零一二，作用線離左端一公尺。右反力的量值為何？",
+    "options": [
+      "零點零零六",
+      "零點零零九",
+      "零點零零三",
+      "零點零一二"
+    ],
+    "answer": 2,
+    "solution": "對左端取矩，右反力乘四等於虛擬荷載合量乘一。由此求得右端為總量的四分之一；左端才負擔其餘四分之三，不能把非對稱荷載直接等分。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "對左端取矩，右反力乘四等於虛擬荷載合量乘一。由此求得右端為總量的四分之一；左端才負擔其餘四分之三，不能把非對稱荷載直接等分。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "錯假定作用在中央",
+      "是剩餘左反力",
+      "正確：零點零一二乘一除四",
+      "只平衡總力未平衡力矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4966",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4966,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "長六公尺共軛簡支梁有兩個虛擬荷載合量，都是向下零點零零三，位置距左端分別一及五公尺。兩端反力量值如何？",
+    "options": [
+      "皆零點零零三",
+      "左零點零零二右零點零零四",
+      "左零右零點零零六",
+      "皆零點零零六"
+    ],
+    "answer": 0,
+    "solution": "兩個同向等量作用在跨中兩側互為鏡射的位置，對稱條件使兩端反力一樣。總荷載為零點零零六，因此兩端各半；也可由對端取矩查核。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "兩個同向等量作用在跨中兩側互為鏡射的位置，對稱條件使兩端反力一樣。總荷載為零點零零六，因此兩端各半；也可由對端取矩查核。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：用對稱及力平衡",
+      "不符合對稱",
+      "不能由一端負擔全部",
+      "各端重複取總荷載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4967",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4967,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "教學共軛簡支梁僅有兩個互為反向的虛擬集中力：左距一公尺向下零點零零四，左距三公尺向上同量，跨度四公尺。兩端反力何者正確？",
+    "options": [
+      "左向上、右向下，量值各零點零零二",
+      "左向下、右向上，量值各零點零零二",
+      "兩端都為零",
+      "左右均向上，量值各零點零零二"
+    ],
+    "answer": 0,
+    "solution": "虛擬荷載的合力雖為零，但間距二公尺形成一個力偶。右端須向下使其力矩抵消，量值為零點零零四乘二再除跨長四；左端則需等量向上。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "虛擬荷載的合力雖為零，但間距二公尺形成一個力偶。右端須向下使其力矩抵消，量值為零點零零四乘二再除跨長四；左端則需等量向上。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：反力合量零但仍需平衡力偶",
+      "力矩方向顛倒",
+      "只查合力而漏力矩",
+      "兩反力應互反"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4968",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4968,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "在共軛梁有一個虛擬集中力的位置，按照普通梁內力圖規則其剪力會跳躍。換回原梁對應為何？",
+    "options": [
+      "兩側撓度必有同量跳躍",
+      "原梁的實體軸力必為零",
+      "該處兩側的轉角會有相應差值",
+      "原梁的外力必也等於這個虛擬集中力"
+    ],
+    "answer": 2,
+    "solution": "共軛剪力是原梁轉角的對應量，因此共軛剪力的跳躍會對應原梁兩側角度差。虛擬集中力不等於原梁外力；撓度則應另由共軛彎矩判讀。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "共軛剪力是原梁轉角的對應量，因此共軛剪力的跳躍會對應原梁兩側角度差。虛擬集中力不等於原梁外力；撓度則應另由共軛彎矩判讀。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "集中力不造成共軛彎矩跳躍",
+      "無關實體軸力",
+      "正確：剪力變化對應角度差",
+      "虛擬荷載不是實體外力"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4969",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4969,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "共軛梁上一向下的虛擬三角分布，從左端強度零至右端最大，跨長六公尺。將荷載合量替換成單一等效作用作全梁平衡時，作用點距左端多少？",
+    "options": [
+      "六公尺",
+      "四公尺",
+      "三公尺",
+      "兩公尺"
+    ],
+    "answer": 1,
+    "solution": "三角形分布的荷載合量作用在圖形的形心。由較低的一端量到形心為全長的三分之二，故位置為四公尺；由較高的一端才是兩公尺。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "三角形分布的荷載合量作用在圖形的形心。由較低的一端量到形心為全長的三分之二，故位置為四公尺；由較高的一端才是兩公尺。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "最大強度點不是合力點",
+      "正確：以輕端作基準為三分之二跨",
+      "三角形形心不是跨中",
+      "這是從重端起算"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4970",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4970,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜虛擬荷載及靜力平衡",
+    "question": "同一共軛梁的虛擬荷載在某段全為零，但段起始的共軛剪力非零。該段上原梁轉角和撓度的變化如何？",
+    "options": [
+      "轉角與撓度皆保持",
+      "轉角必立即降零，撓度呈二次變化",
+      "轉角保持，撓度依非零斜率線性變化",
+      "轉角線性變，撓度不變"
+    ],
+    "answer": 2,
+    "solution": "零虛擬分布使該段共軛剪力維持常數。共軛彎矩仍以這個非零剪力作斜率而線性改變；轉回原梁即固定非零轉角及線性撓度。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "零虛擬分布使該段共軛剪力維持常數。共軛彎矩仍以這個非零剪力作斜率而線性改變；轉回原梁即固定非零轉角及線性撓度。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "非零剪力使彎矩仍變",
+      "無載段不是剪力自動歸零",
+      "正確：依兩階段的內力微分關係",
+      "轉角應保持"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4971",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4971,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "原梁對稱，且兩半曲率圖及共軛支承也對稱。中央共軛剪力為零時，原梁中央哪一項為零？",
+    "options": [
+      "彎矩必為零",
+      "外載反力必為零",
+      "撓度",
+      "轉角"
+    ],
+    "answer": 3,
+    "solution": "共軛剪力的數值對應原梁同站的轉角，因此中央剪力為零表達的是原梁切線水平。中央仍可能出現撓度極值，原梁自身的實體彎矩也不能因此判零。",
+    "explanation": "共軛剪力的數值對應原梁同站的轉角，因此中央剪力為零表達的是原梁切線水平。中央仍可能出現撓度極值，原梁自身的實體彎矩也不能因此判零。",
+    "optionExplanations": [
+      "原梁彎矩是不同的力學量",
+      "整體平衡仍可有反力",
+      "撓度應看共軛彎矩",
+      "正確：依據剪力到轉角的對應"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4972",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4972,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "共軛梁計算得到某段的彎矩值沿程全為相同非零常數。原梁在該段如何？",
+    "options": [
+      "轉角和撓度都必等於此虛擬彎矩",
+      "撓度保持為非零常數，轉角為零",
+      "撓度必為零而轉角固定非零",
+      "撓度一直線性增加才會產生常彎矩"
+    ],
+    "answer": 1,
+    "solution": "共軛彎矩是原梁撓度的對應量，故原梁在此段相對參考線維持固定非零值。此虛擬彎矩的斜率為零，也表示共軛剪力及原梁轉角為零。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "共軛彎矩是原梁撓度的對應量，故原梁在此段相對參考線維持固定非零值。此虛擬彎矩的斜率為零，也表示共軛剪力及原梁轉角為零。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "轉角不對應共軛彎矩",
+      "正確：同時依共軛內力圖及變形對應",
+      "非零彎矩已排除零撓度",
+      "彎矩常值的斜率是零"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4973",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4973,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "教學梁左、右各長二公尺，原彎矩圖在兩段皆為同量常值，但右段 EI 是左段兩倍。共軛梁兩段虛擬荷載合量之比左比右為何？",
+    "options": [
+      "四比一",
+      "一比二",
+      "一比一",
+      "二比一"
+    ],
+    "answer": 3,
+    "solution": "兩段虛擬分布強度由同一原彎矩各除以本段抗彎剛度。右段剛度加倍而強度只有左段一半；兩段同長，故合量也保持二比一。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "兩段虛擬分布強度由同一原彎矩各除以本段抗彎剛度。右段剛度加倍而強度只有左段一半；兩段同長，故合量也保持二比一。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "只一次除以剛度",
+      "顛倒了軟硬段",
+      "不能因彎矩相同便忽略剛度",
+      "正確：按本段剛度除並乘同長"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4974",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4974,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "原梁彎矩跨過截面分界時連續，但抗彎剛度突然加倍，且該點沒有轉鉸。虛擬分布荷載如何記錄？",
+    "options": [
+      "跳變即需額外施加同值集中力",
+      "兩段虛擬荷載皆必為零",
+      "必保持連續，因原彎矩連續",
+      "可有強度跳變，不自動視為虛擬集中力"
+    ],
+    "answer": 3,
+    "solution": "曲率由彎矩除以該處抗彎剛度，分母突變可使分布圖高度突變。但圖高階梯和集中作用不同，不自行生成有限集中荷載或剪力跳躍。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "曲率由彎矩除以該處抗彎剛度，分母突變可使分布圖高度突變。但圖高階梯和集中作用不同，不自行生成有限集中荷載或剪力跳躍。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "沒有給定集中項",
+      "原彎矩未必為零",
+      "原彎矩連續不保證曲率連續",
+      "正確：分布高度跳變並不等於點荷載"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4975",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4975,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "教學簡支共軛梁的兩個矩形載重區總量都相同，但新配置把其中一區的合力位置移向左端。若另一區及跨度維持，右端反力如何變？",
+    "options": [
+      "右反力減少",
+      "右反力變為全部虛擬荷載",
+      "兩反力都固定",
+      "右反力增加"
+    ],
+    "answer": 0,
+    "solution": "對左支點取矩時，右反力由全體虛擬荷載相對左支點的力矩除跨度決定。相同的向下荷載移向左端使其力臂縮短，因而右反力減少。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "對左支點取矩時，右反力由全體虛擬荷載相對左支點的力矩除跨度決定。相同的向下荷載移向左端使其力臂縮短，因而右反力減少。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "正確：合力不變但對左端力矩變小",
+      "沒有理由集中於右端",
+      "分布改變仍會重新分配",
+      "移近左端不會增大此力矩"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4976",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4976,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "原梁外載卸除前後使用同一材料；共軛梁法計算時將彎矩曲線正負全部取絕對值。有什麼問題？",
+    "options": [
+      "能改善所有斜率計算",
+      "只會改變單位，不影響撓度",
+      "失去曲率方向及其相消的資訊",
+      "能讓任何梁的共軛載重自動平衡"
+    ],
+    "answer": 2,
+    "solution": "虛擬荷載的帶號值來自有向曲率。原彎矩正負區可能對截面剪力及彎矩產生相反貢獻；把絕對值拿去平衡會改變虛擬作用及最後的撓度和轉角。",
+    "explanation": "虛擬荷載的帶號值來自有向曲率。原彎矩正負區可能對截面剪力及彎矩產生相反貢獻；把絕對值拿去平衡會改變虛擬作用及最後的撓度和轉角。",
+    "optionExplanations": [
+      "可能破壞相消",
+      "不只是量綱問題",
+      "正確：遵守曲率正向慣例",
+      "運算不能取代支承平衡"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "基礎",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4977",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4977,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "共軛梁自由端算出非零彎矩。若題設不施任何虛擬端力矩，第一步應查何者？",
+    "options": [
+      "將彎矩欄位改叫剪力",
+      "直接照抄原梁同端實體彎矩",
+      "只將原梁所有變形改成正值",
+      "共軛端邊界及虛擬荷載力矩平衡"
+    ],
+    "answer": 3,
+    "solution": "沒有施加端力矩的自由端應有零端彎矩。若數值不符，應查支承映射、作用點及帶號平衡是否錯誤，不能改名或用原梁實體內力掩蓋問題。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "explanation": "沒有施加端力矩的自由端應有零端彎矩。若數值不符，應查支承映射、作用點及帶號平衡是否錯誤，不能改名或用原梁實體內力掩蓋問題。須以同一虛擬梁的連續條件及正向慣例核對。",
+    "optionExplanations": [
+      "更名不更改力矩",
+      "實體量和虛擬量不同",
+      "取正不能滿足端條件",
+      "正確：核對應有的邊界條件"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "中等",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
+  },
+  {
+    "id": "original-structure-4978",
+    "slug": "structure",
+    "source": "original",
+    "questionNo": 4978,
+    "year": 0,
+    "subject": "建築結構",
+    "chapter": "共軛梁法｜分段剛度、內力圖與邊界核對",
+    "question": "若原梁簡支端有明確的外加支承沉陷，使用只為零撓度支承推得的共軛簡支模型，須作什麼檢查？",
+    "options": [
+      "保留零撓度模型即已描述沉陷",
+      "直接把沉陷毫米填成虛擬分布荷載",
+      "須另處理給定位移條件，不能原封假定端撓度為零",
+      "沉陷在共軛法中一律自動消去"
+    ],
+    "answer": 2,
+    "solution": "一般簡支對應假定支承點撓度已知為零。給定非零沉陷會改變原梁的位移邊界；可依正確條件另求幾何位移分量，但不能將零撓度模型當作全量。",
+    "explanation": "一般簡支對應假定支承點撓度已知為零。給定非零沉陷會改變原梁的位移邊界；可依正確條件另求幾何位移分量，但不能將零撓度模型當作全量。",
+    "optionExplanations": [
+      "零條件不符題設",
+      "位移不是虛擬分布強度",
+      "正確：給定非零位移不能忽略",
+      "並非自動排除"
+    ],
+    "explanationStatus": "draft",
+    "reviewStatus": "unreviewed",
+    "difficulty": "進階",
+    "createdAt": "2026-12-14",
+    "regulation": "依題設條件的基本概念或計算，不代替實案設計或施工規定。",
+    "explanationSources": [
+      {
+        "title": "University of Colorado 結構分析教材：曲率等效荷重與共軛梁",
+        "url": "https://civil.colorado.edu/~saouma/files/Saouma-Structural-Analysis-Lecture-Notes.pdf#page=288"
+      }
+    ],
+    "sourceNote": "自編原創草稿、非官方考題，待專家覆核。延伸來源供概念與方法參考。"
   }
 ]) originalBank.push(item);
