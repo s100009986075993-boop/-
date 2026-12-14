@@ -81,7 +81,7 @@ test('original archive and supplement load before the app in dependency order',(
   assert.equal(tags[i+32][1],thirtySecondVolume+'.js?v=study-20261207-324');
   assert.equal(tags[i+33][1],thirtyThirdVolume+'.js?v=study-20261207-328');
   assert.equal(tags[i+34][1],thirtyFourthVolume+'.js?v=study-20261207-332');
-  assert.equal(tags[i+35][1],thirtyFifthVolume+'.js?v='+version);
+  assert.equal(tags[i+35][1],thirtyFifthVolume+'.js?v=study-20261207-336');
   assert.equal(tags[i+36][1],thirtySixthVolume+'.js?v='+version);
   const app=tags.findIndex(x=>x[1].startsWith('app.js?'));
   assert.ok(app>i+36);
