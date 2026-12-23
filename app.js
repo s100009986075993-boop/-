@@ -20,7 +20,8 @@ function element(tag,text,className){const el=document.createElement(tag);el.tex
 function safeLink(text,href,className){const a=element('a',text,className);try{const url=new URL(href,location.href);if(['http:','https:','file:'].includes(url.protocol))a.href=url.href;}catch{}a.target='_blank';a.rel='noopener';return a;}
 function setTab(id){document.body.classList.toggle('room-mode',id==='rooms');document.querySelectorAll('[data-tab]').forEach(x=>{const active=x.dataset.tab===id;x.classList.toggle('active',active);x.setAttribute('aria-current',active?'page':'false');});for(const tab of ['practice','rooms','site','design','progress','knowledge','references','import'])$(tab).hidden=tab!==id;document.body.classList.toggle('quiz-mode',id==='practice'&&!!$('quiz').children.length);renderStats();document.dispatchEvent(new CustomEvent('workspace-change',{detail:{id}}));}
 function renderStats(){renderAdventure();const baseHistory=history.filter(a=>!isOriginalAttempt(a));const originalStats=stats(history.filter(isOriginalAttempt));$('original-progress-summary').textContent=originalStats.total?`已答 ${originalStats.total} 次 · ${originalStats.accuracy}% 正確（草稿答案判定）`:'尚無原創題作答。';const s=stats(baseHistory);$('total').textContent=s.total;$('accuracy').textContent=s.accuracy+'%';const last=new Map(baseHistory.map(a=>[a.id,a]));$('wrong').textContent=[...last.values()].filter(a=>!a.correct).length;$('breakdown').replaceChildren();for(const subject of subjects){const s=stats(baseHistory.filter(a=>a.subject===subject));const row=element('div','','subject-row');row.append(element('span',subject),element('span',s.total?`${s.total} 次作答 · ${s.accuracy}% 正確`:'尚無作答'));$('breakdown').append(row);}renderReviewDesk();renderNoteList();}
-function filters(){for(const [id,key]of [['year','year'],['chapter','chapter']]){const value=$(id).value;const source=activePracticeBank().filter(q=>!$('subject').value||q.subject===$('subject').value);$(id).replaceChildren(new Option(id==='year'?'全部年度':'全部章節',''));for(const item of [...new Set(source.map(q=>q[key]))].sort((a,b)=>typeof a==='number'?a-b:String(a).localeCompare(String(b),'zh-Hant'))){const count=source.filter(q=>q[key]===item).length;$(id).add(new Option((item===0?($('question-source').value==='original'?'原創題':'示範題'):String(item))+(id==='chapter'?'（'+count+' 題）':''),String(item)));}$(id).value=[...$(id).options].some(o=>o.value===value)?value:'';}}
+const chapterOrder=new Intl.Collator('zh-Hant');
+function filters(){for(const [id,key]of [['year','year'],['chapter','chapter']]){const value=$(id).value;const source=activePracticeBank().filter(q=>!$('subject').value||q.subject===$('subject').value);const counts=new Map();for(const q of source)counts.set(q[key],(counts.get(q[key])||0)+1);const choices=[new Option(id==='year'?'全部年度':'全部章節','')];for(const item of [...counts.keys()].sort((a,b)=>typeof a==='number'?a-b:chapterOrder.compare(String(a),String(b)))){const count=counts.get(item);choices.push(new Option((item===0?($('question-source').value==='original'?'原創題':'示範題'):String(item))+(id==='chapter'?'（'+count+' 題）':''),String(item)));}$(id).replaceChildren(...choices);$(id).value=choices.some(o=>o.value===value)?value:'';}}
 
 subjects.forEach(s=>$('subject').add(new Option(s,s)));filters();renderStats();
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
@@ -358,7 +359,7 @@ function runPracticeClock(){
  if(deadline>Date.now())timer=setInterval(tick,1000);tick();
 }
 
-function activePracticeBank(){return bank.filter(q=>($('question-source').value==='original')===isOriginalQuestion(q));}
+function activePracticeBank(){const original=$('question-source').value==='original';return bank.filter(q=>original===isOriginalQuestion(q));}
 function applyPracticeSource(){
  const original=$('question-source').value==='original';
  if(original&&$('subject').value&&!originalSubjectCounts.has($('subject').value))$('subject').value='';
@@ -367,7 +368,7 @@ function applyPracticeSource(){
  if(original&&['paper','adventure','duel'].includes($('mode').value))$('mode').value='random';
  for(const option of $('subject').options)option.disabled=original&&!!option.value&&!originalSubjectCounts.has(option.value);
  const sourceOption=[...$('question-source').options].find(option=>option.value==='original');
- if(sourceOption)sourceOption.textContent=`AI 原創模擬題 · ${originalBank.length} 題（非官方）`;
+ if(sourceOption)sourceOption.textContent=originalBank.length?`AI 原創模擬題 · ${originalBank.length} 題（非官方）`:'AI 原創模擬題（非官方，選用後載入）';
  const originalCoverage=[...originalSubjectCounts].map(([subject,count])=>`${originalSubjectLabel(subject)} ${count} 題`).join('、');
  $('question-source-help').textContent=original?`${originalCoverage}。AI 原創草稿，附解題與選項理由，待專家覆核；成績獨立計算。多人、整卷與冒險仍使用考古題。`:'歷屆題、示範及已匯入自訂題；依各自的答案給分。原創模擬題另列，不會混入本題庫。';
  filters();$('year').options[0].textContent=original?'原創題不分年度':'全部年度';syncSubjectShortcuts();updatePracticeCountControls();renderStats();
