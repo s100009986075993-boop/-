@@ -12315,7 +12315,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 12041) for (c
     "options": [
       "1,440 J/(m²·K·s^0.5)",
       "518,400 J/(m²·K·s^0.5)",
-      "0.00000025 J/(m²·K·s^0.5)",
+      "2.5×10⁻⁷ J/(m²·K·s^0.5)",
       "720 J/(m²·K·s^0.5)"
     ],
     "answer": 3,

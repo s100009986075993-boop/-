@@ -12904,18 +12904,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 2 條（民國 108/09/23 版本）",
@@ -12952,18 +12941,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
@@ -13000,18 +12978,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 6 條（民國 108/09/23 版本）",
@@ -13048,18 +13015,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 7 條（民國 108/09/23 版本）",
@@ -13096,18 +13052,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 8 條（民國 108/09/23 版本）",
@@ -13144,18 +13089,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 9 條（民國 108/09/23 版本）",
@@ -13192,18 +13126,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 10 條（民國 108/09/23 版本）",
@@ -13240,18 +13163,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 13 條（民國 108/09/23 版本）",
@@ -13288,18 +13200,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 14 條（民國 108/09/23 版本）",
@@ -13336,18 +13237,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 15 條（民國 108/09/23 版本）",
@@ -13384,18 +13274,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 16 條（民國 108/09/23 版本）",
@@ -13432,18 +13311,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 17 條（民國 108/09/23 版本）",
@@ -13480,18 +13348,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 2 條（民國 114/08/08 版本）",
@@ -13528,18 +13385,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 3 條（民國 114/08/08 版本）",
@@ -13576,18 +13422,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 3 條（民國 114/08/08 版本）",
@@ -13624,18 +13459,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 4 條（民國 114/08/08 版本）",
@@ -13672,18 +13496,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
@@ -13720,18 +13533,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
@@ -13768,18 +13570,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 5 條（民國 114/08/08 版本）",
@@ -13816,18 +13607,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 6 條（民國 114/08/08 版本）",
@@ -13864,18 +13644,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 6 條（民國 114/08/08 版本）",
@@ -13912,18 +13681,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 7 條（民國 114/08/08 版本）",
@@ -13960,18 +13718,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 3 條（民國 108/09/23 版本）",
@@ -14008,18 +13755,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
@@ -14056,18 +13792,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 11 條（民國 108/09/23 版本）",
@@ -14104,18 +13829,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 4 條（民國 108/09/23 版本）",
@@ -14152,18 +13866,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組作業規則第 14 條（民國 108/09/23 版本）",
@@ -14200,18 +13903,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8041) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "採購稽核小組組織準則",
-        "version": "民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用",
-        "pcode": "A0030100"
-      },
-      {
-        "title": "採購稽核小組作業規則",
-        "version": "民國108年9月23日修正發布",
-        "pcode": "A0030101"
-      }
-    ],
+    "regulation": "採購稽核小組組織準則（民國114年8月8日修正發布；第5、6條性別比例自115年1月1日適用）〔法規代碼 A0030100〕；採購稽核小組作業規則（民國108年9月23日修正發布）〔法規代碼 A0030101〕",
     "explanationSources": [
       {
         "title": "採購稽核小組組織準則第 4 條（民國 114/08/08 版本）",

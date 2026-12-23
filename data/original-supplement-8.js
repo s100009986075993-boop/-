@@ -7472,7 +7472,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 10441) for (c
     "optionExplanations": [
       "方向和頻率限定了調諧裝置的作用範圍",
       "正確：從一項測量超額推論極限及風況的普遍結果",
-      "正確限定結果的用途與工況",
+      "此敘述妥當：已把結果限定在該使用工況的服務性能，沒有超額推論",
       "裝置支座需可傳動靜力及應對位移"
     ],
     "explanationStatus": "draft",
