@@ -89,7 +89,8 @@ const StudyBackup = (() => {
     const combined={...current,...result};
     if(own(result,'architect-practice-session')){
       const s=result['architect-practice-session'],ids=new Set([...builtIns(),...(combined['architect-bank']||[]).map(q=>q.id)]),attempts=new Set((combined['architect-history']||[]).map(attemptKey));
-      if(s.ids.some(id=>!ids.has(id))||s.answers.some(a=>!attempts.has(attemptKey(a))))throw Error('續練進度與作答紀錄或自訂題庫不一致，請使用同一份完整備份');
+      const deferred=id=>typeof originalsDeferred!=='undefined'&&originalsDeferred&&/^original-(structure|environment|law|construction)-\d+$/.test(id);
+      if(s.ids.some(id=>!ids.has(id)&&!deferred(id))||s.answers.some(a=>!attempts.has(attemptKey(a))))throw Error('續練進度與作答紀錄或自訂題庫不一致，請使用同一份完整備份');
     }
     return Object.fromEntries(Object.entries(result).map(([key,value])=>[key,key==='architect-room-name'?value:JSON.stringify(value)]));
   }

@@ -1,0 +1,363 @@
+/* 築考練習室 · 作答卡版面（2026-12-23）
+   最後載入，覆蓋 style／editorial／folio 的外觀；不改 id、class 或流程。
+   還原方式：移除 index.html 的 sheet.css 與 sheet.js 兩行。 */
+:root {
+  --s-ground:#f2f4f5; --s-sheet:#ffffff; --s-ink:#15191e; --s-muted:#56606b;
+  --s-line:#d3d9de; --s-field:#8a96a2; --s-wash:#e7ecf0;
+  --s-act:#1b4b91; --s-act-deep:#143a72; --s-act-wash:#e6eef9;
+  --s-ok:#17663f; --s-ok-wash:#e5f3eb; --s-no:#b3261e; --s-no-wash:#fcebe9; --s-note:#7a5a00;
+  --s-r:8px;
+  --s-font:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  --ink:var(--s-ink); --muted:var(--s-muted); --paper:var(--s-ground); --paper-deep:var(--s-wash);
+  --sheet:var(--s-sheet); --rule:var(--s-line); --line:var(--s-line); --wash:var(--s-wash);
+  --forest:var(--s-act); --wine:var(--s-act); --teal:var(--s-act); --gold:var(--s-act); --study-rust:var(--s-act);
+  --serif-study:var(--s-font);
+  --folio-ink:var(--s-ink); --folio-muted:var(--s-muted); --folio-paper:var(--s-ground);
+  --folio-accent:var(--s-act); --folio-divider:var(--s-line);
+  --folio-correct:var(--s-ok); --folio-incorrect:var(--s-no);
+  font-family:var(--s-font);
+}
+html body {background:var(--s-ground);color:var(--s-ink);font-family:var(--s-font)}
+html body :is(h1,h2,h3,h4,button,select,input,textarea,.question-stem,.site-brand,.question-count,strong) {font-family:var(--s-font)}
+html body :is(h1,h2,h3) {color:var(--s-ink);letter-spacing:0}
+html body :focus-visible {outline:3px solid var(--s-act);outline-offset:2px}
+html body .eyebrow {display:none}
+
+/* ---- 頂列：品牌與選單同一列 ---- */
+html body .quick-toolbar {background:var(--s-ground);border-bottom:1px solid var(--s-line)}
+html body .quick-toolbar #quick-menu-open {color:var(--s-ink);font-weight:600}
+body:not(.quiz-mode):not(.workspace-secondary):not(.room-mode) #quick-current {visibility:hidden}
+html body .site-header:not([hidden]) {
+  position:fixed;z-index:101;top:env(safe-area-inset-top,0px);right:max(20px,calc((100vw - 1000px)/2));
+  width:auto;min-height:54px;margin:0;padding:0;border:0;background:none;display:flex;align-items:center;
+}
+html body:is(.quiz-mode,.workspace-secondary,.room-mode) .site-header {display:none}
+html body .site-header .site-brand {font-size:16px;font-weight:700;letter-spacing:0;color:var(--s-ink)}
+html body .site-header .brand-seal {
+  font-family:var(--s-font);font-size:14px;font-weight:700;width:26px;height:26px;border-radius:5px;
+  color:#fff;background:var(--s-act);border:0;display:grid;place-items:center;
+}
+html body .site-header .header-motto {display:none}
+html body #quick-menu {background:var(--s-sheet);border:1px solid var(--s-line);border-radius:12px;box-shadow:0 12px 40px #15191e33}
+html body #quick-menu .quick-menu-links button {background:none;border:0;border-bottom:1px solid var(--s-line);border-radius:0;color:var(--s-ink);text-align:left;min-height:48px;font-size:16px}
+html body #quick-menu .quick-menu-links button[aria-current="page"] {color:var(--s-act);font-weight:700}
+
+/* ---- 按鈕 ---- */
+html body main button:not(.option,.exclude-option,.subject-shortcut,[data-tab]) {
+  box-shadow:none;background-image:none;border-radius:var(--s-r);outline-color:var(--s-act);
+}
+html body :is(#daily-practice-action,#practice #start,#resume-button),
+html body .study-actionbar button,html body main button.primary:not(.option),
+html body #quiz :is(.submit-answer,.next-question) {
+  background:var(--s-act);border:1px solid var(--s-act);color:#fff;border-radius:var(--s-r);font-weight:650;box-shadow:none;
+}
+html body :is(#daily-practice-action,#practice #start,#resume-button):enabled:hover,
+html body .study-actionbar button:enabled:hover,html body main button.primary:not(.option):enabled:hover,
+html body #quiz :is(.submit-answer,.next-question):enabled:hover {background:var(--s-act-deep)}
+html body #quiz .submit-answer:disabled,html body main button.primary:not(.option):disabled,html body .study-actionbar button:disabled {background:var(--s-wash);border-color:var(--s-line);color:var(--s-muted);opacity:1}
+html body main :is(#reset-practice,#discard-resume,#trydetails,.review-actions button,.full-backup button,.knowledge-paging button,.knowledge-results-toolbar button,.reference-shortcuts button,.portable-actions button,#rooms-start):not(.primary) {
+  background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink);
+}
+
+/* ---- 首頁：第一個動作就是繼續讀 ---- */
+html body main {padding-top:20px}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome,
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome:has(#daily-practice-action[data-action="resume-button"]) {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,440px);align-items:center;gap:16px 40px;
+  padding:20px 0 24px;margin:0;border:0;
+}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome h1 {font-size:clamp(26px,3.2vw,38px);font-weight:750;line-height:1.3;margin:0}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .welcome-copy>p:last-child {font-size:16px;color:var(--s-muted);margin:6px 0 0;max-width:34ch}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice,
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice:has(#daily-practice-action[data-action="resume-button"]) {
+  display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0;padding:18px;
+  background:var(--s-sheet);border:1px solid var(--s-line);border-radius:12px;
+}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice .daily-practice-label {display:none}
+html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice .daily-practice-context {font-size:15px;line-height:1.55;color:var(--s-ink);margin:0}
+html body #daily-practice-action,html body #daily-practice-action[data-action="resume-button"] {
+  order:0;width:100%;max-width:none;min-height:56px;padding:8px 18px;font-size:19px;justify-content:space-between;
+}
+html body main>nav {border-bottom:1px solid var(--s-line);background:none}
+html body main>nav button {font-size:14px;color:var(--s-muted);letter-spacing:0;background:none;border:0;border-bottom:3px solid transparent}
+html body main>nav button.active {color:var(--s-act);font-weight:700;border-bottom-color:var(--s-act)}
+
+/* 續練已放在最上方，下面只留「捨棄」。 */
+body:has(#daily-practice-action[data-action="resume-button"]) #practice #resume-practice > div:first-child,
+body:has(#daily-practice-action[data-action="resume-button"]) #practice #resume-button {display:none}
+body:has(#daily-practice-action[data-action="resume-button"]) #practice .resume-practice {padding:0;margin:0 0 8px;border:0;display:block}
+body:has(#daily-practice-action[data-action="resume-button"]) #practice #discard-resume {background:none;border:0;padding:0;min-height:44px;color:var(--s-muted);text-decoration:underline;text-underline-offset:4px;font-size:14px}
+body:has(#daily-practice-action[data-action="resume-button"]) #practice .resume-practice[hidden] {display:none}
+
+html body:not(.quiz-mode) #practice {padding:20px 0 0;background:none;border:0;box-shadow:none}
+html body #practice .heading {margin:0 0 12px;border:0;padding:0}
+html body #practice .heading h2 {font-size:22px;font-weight:700;margin:0}
+html body #practice .heading>span {display:none}
+html body #practice .subject-catalog {border:0;margin:0}
+html body #practice .subject-catalog>summary {display:none}
+html body #practice .subject-shortcuts {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 20px;
+  background:var(--s-sheet);border:1px solid var(--s-line);border-radius:12px;overflow:hidden;
+}
+html body #practice .subject-shortcut {
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:0;align-content:center;
+  min-height:72px;padding:10px 14px;border:0;border-radius:0;background:none;text-align:left;
+  box-shadow:0 0 0 .5px var(--s-line);transform:none;
+}
+html body #practice .subject-shortcut :is(.shortcut-number,.shortcut-arrow) {display:none}
+html body #practice .subject-shortcut strong {grid-column:1;font-size:17px;font-weight:650;line-height:1.4;color:var(--s-ink);text-decoration:none}
+html body #practice .subject-shortcut .shortcut-description {grid-column:1;font-size:13px;line-height:1.5;color:var(--s-muted)}
+html body #practice .subject-shortcut:hover {background:var(--s-wash)}
+html body #practice .subject-shortcut.selected {background:var(--s-act);box-shadow:none}
+html body #practice .subject-shortcut.selected :is(strong,.shortcut-description) {color:#fff;text-decoration:none}
+html body #practice .subject-shortcut:disabled {opacity:.5}
+
+html body #practice .filter-heading {border:0;margin:0 0 10px;padding:0;font-size:16px;color:var(--s-ink)}
+html body #practice .filter-heading span+span {display:none}
+html body #practice .basic-filters {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;border:0}
+html body main .filters label {display:block;margin:0;padding:0;font-size:14px;font-weight:500;color:var(--s-muted);min-width:0;border:0;background:none}
+html body main :is(select,input:not([type=checkbox],[type=radio],[type=file]),textarea) {
+  width:100%;margin-top:4px;min-height:48px;padding-block:8px;font-size:16px;font-weight:500;color:var(--s-ink);
+  background-color:var(--s-sheet);border:1px solid var(--s-field);border-radius:var(--s-r);box-shadow:none;text-overflow:ellipsis;
+}
+html body #practice #question-source-help {font-size:13px;line-height:1.6;color:var(--s-muted);margin:8px 0 0}
+html body #practice .practice-summary {border:0;background:none;padding:0;margin:16px 0 8px;font-size:15px;line-height:1.6;color:var(--s-ink)}
+html body #practice .practice-start {display:flex;gap:10px;margin:0 0 20px;padding:0;border:0;background:none}
+html body #practice .practice-start #start {flex:1;min-height:54px;font-size:18px}
+html body #practice .practice-start #reset-practice {font-size:15px;min-height:54px;padding-inline:14px}
+html body #practice :is(.practice-advanced,.review-tools,.bank-coverage),
+html body main>:is(.town-overview) {
+  margin:0;padding:0;border:0;border-top:1px solid var(--s-line);border-radius:0;background:none;box-shadow:none;
+}
+html body :is(#practice .practice-advanced,#practice .review-tools,#practice .bank-coverage,main>.town-overview)>summary {
+  min-height:52px;align-content:center;font-size:16px;font-weight:600;color:var(--s-ink);
+}
+html body #practice .practice-advanced[open] {padding-bottom:16px}
+html body #practice .practice-advanced>p {font-size:14px;line-height:1.7;margin:12px 0 0;max-width:60ch}
+html body #practice .quick-study {margin:0 0 20px;padding:0;border:0;background:none}
+html body #practice .quick-study-heading {display:none}
+html body #practice .review-tools .quick-study-actions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+html body #practice .review-tools .quick-study-actions button {
+  display:block;text-align:left;padding:12px;min-height:76px;background:var(--s-sheet);border:1px solid var(--s-line);color:var(--s-ink);
+}
+html body #practice .review-tools .quick-study-actions button strong {display:block;font-size:16px;color:var(--s-ink)}
+html body #practice .review-tools .quick-study-actions button span {display:block;font-size:13px;line-height:1.5;color:var(--s-muted)}
+html body #practice .review-tools .quick-study-actions button:disabled {background:none;opacity:1}
+html body #practice .review-tools .quick-study-actions button:disabled strong {color:var(--s-muted)}
+html body #practice #quick-study-hint {font-size:13px;margin:8px 0 0}
+
+/* 冒險模式保留入口，不再搶走首頁重點。 */
+html body .adventure-hub {
+  background:var(--s-sheet);border:1px solid var(--s-line);border-radius:12px;box-shadow:none;margin:24px 0 16px;padding:16px 18px;
+}
+html body .adventure-hub::before,html body .adventure-hub::after {content:none}
+html body .adventure-hub :is(h2,p) {color:var(--s-ink)}
+html body .adventure-hub h2 {font-size:17px;font-weight:650}
+html body .adventure-hub #adventure-progress {font-size:13px;color:var(--s-muted)}
+html body .adventure-hub button,html body .adventure-hub button.primary {background:var(--s-sheet);color:var(--s-ink);border:1px solid var(--s-field);font-weight:500}
+html body .adventure-hub button:enabled:hover {background:var(--s-wash);color:var(--s-ink)}
+html body .adventure-hub progress {accent-color:var(--s-act)}
+html body footer,html body footer .release-version {color:var(--s-muted);font-size:13px;letter-spacing:0}
+html body .mobile-tabs {background:var(--s-sheet);border-top:1px solid var(--s-line)}
+html body .mobile-tabs button {font-size:14px;color:var(--s-muted)}
+html body .mobile-tabs button[aria-current="page"] {color:var(--s-act);font-weight:700;border-bottom-color:var(--s-act)}
+html body .study-actionbar {background:var(--s-sheet);border-top:1px solid var(--s-line)}
+
+/* ---- 作答卡：每格一題 ---- */
+html body #quiz .quiz-progress {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+.answer-sheet {display:grid;grid-template-columns:repeat(var(--cells,20),minmax(0,1fr));gap:4px;margin:0 0 14px}
+.answer-sheet i {height:10px;border:1px solid var(--s-field);border-radius:3px;background:var(--s-sheet)}
+.answer-sheet i[data-current] {border-color:var(--s-act);box-shadow:inset 0 0 0 1px var(--s-act)}
+.answer-sheet i[data-state="filled"] {background:var(--s-ink);border-color:var(--s-ink)}
+.answer-sheet i[data-state="correct"] {background:var(--s-ok);border-color:var(--s-ok);box-shadow:none}
+.answer-sheet i[data-state="incorrect"] {background:linear-gradient(to bottom left,transparent 44%,var(--s-no) 45% 55%,transparent 56%),var(--s-no-wash);border-color:var(--s-no);box-shadow:none}
+.answer-sheet i[data-state="notice"] {background:var(--s-field)}
+
+html body.quiz-mode main {padding-top:12px}
+html body.quiz-mode #practice {background:none;border:0;box-shadow:none;padding:0}
+html body #quiz .question-card,html body #quiz .completion-card {
+  max-width:720px;margin-inline:auto;background:none;border:0;box-shadow:none;padding:8px 0 24px;
+}
+html body #quiz .question-topline {display:flex;align-items:baseline;border:0;padding:0;margin:0 0 2px;min-height:0}
+html body #quiz .question-brand {display:none}
+html body #quiz .question-meta {display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:12px;text-align:left}
+html body #quiz .question-meta .question-count {font-size:17px;font-weight:700;color:var(--s-ink);font-variant-numeric:tabular-nums}
+html body #quiz .question-meta span:not(.question-count) {font-size:14px;color:var(--s-muted)}
+html body #quiz .question-subject {font-size:14px;color:var(--s-muted);letter-spacing:0;margin:0 0 10px}
+html body #quiz .question-card>.question-stem {
+  font-size:20px;font-weight:600;line-height:1.7;letter-spacing:0;color:var(--s-ink);margin:0 0 14px;padding:0;border:0;max-width:35em;
+  line-break:strict;overflow-wrap:anywhere;
+}
+html body #quiz :is(.historical-note,.original-notice,.selection-hint) {font-size:13px;line-height:1.6;color:var(--s-muted);margin:0 0 10px;padding:0;border:0;background:none}
+html body #quiz .elimination-tools {margin:0 0 6px;padding:0;min-height:0;font-size:13px;border:0;background:none}
+html body #quiz .elimination-tools p {font-size:13px;margin:0}
+html body.knows-exclude #quiz .elimination-tools>p {display:none}
+
+/* 把握程度壓成一列；作答後不再佔位。 */
+html body #quiz .confidence-choice {display:flex;align-items:center;flex-wrap:nowrap;gap:0;margin:0 0 12px;padding:0;border:0;background:none;min-width:0}
+html body #quiz .confidence-choice legend {float:left;width:auto;padding:0;margin:0 12px 0 0;font-size:0;white-space:nowrap}
+html body #quiz .confidence-choice legend::before {content:"把握程度";font-size:14px;color:var(--s-muted)}
+html body #quiz .confidence-choice button {
+  flex:1;min-width:0;min-height:44px;margin:0 0 0 -1px;padding:0 6px;border-radius:0;font-size:14px;white-space:nowrap;
+  background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink);
+}
+html body #quiz .confidence-choice button:first-of-type {border-radius:var(--s-r) 0 0 var(--s-r);margin-left:0}
+html body #quiz .confidence-choice button:last-of-type {border-radius:0 var(--s-r) var(--s-r) 0}
+html body #quiz .confidence-choice button.selected {background:var(--s-act-wash);color:var(--s-act-deep);font-weight:650;border-color:var(--s-act);position:relative;z-index:1}
+html body #quiz .question-card:has(.question-options[data-answered="true"]) .confidence-choice {display:none}
+
+/* 選項與「排除」是同一條，整列可點。 */
+html body #quiz .question-options {display:grid;gap:8px;margin:0}
+html body #quiz .question-options .option-row {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;align-items:stretch;overflow:hidden;
+  background:var(--s-sheet);border:1px solid var(--s-field);border-radius:var(--s-r);
+}
+html body #quiz .question-options .option-row:has(.option:focus-visible) {outline:3px solid var(--s-act);outline-offset:2px}
+html body #quiz .question-options .option {
+  display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 12px;align-items:center;min-height:56px;width:100%;
+  padding:10px 12px;margin:0;border:0;border-radius:0;background:none;box-shadow:none;text-align:left;color:var(--s-ink);opacity:1;outline:0;transform:none;
+}
+html body #quiz .question-options .option:enabled:hover {background:var(--s-act-wash)}
+html body #quiz .question-options .option .option-letter {
+  grid-column:1;grid-row:1;align-self:center;width:32px;height:24px;display:grid;place-items:center;padding:0;margin:0;
+  border:1.5px solid var(--s-field);border-radius:5px;background:var(--s-sheet);
+  font-size:14px;line-height:1;font-weight:700;color:var(--s-ink);font-family:var(--s-font);
+}
+html body #quiz .question-options .option .option-text {grid-column:2;font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+html body #quiz .question-options .option .option-indicator {grid-column:2;font-size:14px;line-height:1.5;margin:0;padding:0}
+html body #quiz .question-options .option .option-indicator:empty {display:none}
+html body #quiz .question-options .exclude-option {
+  min-width:56px;min-height:44px;margin:0;padding:0 8px;border:0;border-left:1px solid var(--s-line);border-radius:0;
+  background:none;box-shadow:none;font-size:14px;color:var(--s-muted);
+}
+html body #quiz .option.selected .option-letter {background:var(--s-ink);border-color:var(--s-ink);color:#fff}
+html body #quiz .option-row:has(.option.selected) {border-color:var(--s-ink)}
+html body #quiz .option-row.has-elimination .option {opacity:1}
+html body #quiz .option-row.has-elimination .option-text {color:var(--s-muted);text-decoration:line-through}
+html body #quiz .option-row:has(.option.correct) {background:var(--s-ok-wash);border-color:var(--s-ok)}
+html body #quiz .option.correct .option-letter {background:var(--s-ok);border-color:var(--s-ok);color:#fff}
+html body #quiz .option.correct .option-indicator {color:var(--s-ok);font-weight:600}
+html body #quiz .option-row:has(.option.incorrect) {background:var(--s-no-wash);border-color:var(--s-no)}
+html body #quiz .option.incorrect .option-letter {background:var(--s-no);border-color:var(--s-no);color:#fff}
+html body #quiz .option.incorrect .option-indicator {color:var(--s-no);font-weight:600}
+html body #quiz .question-options[data-answered="true"] .option-row {grid-template-columns:minmax(0,1fr)}
+html body #quiz .question-options[data-answered="true"] .option-row:not(:has(.correct,.incorrect,.selected)) {border-color:var(--s-line)}
+
+/* ---- 作答後：先看解析 ---- */
+html body #quiz .feedback {margin:18px 0 0;padding:0;border:0;background:none}
+html body #quiz .feedback h3 {font-size:20px;font-weight:700;margin:0 0 6px}
+html body #quiz .answer-comparison {margin:0 0 12px;gap:2px}
+html body #quiz .answer-comparison p {border:0;padding:0;font-size:15px;line-height:1.6;color:var(--s-ink);background:none}
+html body #quiz .question-card>.feedback:is([data-result="correct"],[data-result="incorrect"])>.answer-comparison .your-answer {display:none}
+html body #quiz .feedback :is(.inline-explanation,.original-solution) {
+  margin:0 0 12px;padding:2px 16px;background:var(--s-sheet);border:1px solid var(--s-line);border-radius:var(--s-r);
+}
+html body #quiz :is(.inline-explanation,.original-solution)[open] {padding-bottom:14px}
+html body #quiz .feedback details>summary {color:var(--s-ink);font-weight:600;font-size:16px;min-height:48px;align-content:center;padding:0;margin:0}
+html body #quiz .feedback details p,html body #quiz .feedback details li {font-size:16px;line-height:1.75;color:var(--s-ink)}
+html body #quiz .inline-explanation .inline-explanation-label {font-size:13px;color:var(--s-muted);margin:0 0 6px}
+html body #quiz .inline-explanation-more {border-top:1px solid var(--s-line);margin-top:10px}
+html body #quiz .inline-explanation-more>summary {color:var(--s-act)}
+html body #quiz .feedback .gpt-help,html body #quiz .question-note,html body #quiz .provenance {
+  margin:0;padding:8px 0;border:0;border-top:1px solid var(--s-line);background:none;
+}
+html body #quiz .gpt-help p {font-size:13px;line-height:1.6;color:var(--s-muted);margin:6px 0}
+html body #quiz .gpt-help details>summary {font-size:14px;font-weight:500;color:var(--s-muted);min-height:44px}
+html body #quiz :is(.gpt-help button,.gpt-help .gpt-launch,.lobby-button) {
+  background:var(--s-sheet);color:var(--s-ink);border:1px solid var(--s-field);border-radius:var(--s-r);font-size:15px;min-height:44px;padding:8px 12px;
+}
+html body #quiz .provenance>summary {border:0;font-weight:500;font-size:15px;color:var(--s-muted)}
+html body #quiz .source-link {color:var(--s-act)}
+
+/* ---- 本回成績 ---- */
+html body #quiz .completion-card {text-align:left;padding-top:20px}
+html body #quiz .completion-card h2 {font-size:22px;font-weight:700;color:var(--s-ink);margin:0 0 4px;text-align:left}
+html body #quiz .completion-metrics {border:0;padding:0;margin:0 0 14px;gap:4px 14px}
+html body #quiz .completion-metrics strong {font-size:56px;font-weight:750;line-height:1.15;color:var(--s-ink)}
+html body #quiz .completion-metrics span {font-size:15px;color:var(--s-muted)}
+html body #quiz .completion-card .answer-sheet {gap:5px}
+html body #quiz .completion-card .answer-sheet i {height:18px;border-radius:4px}
+html body #quiz .completion-card>p {font-size:14px;line-height:1.6;text-align:left;margin:0 0 6px;color:var(--s-muted)}
+html body #quiz .completion-card>button {display:block;width:100%;min-height:52px;margin:12px 0 0;font-size:17px}
+html body #quiz .completion-card>.retry-round {background:var(--s-act);border-color:var(--s-act);color:#fff;font-weight:650}
+html body #quiz .completion-card>.retry-round~.primary {background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink);font-weight:500}
+html body #quiz .completion-card>.retry-round~.primary:enabled:hover {background:var(--s-wash)}
+
+/* ---- 其他工作區 ---- */
+html body main>.panel:not(#practice) {background:none;border:0;box-shadow:none;border-radius:0;padding:16px 0}
+html body main>.panel>h2,html body .knowledge-heading h2 {font-size:26px;font-weight:750;line-height:1.35;color:var(--s-ink)}
+html body main>.panel h3 {font-size:19px;font-weight:700;color:var(--s-ink)}
+html body main>.panel p {font-size:16px;line-height:1.7}
+html body main>.panel p.muted {font-size:14px}
+html body main .notice {background:var(--s-sheet);border:1px solid var(--s-line);border-radius:var(--s-r);color:var(--s-ink);padding:10px 14px;font-size:14px}
+html body #progress .review-desk {background:var(--s-sheet);border:1px solid var(--s-line);border-radius:12px;padding:16px;display:block}
+html body #progress .review-desk strong {color:var(--s-ink);font-size:18px}
+html body #progress .review-desk p {font-size:15px;max-width:none}
+html body #progress .review-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+html body #progress .review-actions button {margin:0;min-height:48px;font-size:16px;padding:8px}
+html body #progress .review-actions #review-learning:enabled {background:var(--s-act);border-color:var(--s-act);color:#fff;font-weight:650}
+html body #progress .review-actions button:disabled {background:none;border-color:var(--s-line);color:var(--s-muted);opacity:1}
+html body #progress .metrics {background:none;border:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 20px;box-shadow:none}
+html body #progress .metrics article {display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:0 10px 0 0;border:0;text-align:left;background:none}
+html body #progress .metrics strong {font-size:34px;font-weight:750;line-height:1.3;color:var(--s-ink);font-variant-numeric:tabular-nums}
+html body #progress .metrics span {font-size:13px;line-height:1.5;color:var(--s-muted)}
+html body #progress .subject-row {border:0;border-top:1px solid var(--s-line);font-size:16px;padding:12px 0}
+html body #progress .subject-row span:last-child {font-size:14px;color:var(--s-muted)}
+html body #progress .full-backup :is(button,label) {box-shadow:none;border-radius:var(--s-r)}
+html body #progress .full-backup label {background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink)}
+html body #knowledge-results>*,html body #refresults>* {border-color:var(--s-line)}
+
+html body #practice .review-tools .quick-study-actions button {border:1px solid var(--s-line);border-radius:var(--s-r)}
+html body .adventure-hub :is(#adventure-start,#rooms-start) {background:var(--s-sheet);color:var(--s-ink);border:1px solid var(--s-field);font-weight:500}
+html body #quiz .completion-card>button {border-radius:var(--s-r)}
+html body #quiz .completion-card>button.retry-round~button.primary:enabled {background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink);font-weight:500}
+html body #quiz .completion-card>button.retry-round~button.primary:enabled:hover {background:var(--s-wash)}
+html body #quiz .feedback .gpt-help :is(button,.gpt-launch) {background:var(--s-sheet);color:var(--s-ink);border:1px solid var(--s-field);border-radius:var(--s-r)}
+html body #quiz .gpt-help :is(strong,h4,.gpt-help-title,.gpt-help-optional) {color:var(--s-ink);letter-spacing:0;font-size:15px}
+html body #progress .full-backup * {background-color:transparent}
+html body #progress .full-backup :is(button,label) {background-color:var(--s-sheet)}
+html body #progress .full-backup [class*=status],html body #progress .full-backup [role=status] {background:var(--s-wash);border:0;border-radius:var(--s-r);color:var(--s-ink)}
+html body #quick-current {color:var(--s-muted)}
+
+/* 其他工作區的舊米黃底、雙框與綠底統一成白底細框。 */
+html body main>.panel:not(#practice,#progress) button:not(.primary,.option,.exclude-option) {background:var(--s-sheet);border:1px solid var(--s-field);color:var(--s-ink);box-shadow:none}
+html body main>.panel:not(#practice,#progress) button:not(.primary,.option,.exclude-option):disabled {background:none;border-color:var(--s-line);color:var(--s-muted);opacity:1}
+html body main>.panel:not(#practice) :is(.paper-tools,.siteclock,.designclock,.room-card,.room-form,.room-panel,.room-notice,.knowledge-view,.knowledge-card,.source-overview,#knowledge-results>*) {
+  background:var(--s-sheet);border-color:var(--s-line);box-shadow:none;outline:0;color:var(--s-ink);
+}
+html body main>.panel:not(#practice) :is(.siteclock,.designclock) {background:none}
+html body #rooms .room-card {border:1px solid var(--s-line);border-radius:12px;background:var(--s-sheet);box-shadow:none}
+html body #knowledge :is(.knowledge-disclaimer,legend,label,summary,span) {color:var(--s-muted)}
+html body main>.panel:not(#practice) :is(.knowledge-disclaimer,.knowledge-about,.knowledge-results-toolbar) {background:none;padding-inline:0;border-color:transparent}
+html body #rooms label {color:var(--s-muted);font-size:14px}
+html body #practice .clock {background:var(--s-wash);border:0;border-radius:var(--s-r);color:var(--s-ink);font-weight:650;font-size:15px;padding:8px 12px;margin:0 0 12px;font-variant-numeric:tabular-nums}
+html body #rooms input {border:1px solid var(--s-field)}
+
+@media(max-width:1056px) {html body .site-header:not([hidden]) {right:20px;margin:0}}
+@media(max-width:700px) {
+  html body main {padding-top:10px}
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome,html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome:has(#daily-practice-action[data-action="resume-button"]) {grid-template-columns:minmax(0,1fr);gap:12px;padding:8px 0 12px}
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome h1,
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome:has(#daily-practice-action[data-action="resume-button"]) .welcome-copy h1 {font-size:26px}
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .welcome-copy>p:last-child {display:none}
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome:has(#daily-practice-action[data-action="resume-button"]) .daily-practice {grid-row:auto}
+  html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice,html body:not(.quiz-mode,.workspace-secondary,.room-mode) .study-welcome .daily-practice:has(#daily-practice-action[data-action="resume-button"]) {padding:14px}
+  html body:not(.quiz-mode) #practice {padding-top:8px}
+  html body #practice .subject-shortcuts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body #practice .subject-shortcut {min-height:64px;padding:8px 12px}
+  html body #practice .subject-shortcut strong {font-size:16px}
+  html body #practice .basic-filters {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  html body #practice .review-tools .quick-study-actions {gap:8px}
+  html body #practice .review-tools .quick-study-actions button {padding:10px}
+  html body #practice .review-tools .quick-study-actions button strong {font-size:15px}
+  html body #quiz .question-card,html body #quiz .completion-card {padding-inline:4px}
+  html body #quiz .question-card>.question-stem {font-size:19px}
+  html body .adventure-hub {grid-template-columns:minmax(0,1fr);gap:12px}
+}
+@media(max-width:350px) {
+  html body #quiz .confidence-choice legend {display:none}
+  html body .site-header .site-brand>span:last-child {font-size:15px}
+  html body #practice .review-tools .quick-study-actions {grid-template-columns:minmax(0,1fr)}
+  html body #practice .review-tools .quick-study-actions button {min-height:56px}
+}
+@media(prefers-reduced-motion:reduce) {html body * {transition:none!important;animation:none!important}}
