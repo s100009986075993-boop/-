@@ -65,13 +65,14 @@
 <script src="data/original-supplement-34.js?v=study-20261207-332"></script>
 <script src="data/original-supplement-35.js?v=study-20261207-336"></script>
 <script src="data/original-supplement-36.js?v=study-20261207-338-r01"></script>
+<script src="data/retired-originals.js?v=retired-20261224"></script>
 </template><script>
 const originalsDeferred=!(()=>{try{
  if((localStorage.getItem('architect-practice-settings')||'').includes('"question-source":"original"'))return true;
  return ['architect-practice-session','architect-question-notes'].some(key=>(localStorage.getItem(key)||'').includes('"original-'));
 }catch{return true;}})();
 if(!originalsDeferred)for(const tag of document.getElementById('original-files').content.querySelectorAll('script'))document.write(tag.outerHTML);
-</script><script>if(typeof originalBank==='undefined')window.originalBank=[];</script><script src="original-model.js?v=study-20261207-338"></script><script src="app.js?v=taste-20261223-a"></script><script src="room-client-model.js?v=study-20261207-338"></script><script src="rooms.js?v=study-20261207-338"></script><script src="site.js?v=study-20261207-338"></script><script src="design.js?v=study-20261207-338"></script><script src="references-ui.js?v=study-20261207-338"></script><script src="quick-nav.js?v=study-20261207-338"></script><script src="study-ux.js?v=folio-20261210-b"></script><script src="practice-keys.js?v=folio-20261210-b" defer></script><script src="sheet.js?v=taste-20261223-a"></script><script src="backup.js?v=taste-20261223-a"></script><script src="data/study-library.js?v=study-20261207-338"></script><script src="knowledge.js?v=study-20261207-338"></script><script>
+</script><script>if(typeof originalBank==='undefined')window.originalBank=[];</script><script src="original-model.js?v=retired-20261224"></script><script src="app.js?v=retired-20261224"></script><script src="room-client-model.js?v=study-20261207-338"></script><script src="rooms.js?v=study-20261207-338"></script><script src="site.js?v=study-20261207-338"></script><script src="design.js?v=study-20261207-338"></script><script src="references-ui.js?v=study-20261207-338"></script><script src="quick-nav.js?v=study-20261207-338"></script><script src="study-ux.js?v=folio-20261210-b"></script><script src="practice-keys.js?v=folio-20261210-b" defer></script><script src="sheet.js?v=taste-20261223-a"></script><script src="backup.js?v=taste-20261223-a"></script><script src="data/study-library.js?v=study-20261207-338"></script><script src="knowledge.js?v=study-20261207-338"></script><script>
 for(const [id,mode] of [['adventure-start','adventure'],['duel-start','duel']])$(id).onclick=()=>{$('question-source').value='official';applyPracticeSource();setTab('practice');$('mode').value=mode;$('start').click();};
 document.querySelectorAll('[data-portable-subject]').forEach(button=>button.onclick=()=>{
  $('question-source').value='official';applyPracticeSource();setTab('practice');$('subject').value=button.dataset.portableSubject;

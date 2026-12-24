@@ -3,7 +3,8 @@ function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fa
 const allOfficialBank=[...officialBank,...environmentBank,...lawBank,...constructionBank];
 const latestExplanationBatch=allOfficialBank.map(q=>q.explanationBatch||'').sort().at(-1)||'';
 const builtInBank=[...demo,...allOfficialBank,...originalBank];
-const originalSubjectCounts=originalBank.reduce((counts,q)=>counts.set(q.subject,(counts.get(q.subject)||0)+1),new Map());
+const activeOriginals=originalBank.filter(q=>!isRetiredOriginal(q));
+const originalSubjectCounts=activeOriginals.reduce((counts,q)=>counts.set(q.subject,(counts.get(q.subject)||0)+1),new Map());
 const originalSubjectLabel=subject=>({'建築結構':'結構','建築環境控制':'環控','營建法規與實務':'法規','建築構造與施工':'構造'}[subject]||subject);
 const originalSubjectNames=()=>[...originalSubjectCounts.keys()].map(originalSubjectLabel).join('＋');
 const builtInIds=new Set(builtInBank.map(q=>q.id));
@@ -225,7 +226,7 @@ function syncSubjectShortcuts(){
  syncStructureStudy();updatePracticeCountControls();
  document.querySelectorAll('[data-subject]').forEach(button=>{
   const original=$('question-source').value==='original';
-  const amount=originalBank.filter(q=>q.subject===button.dataset.subject).length;
+  const amount=activeOriginals.filter(q=>q.subject===button.dataset.subject).length;
   button.disabled=original&&!amount;button.querySelector('.shortcut-description').textContent=original?(amount?`${amount} 題 · 原創草稿`:'原創題尚未收錄此科'):shortcutMeta[button.dataset.subject][1];
   const selected=button.dataset.subject===$('subject').value;
   button.classList.toggle('selected',selected);
@@ -359,7 +360,7 @@ function runPracticeClock(){
  if(deadline>Date.now())timer=setInterval(tick,1000);tick();
 }
 
-function activePracticeBank(){const original=$('question-source').value==='original';return bank.filter(q=>original===isOriginalQuestion(q));}
+function activePracticeBank(){const original=$('question-source').value==='original';return bank.filter(q=>original===isOriginalQuestion(q)&&!isRetiredOriginal(q));}
 function applyPracticeSource(){
  const original=$('question-source').value==='original';
  if(original&&$('subject').value&&!originalSubjectCounts.has($('subject').value))$('subject').value='';
@@ -368,7 +369,7 @@ function applyPracticeSource(){
  if(original&&['paper','adventure','duel'].includes($('mode').value))$('mode').value='random';
  for(const option of $('subject').options)option.disabled=original&&!!option.value&&!originalSubjectCounts.has(option.value);
  const sourceOption=[...$('question-source').options].find(option=>option.value==='original');
- if(sourceOption)sourceOption.textContent=originalBank.length?`AI 原創模擬題 · ${originalBank.length} 題（非官方）`:'AI 原創模擬題（非官方，選用後載入）';
+ if(sourceOption)sourceOption.textContent=originalBank.length?`AI 原創模擬題 · ${activeOriginals.length} 題（非官方）`:'AI 原創模擬題（非官方，選用後載入）';
  const originalCoverage=[...originalSubjectCounts].map(([subject,count])=>`${originalSubjectLabel(subject)} ${count} 題`).join('、');
  $('question-source-help').textContent=original?`${originalCoverage}。AI 原創草稿，附解題與選項理由，待專家覆核；成績獨立計算。多人、整卷與冒險仍使用考古題。`:'歷屆題、示範及已匯入自訂題；依各自的答案給分。原創模擬題另列，不會混入本題庫。';
  filters();$('year').options[0].textContent=original?'原創題不分年度':'全部年度';syncSubjectShortcuts();updatePracticeCountControls();renderStats();
