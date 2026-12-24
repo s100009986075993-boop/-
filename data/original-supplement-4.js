@@ -1804,22 +1804,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 260 條（民國 112/01/13 版本）",
@@ -1856,22 +1841,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 261 條（民國 112/01/13 版本）",
@@ -1908,22 +1878,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 261-1 條（民國 112/01/13 版本）",
@@ -1960,22 +1915,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 263 條（民國 112/01/13 版本）",
@@ -2012,22 +1952,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 264 條（民國 112/01/13 版本）",
@@ -2064,22 +1989,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 275 條（民國 112/01/13 版本）",
@@ -2116,22 +2026,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 265 條（民國 112/01/13 版本）",
@@ -2168,22 +2063,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 267 條（民國 112/01/13 版本）",
@@ -2220,22 +2100,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 270 條（民國 112/01/13 版本）",
@@ -2272,22 +2137,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 272 條（民國 112/01/13 版本）",
@@ -2324,22 +2174,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 273 條（民國 112/01/13 版本）",
@@ -2376,22 +2211,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 276 條（民國 112/01/13 版本）",
@@ -2428,22 +2248,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 282-1 條（民國 112/01/13 版本）",
@@ -2480,22 +2285,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 282-1 條（民國 112/01/13 版本）",
@@ -2532,22 +2322,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 282-2 條（民國 112/01/13 版本）",
@@ -2584,22 +2359,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 282-3 條（民國 112/01/13 版本）",
@@ -2636,22 +2396,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 283 條（民國 112/01/13 版本）",
@@ -2688,22 +2433,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 284 條（民國 112/01/13 版本）",
@@ -2740,22 +2470,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 285 條（民國 112/01/13 版本）",
@@ -2792,22 +2507,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 289 條（民國 112/01/13 版本）",
@@ -2844,22 +2544,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 290 條（民國 112/01/13 版本）",
@@ -2896,22 +2581,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 290 條（民國 112/01/13 版本）",
@@ -2948,22 +2618,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 291 條（民國 112/01/13 版本）",
@@ -3000,22 +2655,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 294 條（民國 112/01/13 版本）",
@@ -3052,22 +2692,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 295 條（民國 112/01/13 版本）",
@@ -3104,22 +2729,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 296 條（民國 112/01/13 版本）",
@@ -3156,22 +2766,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "土地複丈費及建築改良物測量費收費標準第 8 條（民國 112/01/13 版本）",
@@ -3208,22 +2803,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "地籍測量實施規則",
-        "pcode": "D0060053",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§300第2項"
-      },
-      {
-        "title": "土地複丈費及建築改良物測量費收費標準",
-        "pcode": "D0060046",
-        "version": "112/01/13",
-        "effective": "112/05/01",
-        "clause": "§10"
-      }
-    ],
+    "regulation": "地籍測量實施規則 §300第2項（112/01/13；112/05/01）〔法規代碼 D0060053〕；土地複丈費及建築改良物測量費收費標準 §10（112/01/13；112/05/01）〔法規代碼 D0060046〕",
     "explanationSources": [
       {
         "title": "地籍測量實施規則第 287 條（民國 112/01/13 版本）",
@@ -5924,20 +5504,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 3 條（民國 114/10/31 版本）",
@@ -5974,20 +5541,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 4 條（民國 114/10/31 版本）",
@@ -6024,20 +5578,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 5 條（民國 114/10/31 版本）",
@@ -6074,20 +5615,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 5 條（民國 114/10/31 版本）",
@@ -6124,20 +5652,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 6 條（民國 114/10/31 版本）",
@@ -6174,20 +5689,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 6 條（民國 114/10/31 版本）",
@@ -6224,20 +5726,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 7 條（民國 114/10/31 版本）",
@@ -6274,20 +5763,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 8 條（民國 114/10/31 版本）",
@@ -6324,20 +5800,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 9 條（民國 114/10/31 版本）",
@@ -6374,20 +5837,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "經濟部產業園區管理局自行興建建築物租售辦法第 10 條（民國 114/10/31 版本）",
@@ -6424,20 +5874,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 2 條（民國 112/11/06 版本）",
@@ -6474,20 +5911,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 3 條（民國 112/11/06 版本）",
@@ -6524,20 +5948,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
@@ -6574,20 +5985,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
@@ -6624,20 +6022,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 4 條（民國 112/11/06 版本）",
@@ -6674,20 +6059,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 5 條（民國 112/11/06 版本）",
@@ -6724,20 +6096,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 6 條（民國 112/11/06 版本）",
@@ -6774,20 +6133,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 7 條（民國 112/11/06 版本）",
@@ -6824,20 +6170,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 8 條（民國 112/11/06 版本）",

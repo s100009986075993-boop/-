@@ -1804,18 +1804,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 2 條（民國 112/02/08 版本）",
@@ -1852,18 +1841,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 3 條（民國 112/02/08 版本）",
@@ -1900,18 +1878,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 5 條（民國 112/02/08 版本）",
@@ -1948,18 +1915,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 6 條（民國 112/02/08 版本）",
@@ -1996,18 +1952,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 7 條（民國 112/02/08 版本）",
@@ -2044,18 +1989,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 9 條（民國 112/02/08 版本）",
@@ -2092,18 +2026,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 11 條（民國 112/02/08 版本）",
@@ -2140,18 +2063,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 12 條（民國 112/02/08 版本）",
@@ -2188,18 +2100,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 13 條（民國 112/02/08 版本）",
@@ -2236,18 +2137,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 14 條（民國 112/02/08 版本）",
@@ -2284,18 +2174,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 15 條（民國 112/02/08 版本）",
@@ -2332,18 +2211,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 15-1 條（民國 112/02/08 版本）",
@@ -2380,18 +2248,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 17 條（民國 112/02/08 版本）",
@@ -2428,18 +2285,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 18 條（民國 112/02/08 版本）",
@@ -2476,18 +2322,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 19 條（民國 112/02/08 版本）",
@@ -2524,18 +2359,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 20 條（民國 112/02/08 版本）",
@@ -2572,18 +2396,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 28 條（民國 112/02/08 版本）",
@@ -2620,18 +2433,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 29 條（民國 112/02/08 版本）",
@@ -2668,18 +2470,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 31 條（民國 112/02/08 版本）",
@@ -2716,18 +2507,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 31-1 條（民國 112/02/08 版本）",
@@ -2764,18 +2544,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 32 條（民國 112/02/08 版本）",
@@ -2812,18 +2581,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 35 條（民國 112/02/08 版本）",
@@ -2860,18 +2618,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 41 條（民國 112/02/08 版本）",
@@ -2908,18 +2655,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理清查辦法第 2 條（民國 112/09/26 版本）",
@@ -2956,18 +2692,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理清查辦法第 4 條（民國 112/09/26 版本）",
@@ -3004,18 +2729,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理清查辦法第 6 條（民國 112/09/26 版本）",
@@ -3052,18 +2766,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 16 條（民國 112/02/08 版本）",
@@ -3100,18 +2803,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "地籍清理條例",
-        "version": "112/02/08",
-        "pcode": "D0060089"
-      },
-      {
-        "title": "地籍清理清查辦法",
-        "version": "112/09/26",
-        "pcode": "D0060103"
-      }
-    ],
+    "regulation": "地籍清理條例（112/02/08）〔法規代碼 D0060089〕；地籍清理清查辦法（112/09/26）〔法規代碼 D0060103〕",
     "explanationSources": [
       {
         "title": "地籍清理條例第 40 條（民國 112/02/08 版本）",
@@ -5812,23 +5504,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 2 條（民國 114/10/03 版本）",
@@ -5865,23 +5541,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 3 條（民國 114/10/03 版本）",
@@ -5918,23 +5578,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 4 條（民國 114/10/03 版本）",
@@ -5971,23 +5615,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 5 條（民國 114/10/03 版本）",
@@ -6024,23 +5652,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 6 條（民國 114/10/03 版本）",
@@ -6077,23 +5689,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8 條（民國 114/10/03 版本）",
@@ -6130,23 +5726,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8 條（民國 114/10/03 版本）",
@@ -6183,23 +5763,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 8-1 條（民國 114/10/03 版本）",
@@ -6236,23 +5800,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 9 條（民國 114/10/03 版本）",
@@ -6289,23 +5837,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 10 條（民國 114/10/03 版本）",
@@ -6342,23 +5874,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 11 條（民國 114/10/03 版本）",
@@ -6395,23 +5911,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 12 條（民國 114/10/03 版本）",
@@ -6448,23 +5948,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法第 13 條（民國 114/10/03 版本）",
@@ -6501,23 +5985,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 2 條（民國 105/12/01 版本）",
@@ -6554,23 +6022,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 3 條（民國 105/12/01 版本）",
@@ -6607,23 +6059,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 4 條（民國 105/12/01 版本）",
@@ -6660,23 +6096,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 5 條（民國 105/12/01 版本）",
@@ -6713,23 +6133,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 8 條（民國 105/12/01 版本）",
@@ -6766,23 +6170,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 9 條（民國 105/12/01 版本）",
@@ -6819,23 +6207,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 10 條（民國 105/12/01 版本）",
@@ -6872,23 +6244,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "公有文化資產補助辦法第 11 條（民國 105/12/01 版本）",
@@ -6925,23 +6281,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 4 條（民國 108/08/16 版本）",
@@ -6978,23 +6318,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 6 條（民國 108/08/16 版本）",
@@ -7031,23 +6355,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 7 條（民國 108/08/16 版本）",
@@ -7084,23 +6392,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 9 條（民國 108/08/16 版本）",
@@ -7137,23 +6429,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 11 條（民國 108/08/16 版本）",
@@ -7190,23 +6466,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 12 條（民國 108/08/16 版本）",
@@ -7243,23 +6503,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-11",
-    "regulation": [
-      {
-        "title": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法",
-        "version": "114/10/03",
-        "pcode": "H0170059"
-      },
-      {
-        "title": "公有文化資產補助辦法",
-        "version": "105/12/01",
-        "pcode": "H0170115"
-      },
-      {
-        "title": "聚落建築群修復及再利用辦法",
-        "version": "108/08/16",
-        "pcode": "H0170137"
-      }
-    ],
+    "regulation": "古蹟歷史建築紀念建築及聚落建築群修復或再利用採購辦法（114/10/03）〔法規代碼 H0170059〕；公有文化資產補助辦法（105/12/01）〔法規代碼 H0170115〕；聚落建築群修復及再利用辦法（108/08/16）〔法規代碼 H0170137〕",
     "explanationSources": [
       {
         "title": "聚落建築群修復及再利用辦法第 14 條（民國 108/08/16 版本）",
@@ -9960,13 +9204,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 2 條（民國 113/08/30 版本）",
@@ -10003,13 +9241,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 3 條（民國 113/08/30 版本）",
@@ -10046,13 +9278,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 6 條（民國 113/08/30 版本）",
@@ -10089,13 +9315,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 6 條（民國 113/08/30 版本）",
@@ -10132,13 +9352,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 8 條（民國 113/08/30 版本）",
@@ -10175,13 +9389,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 9 條（民國 113/08/30 版本）",
@@ -10218,13 +9426,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 10 條（民國 113/08/30 版本）",
@@ -10261,13 +9463,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 10 條（民國 113/08/30 版本）",
@@ -10304,13 +9500,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 12 條（民國 113/08/30 版本）",
@@ -10347,13 +9537,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 13 條（民國 113/08/30 版本）",
@@ -10390,13 +9574,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 14 條（民國 113/08/30 版本）",
@@ -10433,13 +9611,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 15 條（民國 113/08/30 版本）",
@@ -10476,13 +9648,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 16 條（民國 113/08/30 版本）",
@@ -10519,13 +9685,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 16 條（民國 113/08/30 版本）",
@@ -10562,13 +9722,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 19 條（民國 113/08/30 版本）",
@@ -10605,13 +9759,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 20 條（民國 113/08/30 版本）",
@@ -10648,13 +9796,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 23 條（民國 113/08/30 版本）",
@@ -10691,13 +9833,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 23 條（民國 113/08/30 版本）",
@@ -10734,13 +9870,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 24 條（民國 113/08/30 版本）",
@@ -10777,13 +9907,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 24 條（民國 113/08/30 版本）",
@@ -10820,13 +9944,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 25 條（民國 113/08/30 版本）",
@@ -10863,13 +9981,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 26 條（民國 113/08/30 版本）",
@@ -10906,13 +10018,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 26 條（民國 113/08/30 版本）",
@@ -10949,13 +10055,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 27 條（民國 113/08/30 版本）",
@@ -10992,13 +10092,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 28 條（民國 113/08/30 版本）",
@@ -11035,13 +10129,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 31 條（民國 113/08/30 版本）",
@@ -11078,13 +10166,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 36 條（民國 113/08/30 版本）",
@@ -11121,13 +10203,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "臺中市道路挖掘管理自治條例",
-        "version": "113/08/30",
-        "pcode": "GL002696"
-      }
-    ],
+    "regulation": "臺中市道路挖掘管理自治條例（113/08/30）〔法規代碼 GL002696〕",
     "explanationSources": [
       {
         "title": "臺中市道路挖掘管理自治條例第 37 條（民國 113/08/30 版本）",
@@ -13828,20 +12904,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 2 條（民國 114/12/31 版本）",
@@ -13878,20 +12941,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
@@ -13928,20 +12978,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
@@ -13978,20 +13015,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 4 條（民國 114/12/31 版本）",
@@ -14028,20 +13052,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 6 條（民國 114/12/31 版本）",
@@ -14078,20 +13089,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 7 條（民國 114/12/31 版本）",
@@ -14128,20 +13126,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 8 條（民國 114/12/31 版本）",
@@ -14178,20 +13163,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 11 條（民國 114/12/31 版本）",
@@ -14228,20 +13200,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 12 條（民國 114/12/31 版本）",
@@ -14278,20 +13237,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 13 條（民國 114/12/31 版本）",
@@ -14328,20 +13274,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 13 條（民國 114/12/31 版本）",
@@ -14378,20 +13311,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 14 條（民國 114/12/31 版本）",
@@ -14428,20 +13348,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 17 條（民國 114/12/31 版本）",
@@ -14478,20 +13385,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 19 條（民國 114/12/31 版本）",
@@ -14528,20 +13422,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 31 條（民國 114/12/31 版本）",
@@ -14578,20 +13459,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
@@ -14628,20 +13496,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
@@ -14678,20 +13533,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 32 條（民國 114/12/31 版本）",
@@ -14728,20 +13570,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 33 條（民國 114/12/31 版本）",
@@ -14778,20 +13607,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "申請農業用地作農業設施容許使用審查辦法第 10 條（民國 114/12/31 版本）",
@@ -14828,20 +13644,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 3 條（民國 105/02/15 版本）",
@@ -14878,20 +13681,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 6 條（民國 105/02/15 版本）",
@@ -14928,20 +13718,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 6 條（民國 105/02/15 版本）",
@@ -14978,20 +13755,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 8 條（民國 105/02/15 版本）",
@@ -15028,20 +13792,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 9 條（民國 105/02/15 版本）",
@@ -15078,20 +13829,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 10 條（民國 105/02/15 版本）",
@@ -15128,20 +13866,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 13 條（民國 105/02/15 版本）",
@@ -15178,20 +13903,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8441) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "申請農業用地作農業設施容許使用審查辦法",
-        "version": "114/12/31",
-        "pcode": "M0020022",
-        "effect": "第37條：自發布日施行"
-      },
-      {
-        "title": "農業用地作農業使用認定及核發證明辦法",
-        "version": "105/02/15",
-        "pcode": "M0020015",
-        "effect": "第16條：自發布日施行"
-      }
-    ],
+    "regulation": "申請農業用地作農業設施容許使用審查辦法（114/12/31；第37條：自發布日施行）〔法規代碼 M0020022〕；農業用地作農業使用認定及核發證明辦法（105/02/15；第16條：自發布日施行）〔法規代碼 M0020015〕",
     "explanationSources": [
       {
         "title": "農業用地作農業使用認定及核發證明辦法第 14 條（民國 105/02/15 版本）",
