@@ -16,7 +16,8 @@ def git(*args, env=None):
 
 
 source = git('rev-parse', '--verify', 'HEAD^{commit}')
-expected = ['index.html', 'style.css', '.nojekyll']
+expected = ['index.html', '.nojekyll']
+expected += [p.name for p in sorted(root.glob('*.css'))]
 expected += [p.name for p in sorted(root.glob('*.js'))]
 expected += ['data', 'assets']
 for entry in expected:
