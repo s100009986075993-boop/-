@@ -1804,14 +1804,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 2 條（民國 101/10/18 版本）",
@@ -1848,14 +1841,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 3 條（民國 101/10/18 版本）",
@@ -1892,14 +1878,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 5 條（民國 101/10/18 版本）",
@@ -1936,14 +1915,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 6 條（民國 101/10/18 版本）",
@@ -1980,14 +1952,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 8 條（民國 101/10/18 版本）",
@@ -2024,14 +1989,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 10 條（民國 101/10/18 版本）",
@@ -2068,14 +2026,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 11 條（民國 101/10/18 版本）",
@@ -2112,14 +2063,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 15 條（民國 101/10/18 版本）",
@@ -2156,14 +2100,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 16 條（民國 101/10/18 版本）",
@@ -2200,14 +2137,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 17 條（民國 101/10/18 版本）",
@@ -2244,14 +2174,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 18 條（民國 101/10/18 版本）",
@@ -2288,14 +2211,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 19 條（民國 101/10/18 版本）",
@@ -2332,14 +2248,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 20 條（民國 101/10/18 版本）",
@@ -2376,14 +2285,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 21 條（民國 101/10/18 版本）",
@@ -2420,14 +2322,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 22 條（民國 101/10/18 版本）",
@@ -2464,14 +2359,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 22-1 條（民國 101/10/18 版本）",
@@ -2508,14 +2396,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 24 條（民國 101/10/18 版本）",
@@ -2552,14 +2433,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 27 條（民國 101/10/18 版本）",
@@ -2596,14 +2470,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 28 條（民國 101/10/18 版本）",
@@ -2640,14 +2507,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 29 條（民國 101/10/18 版本）",
@@ -2684,14 +2544,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 31 條（民國 101/10/18 版本）",
@@ -2728,14 +2581,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 32-2 條（民國 101/10/18 版本）",
@@ -2772,14 +2618,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 34 條（民國 101/10/18 版本）",
@@ -2816,14 +2655,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 38 條（民國 101/10/18 版本）",
@@ -2860,14 +2692,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 39 條（民國 101/10/18 版本）",
@@ -2904,14 +2729,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 40 條（民國 101/10/18 版本）",
@@ -2948,14 +2766,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 42 條（民國 101/10/18 版本）",
@@ -2992,14 +2803,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "區段徵收實施辦法",
-        "pcode": "D0060062",
-        "version": "101/10/18",
-        "effect": "第46條：自發布日施行"
-      }
-    ],
+    "regulation": "區段徵收實施辦法（101/10/18；第46條：自發布日施行）〔法規代碼 D0060062〕",
     "explanationSources": [
       {
         "title": "區段徵收實施辦法第 44 條（民國 101/10/18 版本）",
@@ -5745,15 +5549,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "兒童遊戲場設施安全管理規範",
-        "version": "112/11/17",
-        "officialNumber": "衛授家字第1120661180號",
-        "effective": "函明定自即日生效",
-        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
-      }
-    ],
+    "regulation": "兒童遊戲場設施安全管理規範（112/11/17；函明定自即日生效；衛授家字第1120661180號）〔https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc〕",
     "explanationSources": [
       {
         "title": "衛福部《兒童遊戲場設施安全管理規範》第 3 點（112/11/17 核定本）",
@@ -5790,15 +5586,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "兒童遊戲場設施安全管理規範",
-        "version": "112/11/17",
-        "officialNumber": "衛授家字第1120661180號",
-        "effective": "函明定自即日生效",
-        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
-      }
-    ],
+    "regulation": "兒童遊戲場設施安全管理規範（112/11/17；函明定自即日生效；衛授家字第1120661180號）〔https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc〕",
     "explanationSources": [
       {
         "title": "衛福部《兒童遊戲場設施安全管理規範》第 4 點（112/11/17 核定本）",
@@ -5880,15 +5668,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "兒童遊戲場設施安全管理規範",
-        "version": "112/11/17",
-        "officialNumber": "衛授家字第1120661180號",
-        "effective": "函明定自即日生效",
-        "url": "https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc"
-      }
-    ],
+    "regulation": "兒童遊戲場設施安全管理規範（112/11/17；函明定自即日生效；衛授家字第1120661180號）〔https://www.mkcity.gov.tw/uploaddowndoc?file=msg%2F202311301503130.pdf&filedisplay=%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E8%A8%AD%E6%96%BD%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.pdf&flag=doc〕",
     "explanationSources": [
       {
         "title": "衛福部《兒童遊戲場設施安全管理規範》第 5 點（112/11/17 核定本）",
@@ -9125,10 +8905,10 @@ if (typeof originalBank !== "undefined" && originalBank.length === 9241) for (co
     "chapter": "含水層季節蓄熱 ATES",
     "question": "監測看到冷井出水在同一次供冷期間升溫，換熱器已清洗且流量不變。哪個觀察有助分辨是儲區溫度變化，而不是地面設備測點誤差？",
     "options": [
-      "只看機房壁面溫度",
-      "量樓頂風速",
-      "用暖井泵的型錄推定",
-      "同步用校正測點測冷井出水與換熱器兩側，搭配抽灌與季節趨勢"
+      "連續記錄機房的壁面溫度，並比較供冷期間各日的變化情形",
+      "量測樓頂的風速，並與出水溫度的變化作對照",
+      "以暖井泵的型錄性能，推定冷井目前的狀態",
+      "以校正測點同步量冷井出水與換熱器兩側溫度"
     ],
     "answer": 3,
     "solution": "井口溫度是地下儲區實際送到地面的狀態；換熱器各端的進出溫度可檢查地面換熱。配合流量、抽灌時序與校正紀錄，才能把井出水狀態變化和地面側污染、旁通或感測偏差分開。",

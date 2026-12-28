@@ -1379,10 +1379,10 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "chapter": "電致變色玻璃性能與調試",
     "question": "訂購電致變色玻璃時，顧問拿供應商的小試片光學值，準備不加註條件直接填入整樘含窗框的外殼計算。如何應對？",
     "options": [
-      "不宜；核對玻璃組件與整窗評定的範圍、窗框及實際色態",
-      "只要試片是同顏色，整窗係數必然一樣",
-      "用窗框寬度替代光學值即可",
-      "窗框只與美觀相關，不會造成任何性能口徑差別"
+      "不宜直接填入，應核對整窗評定範圍、窗框與色態",
+      "可以填入，試片與整窗的顏色相同時，係數也相同",
+      "可以填入，但須先以窗框寬度換算玻璃的光學值",
+      "可以填入，窗框屬外觀構件，不影響整窗的性能值"
     ],
     "answer": 0,
     "solution": "小試片的光學讀值、中心玻璃值與包含窗框間隔件等的整窗性能不是同一資料邊界。應取得適用本案玻璃組成、窗框和指定清態與染態的對應數據，避免把無框材料數值當作整窗值。",
@@ -5264,10 +5264,10 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "chapter": "乾式流體冷卻器",
     "question": "一條通過屋頂室外乾式機組的液路，在寒潮前仍有些低點不能完全自然排水。操作方原擬停泵就算完成防凍作業，何者合理？",
     "options": [
-      "停泵保證殘液不會結冰",
-      "只要機組不需蒸發，盤管就不會結冰",
-      "離線一晚的天氣不需納入",
-      "依室外凍結風險確認防凍液或可驗證的排空等保護，不能只停泵"
+      "停泵後管內液體不再流動，殘液結冰的風險隨之解除",
+      "乾式機組不靠蒸發散熱，盤管內因此沒有結冰疑慮",
+      "停機時間若只有一晚，當晚的低溫可不列入防凍評估",
+      "依室外凍結風險，採用防凍液或可驗證的排空措施"
     ],
     "answer": 3,
     "solution": "乾式說明的是熱排機制，並不代表管內沒有液體。停機時若暴露段仍留液，仍可能受凍；應依案內冬季條件、管路低點及廠家要求選擇有效防凍策略，並能核對實際覆蓋全部暴露段。",
@@ -6207,20 +6207,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 9 條（民國 112/11/06 版本）",
@@ -6257,20 +6244,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 11 條（民國 112/11/06 版本）",
@@ -6307,20 +6281,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 12 條（民國 112/11/06 版本）",
@@ -6357,20 +6318,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 13 條（民國 112/11/06 版本）",
@@ -6407,20 +6355,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 14 條（民國 112/11/06 版本）",
@@ -6457,20 +6392,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 15 條（民國 112/11/06 版本）",
@@ -6507,20 +6429,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 16 條（民國 112/11/06 版本）",
@@ -6557,20 +6466,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 17 條（民國 112/11/06 版本）",
@@ -6607,20 +6503,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "經濟部產業園區管理局自行興建建築物租售辦法",
-        "pcode": "J0050020",
-        "version": "114/10/31",
-        "effect": "第12條：自發布日施行"
-      },
-      {
-        "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法",
-        "pcode": "J0050022",
-        "version": "112/11/06",
-        "effect": "第19條：自發布日施行"
-      }
-    ],
+    "regulation": "經濟部產業園區管理局自行興建建築物租售辦法（114/10/31；第12條：自發布日施行）〔法規代碼 J0050020〕；科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法（112/11/06；第19條：自發布日施行）〔法規代碼 J0050022〕",
     "explanationSources": [
       {
         "title": "科技產業園區內建築物由公民營事業投資申請核准興建程序審查及租售辦法第 18 條（民國 112/11/06 版本）",
@@ -9371,20 +9254,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "風景特定區管理規則第 3 條（民國 113/05/02 版本）",
@@ -9421,20 +9291,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "風景特定區管理規則第 4 條（民國 113/05/02 版本）",
@@ -9721,20 +9578,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "風景特定區管理規則第 12 條（民國 113/05/02 版本）",
@@ -10171,20 +10015,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 2 條（民國 93/04/07 版本）",
@@ -10221,20 +10052,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 3 條（民國 93/04/07 版本）",
@@ -10321,20 +10139,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "風景特定區管理規則",
-        "pcode": "K0110007",
-        "version": "113/05/02",
-        "effect": "第24條：自發布日施行"
-      },
-      {
-        "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法",
-        "pcode": "K0110010",
-        "version": "93/04/07",
-        "effect": "第12條：自發布日施行"
-      }
-    ],
+    "regulation": "風景特定區管理規則（113/05/02；第24條：自發布日施行）〔法規代碼 K0110007〕；觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法（93/04/07；第12條：自發布日施行）〔法規代碼 K0110010〕",
     "explanationSources": [
       {
         "title": "觀光地區及風景特定區建築物及廣告物攤位設置規劃限制辦法第 5 條（民國 93/04/07 版本）",
@@ -13585,20 +13390,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "中等",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法第 7 條（民國 95/01/27 版本）",
@@ -13935,20 +13727,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法第 14 條（民國 95/01/27 版本）",
@@ -14035,20 +13814,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法第 18 條（民國 95/01/27 版本）",
@@ -14285,20 +14051,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法施行細則第 2 條（民國 108/10/17 版本）",
@@ -14385,20 +14138,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "進階",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法施行細則第 3 條（民國 108/10/17 版本）",
@@ -14593,20 +14333,7 @@ if (typeof originalBank !== "undefined" && originalBank.length === 8841) for (co
     "reviewStatus": "unreviewed",
     "difficulty": "基礎",
     "createdAt": "2026-12-12",
-    "regulation": [
-      {
-        "title": "漁港法",
-        "pcode": "M0050010",
-        "version": "95/01/27",
-        "effect": "第28條：自公布日施行"
-      },
-      {
-        "title": "漁港法施行細則",
-        "pcode": "M0050011",
-        "version": "108/10/17",
-        "effect": "第11條：自發布日施行"
-      }
-    ],
+    "regulation": "漁港法（95/01/27；第28條：自公布日施行）〔法規代碼 M0050010〕；漁港法施行細則（108/10/17；第11條：自發布日施行）〔法規代碼 M0050011〕",
     "explanationSources": [
       {
         "title": "漁港法施行細則第 6 條（民國 108/10/17 版本）",
